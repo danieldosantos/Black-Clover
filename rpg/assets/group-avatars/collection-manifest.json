@@ -1,0 +1,92 @@
+{
+  "mode": "built-in image_gen",
+  "created": "2026-11-14",
+  "images": [
+    {
+      "key": "SHEETS_GROUP_JID",
+      "name": "Fichas e Esquadrões",
+      "file": "clover-fichas-esquadroes-v1.png",
+      "detail": "Subject: an ornate character registration parchment on a black leather dossier, with a single gold four-leaf clover wax seal and a graceful silver writing quill. Suggest a magical knight's character record and squad membership through objects only. Emerald and warm ivory accent light. Keep the composition bold and uncluttered.",
+      "prompt": "Use case: stylized-concept. A single square finished WhatsApp group avatar illustration for a Black Clover fantasy RPG campaign, coordinated with a collection of antique gold emblems on deep charcoal-black atmospheric backgrounds. Richly painted dark fantasy anime illustration, elegant dimensional metalwork, crisp strong silhouette readable at tiny avatar size. The main icon entirely within central 68% of the canvas, generous dark margin for circular cropping. No people, no letters, no words, no watermarks, no mockup, no multiple panels. Subject: an ornate character registration parchment on a black leather dossier, with a single gold four-leaf clover wax seal and a graceful silver writing quill. Suggest a magical knight's character record and squad membership through objects only. Emerald and warm ivory accent light. Keep the composition bold and uncluttered.",
+      "src": "/home/daniel/.codex/generated_images/01a1dab5-233a-7c11-b59b-dcf43f6127ea/exec-6d430bd1-598b-48ce-9e11-1199d12d277a.png"
+    },
+    {
+      "key": "ADVENTURE_GROUP_JID",
+      "name": "Aventuras e Quests",
+      "file": "clover-aventuras-quests-v1.png",
+      "detail": "Subject: a noble single fantasy sword standing upright above a folded ancient quest map, with a small gold four-leaf clover seal at the sword guard. Suggest exploration and cooperative adventures. Warm amber and forest-green accent light. Bold central composition; no writing or marks resembling lettering on the map.",
+      "prompt": "Use case: stylized-concept. A single square finished WhatsApp group avatar illustration for a Black Clover fantasy RPG campaign, coordinated with a collection of antique gold emblems on deep charcoal-black atmospheric backgrounds. Richly painted dark fantasy anime illustration, elegant dimensional metalwork, crisp strong silhouette readable at tiny avatar size. The main icon entirely within central 68% of the canvas, generous dark margin for circular cropping. No people, no letters, no words, no watermarks, no mockup, no multiple panels. Subject: a noble single fantasy sword standing upright above a folded ancient quest map, with a small gold four-leaf clover seal at the sword guard. Suggest exploration and cooperative adventures. Warm amber and forest-green accent light. Bold central composition; no writing or marks resembling lettering on the map.",
+      "src": "/home/daniel/.codex/generated_images/01a1dab5-233a-7c11-b59b-dcf43f6127ea/exec-e87f4033-9d78-4249-a151-0eddaa427688.png"
+    },
+    {
+      "key": "GRIMOIRE_GROUP_JID",
+      "name": "Páginas do Grimório",
+      "file": "clover-paginas-grimorio-v1.png",
+      "detail": "Subject: a closed ancient black magical grimoire floating upright, its cover bearing an embossed golden four-leaf clover, with a few luminous violet magical page edges and an elegant arcane circle behind it. Majestic purple and antique-gold lighting, a simple readable central book shape. No runic writing, no letters.",
+      "prompt": "Use case: stylized-concept. A single square finished WhatsApp group avatar illustration for a Black Clover fantasy RPG campaign, coordinated with a collection of antique gold emblems on deep charcoal-black atmospheric backgrounds. Richly painted dark fantasy anime illustration, elegant dimensional metalwork, crisp strong silhouette readable at tiny avatar size. The main icon entirely within central 68% of the canvas, generous dark margin for circular cropping. No people, no letters, no words, no watermarks, no mockup, no multiple panels. Subject: a closed ancient black magical grimoire floating upright, its cover bearing an embossed golden four-leaf clover, with a few luminous violet magical page edges and an elegant arcane circle behind it. Majestic purple and antique-gold lighting, a simple readable central book shape. No runic writing, no letters.",
+      "src": "/home/daniel/.codex/generated_images/01a1dab5-233a-7c11-b59b-dcf43f6127ea/exec-d0c84f6e-1641-485e-82ce-5f4c05efcfcb.png"
+    },
+    {
+      "key": "DUNGEON_GROUP_JID",
+      "name": "Portões da Masmorra",
+      "file": "clover-portoes-masmorra-v1.png",
+      "detail": "Subject: a monumental but compact ancient stone dungeon portal with an ornate golden key floating at its center, a small clover crest carved above the arch, mysterious turquoise magic glowing inside the doorway. A dark adventurous fantasy emblem, not a full landscape. Bold centered portal silhouette and enough dark margin for circular cropping.",
+      "prompt": "Use case: stylized-concept. A single square finished WhatsApp group avatar illustration for a Black Clover fantasy RPG campaign, coordinated with a collection of antique gold emblems on deep charcoal-black atmospheric backgrounds. Richly painted dark fantasy anime illustration, elegant dimensional metalwork, crisp strong silhouette readable at tiny avatar size. The main icon entirely within central 68% of the canvas, generous dark margin for circular cropping. No people, no letters, no words, no watermarks, no mockup, no multiple panels. Subject: a monumental but compact ancient stone dungeon portal with an ornate golden key floating at its center, a small clover crest carved above the arch, mysterious turquoise magic glowing inside the doorway. A dark adventurous fantasy emblem, not a full landscape. Bold centered portal silhouette and enough dark margin for circular cropping.",
+      "src": "/home/daniel/.codex/generated_images/01a1dab5-233a-7c11-b59b-dcf43f6127ea/exec-c69f4959-992a-4a5c-ac89-ec0d0a3734d2.png"
+    },
+    {
+      "key": "INFIRMARY_GROUP_JID",
+      "name": "Enfermaria",
+      "file": "clover-enfermaria-v1.png",
+      "detail": "Subject: a dignified fantasy healer's staff with a luminous mint-white crystal and a golden four-leaf clover medallion, flanked by two small medicinal leaves. Healing sanctuary atmosphere, pale aqua and ivory magical light against charcoal black, antique gold ornament. Calm and restorative, centered and clear, no red cross symbol.",
+      "prompt": "Use case: stylized-concept. A single square finished WhatsApp group avatar illustration for a Black Clover fantasy RPG campaign, coordinated with a collection of antique gold emblems on deep charcoal-black atmospheric backgrounds. Richly painted dark fantasy anime illustration, elegant dimensional metalwork, crisp strong silhouette readable at tiny avatar size. The main icon entirely within central 68% of the canvas, generous dark margin for circular cropping. No people, no letters, no words, no watermarks, no mockup, no multiple panels. Subject: a dignified fantasy healer's staff with a luminous mint-white crystal and a golden four-leaf clover medallion, flanked by two small medicinal leaves. Healing sanctuary atmosphere, pale aqua and ivory magical light against charcoal black, antique gold ornament. Calm and restorative, centered and clear, no red cross symbol.",
+      "src": "/home/daniel/.codex/generated_images/01a1dab5-233a-7c11-b59b-dcf43f6127ea/exec-3eb9775f-3257-45e1-8372-1cca09ad49f7.png"
+    },
+    {
+      "key": "ANNOUNCEMENT_GROUP_JID",
+      "name": "Boletim do Reino",
+      "file": "clover-boletim-reino-v1.png",
+      "detail": "Subject: an unfurled blank royal proclamation scroll with a large antique gold clover wax seal, a small elegant herald's trumpet behind it. Warm amber magical light and regal antique gold details on charcoal black. Readable bold centered fantasy announcement emblem. The parchment is blank: no letters, writing or text.",
+      "prompt": "Use case: stylized-concept. A single square finished WhatsApp group avatar illustration for a Black Clover fantasy RPG campaign, coordinated with a collection of antique gold emblems on deep charcoal-black atmospheric backgrounds. Richly painted dark fantasy anime illustration, elegant dimensional metalwork, crisp strong silhouette readable at tiny avatar size. The main icon entirely within central 68% of the canvas, generous dark margin for circular cropping. No people, no letters, no words, no watermarks, no mockup, no multiple panels. Subject: an unfurled blank royal proclamation scroll with a large antique gold clover wax seal, a small elegant herald's trumpet behind it. Warm amber magical light and regal antique gold details on charcoal black. Readable bold centered fantasy announcement emblem. The parchment is blank: no letters, writing or text.",
+      "src": "/home/daniel/.codex/generated_images/01a1dab5-233a-7c11-b59b-dcf43f6127ea/exec-84d2a64c-3715-471c-945c-2ac622dd3732.png"
+    },
+    {
+      "key": "SHOP_GROUP_JID",
+      "name": "Mercado do Reino",
+      "file": "clover-mercado-reino-v1.png",
+      "detail": "Subject: a compact ornate black-and-gold merchant treasure chest filled with a modest pile of bright gold coins, a small gold four-leaf clover on its front clasp and a deep green velvet coin pouch beside it. Warm honey and emerald accent light. Fantasy commerce emblem, rich material textures, bold simple arrangement.",
+      "prompt": "Use case: stylized-concept. A single square finished WhatsApp group avatar illustration for a Black Clover fantasy RPG campaign, coordinated with a collection of antique gold emblems on deep charcoal-black atmospheric backgrounds. Richly painted dark fantasy anime illustration, elegant dimensional metalwork, crisp strong silhouette readable at tiny avatar size. The main icon entirely within central 68% of the canvas, generous dark margin for circular cropping. No people, no letters, no words, no watermarks, no mockup, no multiple panels. Subject: a compact ornate black-and-gold merchant treasure chest filled with a modest pile of bright gold coins, a small gold four-leaf clover on its front clasp and a deep green velvet coin pouch beside it. Warm honey and emerald accent light. Fantasy commerce emblem, rich material textures, bold simple arrangement.",
+      "src": "/home/daniel/.codex/generated_images/01a1dab5-233a-7c11-b59b-dcf43f6127ea/exec-563f6c1a-9880-419f-bd74-f8b475dfc86b.png"
+    },
+    {
+      "key": "CHURCH_GROUP_JID",
+      "name": "Igreja de Clover",
+      "file": "clover-igreja-v1.png",
+      "detail": "Subject: two elegant intertwined golden wedding rings floating beneath a compact luminous gothic chapel arch, with a small four-leaf clover medallion centered above the rings. Soft rose-quartz and ivory accent glow, dignified magical wedding sanctuary, dark charcoal background and antique gold detailing. Focus on the rings, no characters or text.",
+      "prompt": "Use case: stylized-concept. A single square finished WhatsApp group avatar illustration for a Black Clover fantasy RPG campaign, coordinated with a collection of antique gold emblems on deep charcoal-black atmospheric backgrounds. Richly painted dark fantasy anime illustration, elegant dimensional metalwork, crisp strong silhouette readable at tiny avatar size. The main icon entirely within central 68% of the canvas, generous dark margin for circular cropping. No people, no letters, no words, no watermarks, no mockup, no multiple panels. Subject: two elegant intertwined golden wedding rings floating beneath a compact luminous gothic chapel arch, with a small four-leaf clover medallion centered above the rings. Soft rose-quartz and ivory accent glow, dignified magical wedding sanctuary, dark charcoal background and antique gold detailing. Focus on the rings, no characters or text.",
+      "src": "/home/daniel/.codex/generated_images/01a1dab5-233a-7c11-b59b-dcf43f6127ea/exec-70398b72-7415-466f-abfa-091b6b43abc0.png"
+    },
+    {
+      "key": "ARENA_GROUP_JID",
+      "name": "Arena de Duelos",
+      "file": "clover-arena-duelos-v1.png",
+      "detail": "Subject: two brilliant silver fantasy swords crossed behind an ornate compact black shield with a golden four-leaf clover at its center. A disciplined nonlethal magical dueling crest, cobalt-blue magical sparks and restrained icy-blue glow, antique gold trim. No blood or skulls, a clear strong silhouette, visually distinct from the warm-gold adventure sword and map.",
+      "prompt": "Use case: stylized-concept. A single square finished WhatsApp group avatar illustration for a Black Clover fantasy RPG campaign, coordinated with a collection of antique gold emblems on deep charcoal-black atmospheric backgrounds. Richly painted dark fantasy anime illustration, elegant dimensional metalwork, crisp strong silhouette readable at tiny avatar size. The main icon entirely within central 68% of the canvas, generous dark margin for circular cropping. No people, no letters, no words, no watermarks, no mockup, no multiple panels. Subject: two brilliant silver fantasy swords crossed behind an ornate compact black shield with a golden four-leaf clover at its center. A disciplined nonlethal magical dueling crest, cobalt-blue magical sparks and restrained icy-blue glow, antique gold trim. No blood or skulls, a clear strong silhouette, visually distinct from the warm-gold adventure sword and map.",
+      "src": "/home/daniel/.codex/generated_images/01a1dab5-233a-7c11-b59b-dcf43f6127ea/exec-ce461a91-ae6d-4482-8750-aaf7709862a0.png"
+    }
+  ],
+  "existing": [
+    {
+      "key": "AWAKENING_GROUP_JID",
+      "name": "Despertar",
+      "file": "clover-despertar-v1.png",
+      "prompt_source": "README.md#prompt-de-despertar"
+    },
+    {
+      "key": "PUNISHMENT_GROUP_JID",
+      "name": "Punição e Banimentos",
+      "file": "clover-punicoes-banimentos-v1.png",
+      "prompt_source": "README.md#prompt-de-punição-e-banimentos"
+    }
+  ]
+}

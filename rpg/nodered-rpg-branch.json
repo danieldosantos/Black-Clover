@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bc-rpg-filter",
+    "type": "function",
+    "name": "Somente grupos RPG",
+    "func": "// Preencha os JIDs dos dois grupos e WEBHOOK_SECRET do arquivo rpg/.env.\n// Conecte como ramificação adicional do HTTP In existente; mantenha os outros fios.\nconst grupos = [\"PREENCHER_FICHAS@g.us\", \"PREENCHER_AVENTURA@g.us\"];\nconst segredo = \"PREENCHER_WEBHOOK_SECRET\";\nconst p = msg.payload;\nif (!p || !grupos.includes(p.data?.key?.remoteJid) || p.data?.key?.fromMe) return null;\nif (segredo.startsWith(\"PREENCHER\")) return null;\n// Cria uma mensagem independente, sem req/res, sem alterar a resposta da rota original.\nreturn {payload:p, headers:{\"Content-Type\":\"application/json\", \"x-webhook-secret\":segredo}};",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 260,
+    "y": 200,
+    "wires": [
+      [
+        "bc-rpg-request"
+      ]
+    ]
+  },
+  {
+    "id": "bc-rpg-request",
+    "type": "http request",
+    "name": "Enviar evento ao mestre RPG",
+    "method": "POST",
+    "ret": "obj",
+    "paytoqs": "ignore",
+    "url": "http://rpg-master:8091/webhook/evolution",
+    "tls": "",
+    "persist": false,
+    "proxy": "",
+    "insecureHTTPParser": false,
+    "authType": "",
+    "senderr": false,
+    "headers": [],
+    "x": 560,
+    "y": 200,
+    "wires": [
+      []
+    ]
+  }
+]

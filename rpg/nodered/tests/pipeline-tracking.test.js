@@ -1,0 +1,7 @@
+const assert=require('node:assert/strict'),{pipelineMark,pipelineRestore}=require('../src/pipeline-tracking');
+const cache={},flow={get:k=>cache[k],set:(k,v)=>cache[k]=v},msg={rpg:{id:'a'.repeat(64),jid:'group',uid:'private-player',text:'private-text'},headers:{apikey:'private-secret'}};
+let m=pipelineMark(msg,flow,'entrada','concluido');assert(m);for(const v of ['private-player','private-text','private-secret'])assert(!JSON.stringify(cache).includes(v)&&!JSON.stringify(m).includes(v));
+assert.equal(pipelineMark(msg,flow,'entrada','em_andamento'),null);pipelineMark(msg,flow,'processamento','em_andamento');pipelineMark(msg,flow,'processamento','falhou','private-secret');assert.equal(cache.rpgPipelineRecent[0].stages.processamento.detail,'');pipelineMark(msg,flow,'processamento','concluido');assert.equal(pipelineMark(msg,flow,'processamento','em_andamento'),null);
+const persisted=JSON.parse(JSON.stringify(cache.rpgPipelineRecent));cache.rpgPipelineRecent=[];pipelineRestore(flow,persisted);assert.equal(cache.rpgPipelineRecent[0].id,msg.rpg.id);assert.equal(cache.rpgPipelinePersistence.status,'available');assert.equal(pipelineMark({rpg:{...msg.rpg,system:'medical'}},flow,'entrada','concluido'),null);
+for(let i=0;i<130;i++)pipelineMark({rpg:{id:'event-'+i,jid:'group'}},flow,'entrada','concluido');assert.equal(cache.rpgPipelineRecent.length,100);
+console.log('Diagnóstico: metadados sem conteúdo privado, etapas terminais, restauração e limite de memória OK.');

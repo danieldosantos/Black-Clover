@@ -1,0 +1,224 @@
+{
+  "date": "2026-11-26",
+  "category": "AF066–AF088",
+  "local_suites": [
+    {
+      "name": "rules",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "arena",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "dungeons",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "dungeon-waves",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "magic-conditions",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "unique-magic-hooks",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "all-magic-effects-v2",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "specialization-tactics-v2",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "creature-tactics",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "choice-menus",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "battle-coherence",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "enemy-voice-memory",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "enemy-reactions",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "turn-notifications",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "surprise",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "epic-criticals",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "grimoire-bonuses",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "devil-contracts",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "items",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "magic-families",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "professions",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "medical",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "rest-limits",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "dashboard",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "story",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "condition-sources-v2",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "battle-conditions",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "magic-signatures",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "unique-magic",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "magic-catalog",
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "additional_suites": [
+    "individual-affinities",
+    "natural-affinities",
+    "material-affinities",
+    "bodily-affinities",
+    "expression-affinities",
+    "special-affinities"
+  ],
+  "special_controls": 55,
+  "targeted_checks": [
+    "92 ativações transacionais",
+    "55 controles executados",
+    "conservação de massa atual/máxima em fusão e divisão",
+    "absorção compatível sem geração de energia devolvida",
+    "recargas sem restabelecer usos de cura",
+    "repertório de cópia restrito",
+    "vestígios consumidos uma única vez",
+    "permeação local sem ignorar contenção",
+    "palavras fora do catálogo recusadas sem custo",
+    "percepção obrigatória e Cego",
+    "menu com confirmação e RNG preservado",
+    "snapshots anteriores preservados"
+  ],
+  "integration": "Node-RED e PostgreSQL isolados com Evolution e IA simuladas; resistência real, custo, carga, snapshot, painel autenticado e deduplicação de mensagens validados",
+  "published": {
+    "engines_verified": 4,
+    "functions_compiled": 101,
+    "special_attributes": 23,
+    "special_manifestations": 92,
+    "expression_attributes_preserved": 15,
+    "expression_manifestations_preserved": 60,
+    "body_attributes_preserved": 12,
+    "body_manifestations_preserved": 48,
+    "material_attributes_preserved": 15,
+    "material_manifestations_preserved": 60,
+    "natural_attributes_preserved": 23,
+    "natural_manifestations_preserved": 92,
+    "levels": [
+      1,
+      30,
+      60,
+      90
+    ],
+    "charged_attack_executed_once": true,
+    "no_inventory_generated": true,
+    "pre_special_encounters_preserved": true,
+    "announcement": [
+      {
+        "id": "1916",
+        "sent": 1,
+        "attempts": 1,
+        "failed": false,
+        "correct_destination": true
+      }
+    ]
+  },
+  "player_book": {
+    "pages": 192,
+    "divisions": 29,
+    "links": 496,
+    "all_92_manifestations_present": true
+  },
+  "sha256": {
+    "rpg/nodered/src/special-affinities.js": "443b25f169822a8c8d44e4fc3dc74d17e284726b2d297d194704cf28db44b890",
+    "rpg/nodered/src/special-affinities-catalog.json": "3bbb4c8a9b5162f647bc9ec9e4d4de10909ae6e76ffef190fb4246140dfd1a3a",
+    "rpg/nodered/black-clover-completo.json": "aee60e5663162c88e4bd671bd5e0a0b4133c1e07a6db0cbfd623500f319add8f",
+    "Livro_do_Jogador_Black_Clover_RPG.pdf": "baec717e9546397601ced17d11ef47e8f92790c5f49f2fcfdb23dd80e4eb6870"
+  }
+}

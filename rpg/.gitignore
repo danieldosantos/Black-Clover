@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.sqlite3*
+nodered/black-clover-local.json
+
+deploy/*.private.yaml
+nodered/flows.json
+nodered/node_modules/
+nodered/.config.*

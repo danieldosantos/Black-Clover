@@ -1,0 +1,5962 @@
+{
+  "date": "2026-11-13",
+  "samples": 100,
+  "seeds": "20261113 + sample_index, iguais entre células; consumo de RNG pode divergir",
+  "total_battles": 7600,
+  "micro_trials": 48000,
+  "hashes": {
+    "ai-metrics.js": "f1c66f970200e59e04db6517fb6a740f27457312a1b5908863a9740458347c56",
+    "arena-ranking.js": "be6b4085a574624891bec817769ad245bad898f4e3b7c609c7401ad284db8b99",
+    "arena.js": "ad1dcd441ce6cec101f8789ecaa4ff8302365a9f0769d275080093152865acec",
+    "awakenings.js": "63ea476f4652fb9e1e5b4c235e17c92663ed8d02a9a5e028117710d42994438c",
+    "bestiary.js": "e87734502687e6580f9d766150afb2cf757fafcf31dfd549d073519338129128",
+    "button-menus.js": "2d0943e150c67926aeb3168f30eaf2ab1f54738aff8fb497528f9c30aa0745ec",
+    "catalog.json": "ad8d55b8069c3733770fe5fea2e1d74149742390e7cbfc7a07597b0e6fa815aa",
+    "combinations.js": "90a029ec2defdbe1c35e195b80bd3a17b08c5d2cb7ea345b2ea7932e190df2d7",
+    "deletion.js": "8dfc084f77eed1563d5134363c33002b404b38d27c7ff5d094525fcdecfb027b",
+    "dungeons.js": "ae7bfac6174668e3fe3070008ff7c5ab270f502ac11a41b30a50fb10ce062dea",
+    "festivals.js": "dc787b7898a53865e0f8508c04676615a31c1307545c4320e595532cdd90e986",
+    "guidance.js": "f9c43fb67e4d8d8bd41dc78ca271e81580d4a26e04dcaf1d562b1c2b91138f7a",
+    "injury-assessment.js": "87ff0e180a1831c024fc1cdcad05d218552b444027118827aaebf8ff7c224e9c",
+    "items.js": "a1e31ce25030d995cd8d02f5ca8cb70045eec550ae09e7176c5ba38c712b6b01",
+    "ki-control.js": "c1c566d34e0ebfafb3428d60eb6248e87a64094b25ee97e010a64b9bb5fcaa9c",
+    "local-language.js": "0aeccc9b0b19e3d3b9236730369aa42ea7710ab9a6589839d7748388191cfc07",
+    "local-narrator.js": "47c7f4c9e195cffdf10ccdf1a1f38fd538b5c67c6a965cfe53c4f4b6ff2a2800",
+    "magic-families.js": "bdb1fe91bd480f80a3eef69506009b7ea9fc0c8e67c7f2a9cb97c962c0fce0d6",
+    "mana-control.js": "dac30463ac681fdda1735eaf66c7c2bf59346e57b88fced37e065f5c30376939",
+    "medical.js": "1d37261af77d82a7d407198aa58d5d14b2c3a626f8de0a1dd172d4127c89b162",
+    "message-layout.js": "6ce0fd9505b7d6fbfd0f2ec86392bddd58f8ca132a3e0617b7a54f0d55c35235",
+    "npcs.js": "d68eb9073c8c0cd135d9b3e4fca599c3a7076699e79286cb61af709b953fbd37",
+    "objectives.js": "fb0be43e27d5659edb329aac514b630d64c8c88a0fb8847ac2d8115fb5219c2f",
+    "official-npcs.js": "f6474ee78f984870243154b6d966d8525982f39e8e1e35ad73ec9690affe9d68",
+    "payroll.js": "a2237bb500939ba4d3b019ca93108024435e4bfdfcbd89c41c0ec8a69ce5e703",
+    "pipeline-tracking.js": "46a1cc837dfb5cade99789f501a7743201b557ee68ed4ca2b1fbaa674cc26769",
+    "profile.js": "01068fe2cfa0c4ddeef6ab6ca87efcff7c49ede6dbdae77856f34de4a175cd26",
+    "quest-board.js": "c72d0fdfb7579e84d02ec182a4223400fd25db53fcb6c3cb4a5647323a4c943c",
+    "relationships.js": "2bbb6b81396e24b64f65b8cd100170f761b0cb9ad4bbc9d0b0d29d49e5c3c728",
+    "rules.js": "57ac3e34505c9403bc9a330a8cd472c0feca2108e52ed3f290a9310c9aa23a38",
+    "session-continuity.js": "c6f69c0d4d21c35c738df31ef454a71e3994fe568ade334a6f0a25a28d90bd29",
+    "sha256.js": "f854fbdf557c69c7afafb6d6c00d04e7bb80cb426aad07ba8c0d4e867d3310be",
+    "specializations.js": "7f83231d274ebb14a51ac4d11041a3beff0fffa3f45e20f1a2f50953f51482e2",
+    "spirits.js": "906045d8088047fb59a1d27dc4f68f821277c0cef8a911cd6e0ad5460ce53869",
+    "story-plan.js": "22cd42a081b144fb7a69acae5fd7cc9ac8a2242be6be962a21cad0da327bad77",
+    "story.js": "3e4f6bf8872efee1571173e50fcede244ff4684b8684a5d44ae2ee212b9a4397",
+    "timed-training.js": "68a541e497255d2715ef99fafeb8f5662469333e187d8fb3093025d62742e208",
+    "trading.js": "a29e581dda822ea9dff401dfbbee37194721f718f2a18d4c02f1c981bbf32531",
+    "turn-presentation.js": "703151e62a5be4da64aaad7e2037aaea328aa05836fbe37dff840989f920bf3c",
+    "weekly.js": "422d797dc79ae4c4f648eb661c174ea822407526a0b6e6695652d0d7a405b7c4",
+    "tools/evaluate_p2.js": "8d0a748233d8912a5c85c4a12ff4a1895c00138596a98cf7f8f0e7bb8896a637",
+    "tools/evaluate_balance.js": "104ebb046ef8a801fd0a4b5839091d00fe0aaef9fe7877dbc1254b9abc91a8ea"
+  },
+  "scenarios": [
+    {
+      "id": 0,
+      "levels": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 5.71,
+      "mana_delta": 2902,
+      "accuracy": 0.6324455205811138,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.33719999999999994,
+          "hp": 0.40496326530612237,
+          "hours": 0
+        },
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.8707510204081627,
+          "hp": 0.8707510204081627,
+          "hours": 0
+        },
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9981795918367347,
+          "hp": 0.9981795918367347,
+          "hours": 0
+        },
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 223,
+      "usage": {
+        "magia": 908,
+        "strike": 433,
+        "ward": 147,
+        "heal": 81,
+        "guard": 62,
+        "area": 216,
+        "magia-basica": 267,
+        "atacar": 25
+      }
+    },
+    {
+      "id": 1,
+      "levels": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "difficulty": "normal",
+      "resources": "equipado",
+      "healer": true,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 5.5,
+      "mana_delta": 2831.25,
+      "accuracy": 0.6914947156517363,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0.08,
+          "incapacitation": 0.08,
+          "death": 0,
+          "min_hp": 0.31986122448979587,
+          "hp": 0.38733877551020385,
+          "hours": 1.92
+        },
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9067999999999998,
+          "hp": 0.9067999999999998,
+          "hours": 0
+        },
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9927183673469387,
+          "hp": 0.9927183673469387,
+          "hours": 0
+        },
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 225.695,
+      "usage": {
+        "magia": 854,
+        "strike": 440,
+        "area": 226,
+        "ward": 131,
+        "heal": 82,
+        "guard": 53,
+        "magia-basica": 241
+      }
+    },
+    {
+      "id": 2,
+      "levels": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "difficulty": "normal",
+      "resources": "pocoes",
+      "healer": true,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 5.75,
+      "mana_delta": 2863.4,
+      "accuracy": 0.6897243107769424,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0.12,
+          "incapacitation": 0.12,
+          "death": 0,
+          "min_hp": 0.3422938775510203,
+          "hp": 0.4300489795918368,
+          "hours": 2.88
+        },
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.8989551020408162,
+          "hp": 0.9026285714285713,
+          "hours": 0
+        },
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        },
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 225.695,
+      "usage": {
+        "magia": 850,
+        "strike": 436,
+        "area": 232,
+        "ward": 141,
+        "pocao": 73,
+        "heal": 82,
+        "guard": 58,
+        "magia-basica": 245
+      }
+    },
+    {
+      "id": 3,
+      "levels": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "difficulty": "normal",
+      "resources": "completo",
+      "healer": true,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 5.75,
+      "mana_delta": 2863.4,
+      "accuracy": 0.6897243107769424,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0.12,
+          "incapacitation": 0.12,
+          "death": 0,
+          "min_hp": 0.3422938775510203,
+          "hp": 0.4300489795918368,
+          "hours": 2.88
+        },
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.8989551020408162,
+          "hp": 0.9026285714285713,
+          "hours": 0
+        },
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        },
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 225.695,
+      "usage": {
+        "magia": 850,
+        "strike": 436,
+        "area": 232,
+        "ward": 141,
+        "pocao": 73,
+        "heal": 82,
+        "guard": 58,
+        "magia-basica": 245
+      }
+    },
+    {
+      "id": 4,
+      "levels": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "n": 100,
+      "win": 0.73,
+      "censored": 0,
+      "rounds": 10.71,
+      "mana_delta": 4685.05,
+      "accuracy": 0.5879897238278741,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0.31,
+          "incapacitation": 0.31,
+          "death": 0,
+          "min_hp": 0.04541224489795921,
+          "hp": 0.051746938775510204,
+          "hours": 7.44
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.6,
+          "incapacitation": 0.6,
+          "death": 0,
+          "min_hp": 0.2535183673469389,
+          "hp": 0.2535183673469389,
+          "hours": 14.4
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.43,
+          "incapacitation": 0.43,
+          "death": 0,
+          "min_hp": 0.5114204081632654,
+          "hp": 0.5114204081632654,
+          "hours": 10.32
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.28,
+          "incapacitation": 0.28,
+          "death": 0,
+          "min_hp": 0.6767020408163266,
+          "hp": 0.6767020408163266,
+          "hours": 6.72
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 312,
+      "usage": {
+        "magia": 1239,
+        "strike": 712,
+        "heal": 98,
+        "area": 289,
+        "ward": 393,
+        "guard": 218,
+        "atacar": 497,
+        "magia-basica": 88
+      }
+    },
+    {
+      "id": 5,
+      "levels": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "difficulty": "dificil",
+      "resources": "equipado",
+      "healer": true,
+      "n": 100,
+      "win": 0.69,
+      "censored": 0,
+      "rounds": 10.33,
+      "mana_delta": 4598.25,
+      "accuracy": 0.6408764121876069,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0.5,
+          "incapacitation": 0.5,
+          "death": 0,
+          "min_hp": 0.034612244897959214,
+          "hp": 0.038138775510204115,
+          "hours": 12
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.58,
+          "incapacitation": 0.58,
+          "death": 0,
+          "min_hp": 0.23546122448979603,
+          "hp": 0.23546122448979603,
+          "hours": 13.92
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.37,
+          "incapacitation": 0.37,
+          "death": 0,
+          "min_hp": 0.5537877551020408,
+          "hp": 0.5537877551020408,
+          "hours": 8.88
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.31,
+          "incapacitation": 0.31,
+          "death": 0,
+          "min_hp": 0.6795510204081633,
+          "hp": 0.6795510204081633,
+          "hours": 7.44
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 315.92,
+      "usage": {
+        "magia": 1287,
+        "strike": 685,
+        "heal": 99,
+        "ward": 381,
+        "guard": 191,
+        "area": 258,
+        "magia-basica": 163,
+        "atacar": 270
+      }
+    },
+    {
+      "id": 6,
+      "levels": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "difficulty": "dificil",
+      "resources": "pocoes",
+      "healer": true,
+      "n": 100,
+      "win": 0.91,
+      "censored": 0,
+      "rounds": 10.43,
+      "mana_delta": 4850.75,
+      "accuracy": 0.6329194524036931,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0.12,
+          "incapacitation": 0.12,
+          "death": 0,
+          "min_hp": 0.10248163265306129,
+          "hp": 0.12600816326530623,
+          "hours": 3.12
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.17,
+          "incapacitation": 0.17,
+          "death": 0,
+          "min_hp": 0.27016326530612234,
+          "hp": 0.277004081632653,
+          "hours": 4.32
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.12,
+          "incapacitation": 0.12,
+          "death": 0,
+          "min_hp": 0.6011591836734698,
+          "hp": 0.6134040816326535,
+          "hours": 3.12
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.11,
+          "incapacitation": 0.11,
+          "death": 0,
+          "min_hp": 0.8332489795918367,
+          "hp": 0.8332489795918367,
+          "hours": 2.88
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 315.92,
+      "usage": {
+        "magia": 1241,
+        "strike": 737,
+        "heal": 99,
+        "ward": 464,
+        "pocao": 219,
+        "guard": 221,
+        "area": 280,
+        "atacar": 380,
+        "magia-basica": 223
+      }
+    },
+    {
+      "id": 7,
+      "levels": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "difficulty": "dificil",
+      "resources": "completo",
+      "healer": true,
+      "n": 100,
+      "win": 0.91,
+      "censored": 0,
+      "rounds": 10.43,
+      "mana_delta": 4850.75,
+      "accuracy": 0.6329194524036931,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0.12,
+          "incapacitation": 0.12,
+          "death": 0,
+          "min_hp": 0.10248163265306129,
+          "hp": 0.12600816326530623,
+          "hours": 3.12
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.17,
+          "incapacitation": 0.17,
+          "death": 0,
+          "min_hp": 0.27016326530612234,
+          "hp": 0.277004081632653,
+          "hours": 4.32
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.12,
+          "incapacitation": 0.12,
+          "death": 0,
+          "min_hp": 0.6011591836734698,
+          "hp": 0.6134040816326535,
+          "hours": 3.12
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.11,
+          "incapacitation": 0.11,
+          "death": 0,
+          "min_hp": 0.8332489795918367,
+          "hp": 0.8332489795918367,
+          "hours": 2.88
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 315.92,
+      "usage": {
+        "magia": 1241,
+        "strike": 737,
+        "heal": 99,
+        "ward": 464,
+        "pocao": 219,
+        "guard": 221,
+        "area": 280,
+        "atacar": 380,
+        "magia-basica": 223
+      }
+    },
+    {
+      "id": 8,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 6.17,
+      "mana_delta": 3551.25,
+      "accuracy": 0.6119536128456735,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.14,
+          "incapacitation": 0.14,
+          "death": 0,
+          "min_hp": 0.38312359550561775,
+          "hp": 0.48770786516853937,
+          "hours": 3.36
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.02,
+          "incapacitation": 0.02,
+          "death": 0,
+          "min_hp": 0.8688539325842697,
+          "hp": 0.8750561797752807,
+          "hours": 0.48
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.01,
+          "incapacitation": 0.01,
+          "death": 0,
+          "min_hp": 0.97361797752809,
+          "hp": 0.97361797752809,
+          "hours": 0.24
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9908988764044944,
+          "hp": 0.9908988764044944,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 405,
+      "usage": {
+        "magia": 955,
+        "strike": 407,
+        "area": 294,
+        "ward": 132,
+        "heal": 103,
+        "magia-basica": 283,
+        "guard": 54,
+        "atacar": 9
+      }
+    },
+    {
+      "id": 9,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "normal",
+      "resources": "equipado",
+      "healer": true,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 5.96,
+      "mana_delta": 3507.85,
+      "accuracy": 0.6712654614652712,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.08,
+          "incapacitation": 0.08,
+          "death": 0,
+          "min_hp": 0.34274157303370795,
+          "hp": 0.4560898876404496,
+          "hours": 1.92
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.02,
+          "incapacitation": 0.02,
+          "death": 0,
+          "min_hp": 0.8736179775280897,
+          "hp": 0.8769662921348313,
+          "hours": 0.48
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.996,
+          "hp": 0.996,
+          "hours": 0
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 438.5,
+      "usage": {
+        "magia": 930,
+        "strike": 430,
+        "area": 232,
+        "ward": 167,
+        "heal": 115,
+        "guard": 72,
+        "magia-basica": 278
+      }
+    },
+    {
+      "id": 10,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "normal",
+      "resources": "pocoes",
+      "healer": true,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 6.21,
+      "mana_delta": 3454.15,
+      "accuracy": 0.671563981042654,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.15,
+          "incapacitation": 0.15,
+          "death": 0,
+          "min_hp": 0.31024719101123605,
+          "hp": 0.4136853932584271,
+          "hours": 3.6
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.01,
+          "incapacitation": 0.01,
+          "death": 0,
+          "min_hp": 0.877640449438202,
+          "hp": 0.8857078651685392,
+          "hours": 0.24
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 438.5,
+      "usage": {
+        "magia": 936,
+        "strike": 422,
+        "area": 229,
+        "ward": 151,
+        "pocao": 78,
+        "heal": 112,
+        "guard": 62,
+        "magia-basica": 294
+      }
+    },
+    {
+      "id": 11,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "normal",
+      "resources": "completo",
+      "healer": true,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 6.55,
+      "mana_delta": 3693.1,
+      "accuracy": 0.6626931567328919,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.17,
+          "incapacitation": 0.17,
+          "death": 0,
+          "min_hp": 0.32986516853932585,
+          "hp": 0.4169438202247192,
+          "hours": 4.08
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.01,
+          "incapacitation": 0.01,
+          "death": 0,
+          "min_hp": 0.83438202247191,
+          "hp": 0.8457977528089887,
+          "hours": 0.24
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.998,
+          "hp": 0.998,
+          "hours": 0
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 438.5,
+      "usage": {
+        "magia": 1077,
+        "espirito": 170,
+        "strike": 240,
+        "area": 257,
+        "ward": 162,
+        "pocao": 77,
+        "heal": 110,
+        "guard": 66,
+        "magia-basica": 264
+      }
+    },
+    {
+      "id": 12,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "n": 100,
+      "win": 0.84,
+      "censored": 0,
+      "rounds": 10.94,
+      "mana_delta": 5584.6,
+      "accuracy": 0.5627996164908916,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.68,
+          "incapacitation": 0.68,
+          "death": 0,
+          "min_hp": 0.04547415730337077,
+          "hp": 0.06532584269662921,
+          "hours": 16.32
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.47,
+          "incapacitation": 0.47,
+          "death": 0,
+          "min_hp": 0.3095550561797752,
+          "hp": 0.3264808988764045,
+          "hours": 11.28
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.28,
+          "incapacitation": 0.28,
+          "death": 0,
+          "min_hp": 0.6537438202247191,
+          "hp": 0.6537438202247191,
+          "hours": 6.72
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.16,
+          "incapacitation": 0.16,
+          "death": 0,
+          "min_hp": 0.8132449438202249,
+          "hp": 0.8132449438202249,
+          "hours": 4.08
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 567,
+      "usage": {
+        "magia": 1301,
+        "strike": 638,
+        "heal": 180,
+        "ward": 314,
+        "atacar": 397,
+        "guard": 150,
+        "area": 351,
+        "magia-basica": 91
+      }
+    },
+    {
+      "id": 13,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "dificil",
+      "resources": "equipado",
+      "healer": true,
+      "n": 100,
+      "win": 0.96,
+      "censored": 0,
+      "rounds": 10.06,
+      "mana_delta": 6266.55,
+      "accuracy": 0.6126269035532995,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.19,
+          "incapacitation": 0.19,
+          "death": 0,
+          "min_hp": 0.11413033707865167,
+          "hp": 0.16624269662921345,
+          "hours": 4.56
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.1,
+          "incapacitation": 0.1,
+          "death": 0,
+          "min_hp": 0.28893033707865157,
+          "hp": 0.2971146067415729,
+          "hours": 2.4
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.07,
+          "incapacitation": 0.07,
+          "death": 0,
+          "min_hp": 0.65676404494382,
+          "hp": 0.65676404494382,
+          "hours": 1.68
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.06,
+          "incapacitation": 0.06,
+          "death": 0,
+          "min_hp": 0.8685258426966292,
+          "hp": 0.8685258426966292,
+          "hours": 1.44
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 614.7375,
+      "usage": {
+        "magia": 1280,
+        "strike": 738,
+        "heal": 193,
+        "ward": 493,
+        "area": 366,
+        "guard": 230,
+        "atacar": 81,
+        "magia-basica": 321
+      }
+    },
+    {
+      "id": 14,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "dificil",
+      "resources": "pocoes",
+      "healer": true,
+      "n": 100,
+      "win": 0.71,
+      "censored": 0,
+      "rounds": 11.6,
+      "mana_delta": 5958.15,
+      "accuracy": 0.6234309623430963,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.58,
+          "incapacitation": 0.58,
+          "death": 0,
+          "min_hp": 0.0718247191011236,
+          "hp": 0.11812134831460673,
+          "hours": 13.92
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.51,
+          "incapacitation": 0.51,
+          "death": 0,
+          "min_hp": 0.23782022471910114,
+          "hp": 0.2494606741573034,
+          "hours": 12.48
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.39,
+          "incapacitation": 0.39,
+          "death": 0,
+          "min_hp": 0.5387685393258426,
+          "hp": 0.5430337078651685,
+          "hours": 9.36
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.3,
+          "incapacitation": 0.3,
+          "death": 0,
+          "min_hp": 0.6899685393258426,
+          "hp": 0.6899685393258426,
+          "hours": 7.44
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 614.7375,
+      "usage": {
+        "magia": 1239,
+        "strike": 696,
+        "heal": 171,
+        "ward": 432,
+        "pocao": 245,
+        "area": 325,
+        "guard": 222,
+        "magia-basica": 228,
+        "atacar": 55
+      }
+    },
+    {
+      "id": 15,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "dificil",
+      "resources": "completo",
+      "healer": true,
+      "n": 100,
+      "win": 0.71,
+      "censored": 0,
+      "rounds": 11.94,
+      "mana_delta": 5995.4,
+      "accuracy": 0.6314896504920258,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.57,
+          "incapacitation": 0.57,
+          "death": 0,
+          "min_hp": 0.08447191011235958,
+          "hp": 0.13152808988764048,
+          "hours": 13.68
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.5,
+          "incapacitation": 0.5,
+          "death": 0,
+          "min_hp": 0.2704494382022472,
+          "hp": 0.28040449438202253,
+          "hours": 12.24
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.38,
+          "incapacitation": 0.38,
+          "death": 0,
+          "min_hp": 0.5159280898876404,
+          "hp": 0.519734831460674,
+          "hours": 9.12
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.3,
+          "incapacitation": 0.3,
+          "death": 0,
+          "min_hp": 0.6815550561797753,
+          "hp": 0.682229213483146,
+          "hours": 7.92
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 614.7375,
+      "usage": {
+        "magia": 1400,
+        "espirito": 197,
+        "heal": 168,
+        "strike": 445,
+        "ward": 430,
+        "pocao": 247,
+        "area": 325,
+        "guard": 215,
+        "magia-basica": 195,
+        "atacar": 60
+      }
+    },
+    {
+      "id": 16,
+      "levels": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 4.64,
+      "mana_delta": 2921.65,
+      "accuracy": 0.6002914035939777,
+      "participants": [
+        {
+          "level": 100,
+          "hospitalization": 0.02,
+          "incapacitation": 0.02,
+          "death": 0,
+          "min_hp": 0.5473674418604653,
+          "hp": 0.610527131782946,
+          "hours": 0.48
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9654170542635658,
+          "hp": 0.9654170542635658,
+          "hours": 0
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 587,
+      "usage": {
+        "magia": 872,
+        "area": 284,
+        "strike": 184,
+        "magia-basica": 210,
+        "ward": 68,
+        "heal": 54,
+        "guard": 28
+      }
+    },
+    {
+      "id": 17,
+      "levels": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "difficulty": "normal",
+      "resources": "equipado",
+      "healer": true,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 4.93,
+      "mana_delta": 3278.75,
+      "accuracy": 0.6346499102333932,
+      "participants": [
+        {
+          "level": 100,
+          "hospitalization": 0.01,
+          "incapacitation": 0.01,
+          "death": 0,
+          "min_hp": 0.4343162790697675,
+          "hp": 0.5116031007751938,
+          "hours": 0.24
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9580899224806203,
+          "hp": 0.9580899224806203,
+          "hours": 0
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 622.67,
+      "usage": {
+        "magia": 729,
+        "area": 345,
+        "strike": 223,
+        "magia-basica": 281,
+        "ward": 100,
+        "heal": 85,
+        "guard": 43
+      }
+    },
+    {
+      "id": 18,
+      "levels": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "difficulty": "normal",
+      "resources": "pocoes",
+      "healer": true,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 5.14,
+      "mana_delta": 3366.7,
+      "accuracy": 0.6316964285714286,
+      "participants": [
+        {
+          "level": 100,
+          "hospitalization": 0.02,
+          "incapacitation": 0.02,
+          "death": 0,
+          "min_hp": 0.42462635658914727,
+          "hp": 0.5203782945736433,
+          "hours": 0.48
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9308155038759687,
+          "hp": 0.9320713178294571,
+          "hours": 0
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 622.67,
+      "usage": {
+        "magia": 718,
+        "area": 348,
+        "strike": 226,
+        "magia-basica": 288,
+        "ward": 116,
+        "pocao": 62,
+        "heal": 90,
+        "guard": 52
+      }
+    },
+    {
+      "id": 19,
+      "levels": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "difficulty": "normal",
+      "resources": "completo",
+      "healer": true,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 5.24,
+      "mana_delta": 3313.6,
+      "accuracy": 0.6348847718029824,
+      "participants": [
+        {
+          "level": 100,
+          "hospitalization": 0.04,
+          "incapacitation": 0.04,
+          "death": 0,
+          "min_hp": 0.4773984496124031,
+          "hp": 0.565395348837209,
+          "hours": 0.96
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9068527131782943,
+          "hp": 0.90953488372093,
+          "hours": 0
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 622.67,
+      "usage": {
+        "magia": 796,
+        "espirito": 148,
+        "area": 293,
+        "strike": 127,
+        "magia-basica": 294,
+        "pocao": 51,
+        "heal": 85,
+        "ward": 88,
+        "guard": 39
+      }
+    },
+    {
+      "id": 20,
+      "levels": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "n": 100,
+      "win": 0.86,
+      "censored": 0,
+      "rounds": 10.02,
+      "mana_delta": 5832.2,
+      "accuracy": 0.5362686094393412,
+      "participants": [
+        {
+          "level": 100,
+          "hospitalization": 0.81,
+          "incapacitation": 0.81,
+          "death": 0,
+          "min_hp": 0.034474418604651176,
+          "hp": 0.06063565891472867,
+          "hours": 19.44
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.52,
+          "incapacitation": 0.52,
+          "death": 0,
+          "min_hp": 0.23017364341085272,
+          "hp": 0.25290852713178297,
+          "hours": 12.72
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.14,
+          "incapacitation": 0.14,
+          "death": 0,
+          "min_hp": 0.5701116279069768,
+          "hp": 0.5722821705426356,
+          "hours": 3.36
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.14,
+          "incapacitation": 0.14,
+          "death": 0,
+          "min_hp": 0.7881364341085272,
+          "hp": 0.7881364341085272,
+          "hours": 3.36
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 821,
+      "usage": {
+        "magia": 1050,
+        "area": 430,
+        "heal": 217,
+        "strike": 377,
+        "ward": 349,
+        "guard": 170,
+        "atacar": 504,
+        "magia-basica": 46
+      }
+    },
+    {
+      "id": 21,
+      "levels": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "difficulty": "dificil",
+      "resources": "equipado",
+      "healer": true,
+      "n": 100,
+      "win": 0.95,
+      "censored": 0,
+      "rounds": 8.11,
+      "mana_delta": 5790.75,
+      "accuracy": 0.6030640668523677,
+      "participants": [
+        {
+          "level": 100,
+          "hospitalization": 0.3,
+          "incapacitation": 0.3,
+          "death": 0,
+          "min_hp": 0.10622325581395349,
+          "hp": 0.18649922480620154,
+          "hours": 7.2
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.35,
+          "incapacitation": 0.35,
+          "death": 0,
+          "min_hp": 0.29648992248062034,
+          "hp": 0.33112868217054275,
+          "hours": 8.64
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.07,
+          "incapacitation": 0.07,
+          "death": 0,
+          "min_hp": 0.7868496124031007,
+          "hp": 0.7868496124031007,
+          "hours": 1.68
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.05,
+          "incapacitation": 0.05,
+          "death": 0,
+          "min_hp": 0.9244434108527132,
+          "hp": 0.9244434108527132,
+          "hours": 1.2
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 872.045,
+      "usage": {
+        "magia": 883,
+        "strike": 469,
+        "heal": 204,
+        "area": 432,
+        "ward": 341,
+        "guard": 176,
+        "magia-basica": 268
+      }
+    },
+    {
+      "id": 22,
+      "levels": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "difficulty": "dificil",
+      "resources": "pocoes",
+      "healer": true,
+      "n": 100,
+      "win": 0.89,
+      "censored": 0,
+      "rounds": 9.18,
+      "mana_delta": 5967.4,
+      "accuracy": 0.5934256055363322,
+      "participants": [
+        {
+          "level": 100,
+          "hospitalization": 0.5,
+          "incapacitation": 0.5,
+          "death": 0,
+          "min_hp": 0.08027906976744187,
+          "hp": 0.13494263565891476,
+          "hours": 12
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.4,
+          "incapacitation": 0.4,
+          "death": 0,
+          "min_hp": 0.25709457364341093,
+          "hp": 0.2882697674418605,
+          "hours": 9.84
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.18,
+          "incapacitation": 0.18,
+          "death": 0,
+          "min_hp": 0.664831007751938,
+          "hp": 0.6683968992248062,
+          "hours": 4.32
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.12,
+          "incapacitation": 0.12,
+          "death": 0,
+          "min_hp": 0.8473674418604652,
+          "hp": 0.8473674418604652,
+          "hours": 2.88
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 872.045,
+      "usage": {
+        "magia": 907,
+        "strike": 449,
+        "heal": 204,
+        "area": 446,
+        "ward": 363,
+        "guard": 189,
+        "pocao": 200,
+        "magia-basica": 235
+      }
+    },
+    {
+      "id": 23,
+      "levels": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "difficulty": "dificil",
+      "resources": "completo",
+      "healer": true,
+      "n": 100,
+      "win": 0.87,
+      "censored": 0,
+      "rounds": 9.68,
+      "mana_delta": 6076.85,
+      "accuracy": 0.5843270868824532,
+      "participants": [
+        {
+          "level": 100,
+          "hospitalization": 0.51,
+          "incapacitation": 0.51,
+          "death": 0,
+          "min_hp": 0.08393488372093026,
+          "hp": 0.12654263565891471,
+          "hours": 12.24
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.43,
+          "incapacitation": 0.43,
+          "death": 0,
+          "min_hp": 0.24732403100775205,
+          "hp": 0.27864496124031013,
+          "hours": 10.56
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.18,
+          "incapacitation": 0.18,
+          "death": 0,
+          "min_hp": 0.6290542635658914,
+          "hp": 0.6337953488372093,
+          "hours": 4.32
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.14,
+          "incapacitation": 0.14,
+          "death": 0,
+          "min_hp": 0.832458914728682,
+          "hp": 0.832924031007752,
+          "hours": 3.6
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 872.045,
+      "usage": {
+        "magia": 1068,
+        "espirito": 183,
+        "heal": 202,
+        "area": 411,
+        "ward": 381,
+        "strike": 294,
+        "guard": 196,
+        "pocao": 204,
+        "magia-basica": 212
+      }
+    },
+    {
+      "id": 24,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 5.91,
+      "mana_delta": 2762.1,
+      "accuracy": 0.770949720670391,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0.94,
+          "incapacitation": 0.94,
+          "death": 0,
+          "min_hp": 0.011026666666666664,
+          "hp": 0.011640000000000001,
+          "hours": 22.8
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.37,
+          "incapacitation": 0.37,
+          "death": 0,
+          "min_hp": 0.347208163265306,
+          "hp": 0.3590285714285714,
+          "hours": 8.88
+        },
+        {
+          "level": 50,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9242632911392406,
+          "hp": 0.9242632911392406,
+          "hours": 0
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 337.6875,
+      "usage": {
+        "magia": 744,
+        "strike": 352,
+        "heal": 89,
+        "area": 154,
+        "ward": 182,
+        "guard": 75,
+        "magia-basica": 193,
+        "atacar": 14
+      }
+    },
+    {
+      "id": 25,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "normal",
+      "resources": "equipado",
+      "healer": true,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 5.82,
+      "mana_delta": 2726.45,
+      "accuracy": 0.8096430807764559,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0.94,
+          "incapacitation": 0.94,
+          "death": 0,
+          "min_hp": 0.0037599999999999995,
+          "hp": 0.0037599999999999995,
+          "hours": 22.56
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.33,
+          "incapacitation": 0.33,
+          "death": 0,
+          "min_hp": 0.38159999999999994,
+          "hp": 0.3877714285714285,
+          "hours": 7.92
+        },
+        {
+          "level": 50,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9254481012658229,
+          "hp": 0.9254481012658229,
+          "hours": 0
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 344.5875,
+      "usage": {
+        "magia": 752,
+        "strike": 343,
+        "heal": 86,
+        "area": 155,
+        "ward": 178,
+        "guard": 69,
+        "magia-basica": 190,
+        "atacar": 2
+      }
+    },
+    {
+      "id": 26,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "normal",
+      "resources": "pocoes",
+      "healer": true,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 6.04,
+      "mana_delta": 2870,
+      "accuracy": 0.8036923076923077,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0.64,
+          "incapacitation": 0.64,
+          "death": 0,
+          "min_hp": 0.03137333333333333,
+          "hp": 0.034293333333333315,
+          "hours": 15.36
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.32,
+          "incapacitation": 0.32,
+          "death": 0,
+          "min_hp": 0.31162448979591845,
+          "hp": 0.3349387755102041,
+          "hours": 7.68
+        },
+        {
+          "level": 50,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9213772151898734,
+          "hp": 0.9221367088607595,
+          "hours": 0
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 344.5875,
+      "usage": {
+        "magia": 727,
+        "strike": 391,
+        "heal": 84,
+        "area": 164,
+        "ward": 198,
+        "pocao": 113,
+        "magia-basica": 173,
+        "guard": 90,
+        "atacar": 6
+      }
+    },
+    {
+      "id": 27,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "normal",
+      "resources": "completo",
+      "healer": true,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 6.04,
+      "mana_delta": 2870,
+      "accuracy": 0.8036923076923077,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0.64,
+          "incapacitation": 0.64,
+          "death": 0,
+          "min_hp": 0.03137333333333333,
+          "hp": 0.034293333333333315,
+          "hours": 15.36
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.32,
+          "incapacitation": 0.32,
+          "death": 0,
+          "min_hp": 0.31162448979591845,
+          "hp": 0.3349387755102041,
+          "hours": 7.68
+        },
+        {
+          "level": 50,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9213772151898734,
+          "hp": 0.9221367088607595,
+          "hours": 0
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 344.5875,
+      "usage": {
+        "magia": 727,
+        "strike": 391,
+        "heal": 84,
+        "area": 164,
+        "ward": 198,
+        "pocao": 113,
+        "magia-basica": 173,
+        "guard": 90,
+        "atacar": 6
+      }
+    },
+    {
+      "id": 28,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "n": 100,
+      "win": 0.99,
+      "censored": 0,
+      "rounds": 9.64,
+      "mana_delta": 4300.25,
+      "accuracy": 0.7374658158614403,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 1,
+          "incapacitation": 1,
+          "death": 0,
+          "min_hp": 0,
+          "hp": 0,
+          "hours": 24.24
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.52,
+          "incapacitation": 0.52,
+          "death": 0,
+          "min_hp": 0.03884081632653061,
+          "hp": 0.03884081632653061,
+          "hours": 13.68
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.01,
+          "incapacitation": 0.01,
+          "death": 0,
+          "min_hp": 0.38806582278480994,
+          "hp": 0.38806582278480994,
+          "hours": 0.24
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.01,
+          "incapacitation": 0.01,
+          "death": 0,
+          "min_hp": 0.9138573643410852,
+          "hp": 0.9138573643410852,
+          "hours": 0.24
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 472.675,
+      "usage": {
+        "magia": 1085,
+        "strike": 482,
+        "area": 194,
+        "ward": 367,
+        "atacar": 70,
+        "guard": 182,
+        "magia-basica": 169,
+        "heal": 93
+      }
+    },
+    {
+      "id": 29,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "dificil",
+      "resources": "equipado",
+      "healer": true,
+      "n": 100,
+      "win": 0.99,
+      "censored": 0,
+      "rounds": 9.62,
+      "mana_delta": 4247.65,
+      "accuracy": 0.7861488067384184,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 1,
+          "incapacitation": 1,
+          "death": 0,
+          "min_hp": 0,
+          "hp": 0,
+          "hours": 29.52
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.61,
+          "incapacitation": 0.61,
+          "death": 0,
+          "min_hp": 0.03751020408163265,
+          "hp": 0.03751020408163265,
+          "hours": 16.08
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.01,
+          "incapacitation": 0.01,
+          "death": 0,
+          "min_hp": 0.3093873417721518,
+          "hp": 0.3093873417721518,
+          "hours": 0.24
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.01,
+          "incapacitation": 0.01,
+          "death": 0,
+          "min_hp": 0.8838387596899225,
+          "hp": 0.8838387596899225,
+          "hours": 0.24
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 482.45,
+      "usage": {
+        "magia": 1067,
+        "strike": 468,
+        "area": 180,
+        "heal": 100,
+        "ward": 353,
+        "guard": 180,
+        "magia-basica": 218,
+        "atacar": 24
+      }
+    },
+    {
+      "id": 30,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "dificil",
+      "resources": "pocoes",
+      "healer": true,
+      "n": 100,
+      "win": 0.92,
+      "censored": 0,
+      "rounds": 10.62,
+      "mana_delta": 4062.7,
+      "accuracy": 0.7768829938417812,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0.93,
+          "incapacitation": 0.93,
+          "death": 0,
+          "min_hp": 0.00009333333333333334,
+          "hp": 0.00009333333333333334,
+          "hours": 28.32
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.78,
+          "incapacitation": 0.78,
+          "death": 0,
+          "min_hp": 0.01916734693877551,
+          "hp": 0.019918367346938776,
+          "hours": 20.16
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.32,
+          "incapacitation": 0.32,
+          "death": 0,
+          "min_hp": 0.3314379746835443,
+          "hp": 0.3428303797468353,
+          "hours": 7.68
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.08,
+          "incapacitation": 0.08,
+          "death": 0,
+          "min_hp": 0.8397426356589147,
+          "hp": 0.8411379844961242,
+          "hours": 1.92
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 482.45,
+      "usage": {
+        "magia": 990,
+        "strike": 477,
+        "area": 158,
+        "pocao": 188,
+        "ward": 311,
+        "guard": 168,
+        "magia-basica": 237,
+        "heal": 75,
+        "atacar": 91
+      }
+    },
+    {
+      "id": 31,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "dificil",
+      "resources": "completo",
+      "healer": true,
+      "n": 100,
+      "win": 0.92,
+      "censored": 0,
+      "rounds": 10.62,
+      "mana_delta": 4062.7,
+      "accuracy": 0.7768829938417812,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0.93,
+          "incapacitation": 0.93,
+          "death": 0,
+          "min_hp": 0.00009333333333333334,
+          "hp": 0.00009333333333333334,
+          "hours": 28.32
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.78,
+          "incapacitation": 0.78,
+          "death": 0,
+          "min_hp": 0.01916734693877551,
+          "hp": 0.019918367346938776,
+          "hours": 20.16
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.32,
+          "incapacitation": 0.32,
+          "death": 0,
+          "min_hp": 0.3314379746835443,
+          "hp": 0.3428303797468353,
+          "hours": 7.68
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.08,
+          "incapacitation": 0.08,
+          "death": 0,
+          "min_hp": 0.8397426356589147,
+          "hp": 0.8411379844961242,
+          "hours": 1.92
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 482.45,
+      "usage": {
+        "magia": 990,
+        "strike": 477,
+        "area": 158,
+        "pocao": 188,
+        "ward": 311,
+        "guard": 168,
+        "magia-basica": 237,
+        "heal": 75,
+        "atacar": 91
+      }
+    },
+    {
+      "id": 32,
+      "levels": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "difficulty": "dificil",
+      "tier": 3,
+      "resources": "base",
+      "healer": true,
+      "n": 100,
+      "win": 0.61,
+      "censored": 0,
+      "rounds": 12.21,
+      "mana_delta": 7805.65,
+      "accuracy": 0.5430722051853917,
+      "participants": [
+        {
+          "level": 75,
+          "hospitalization": 0.47,
+          "incapacitation": 0.47,
+          "death": 0,
+          "min_hp": 0.020442307692307683,
+          "hp": 0.02823076923076922,
+          "hours": 12.48
+        },
+        {
+          "level": 75,
+          "hospitalization": 0.48,
+          "incapacitation": 0.48,
+          "death": 0,
+          "min_hp": 0.07753846153846151,
+          "hp": 0.07986538461538459,
+          "hours": 14.4
+        },
+        {
+          "level": 75,
+          "hospitalization": 0.49,
+          "incapacitation": 0.49,
+          "death": 0,
+          "min_hp": 0.18253846153846154,
+          "hp": 0.18253846153846154,
+          "hours": 12.72
+        },
+        {
+          "level": 75,
+          "hospitalization": 0.52,
+          "incapacitation": 0.52,
+          "death": 0,
+          "min_hp": 0.35705769230769246,
+          "hp": 0.35705769230769246,
+          "hours": 12.72
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 795,
+      "usage": {
+        "magia": 1384,
+        "strike": 927,
+        "area": 438,
+        "heal": 183,
+        "ward": 605,
+        "guard": 291,
+        "atacar": 384,
+        "magia-basica": 16
+      }
+    },
+    {
+      "id": 33,
+      "levels": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "difficulty": "dificil",
+      "tier": 3,
+      "resources": "equipado",
+      "healer": true,
+      "n": 100,
+      "win": 0.33,
+      "censored": 0,
+      "rounds": 12.01,
+      "mana_delta": 7199.25,
+      "accuracy": 0.5949702183984117,
+      "participants": [
+        {
+          "level": 75,
+          "hospitalization": 0.8,
+          "incapacitation": 0.8,
+          "death": 0,
+          "min_hp": 0.021326923076923077,
+          "hp": 0.026750000000000003,
+          "hours": 20.16
+        },
+        {
+          "level": 75,
+          "hospitalization": 0.72,
+          "incapacitation": 0.72,
+          "death": 0,
+          "min_hp": 0.02351923076923077,
+          "hp": 0.02351923076923077,
+          "hours": 19.44
+        },
+        {
+          "level": 75,
+          "hospitalization": 0.69,
+          "incapacitation": 0.69,
+          "death": 0,
+          "min_hp": 0.07423076923076924,
+          "hp": 0.07423076923076924,
+          "hours": 22.32
+        },
+        {
+          "level": 75,
+          "hospitalization": 0.7,
+          "incapacitation": 0.7,
+          "death": 0,
+          "min_hp": 0.18588461538461537,
+          "hp": 0.18588461538461537,
+          "hours": 21.12
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 843,
+      "usage": {
+        "magia": 1434,
+        "strike": 839,
+        "area": 298,
+        "heal": 187,
+        "ward": 543,
+        "guard": 287,
+        "magia-basica": 139,
+        "atacar": 14
+      }
+    },
+    {
+      "id": 34,
+      "levels": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "difficulty": "dificil",
+      "tier": 3,
+      "resources": "pocoes",
+      "healer": true,
+      "n": 100,
+      "win": 0.29,
+      "censored": 0,
+      "rounds": 12.76,
+      "mana_delta": 7106.4,
+      "accuracy": 0.611596227733147,
+      "participants": [
+        {
+          "level": 75,
+          "hospitalization": 0.83,
+          "incapacitation": 0.83,
+          "death": 0,
+          "min_hp": 0.017538461538461537,
+          "hp": 0.021807692307692306,
+          "hours": 21.6
+        },
+        {
+          "level": 75,
+          "hospitalization": 0.79,
+          "incapacitation": 0.79,
+          "death": 0,
+          "min_hp": 0.02003846153846154,
+          "hp": 0.024153846153846158,
+          "hours": 21.6
+        },
+        {
+          "level": 75,
+          "hospitalization": 0.75,
+          "incapacitation": 0.75,
+          "death": 0,
+          "min_hp": 0.08001923076923077,
+          "hp": 0.08059615384615386,
+          "hours": 21.12
+        },
+        {
+          "level": 75,
+          "hospitalization": 0.76,
+          "incapacitation": 0.76,
+          "death": 0,
+          "min_hp": 0.17775000000000002,
+          "hp": 0.17832692307692308,
+          "hours": 20.4
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 843,
+      "usage": {
+        "magia": 1318,
+        "strike": 839,
+        "area": 286,
+        "heal": 190,
+        "ward": 548,
+        "pocao": 349,
+        "guard": 276,
+        "magia-basica": 115,
+        "atacar": 19
+      }
+    },
+    {
+      "id": 35,
+      "levels": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "difficulty": "dificil",
+      "tier": 3,
+      "resources": "completo",
+      "healer": true,
+      "n": 100,
+      "win": 0.4,
+      "censored": 0,
+      "rounds": 13.57,
+      "mana_delta": 7458.35,
+      "accuracy": 0.6072106261859582,
+      "participants": [
+        {
+          "level": 75,
+          "hospitalization": 0.74,
+          "incapacitation": 0.74,
+          "death": 0,
+          "min_hp": 0.024461538461538458,
+          "hp": 0.030480769230769228,
+          "hours": 18.72
+        },
+        {
+          "level": 75,
+          "hospitalization": 0.68,
+          "incapacitation": 0.68,
+          "death": 0,
+          "min_hp": 0.045730769230769235,
+          "hp": 0.05053846153846155,
+          "hours": 17.52
+        },
+        {
+          "level": 75,
+          "hospitalization": 0.66,
+          "incapacitation": 0.66,
+          "death": 0,
+          "min_hp": 0.13699999999999998,
+          "hp": 0.13815384615384615,
+          "hours": 18.72
+        },
+        {
+          "level": 75,
+          "hospitalization": 0.63,
+          "incapacitation": 0.63,
+          "death": 0,
+          "min_hp": 0.2620192307692308,
+          "hp": 0.26375000000000004,
+          "hours": 17.04
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 843,
+      "usage": {
+        "magia": 1544,
+        "strike": 538,
+        "espirito": 220,
+        "area": 358,
+        "heal": 191,
+        "ward": 605,
+        "pocao": 336,
+        "guard": 309,
+        "magia-basica": 114,
+        "atacar": 30
+      }
+    },
+    {
+      "id": 36,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "strategy": "ki",
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 7.29,
+      "mana_delta": 3693.5,
+      "accuracy": 0.6131818181818182,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.29,
+          "incapacitation": 0.29,
+          "death": 0,
+          "min_hp": 0.24240449438202266,
+          "hp": 0.3270786516853934,
+          "hours": 6.96
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.01,
+          "incapacitation": 0.01,
+          "death": 0,
+          "min_hp": 0.8424494382022474,
+          "hp": 0.8495056179775281,
+          "hours": 0.24
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.98361797752809,
+          "hp": 0.98361797752809,
+          "hours": 0
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 405,
+      "usage": {
+        "ki": 400,
+        "magia": 903,
+        "strike": 409,
+        "ward": 176,
+        "area": 289,
+        "heal": 129,
+        "magia-basica": 307,
+        "guard": 73,
+        "atacar": 3
+      }
+    },
+    {
+      "id": 37,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "strategy": "ki",
+      "n": 100,
+      "win": 0.69,
+      "censored": 0,
+      "rounds": 12.68,
+      "mana_delta": 5712.05,
+      "accuracy": 0.564404432132964,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.73,
+          "incapacitation": 0.73,
+          "death": 0,
+          "min_hp": 0.04033707865168537,
+          "hp": 0.05738876404494382,
+          "hours": 17.52
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.65,
+          "incapacitation": 0.65,
+          "death": 0,
+          "min_hp": 0.18791460674157304,
+          "hp": 0.19109213483146067,
+          "hours": 15.6
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.45,
+          "incapacitation": 0.45,
+          "death": 0,
+          "min_hp": 0.4582606741573035,
+          "hp": 0.4582606741573035,
+          "hours": 10.8
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.32,
+          "incapacitation": 0.32,
+          "death": 0,
+          "min_hp": 0.6634382022471911,
+          "hp": 0.6634382022471911,
+          "hours": 8.4
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 567,
+      "usage": {
+        "ki": 400,
+        "ward": 373,
+        "strike": 627,
+        "heal": 184,
+        "magia": 1258,
+        "area": 312,
+        "guard": 188,
+        "atacar": 304,
+        "magia-basica": 75
+      }
+    },
+    {
+      "id": 38,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "strategy": "zetten",
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 7.2,
+      "mana_delta": 3953.3,
+      "accuracy": 0.6146272855133614,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.27,
+          "incapacitation": 0.27,
+          "death": 0,
+          "min_hp": 0.26222471910112355,
+          "hp": 0.3591910112359551,
+          "hours": 6.48
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.01,
+          "incapacitation": 0.01,
+          "death": 0,
+          "min_hp": 0.8351685393258428,
+          "hp": 0.842112359550562,
+          "hours": 0.24
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9781573033707864,
+          "hp": 0.9781573033707864,
+          "hours": 0
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 405,
+      "usage": {
+        "zetten": 400,
+        "magia": 863,
+        "strike": 402,
+        "ward": 167,
+        "heal": 124,
+        "area": 269,
+        "magia-basica": 329,
+        "guard": 71,
+        "atacar": 1
+      }
+    },
+    {
+      "id": 39,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "strategy": "zetten",
+      "n": 100,
+      "win": 0.63,
+      "censored": 0,
+      "rounds": 12.87,
+      "mana_delta": 6033.8,
+      "accuracy": 0.556032939491586,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.8,
+          "incapacitation": 0.8,
+          "death": 0,
+          "min_hp": 0.039802247191011234,
+          "hp": 0.046534831460674164,
+          "hours": 19.2
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.71,
+          "incapacitation": 0.71,
+          "death": 0,
+          "min_hp": 0.17365842696629216,
+          "hp": 0.18218426966292134,
+          "hours": 17.04
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.46,
+          "incapacitation": 0.46,
+          "death": 0,
+          "min_hp": 0.42277752808988767,
+          "hp": 0.42277752808988767,
+          "hours": 11.04
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.37,
+          "incapacitation": 0.37,
+          "death": 0,
+          "min_hp": 0.6032494382022472,
+          "hp": 0.6032494382022472,
+          "hours": 9.36
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 567,
+      "usage": {
+        "zetten": 400,
+        "ward": 372,
+        "strike": 608,
+        "heal": 185,
+        "magia": 1314,
+        "area": 261,
+        "guard": 191,
+        "atacar": 293,
+        "magia-basica": 56
+      }
+    },
+    {
+      "id": 40,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "strategy": "pele",
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 7.26,
+      "mana_delta": 4019.2,
+      "accuracy": 0.6093044263775971,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.26,
+          "incapacitation": 0.26,
+          "death": 0,
+          "min_hp": 0.27337078651685404,
+          "hp": 0.36447191011235963,
+          "hours": 6.24
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.8642247191011236,
+          "hp": 0.8722471910112359,
+          "hours": 0
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9908988764044944,
+          "hp": 0.9908988764044944,
+          "hours": 0
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 405,
+      "usage": {
+        "pele": 400,
+        "magia": 920,
+        "strike": 405,
+        "ward": 156,
+        "area": 283,
+        "heal": 123,
+        "magia-basica": 317,
+        "guard": 61,
+        "atacar": 6
+      }
+    },
+    {
+      "id": 41,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "strategy": "pele",
+      "n": 100,
+      "win": 0.78,
+      "censored": 0,
+      "rounds": 12.02,
+      "mana_delta": 5990.95,
+      "accuracy": 0.5717703349282297,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.64,
+          "incapacitation": 0.64,
+          "death": 0,
+          "min_hp": 0.0604943820224719,
+          "hp": 0.08034606741573036,
+          "hours": 15.36
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.58,
+          "incapacitation": 0.58,
+          "death": 0,
+          "min_hp": 0.27065617977528084,
+          "hp": 0.2739595505617977,
+          "hours": 13.92
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.34,
+          "incapacitation": 0.34,
+          "death": 0,
+          "min_hp": 0.552970786516854,
+          "hp": 0.552970786516854,
+          "hours": 8.16
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.22,
+          "incapacitation": 0.22,
+          "death": 0,
+          "min_hp": 0.762161797752809,
+          "hp": 0.762161797752809,
+          "hours": 5.76
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 567,
+      "usage": {
+        "pele": 400,
+        "ward": 340,
+        "strike": 642,
+        "heal": 180,
+        "magia": 1250,
+        "area": 324,
+        "guard": 170,
+        "atacar": 303,
+        "magia-basica": 83
+      }
+    },
+    {
+      "id": 42,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "strategy": "zona",
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 7.39,
+      "mana_delta": 5224.75,
+      "accuracy": 0.6115140525838622,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.26,
+          "incapacitation": 0.26,
+          "death": 0,
+          "min_hp": 0.23633707865168535,
+          "hp": 0.3350112359550564,
+          "hours": 6.24
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.03,
+          "incapacitation": 0.03,
+          "death": 0,
+          "min_hp": 0.8070337078651687,
+          "hp": 0.8184719101123596,
+          "hours": 0.72
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9799775280898878,
+          "hp": 0.9799775280898878,
+          "hours": 0
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 405,
+      "usage": {
+        "zona": 400,
+        "modo_zona": 800,
+        "magia": 847,
+        "strike": 397,
+        "ward": 181,
+        "area": 276,
+        "heal": 134,
+        "guard": 73,
+        "magia-basica": 392,
+        "atacar": 18
+      }
+    },
+    {
+      "id": 43,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "strategy": "zona",
+      "n": 100,
+      "win": 0.69,
+      "censored": 0,
+      "rounds": 12.75,
+      "mana_delta": 7181,
+      "accuracy": 0.5672432050829509,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.74,
+          "incapacitation": 0.74,
+          "death": 0,
+          "min_hp": 0.042449438202247176,
+          "hp": 0.049433707865168534,
+          "hours": 17.76
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.7,
+          "incapacitation": 0.7,
+          "death": 0,
+          "min_hp": 0.18302921348314602,
+          "hp": 0.18620674157303374,
+          "hours": 16.8
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.5,
+          "incapacitation": 0.5,
+          "death": 0,
+          "min_hp": 0.4490337078651685,
+          "hp": 0.4490337078651685,
+          "hours": 12
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.32,
+          "incapacitation": 0.32,
+          "death": 0,
+          "min_hp": 0.6341348314606742,
+          "hp": 0.6341348314606742,
+          "hours": 8.64
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 567,
+      "usage": {
+        "zona": 400,
+        "modo_zona": 789,
+        "ward": 383,
+        "strike": 618,
+        "heal": 185,
+        "magia": 1232,
+        "area": 277,
+        "guard": 187,
+        "atacar": 366,
+        "magia-basica": 63,
+        "defender": 1
+      }
+    },
+    {
+      "id": 44,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "strategy": "afinidade",
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 7.29,
+      "mana_delta": 3980.05,
+      "accuracy": 0.6150299677270632,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.26,
+          "incapacitation": 0.26,
+          "death": 0,
+          "min_hp": 0.24896629213483157,
+          "hp": 0.34132584269662936,
+          "hours": 6.24
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.02,
+          "incapacitation": 0.02,
+          "death": 0,
+          "min_hp": 0.8243146067415732,
+          "hp": 0.8348988764044947,
+          "hours": 0.48
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9745168539325842,
+          "hp": 0.9745168539325842,
+          "hours": 0
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 405,
+      "usage": {
+        "afinidade": 400,
+        "magia": 900,
+        "strike": 407,
+        "ward": 183,
+        "area": 280,
+        "heal": 133,
+        "guard": 75,
+        "magia-basica": 301,
+        "atacar": 1
+      }
+    },
+    {
+      "id": 45,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "strategy": "afinidade",
+      "n": 100,
+      "win": 0.63,
+      "censored": 0,
+      "rounds": 12.94,
+      "mana_delta": 6067.9,
+      "accuracy": 0.5617154811715481,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.75,
+          "incapacitation": 0.75,
+          "death": 0,
+          "min_hp": 0.040346067415730325,
+          "hp": 0.04950112359550562,
+          "hours": 18
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.68,
+          "incapacitation": 0.68,
+          "death": 0,
+          "min_hp": 0.1755011235955056,
+          "hp": 0.17880449438202248,
+          "hours": 16.32
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.49,
+          "incapacitation": 0.49,
+          "death": 0,
+          "min_hp": 0.4233573033707866,
+          "hp": 0.4233573033707866,
+          "hours": 11.76
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.37,
+          "incapacitation": 0.37,
+          "death": 0,
+          "min_hp": 0.6147101123595506,
+          "hp": 0.6147101123595506,
+          "hours": 9.84
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 567,
+      "usage": {
+        "afinidade": 400,
+        "ward": 394,
+        "strike": 633,
+        "heal": 187,
+        "magia": 1247,
+        "area": 304,
+        "guard": 195,
+        "atacar": 308,
+        "magia-basica": 72
+      }
+    },
+    {
+      "id": 46,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "strategy": "combinacao",
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 6.45,
+      "mana_delta": 3560.9,
+      "accuracy": 0.6092685143116765,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.19,
+          "incapacitation": 0.19,
+          "death": 0,
+          "min_hp": 0.3485393258426966,
+          "hp": 0.4413483146067416,
+          "hours": 4.56
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.02,
+          "incapacitation": 0.02,
+          "death": 0,
+          "min_hp": 0.8733483146067417,
+          "hp": 0.8742022471910113,
+          "hours": 0.48
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9836179775280898,
+          "hp": 0.9836179775280898,
+          "hours": 0
+        },
+        {
+          "level": 60,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {
+        "executed": 62,
+        "interrupted": 38
+      },
+      "enemy_damage": 405,
+      "usage": {
+        "magia": 872,
+        "combinacao_preparada": 100,
+        "combinacao_executada": 62,
+        "strike": 390,
+        "ward": 136,
+        "heal": 107,
+        "area": 266,
+        "guard": 54,
+        "magia-basica": 342,
+        "atacar": 3
+      }
+    },
+    {
+      "id": 47,
+      "levels": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "strategy": "combinacao",
+      "n": 100,
+      "win": 0.78,
+      "censored": 0,
+      "rounds": 11.23,
+      "mana_delta": 5572.75,
+      "accuracy": 0.5609511051574012,
+      "participants": [
+        {
+          "level": 60,
+          "hospitalization": 0.66,
+          "incapacitation": 0.66,
+          "death": 0,
+          "min_hp": 0.05235505617977527,
+          "hp": 0.07805842696629213,
+          "hours": 15.84
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.46,
+          "incapacitation": 0.46,
+          "death": 0,
+          "min_hp": 0.34733483146067406,
+          "hp": 0.36234157303370795,
+          "hours": 11.04
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.34,
+          "incapacitation": 0.34,
+          "death": 0,
+          "min_hp": 0.5962921348314607,
+          "hp": 0.5962921348314607,
+          "hours": 8.16
+        },
+        {
+          "level": 60,
+          "hospitalization": 0.22,
+          "incapacitation": 0.22,
+          "death": 0,
+          "min_hp": 0.7596134831460674,
+          "hp": 0.7596134831460674,
+          "hours": 5.76
+        }
+      ],
+      "combinations": {
+        "interrupted": 42,
+        "executed": 58
+      },
+      "enemy_damage": 567,
+      "usage": {
+        "magia": 1255,
+        "combinacao_preparada": 100,
+        "heal": 184,
+        "strike": 595,
+        "ward": 323,
+        "area": 316,
+        "guard": 159,
+        "atacar": 355,
+        "magia-basica": 91,
+        "combinacao_executada": 58,
+        "combinacao_recusada": 2
+      }
+    },
+    {
+      "id": 48,
+      "levels": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "hpMode": "atual",
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 6.65,
+      "mana_delta": 3558.25,
+      "accuracy": 0.6271104679208876,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.24324897959183697,
+          "hp": 0.2504489795918369,
+          "hours": 0
+        },
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.4282775510204083,
+          "hp": 0.4282775510204083,
+          "hours": 0
+        },
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.4959346938775515,
+          "hp": 0.4959346938775515,
+          "hours": 0
+        },
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.4995918367346944,
+          "hp": 0.4995918367346944,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 112,
+      "usage": {
+        "ward": 444,
+        "strike": 506,
+        "heal": 100,
+        "guard": 207,
+        "area": 321,
+        "magia": 625,
+        "magia-basica": 242,
+        "atacar": 58
+      }
+    },
+    {
+      "id": 49,
+      "levels": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "hpMode": "fixado",
+      "n": 100,
+      "win": 0.95,
+      "censored": 0,
+      "rounds": 7.08,
+      "mana_delta": 3669.95,
+      "accuracy": 0.6258470474346564,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0.05,
+          "incapacitation": 0.05,
+          "death": 0,
+          "min_hp": 0.12217142857142843,
+          "hp": 0.12710204081632637,
+          "hours": 1.2
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.43,
+          "incapacitation": 0.43,
+          "death": 0,
+          "min_hp": 0.20648979591836755,
+          "hp": 0.20648979591836755,
+          "hours": 10.32
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.13,
+          "incapacitation": 0.13,
+          "death": 0,
+          "min_hp": 0.3945959183673473,
+          "hp": 0.3945959183673473,
+          "hours": 3.12
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.06,
+          "incapacitation": 0.06,
+          "death": 0,
+          "min_hp": 0.4641551020408168,
+          "hp": 0.4641551020408168,
+          "hours": 1.44
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 223,
+      "usage": {
+        "ward": 414,
+        "strike": 518,
+        "heal": 100,
+        "guard": 219,
+        "area": 321,
+        "magia": 590,
+        "magia-basica": 230,
+        "atacar": 86
+      }
+    },
+    {
+      "id": 50,
+      "levels": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "hpMode": "atual",
+      "n": 100,
+      "win": 0.67,
+      "censored": 0,
+      "rounds": 11.13,
+      "mana_delta": 5052.05,
+      "accuracy": 0.5912986156888596,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0.34,
+          "incapacitation": 0.34,
+          "death": 0,
+          "min_hp": 0.03056326530612242,
+          "hp": 0.03056326530612242,
+          "hours": 8.16
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.71,
+          "incapacitation": 0.71,
+          "death": 0,
+          "min_hp": 0.09043265306122449,
+          "hp": 0.09043265306122449,
+          "hours": 17.04
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.42,
+          "incapacitation": 0.42,
+          "death": 0,
+          "min_hp": 0.24773877551020426,
+          "hp": 0.24773877551020426,
+          "hours": 10.08
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.33,
+          "incapacitation": 0.33,
+          "death": 0,
+          "min_hp": 0.3245387755102043,
+          "hp": 0.3245387755102043,
+          "hours": 7.92
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 156,
+      "usage": {
+        "ward": 612,
+        "strike": 764,
+        "heal": 100,
+        "guard": 327,
+        "area": 294,
+        "magia": 1036,
+        "atacar": 526,
+        "magia-basica": 120
+      }
+    },
+    {
+      "id": 51,
+      "levels": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "hpMode": "fixado",
+      "n": 100,
+      "win": 0.19,
+      "censored": 0,
+      "rounds": 9.47,
+      "mana_delta": 4431.9,
+      "accuracy": 0.605227579990987,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0.81,
+          "incapacitation": 0.81,
+          "death": 0,
+          "min_hp": 0.006579591836734694,
+          "hp": 0.006579591836734694,
+          "hours": 19.44
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.95,
+          "incapacitation": 0.95,
+          "death": 0,
+          "min_hp": 0.019885714285714288,
+          "hp": 0.019885714285714288,
+          "hours": 22.8
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.89,
+          "incapacitation": 0.89,
+          "death": 0,
+          "min_hp": 0.044767346938775515,
+          "hp": 0.044767346938775515,
+          "hours": 21.36
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.81,
+          "incapacitation": 0.81,
+          "death": 0,
+          "min_hp": 0.08728163265306123,
+          "hp": 0.08728163265306123,
+          "hours": 19.44
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 312,
+      "usage": {
+        "ward": 440,
+        "strike": 695,
+        "heal": 99,
+        "guard": 269,
+        "area": 267,
+        "magia": 756,
+        "atacar": 193,
+        "magia-basica": 41
+      }
+    },
+    {
+      "id": 52,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "hpMode": "atual",
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 7.97,
+      "mana_delta": 4115.45,
+      "accuracy": 0.7030699547055863,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0.32,
+          "incapacitation": 0.32,
+          "death": 0,
+          "min_hp": 0.036653333333333336,
+          "hp": 0.03714666666666667,
+          "hours": 7.68
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.75,
+          "incapacitation": 0.75,
+          "death": 0,
+          "min_hp": 0.04640816326530613,
+          "hp": 0.04640816326530613,
+          "hours": 18
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.02,
+          "incapacitation": 0.02,
+          "death": 0,
+          "min_hp": 0.43278481012658254,
+          "hp": 0.43278481012658254,
+          "hours": 0.48
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.49412093023255915,
+          "hp": 0.49412093023255915,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 168.9875,
+      "usage": {
+        "ward": 444,
+        "strike": 602,
+        "heal": 100,
+        "guard": 253,
+        "area": 178,
+        "magia": 801,
+        "magia-basica": 194,
+        "atacar": 34
+      }
+    },
+    {
+      "id": 53,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "hpMode": "fixado",
+      "n": 100,
+      "win": 0.86,
+      "censored": 0,
+      "rounds": 9.95,
+      "mana_delta": 4026.3,
+      "accuracy": 0.7750325097529259,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0.83,
+          "incapacitation": 0.83,
+          "death": 0,
+          "min_hp": 0.010880000000000006,
+          "hp": 0.010880000000000006,
+          "hours": 22.56
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.95,
+          "incapacitation": 0.95,
+          "death": 0,
+          "min_hp": 0.011265306122448979,
+          "hp": 0.011265306122448979,
+          "hours": 22.8
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.36,
+          "incapacitation": 0.36,
+          "death": 0,
+          "min_hp": 0.1952506329113923,
+          "hp": 0.1952506329113923,
+          "hours": 8.64
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.14,
+          "incapacitation": 0.14,
+          "death": 0,
+          "min_hp": 0.36560310077519403,
+          "hp": 0.36560310077519403,
+          "hours": 3.36
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 337.6875,
+      "usage": {
+        "ward": 456,
+        "strike": 456,
+        "heal": 100,
+        "guard": 316,
+        "area": 164,
+        "magia": 559,
+        "magia-basica": 183,
+        "atacar": 12
+      }
+    },
+    {
+      "id": 54,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "hpMode": "atual",
+      "n": 100,
+      "win": 0.96,
+      "censored": 0,
+      "rounds": 11.52,
+      "mana_delta": 5498.5,
+      "accuracy": 0.7245796637309848,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0.91,
+          "incapacitation": 0.91,
+          "death": 0,
+          "min_hp": 0.010333333333333335,
+          "hp": 0.010333333333333335,
+          "hours": 22.08
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.48,
+          "incapacitation": 0.48,
+          "death": 0,
+          "min_hp": 0.011306122448979595,
+          "hp": 0.011306122448979595,
+          "hours": 11.52
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.04,
+          "incapacitation": 0.04,
+          "death": 0,
+          "min_hp": 0.09678987341772162,
+          "hp": 0.09678987341772162,
+          "hours": 0.96
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.05,
+          "incapacitation": 0.05,
+          "death": 0,
+          "min_hp": 0.40815503875969045,
+          "hp": 0.40815503875969045,
+          "hours": 1.2
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 236.8375,
+      "usage": {
+        "ward": 650,
+        "strike": 643,
+        "heal": 100,
+        "guard": 367,
+        "area": 237,
+        "magia": 1038,
+        "magia-basica": 200,
+        "atacar": 143
+      }
+    },
+    {
+      "id": 55,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "hpMode": "fixado",
+      "n": 100,
+      "win": 0.47,
+      "censored": 0,
+      "rounds": 10.64,
+      "mana_delta": 4692.4,
+      "accuracy": 0.7626016260162601,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0.93,
+          "incapacitation": 0.93,
+          "death": 0,
+          "min_hp": 0.008960000000000001,
+          "hp": 0.008960000000000001,
+          "hours": 29.04
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.99,
+          "incapacitation": 0.99,
+          "death": 0,
+          "min_hp": 0.0003918367346938775,
+          "hp": 0.0003918367346938775,
+          "hours": 24
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.53,
+          "incapacitation": 0.53,
+          "death": 0,
+          "min_hp": 0.010774683544303798,
+          "hp": 0.010774683544303798,
+          "hours": 12.72
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.62,
+          "incapacitation": 0.62,
+          "death": 0,
+          "min_hp": 0.09435348837209301,
+          "hp": 0.09435348837209301,
+          "hours": 14.88
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 472.675,
+      "usage": {
+        "ward": 433,
+        "strike": 595,
+        "heal": 100,
+        "guard": 319,
+        "area": 198,
+        "magia": 695,
+        "magia-basica": 86,
+        "atacar": 73
+      }
+    },
+    {
+      "id": 56,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "fixed": null,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 5.91,
+      "mana_delta": 2762.1,
+      "accuracy": 0.770949720670391,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0.94,
+          "incapacitation": 0.94,
+          "death": 0,
+          "min_hp": 0.011026666666666664,
+          "hp": 0.011640000000000001,
+          "hours": 22.8
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.37,
+          "incapacitation": 0.37,
+          "death": 0,
+          "min_hp": 0.347208163265306,
+          "hp": 0.3590285714285714,
+          "hours": 8.88
+        },
+        {
+          "level": 50,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9242632911392406,
+          "hp": 0.9242632911392406,
+          "hours": 0
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 337.6875,
+      "usage": {
+        "magia": 744,
+        "strike": 352,
+        "heal": 89,
+        "area": 154,
+        "ward": 182,
+        "guard": 75,
+        "magia-basica": 193,
+        "atacar": 14
+      }
+    },
+    {
+      "id": 57,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "fixed": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 2.86,
+      "mana_delta": 1202.75,
+      "accuracy": 0.7591093117408907,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0.01,
+          "incapacitation": 0.01,
+          "death": 0,
+          "min_hp": 0.6106799999999999,
+          "hp": 0.7128933333333323,
+          "hours": 0.24
+        },
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9981795918367347,
+          "hp": 0.9981795918367347,
+          "hours": 0
+        },
+        {
+          "level": 50,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 223,
+      "usage": {
+        "magia": 434,
+        "area": 104,
+        "strike": 193,
+        "ward": 37,
+        "heal": 31,
+        "magia-basica": 152,
+        "guard": 3,
+        "atacar": 1
+      }
+    },
+    {
+      "id": 58,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "fixed": [
+        50,
+        50,
+        50,
+        50
+      ],
+      "n": 100,
+      "win": 0.97,
+      "censored": 0,
+      "rounds": 11.64,
+      "mana_delta": 4475.4,
+      "accuracy": 0.5731178557351202,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0.8,
+          "incapacitation": 0.8,
+          "death": 0,
+          "min_hp": 0.00693333333333333,
+          "hp": 0.00693333333333333,
+          "hours": 19.92
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.61,
+          "incapacitation": 0.61,
+          "death": 0,
+          "min_hp": 0.0862448979591837,
+          "hp": 0.08910204081632654,
+          "hours": 14.64
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.27,
+          "incapacitation": 0.27,
+          "death": 0,
+          "min_hp": 0.42924050632911404,
+          "hp": 0.42924050632911404,
+          "hours": 6.48
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.04,
+          "incapacitation": 0.04,
+          "death": 0,
+          "min_hp": 0.8824186046511626,
+          "hp": 0.8824186046511626,
+          "hours": 0.96
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 360,
+      "usage": {
+        "magia": 1007,
+        "strike": 487,
+        "heal": 99,
+        "ward": 429,
+        "area": 216,
+        "guard": 265,
+        "atacar": 232,
+        "magia-basica": 379,
+        "defender": 1
+      }
+    },
+    {
+      "id": 59,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "fixed": null,
+      "n": 100,
+      "win": 0.99,
+      "censored": 0,
+      "rounds": 9.64,
+      "mana_delta": 4300.25,
+      "accuracy": 0.7374658158614403,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 1,
+          "incapacitation": 1,
+          "death": 0,
+          "min_hp": 0,
+          "hp": 0,
+          "hours": 24.24
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.52,
+          "incapacitation": 0.52,
+          "death": 0,
+          "min_hp": 0.03884081632653061,
+          "hp": 0.03884081632653061,
+          "hours": 13.68
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.01,
+          "incapacitation": 0.01,
+          "death": 0,
+          "min_hp": 0.38806582278480994,
+          "hp": 0.38806582278480994,
+          "hours": 0.24
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.01,
+          "incapacitation": 0.01,
+          "death": 0,
+          "min_hp": 0.9138573643410852,
+          "hp": 0.9138573643410852,
+          "hours": 0.24
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 472.675,
+      "usage": {
+        "magia": 1085,
+        "strike": 482,
+        "area": 194,
+        "ward": 367,
+        "atacar": 70,
+        "guard": 182,
+        "magia-basica": 169,
+        "heal": 93
+      }
+    },
+    {
+      "id": 60,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "fixed": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 4.77,
+      "mana_delta": 2356.4,
+      "accuracy": 0.7262330235882773,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.20573333333333335,
+          "hp": 0.3054933333333332,
+          "hours": 0
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.12,
+          "incapacitation": 0.12,
+          "death": 0,
+          "min_hp": 0.6864326530612247,
+          "hp": 0.6864326530612247,
+          "hours": 2.88
+        },
+        {
+          "level": 50,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9984202531645571,
+          "hp": 0.9984202531645571,
+          "hours": 0
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 312,
+      "usage": {
+        "magia": 596,
+        "strike": 345,
+        "heal": 93,
+        "ward": 209,
+        "guard": 84,
+        "area": 90,
+        "magia-basica": 200,
+        "atacar": 78
+      }
+    },
+    {
+      "id": 61,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "fixed": [
+        50,
+        50,
+        50,
+        50
+      ],
+      "n": 100,
+      "win": 0.25,
+      "censored": 0,
+      "rounds": 15.26,
+      "mana_delta": 4858.7,
+      "accuracy": 0.5690936106983655,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 1,
+          "incapacitation": 1,
+          "death": 0,
+          "min_hp": 0,
+          "hp": 0,
+          "hours": 36.24
+        },
+        {
+          "level": 20,
+          "hospitalization": 0.98,
+          "incapacitation": 0.98,
+          "death": 0,
+          "min_hp": 0.00021224489795918368,
+          "hp": 0.00021224489795918368,
+          "hours": 27.84
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.95,
+          "incapacitation": 0.95,
+          "death": 0,
+          "min_hp": 0.019437974683544305,
+          "hp": 0.019437974683544305,
+          "hours": 22.8
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.75,
+          "incapacitation": 0.75,
+          "death": 0,
+          "min_hp": 0.14113488372093022,
+          "hp": 0.14113488372093022,
+          "hours": 18
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 503,
+      "usage": {
+        "ward": 506,
+        "strike": 413,
+        "magia": 1036,
+        "area": 153,
+        "guard": 306,
+        "heal": 98,
+        "atacar": 253,
+        "magia-basica": 11
+      }
+    },
+    {
+      "id": 62,
+      "levels": [
+        1,
+        100
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "fixed": null,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 7.05,
+      "mana_delta": 1818.05,
+      "accuracy": 0.6748717948717948,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0.63,
+          "incapacitation": 0.63,
+          "death": 0,
+          "min_hp": 0.0588533333333333,
+          "hp": 0.24895999999999996,
+          "hours": 15.12
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9719379844961238,
+          "hp": 0.9741085271317825,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 362,
+      "usage": {
+        "magia": 639,
+        "strike": 258,
+        "heal": 155,
+        "ward": 99,
+        "magia-basica": 43,
+        "atacar": 35
+      }
+    },
+    {
+      "id": 63,
+      "levels": [
+        1,
+        100
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "fixed": [
+        20,
+        20
+      ],
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 2.21,
+      "mana_delta": 419.6,
+      "accuracy": 0.7669616519174042,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9115600000000005,
+          "hp": 0.9270400000000005,
+          "hours": 0
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 223,
+      "usage": {
+        "magia": 233,
+        "strike": 105,
+        "heal": 3,
+        "magia-basica": 1
+      }
+    },
+    {
+      "id": 64,
+      "levels": [
+        1,
+        100
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "fixed": [
+        50,
+        50
+      ],
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 9.18,
+      "mana_delta": 2154.4,
+      "accuracy": 0.5239273927392739,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0.55,
+          "incapacitation": 0.55,
+          "death": 0,
+          "min_hp": 0.08573333333333334,
+          "hp": 0.28253333333333325,
+          "hours": 13.2
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9173333333333331,
+          "hp": 0.9260155038759688,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 360,
+      "usage": {
+        "magia": 711,
+        "strike": 293,
+        "heal": 193,
+        "ward": 129,
+        "atacar": 137,
+        "magia-basica": 71
+      }
+    },
+    {
+      "id": 65,
+      "levels": [
+        1,
+        100
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "fixed": null,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 8.27,
+      "mana_delta": 1541.7,
+      "accuracy": 0.7845982142857143,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 1,
+          "incapacitation": 1,
+          "death": 0,
+          "min_hp": 0,
+          "hp": 0,
+          "hours": 32.16
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.764520930232558,
+          "hp": 0.8104434108527129,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 506,
+      "usage": {
+        "magia": 728,
+        "strike": 124,
+        "heal": 83,
+        "magia-basica": 44,
+        "ward": 28
+      }
+    },
+    {
+      "id": 66,
+      "levels": [
+        1,
+        100
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "fixed": [
+        20,
+        20
+      ],
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 4.52,
+      "mana_delta": 974.7,
+      "accuracy": 0.7043090638930164,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 0.15,
+          "incapacitation": 0.15,
+          "death": 0,
+          "min_hp": 0.4656799999999999,
+          "hp": 0.7169333333333339,
+          "hours": 3.84
+        },
+        {
+          "level": 100,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9980651162790699,
+          "hp": 0.9980651162790699,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 312,
+      "usage": {
+        "magia": 385,
+        "strike": 138,
+        "heal": 89,
+        "magia-basica": 112,
+        "atacar": 38,
+        "ward": 27
+      }
+    },
+    {
+      "id": 67,
+      "levels": [
+        1,
+        100
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "fixed": [
+        50,
+        50
+      ],
+      "n": 100,
+      "win": 0.99,
+      "censored": 0,
+      "rounds": 11.35,
+      "mana_delta": 1686.05,
+      "accuracy": 0.6342376052385407,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization": 1,
+          "incapacitation": 1,
+          "death": 0,
+          "min_hp": 0,
+          "hp": 0,
+          "hours": 35.28
+        },
+        {
+          "level": 100,
+          "hospitalization": 0.01,
+          "incapacitation": 0.01,
+          "death": 0,
+          "min_hp": 0.6506759689922477,
+          "hp": 0.7280093023255809,
+          "hours": 0.24
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 503,
+      "usage": {
+        "magia": 626,
+        "atacar": 334,
+        "heal": 133,
+        "strike": 88,
+        "magia-basica": 21,
+        "ward": 61
+      }
+    },
+    {
+      "id": 68,
+      "levels": [
+        20,
+        50,
+        50,
+        50
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "fixed": null,
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 6.49,
+      "mana_delta": 3475.8,
+      "accuracy": 0.6105022831050229,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0.49,
+          "incapacitation": 0.49,
+          "death": 0,
+          "min_hp": 0.16402448979591838,
+          "hp": 0.2914857142857143,
+          "hours": 11.76
+        },
+        {
+          "level": 50,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.8667392405063298,
+          "hp": 0.8697518987341778,
+          "hours": 0
+        },
+        {
+          "level": 50,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        },
+        {
+          "level": 50,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 309.4075,
+      "usage": {
+        "magia": 952,
+        "strike": 443,
+        "ward": 165,
+        "heal": 131,
+        "area": 235,
+        "guard": 78,
+        "atacar": 46,
+        "magia-basica": 279
+      }
+    },
+    {
+      "id": 69,
+      "levels": [
+        20,
+        50,
+        50,
+        50
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "fixed": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 2.82,
+      "mana_delta": 1110.7,
+      "accuracy": 0.8059273422562141,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.7888326530612236,
+          "hp": 0.8252653061224479,
+          "hours": 0
+        },
+        {
+          "level": 50,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        },
+        {
+          "level": 50,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        },
+        {
+          "level": 50,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 223,
+      "usage": {
+        "magia": 398,
+        "strike": 129,
+        "magia-basica": 251,
+        "area": 134,
+        "heal": 9,
+        "ward": 5
+      }
+    },
+    {
+      "id": 70,
+      "levels": [
+        20,
+        50,
+        50,
+        50
+      ],
+      "difficulty": "normal",
+      "resources": "base",
+      "healer": true,
+      "fixed": [
+        50,
+        50,
+        50,
+        50
+      ],
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 9.79,
+      "mana_delta": 5066.4,
+      "accuracy": 0.550709939148073,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0.6,
+          "incapacitation": 0.6,
+          "death": 0,
+          "min_hp": 0.04179591836734698,
+          "hp": 0.14240816326530617,
+          "hours": 14.4
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.02,
+          "incapacitation": 0.02,
+          "death": 0,
+          "min_hp": 0.5017215189873415,
+          "hp": 0.5071139240506327,
+          "hours": 0.48
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.02,
+          "incapacitation": 0.02,
+          "death": 0,
+          "min_hp": 0.8578734177215188,
+          "hp": 0.8578734177215188,
+          "hours": 0.48
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.01,
+          "incapacitation": 0.01,
+          "death": 0,
+          "min_hp": 0.977240506329114,
+          "hp": 0.977240506329114,
+          "hours": 0.24
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 360,
+      "usage": {
+        "magia": 1120,
+        "strike": 579,
+        "area": 336,
+        "ward": 406,
+        "heal": 190,
+        "guard": 180,
+        "magia-basica": 481,
+        "atacar": 106
+      }
+    },
+    {
+      "id": 71,
+      "levels": [
+        20,
+        50,
+        50,
+        50
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "fixed": null,
+      "n": 100,
+      "win": 0.95,
+      "censored": 0,
+      "rounds": 10.7,
+      "mana_delta": 5435.05,
+      "accuracy": 0.5884882566986437,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0.59,
+          "incapacitation": 0.59,
+          "death": 0,
+          "min_hp": 0.015118367346938786,
+          "hp": 0.07046530612244899,
+          "hours": 14.16
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.09,
+          "incapacitation": 0.09,
+          "death": 0,
+          "min_hp": 0.33892658227848105,
+          "hp": 0.378987341772152,
+          "hours": 2.16
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.08,
+          "incapacitation": 0.08,
+          "death": 0,
+          "min_hp": 0.757367088607595,
+          "hp": 0.757367088607595,
+          "hours": 1.92
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.05,
+          "incapacitation": 0.05,
+          "death": 0,
+          "min_hp": 0.9215746835443038,
+          "hp": 0.9215746835443038,
+          "hours": 1.2
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 433.795,
+      "usage": {
+        "magia": 1269,
+        "heal": 187,
+        "strike": 659,
+        "ward": 444,
+        "area": 293,
+        "guard": 217,
+        "atacar": 435,
+        "magia-basica": 74
+      }
+    },
+    {
+      "id": 72,
+      "levels": [
+        20,
+        50,
+        50,
+        50
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "fixed": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "n": 100,
+      "win": 1,
+      "censored": 0,
+      "rounds": 3.57,
+      "mana_delta": 1822.3,
+      "accuracy": 0.7614533965244866,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0.12,
+          "incapacitation": 0.12,
+          "death": 0,
+          "min_hp": 0.5831346938775512,
+          "hp": 0.724644897959184,
+          "hours": 2.88
+        },
+        {
+          "level": 50,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 0.9952607594936709,
+          "hp": 0.9952607594936709,
+          "hours": 0
+        },
+        {
+          "level": 50,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        },
+        {
+          "level": 50,
+          "hospitalization": 0,
+          "incapacitation": 0,
+          "death": 0,
+          "min_hp": 1,
+          "hp": 1,
+          "hours": 0
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 312,
+      "usage": {
+        "magia": 583,
+        "strike": 246,
+        "area": 121,
+        "ward": 47,
+        "heal": 54,
+        "magia-basica": 177,
+        "guard": 13,
+        "atacar": 18
+      }
+    },
+    {
+      "id": 73,
+      "levels": [
+        20,
+        50,
+        50,
+        50
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "fixed": [
+        50,
+        50,
+        50,
+        50
+      ],
+      "n": 100,
+      "win": 0.21,
+      "censored": 0,
+      "rounds": 14.15,
+      "mana_delta": 6516.55,
+      "accuracy": 0.5147010241162867,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0.99,
+          "incapacitation": 0.99,
+          "death": 0,
+          "min_hp": 0.0008571428571428571,
+          "hp": 0.0008571428571428571,
+          "hours": 28.32
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.86,
+          "incapacitation": 0.86,
+          "death": 0,
+          "min_hp": 0.02032911392405063,
+          "hp": 0.020794936708860758,
+          "hours": 21.12
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.86,
+          "incapacitation": 0.86,
+          "death": 0,
+          "min_hp": 0.08142278481012659,
+          "hp": 0.08142278481012659,
+          "hours": 20.64
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.8,
+          "incapacitation": 0.8,
+          "death": 0,
+          "min_hp": 0.17707848101265825,
+          "hp": 0.17707848101265825,
+          "hours": 19.92
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 503,
+      "usage": {
+        "magia": 1262,
+        "strike": 760,
+        "area": 325,
+        "heal": 184,
+        "ward": 598,
+        "guard": 333,
+        "atacar": 336,
+        "magia-basica": 19
+      }
+    },
+    {
+      "id": 74,
+      "levels": [
+        20,
+        50,
+        50,
+        50
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": false,
+      "n": 100,
+      "win": 0.97,
+      "censored": 0,
+      "rounds": 8.55,
+      "mana_delta": 4596.8,
+      "accuracy": 0.5839389534883721,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 1,
+          "incapacitation": 1,
+          "death": 0,
+          "min_hp": 0,
+          "hp": 0,
+          "hours": 24
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.06,
+          "incapacitation": 0.06,
+          "death": 0,
+          "min_hp": 0.3894481012658229,
+          "hp": 0.3894481012658229,
+          "hours": 1.44
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.04,
+          "incapacitation": 0.04,
+          "death": 0,
+          "min_hp": 0.8123645569620254,
+          "hp": 0.8123645569620254,
+          "hours": 0.96
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.03,
+          "incapacitation": 0.03,
+          "death": 0,
+          "min_hp": 0.9591443037974683,
+          "hp": 0.9591443037974683,
+          "hours": 0.72
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 433.795,
+      "usage": {
+        "magia": 876,
+        "strike": 797,
+        "area": 382,
+        "atacar": 285,
+        "ward": 171,
+        "guard": 102,
+        "magia-basica": 30
+      }
+    },
+    {
+      "id": 75,
+      "levels": [
+        20,
+        50,
+        50,
+        50
+      ],
+      "difficulty": "dificil",
+      "resources": "base",
+      "healer": true,
+      "n": 100,
+      "win": 0.95,
+      "censored": 0,
+      "rounds": 10.7,
+      "mana_delta": 5435.05,
+      "accuracy": 0.5884882566986437,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization": 0.59,
+          "incapacitation": 0.59,
+          "death": 0,
+          "min_hp": 0.015118367346938786,
+          "hp": 0.07046530612244899,
+          "hours": 14.16
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.09,
+          "incapacitation": 0.09,
+          "death": 0,
+          "min_hp": 0.33892658227848105,
+          "hp": 0.378987341772152,
+          "hours": 2.16
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.08,
+          "incapacitation": 0.08,
+          "death": 0,
+          "min_hp": 0.757367088607595,
+          "hp": 0.757367088607595,
+          "hours": 1.92
+        },
+        {
+          "level": 50,
+          "hospitalization": 0.05,
+          "incapacitation": 0.05,
+          "death": 0,
+          "min_hp": 0.9215746835443038,
+          "hp": 0.9215746835443038,
+          "hours": 1.2
+        }
+      ],
+      "combinations": {},
+      "enemy_damage": 433.795,
+      "usage": {
+        "magia": 1269,
+        "heal": 187,
+        "strike": 659,
+        "ward": 444,
+        "area": 293,
+        "guard": 217,
+        "atacar": 435,
+        "magia-basica": 74
+      }
+    }
+  ],
+  "micros": [
+    {
+      "kind": "dois_ataques",
+      "vigor": 0,
+      "far": false,
+      "n": 1000,
+      "damage": 522.8,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.6535
+    },
+    {
+      "kind": "zetten",
+      "vigor": 0,
+      "far": false,
+      "n": 1000,
+      "damage": 327.5,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "afinidade",
+      "vigor": 0,
+      "far": false,
+      "n": 1000,
+      "damage": 294.75,
+      "mana": 175,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "combinacao",
+      "vigor": 0,
+      "far": false,
+      "n": 1000,
+      "damage": 419.2,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "ki",
+      "vigor": 0,
+      "far": false,
+      "n": 1000,
+      "damage": 262,
+      "mana": 100,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "pele",
+      "vigor": 0,
+      "far": false,
+      "n": 1000,
+      "damage": 262,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "zona",
+      "vigor": 0,
+      "far": false,
+      "n": 1000,
+      "damage": 360.25,
+      "mana": 425,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "defender",
+      "vigor": 0,
+      "far": false,
+      "n": 1000,
+      "damage": 262,
+      "mana": 100,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "dois_ataques",
+      "vigor": 0,
+      "far": true,
+      "n": 1000,
+      "damage": 262,
+      "mana": 100,
+      "actions": 1,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "zetten",
+      "vigor": 0,
+      "far": true,
+      "n": 1000,
+      "damage": 327.5,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "afinidade",
+      "vigor": 0,
+      "far": true,
+      "n": 1000,
+      "damage": 294.75,
+      "mana": 175,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "combinacao",
+      "vigor": 0,
+      "far": true,
+      "n": 1000,
+      "damage": 419.2,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "ki",
+      "vigor": 0,
+      "far": true,
+      "n": 1000,
+      "damage": 262,
+      "mana": 100,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "pele",
+      "vigor": 0,
+      "far": true,
+      "n": 1000,
+      "damage": 262,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "zona",
+      "vigor": 0,
+      "far": true,
+      "n": 1000,
+      "damage": 360.25,
+      "mana": 425,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "defender",
+      "vigor": 0,
+      "far": true,
+      "n": 1000,
+      "damage": 262,
+      "mana": 100,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "dois_ataques",
+      "vigor": 3,
+      "far": false,
+      "n": 1000,
+      "damage": 130.7,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.6535
+    },
+    {
+      "kind": "zetten",
+      "vigor": 3,
+      "far": false,
+      "n": 1000,
+      "damage": 131,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "afinidade",
+      "vigor": 3,
+      "far": false,
+      "n": 1000,
+      "damage": 98.25,
+      "mana": 175,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "combinacao",
+      "vigor": 3,
+      "far": false,
+      "n": 1000,
+      "damage": 222.7,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "ki",
+      "vigor": 3,
+      "far": false,
+      "n": 1000,
+      "damage": 65.5,
+      "mana": 100,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "pele",
+      "vigor": 3,
+      "far": false,
+      "n": 1000,
+      "damage": 65.5,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "zona",
+      "vigor": 3,
+      "far": false,
+      "n": 1000,
+      "damage": 163.75,
+      "mana": 425,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "defender",
+      "vigor": 3,
+      "far": false,
+      "n": 1000,
+      "damage": 65.5,
+      "mana": 100,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "dois_ataques",
+      "vigor": 3,
+      "far": true,
+      "n": 1000,
+      "damage": 65.5,
+      "mana": 100,
+      "actions": 1,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "zetten",
+      "vigor": 3,
+      "far": true,
+      "n": 1000,
+      "damage": 131,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "afinidade",
+      "vigor": 3,
+      "far": true,
+      "n": 1000,
+      "damage": 98.25,
+      "mana": 175,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "combinacao",
+      "vigor": 3,
+      "far": true,
+      "n": 1000,
+      "damage": 222.7,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "ki",
+      "vigor": 3,
+      "far": true,
+      "n": 1000,
+      "damage": 65.5,
+      "mana": 100,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "pele",
+      "vigor": 3,
+      "far": true,
+      "n": 1000,
+      "damage": 65.5,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "zona",
+      "vigor": 3,
+      "far": true,
+      "n": 1000,
+      "damage": 163.75,
+      "mana": 425,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "defender",
+      "vigor": 3,
+      "far": true,
+      "n": 1000,
+      "damage": 65.5,
+      "mana": 100,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "dois_ataques",
+      "vigor": 6,
+      "far": false,
+      "n": 1000,
+      "damage": 0,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.6535
+    },
+    {
+      "kind": "zetten",
+      "vigor": 6,
+      "far": false,
+      "n": 1000,
+      "damage": 0,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "afinidade",
+      "vigor": 6,
+      "far": false,
+      "n": 1000,
+      "damage": 0,
+      "mana": 175,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "combinacao",
+      "vigor": 6,
+      "far": false,
+      "n": 1000,
+      "damage": 26.2,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "ki",
+      "vigor": 6,
+      "far": false,
+      "n": 1000,
+      "damage": 0,
+      "mana": 100,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "pele",
+      "vigor": 6,
+      "far": false,
+      "n": 1000,
+      "damage": 0,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "zona",
+      "vigor": 6,
+      "far": false,
+      "n": 1000,
+      "damage": 0,
+      "mana": 425,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "defender",
+      "vigor": 6,
+      "far": false,
+      "n": 1000,
+      "damage": 0,
+      "mana": 100,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "dois_ataques",
+      "vigor": 6,
+      "far": true,
+      "n": 1000,
+      "damage": 0,
+      "mana": 100,
+      "actions": 1,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "zetten",
+      "vigor": 6,
+      "far": true,
+      "n": 1000,
+      "damage": 0,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "afinidade",
+      "vigor": 6,
+      "far": true,
+      "n": 1000,
+      "damage": 0,
+      "mana": 175,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "combinacao",
+      "vigor": 6,
+      "far": true,
+      "n": 1000,
+      "damage": 26.2,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "ki",
+      "vigor": 6,
+      "far": true,
+      "n": 1000,
+      "damage": 0,
+      "mana": 100,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "pele",
+      "vigor": 6,
+      "far": true,
+      "n": 1000,
+      "damage": 0,
+      "mana": 200,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "zona",
+      "vigor": 6,
+      "far": true,
+      "n": 1000,
+      "damage": 0,
+      "mana": 425,
+      "actions": 2,
+      "accuracy": 0.655
+    },
+    {
+      "kind": "defender",
+      "vigor": 6,
+      "far": true,
+      "n": 1000,
+      "damage": 0,
+      "mana": 100,
+      "actions": 2,
+      "accuracy": 0.655
+    }
+  ],
+  "defenses": [
+    {
+      "kind": "nenhum",
+      "cover": 0,
+      "mean_damage_4_hits": 880,
+      "hit_rate": 0.55
+    },
+    {
+      "kind": "nenhum",
+      "cover": 2,
+      "mean_damage_4_hits": 720,
+      "hit_rate": 0.45
+    },
+    {
+      "kind": "defender",
+      "cover": 0,
+      "mean_damage_4_hits": 770,
+      "hit_rate": 0.55
+    },
+    {
+      "kind": "defender",
+      "cover": 2,
+      "mean_damage_4_hits": 630,
+      "hit_rate": 0.45
+    },
+    {
+      "kind": "ki",
+      "cover": 0,
+      "mean_damage_4_hits": 860,
+      "hit_rate": 0.5375
+    },
+    {
+      "kind": "ki",
+      "cover": 2,
+      "mean_damage_4_hits": 720,
+      "hit_rate": 0.45
+    },
+    {
+      "kind": "pele",
+      "cover": 0,
+      "mean_damage_4_hits": 800,
+      "hit_rate": 0.5
+    },
+    {
+      "kind": "pele",
+      "cover": 2,
+      "mean_damage_4_hits": 720,
+      "hit_rate": 0.45
+    },
+    {
+      "kind": "zona",
+      "cover": 0,
+      "mean_damage_4_hits": 820,
+      "hit_rate": 0.5125
+    },
+    {
+      "kind": "zona",
+      "cover": 2,
+      "mean_damage_4_hits": 720,
+      "hit_rate": 0.45
+    }
+  ],
+  "families": [
+    {
+      "id": "pressao",
+      "element": "Fogo",
+      "cost": 75,
+      "action_used": true,
+      "buff": {
+        "p:p0": {
+          "kind": "magic",
+          "accuracy": 0,
+          "raw": 50,
+          "expires": 2,
+          "source": "p0"
+        }
+      },
+      "ward": null,
+      "veil": null,
+      "player_position": 0,
+      "enemy_position": 6,
+      "guard": true
+    },
+    {
+      "id": "escudo",
+      "element": "Terra",
+      "cost": 75,
+      "action_used": true,
+      "buff": null,
+      "ward": {
+        "p1": {
+          "amount": 100,
+          "source": "p0",
+          "family": true
+        }
+      },
+      "veil": null,
+      "player_position": 0,
+      "enemy_position": 6,
+      "guard": true
+    },
+    {
+      "id": "ocultacao",
+      "element": "Névoa",
+      "cost": 75,
+      "action_used": true,
+      "buff": null,
+      "ward": null,
+      "veil": {
+        "p:p0": {
+          "expires": 2
+        }
+      },
+      "player_position": 0,
+      "enemy_position": 6,
+      "guard": true
+    },
+    {
+      "id": "mobilidade",
+      "element": "Vento",
+      "cost": 50,
+      "action_used": true,
+      "buff": null,
+      "ward": null,
+      "veil": null,
+      "player_position": 6,
+      "enemy_position": 6,
+      "guard": true
+    },
+    {
+      "id": "precisao",
+      "element": "Cobre",
+      "cost": 75,
+      "action_used": true,
+      "buff": {
+        "p:p0": {
+          "kind": "magic",
+          "accuracy": 2,
+          "raw": 0,
+          "expires": 2,
+          "source": "p0"
+        }
+      },
+      "ward": null,
+      "veil": null,
+      "player_position": 0,
+      "enemy_position": 6,
+      "guard": true
+    },
+    {
+      "id": "impacto",
+      "element": "Bestas",
+      "cost": 75,
+      "action_used": true,
+      "buff": {
+        "p:p0": {
+          "kind": "physical",
+          "accuracy": 0,
+          "raw": 50,
+          "expires": 2,
+          "source": "p0"
+        }
+      },
+      "ward": null,
+      "veil": null,
+      "player_position": 0,
+      "enemy_position": 6,
+      "guard": true
+    },
+    {
+      "id": "apoio",
+      "element": "Flores de Cerejeira",
+      "cost": 75,
+      "action_used": true,
+      "buff": {
+        "p:p1": {
+          "kind": "any",
+          "accuracy": 1,
+          "raw": 0,
+          "expires": 2,
+          "source": "p0"
+        }
+      },
+      "ward": null,
+      "veil": null,
+      "player_position": 0,
+      "enemy_position": 6,
+      "guard": true
+    },
+    {
+      "id": "deslocamento",
+      "element": "Gelo",
+      "cost": 100,
+      "action_used": true,
+      "buff": null,
+      "ward": null,
+      "veil": null,
+      "player_position": 0,
+      "enemy_position": 9,
+      "guard": true
+    },
+    {
+      "id": "dissipacao",
+      "element": "Espelhos",
+      "cost": 100,
+      "action_used": true,
+      "buff": null,
+      "ward": null,
+      "veil": null,
+      "player_position": 0,
+      "enemy_position": 6,
+      "guard": false
+    },
+    {
+      "id": "reserva",
+      "element": "Água",
+      "cost": -50,
+      "action_used": true,
+      "buff": null,
+      "ward": null,
+      "veil": null,
+      "player_position": 0,
+      "enemy_position": 6,
+      "guard": true
+    }
+  ],
+  "interruptions": [
+    {
+      "kind": "zetten",
+      "damage": 0,
+      "mana": 100,
+      "actions": 1,
+      "attacks": 0,
+      "hits": 0,
+      "defense": 0,
+      "interrupted": true
+    },
+    {
+      "kind": "pele",
+      "damage": 0,
+      "mana": 100,
+      "actions": 1,
+      "attacks": 0,
+      "hits": 0,
+      "defense": 1,
+      "interrupted": true
+    },
+    {
+      "kind": "zona",
+      "damage": 0,
+      "mana": 200,
+      "actions": 1,
+      "attacks": 0,
+      "hits": 0,
+      "defense": 0,
+      "interrupted": true
+    },
+    {
+      "kind": "combinacao",
+      "damage": 0,
+      "mana": 100,
+      "actions": 1,
+      "attacks": 0,
+      "hits": 0,
+      "defense": 0,
+      "interrupted": true
+    }
+  ]
+}

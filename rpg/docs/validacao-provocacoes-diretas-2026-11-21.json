@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-21",
+  "regression": "Provocação direta preservada após esgotamento das falas de reserva",
+  "tests": [
+    {
+      "suite": "enemy-voice-memory",
+      "passed": true
+    },
+    {
+      "suite": "enemy-reactions",
+      "passed": true
+    },
+    {
+      "suite": "enemy-dialogue",
+      "passed": true
+    },
+    {
+      "suite": "battle-coherence",
+      "passed": true
+    },
+    {
+      "suite": "story",
+      "passed": true
+    },
+    {
+      "suite": "choice-menus",
+      "passed": true
+    },
+    {
+      "suite": "epic-criticals",
+      "passed": true
+    },
+    {
+      "suite": "rules",
+      "passed": true
+    }
+  ],
+  "live": {
+    "directed_request_preserved": true,
+    "public_history_reader_installed": true,
+    "repeat_filter_installed": true,
+    "narrative_enabled": true,
+    "engines_verified": 4,
+    "functions_compiled": 101,
+    "short_dialogue_timeout_installed": true,
+    "announcement": [
+      {
+        "id": "1161",
+        "sent": 1,
+        "attempts": 1,
+        "last_error": null,
+        "correct_destination": true
+      }
+    ]
+  },
+  "documents": {
+    "player_pages": 171,
+    "technical_pages": 24,
+    "split_check": "passed"
+  },
+  "deployment_note": "Pacote legado selecionado inicialmente; reconciliado com black-clover-completo.json gerado e verificado nos quatro motores. Mesma chave de anúncio, sem duplicatas.",
+  "backup_before_corrected_package": "/data/rpg-backups/flows-before-provocacoes-diretas-1795289406477.json"
+}

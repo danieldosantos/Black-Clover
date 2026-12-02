@@ -1,0 +1,5 @@
+<script type="text/javascript">
+RED.nodes.registerType('rpg-context-cache',{category:'storage',color:'#d8e7df',defaults:{name:{value:''}},inputs:1,outputs:1,icon:'font-awesome/fa-database',label:function(){return this.name||'Redis · contexto RPG';}});
+</script>
+<script type="text/html" data-template-name="rpg-context-cache"><div class="form-row"><label for="node-input-name">Nome</label><input type="text" id="node-input-name"></div></script>
+<script type="text/html" data-help-name="rpg-context-cache"><p>Cache Redis opcional, TTL 30 minutos e namespace bc:rpg:story:. Falha retorna hit=false, sem bloquear o PostgreSQL. Credenciais vêm das variáveis da aba, sem serem registradas no código.</p></script>

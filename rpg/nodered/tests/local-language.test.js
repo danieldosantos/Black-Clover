@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict'),{localPortugueseAllowed:valid}=require('../src/local-language'),S=require('../src/nodes.json'),{parseStoryPlan}=require('../src/story-plan');
+const mixed='Claro! Respondo em português para o teste privado. Vou garantir que my answers are in português e não incluir quaisquer efeitos de campanha.';
+for(const bad of [mixed,'The enemy attacks you.','O guardião aguarda. 你好世界','O guardião aguarda. 日本語','O guardião aguarda. Привет','Respondo em português. Bonjour!'])assert(!valid(bad),bad);
+for(const good of ['O guardião observa a estrada.','Se o inimigo for atingido, aguarde a resolução.','Modelo descarregado.','Uma descrição local simulada.','Sua magia acerta, mas não encerra o encontro.'])assert(valid(good),good);
+assert(valid('Will observa a estrada.',{party:[{name:'Will'}]}));
+const parse=new Function('msg','parseStoryPlan',S.parsed),send=new Function('msg',S.send),fresh=()=>({_rpgCfg:{EVOLUTION_URL:'http://mock',EVOLUTION_INSTANCE:'test',EVOLUTION_API_KEY:'mock'},rpgDelivery:{stage:'ollama',job:{id:1,body:'Ataque acertou. Dano: 150.',jid:'g@g.us'},tried:['ollama']},statusCode:200,payload:{message:{content:mixed}}});
+let m=fresh();assert.equal(parse(m,parseStoryPlan)[1],m);assert(!m.rpgDelivery.job.narration);
+m=fresh();m.rpgDelivery.job.story_context={allowed_commands:['/status']};m.payload.message.content=JSON.stringify({scene:{description:'O guardião aguarda.',npc_behavior:'Mantém distância.',options:[{label:'Consultar',command:'/status'}]},private_notes:{intent:'private notes'}});assert.equal(parse(m,parseStoryPlan)[0],m);assert(m.rpgDelivery.job.narration.includes('O guardião'));
+m=fresh();m.rpgDelivery.job.story_context={allowed_commands:[]};m.payload.message.content=JSON.stringify({scene:{description:mixed,options:[]}});assert.equal(parse(m,parseStoryPlan)[1],m);
+m=fresh();m.rpgDelivery.job.narration=mixed;const sent=send(m);assert.equal(sent.payload.text,'Ataque acertou. Dano: 150.');assert(!sent.payload.text.includes('my answers'));
+console.log('OK idioma local: exemplo real e alfabetos estrangeiros bloqueados, português e nomes próprios aceitos, JSON técnico separado e registro preservado sem narração inválida.');

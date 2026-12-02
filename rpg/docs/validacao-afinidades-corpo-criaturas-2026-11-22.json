@@ -1,0 +1,205 @@
+{
+  "date": "2026-11-22",
+  "category": "AF039–AF050",
+  "local_suites": [
+    {
+      "name": "rules",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "arena",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "dungeons",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "dungeon-waves",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "magic-conditions",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "unique-magic-hooks",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "all-magic-effects-v2",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "specialization-tactics-v2",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "creature-tactics",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "choice-menus",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "battle-coherence",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "enemy-voice-memory",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "enemy-reactions",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "turn-notifications",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "surprise",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "epic-criticals",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "grimoire-bonuses",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "devil-contracts",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "items",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "magic-families",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "professions",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "medical",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "rest-limits",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "dashboard",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "story",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "condition-sources-v2",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "battle-conditions",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "magic-signatures",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "unique-magic",
+      "ok": true,
+      "error": "",
+      "rechecked": true
+    },
+    {
+      "name": "magic-catalog",
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "additional_suites": [
+    "individual-affinities",
+    "natural-affinities",
+    "material-affinities",
+    "bodily-affinities"
+  ],
+  "body_controls": 21,
+  "integration": "Node-RED e PostgreSQL isolados; WhatsApp e IA simulados; HP, reserva, mana e deduplicação persistidos; painel autenticado validado",
+  "published": {
+    "engines_verified": 4,
+    "functions_compiled": 101,
+    "body_attributes": 12,
+    "body_manifestations": 48,
+    "material_attributes_preserved": 15,
+    "material_manifestations_preserved": 60,
+    "natural_attributes_preserved": 23,
+    "natural_manifestations_preserved": 92,
+    "levels": [
+      1,
+      30,
+      60,
+      90
+    ],
+    "charged_attack_executed_once": true,
+    "no_inventory_generated": true,
+    "pre_body_encounters_preserved": true,
+    "announcement": [
+      {
+        "id": "1408",
+        "sent": 1,
+        "attempts": 1,
+        "failed": false,
+        "correct_destination": true
+      }
+    ]
+  },
+  "player_book": {
+    "pages": 182,
+    "divisions": 29,
+    "links": 496,
+    "all_48_manifestations_present": true
+  },
+  "sha256": {
+    "rpg/nodered/src/bodily-affinities.js": "1b654dc66b5a0c0ccb85f0e34da2e46c38b198448aaf61b2d00a9d4b01f23daa",
+    "rpg/nodered/src/bodily-affinities-catalog.json": "da9aabab5eb6cdc24e11f493485e1e3d19fc0aa4f505655559817a91416eeab5",
+    "rpg/nodered/black-clover-completo.json": "3c79a2b53cd4bf755f1f380d215d88d28afd2962ee0856701e6040e5fc8e3e46",
+    "Livro_do_Jogador_Black_Clover_RPG.pdf": "1da52e248d0d65684dde6f89b562f71b3b3624464e90426e3becc3dd3916ce80"
+  }
+}

@@ -1,0 +1,1070 @@
+{
+  "version": 2,
+  "spells": [
+    {
+      "key": "G12:Fogo:queimando",
+      "technique": "G12",
+      "element": "Fogo",
+      "condition": "queimando",
+      "minimum_level": 1,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        25,
+        25
+      ]
+    },
+    {
+      "key": "G21:Fogo:queimando",
+      "technique": "G21",
+      "element": "Fogo",
+      "condition": "queimando",
+      "minimum_level": 5,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        25,
+        25
+      ]
+    },
+    {
+      "key": "G28:Fogo:queimando",
+      "technique": "G28",
+      "element": "Fogo",
+      "condition": "queimando",
+      "minimum_level": 50,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        25,
+        25
+      ]
+    },
+    {
+      "key": "G33:Fogo:queimando",
+      "technique": "G33",
+      "element": "Fogo",
+      "condition": "queimando",
+      "minimum_level": 80,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        25,
+        25
+      ]
+    },
+    {
+      "key": "G20:Corte:sangrando",
+      "technique": "G20",
+      "element": "Corte",
+      "condition": "sangrando",
+      "minimum_level": 5,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        20,
+        20
+      ]
+    },
+    {
+      "key": "G25:Corte:sangrando",
+      "technique": "G25",
+      "element": "Corte",
+      "condition": "sangrando",
+      "minimum_level": 20,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        20,
+        20
+      ]
+    },
+    {
+      "key": "G32:Corte:sangrando",
+      "technique": "G32",
+      "element": "Corte",
+      "condition": "sangrando",
+      "minimum_level": 80,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        20,
+        20
+      ]
+    },
+    {
+      "key": "G20:Espadas:sangrando",
+      "technique": "G20",
+      "element": "Espadas",
+      "condition": "sangrando",
+      "minimum_level": 5,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        20,
+        20
+      ]
+    },
+    {
+      "key": "G25:Espadas:sangrando",
+      "technique": "G25",
+      "element": "Espadas",
+      "condition": "sangrando",
+      "minimum_level": 20,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        20,
+        20
+      ]
+    },
+    {
+      "key": "G32:Espadas:sangrando",
+      "technique": "G32",
+      "element": "Espadas",
+      "condition": "sangrando",
+      "minimum_level": 80,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        20,
+        20
+      ]
+    },
+    {
+      "key": "G12:Espinheiros:sangrando",
+      "technique": "G12",
+      "element": "Espinheiros",
+      "condition": "sangrando",
+      "minimum_level": 1,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        10,
+        15
+      ]
+    },
+    {
+      "key": "G52:Espinheiros:sangrando",
+      "technique": "G52",
+      "element": "Espinheiros",
+      "condition": "sangrando",
+      "minimum_level": 5,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        10,
+        15
+      ]
+    },
+    {
+      "key": "G60:Espinheiros:sangrando",
+      "technique": "G60",
+      "element": "Espinheiros",
+      "condition": "sangrando",
+      "minimum_level": 50,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        10,
+        15
+      ]
+    },
+    {
+      "key": "G12:Veneno:envenenado",
+      "technique": "G12",
+      "element": "Veneno",
+      "condition": "envenenado",
+      "minimum_level": 1,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        10,
+        20
+      ]
+    },
+    {
+      "key": "G53:Veneno:envenenado",
+      "technique": "G53",
+      "element": "Veneno",
+      "condition": "envenenado",
+      "minimum_level": 5,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        10,
+        20
+      ]
+    },
+    {
+      "key": "G61:Veneno:envenenado",
+      "technique": "G61",
+      "element": "Veneno",
+      "condition": "envenenado",
+      "minimum_level": 50,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        10,
+        20
+      ]
+    },
+    {
+      "key": "G12:Plantas Venenosas:envenenado",
+      "technique": "G12",
+      "element": "Plantas Venenosas",
+      "condition": "envenenado",
+      "minimum_level": 1,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        10,
+        20
+      ]
+    },
+    {
+      "key": "G53:Plantas Venenosas:envenenado",
+      "technique": "G53",
+      "element": "Plantas Venenosas",
+      "condition": "envenenado",
+      "minimum_level": 5,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        10,
+        20
+      ]
+    },
+    {
+      "key": "G61:Plantas Venenosas:envenenado",
+      "technique": "G61",
+      "element": "Plantas Venenosas",
+      "condition": "envenenado",
+      "minimum_level": 50,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        10,
+        20
+      ]
+    },
+    {
+      "key": "G55:Areia:cego",
+      "technique": "G55",
+      "element": "Areia",
+      "condition": "cego",
+      "minimum_level": 10,
+      "save": "V",
+      "duration": 2,
+      "trigger": "save",
+      "repeat_save": "end",
+      "break_on_damage": null,
+      "replace_ops": [
+        "attack",
+        "accuracy_down"
+      ]
+    },
+    {
+      "key": "G55:Fumaça:cego",
+      "technique": "G55",
+      "element": "Fumaça",
+      "condition": "cego",
+      "minimum_level": 10,
+      "save": "V",
+      "duration": 2,
+      "trigger": "save",
+      "repeat_save": "end",
+      "break_on_damage": null,
+      "replace_ops": [
+        "attack",
+        "accuracy_down"
+      ]
+    },
+    {
+      "key": "G55:Cinzas:cego",
+      "technique": "G55",
+      "element": "Cinzas",
+      "condition": "cego",
+      "minimum_level": 10,
+      "save": "V",
+      "duration": 2,
+      "trigger": "save",
+      "repeat_save": "end",
+      "break_on_damage": null,
+      "replace_ops": [
+        "attack",
+        "accuracy_down"
+      ]
+    },
+    {
+      "key": "G15:Som:surdo",
+      "technique": "G15",
+      "element": "Som",
+      "condition": "surdo",
+      "minimum_level": 1,
+      "save": "V",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G58:Som:surdo",
+      "technique": "G58",
+      "element": "Som",
+      "condition": "surdo",
+      "minimum_level": 35,
+      "save": "V",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G57:Sangue:sangrando",
+      "technique": "G57",
+      "element": "Sangue",
+      "condition": "sangrando",
+      "minimum_level": 20,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        25,
+        25
+      ]
+    },
+    {
+      "key": "G61:Sangue:sangrando",
+      "technique": "G61",
+      "element": "Sangue",
+      "condition": "sangrando",
+      "minimum_level": 50,
+      "save": "V",
+      "duration": 2,
+      "trigger": "damage_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "sequence": [
+        25,
+        25
+      ]
+    },
+    {
+      "key": "G58:Gelo:congelado",
+      "technique": "G58",
+      "element": "Gelo",
+      "condition": "congelado",
+      "minimum_level": 35,
+      "save": "F",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G64:Gelo:congelado",
+      "technique": "G64",
+      "element": "Gelo",
+      "condition": "congelado",
+      "minimum_level": 80,
+      "save": "F",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G58:Cunhas de Gelo:congelado",
+      "technique": "G58",
+      "element": "Cunhas de Gelo",
+      "condition": "congelado",
+      "minimum_level": 35,
+      "save": "F",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G64:Cunhas de Gelo:congelado",
+      "technique": "G64",
+      "element": "Cunhas de Gelo",
+      "condition": "congelado",
+      "minimum_level": 80,
+      "save": "F",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G58:Neve:congelado",
+      "technique": "G58",
+      "element": "Neve",
+      "condition": "congelado",
+      "minimum_level": 35,
+      "save": "F",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G64:Neve:congelado",
+      "technique": "G64",
+      "element": "Neve",
+      "condition": "congelado",
+      "minimum_level": 80,
+      "save": "F",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G60:Gelo:congelado",
+      "technique": "G60",
+      "element": "Gelo",
+      "condition": "congelado",
+      "minimum_level": 50,
+      "save": "F",
+      "duration": 2,
+      "trigger": "save",
+      "repeat_save": "end",
+      "break_on_damage": null,
+      "replace_ops": [
+        "attack",
+        "root"
+      ]
+    },
+    {
+      "key": "G60:Cunhas de Gelo:congelado",
+      "technique": "G60",
+      "element": "Cunhas de Gelo",
+      "condition": "congelado",
+      "minimum_level": 50,
+      "save": "F",
+      "duration": 2,
+      "trigger": "save",
+      "repeat_save": "end",
+      "break_on_damage": null,
+      "replace_ops": [
+        "attack",
+        "root"
+      ]
+    },
+    {
+      "key": "G60:Neve:congelado",
+      "technique": "G60",
+      "element": "Neve",
+      "condition": "congelado",
+      "minimum_level": 50,
+      "save": "F",
+      "duration": 2,
+      "trigger": "save",
+      "repeat_save": "end",
+      "break_on_damage": null,
+      "replace_ops": [
+        "attack",
+        "root"
+      ]
+    },
+    {
+      "key": "G63:Raio:paralisado",
+      "technique": "G63",
+      "element": "Raio",
+      "condition": "paralisado",
+      "minimum_level": 65,
+      "save": "V",
+      "duration": 1,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G67:Raio:paralisado",
+      "technique": "G67",
+      "element": "Raio",
+      "condition": "paralisado",
+      "minimum_level": 100,
+      "save": "V",
+      "duration": 1,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G64:Tempo:atordoado",
+      "technique": "G64",
+      "element": "Tempo",
+      "condition": "atordoado",
+      "minimum_level": 80,
+      "save": "V",
+      "duration": 1,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G67:Tempo:atordoado",
+      "technique": "G67",
+      "element": "Tempo",
+      "condition": "atordoado",
+      "minimum_level": 100,
+      "save": "V",
+      "duration": 1,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G57:Gravidade:caido",
+      "technique": "G57",
+      "element": "Gravidade",
+      "condition": "caido",
+      "minimum_level": 20,
+      "save": "D",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "until_countered": true
+    },
+    {
+      "key": "G59:Gravidade:caido",
+      "technique": "G59",
+      "element": "Gravidade",
+      "condition": "caido",
+      "minimum_level": 35,
+      "save": "D",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "until_countered": true
+    },
+    {
+      "key": "G57:Correntes:agarrado",
+      "technique": "G57",
+      "element": "Correntes",
+      "condition": "agarrado",
+      "minimum_level": 20,
+      "save": "F",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "tether_range": 20
+    },
+    {
+      "key": "G60:Correntes:agarrado",
+      "technique": "G60",
+      "element": "Correntes",
+      "condition": "agarrado",
+      "minimum_level": 50,
+      "save": "F",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "tether_range": 20
+    },
+    {
+      "key": "G60:Fios:contido",
+      "technique": "G60",
+      "element": "Fios",
+      "condition": "contido",
+      "minimum_level": 50,
+      "save": "D",
+      "duration": 2,
+      "trigger": "save",
+      "repeat_save": "end",
+      "break_on_damage": null,
+      "replace_ops": [
+        "attack",
+        "root"
+      ]
+    },
+    {
+      "key": "G60:Plantas:contido",
+      "technique": "G60",
+      "element": "Plantas",
+      "condition": "contido",
+      "minimum_level": 50,
+      "save": "D",
+      "duration": 2,
+      "trigger": "save",
+      "repeat_save": "end",
+      "break_on_damage": null,
+      "replace_ops": [
+        "attack",
+        "root"
+      ]
+    },
+    {
+      "key": "G67:Fios:contido",
+      "technique": "G67",
+      "element": "Fios",
+      "condition": "contido",
+      "minimum_level": 100,
+      "save": "D",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G67:Plantas:contido",
+      "technique": "G67",
+      "element": "Plantas",
+      "condition": "contido",
+      "minimum_level": 100,
+      "save": "D",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G58:Trevas:amedrontado",
+      "technique": "G58",
+      "element": "Trevas",
+      "condition": "amedrontado",
+      "minimum_level": 35,
+      "save": "I",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G63:Trevas:amedrontado",
+      "technique": "G63",
+      "element": "Trevas",
+      "condition": "amedrontado",
+      "minimum_level": 65,
+      "save": "I",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G58:Sombras:amedrontado",
+      "technique": "G58",
+      "element": "Sombras",
+      "condition": "amedrontado",
+      "minimum_level": 35,
+      "save": "I",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G63:Sombras:amedrontado",
+      "technique": "G63",
+      "element": "Sombras",
+      "condition": "amedrontado",
+      "minimum_level": 65,
+      "save": "I",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G63:Sonhos:inconsciente",
+      "technique": "G63",
+      "element": "Sonhos",
+      "condition": "inconsciente",
+      "minimum_level": 65,
+      "save": "I",
+      "duration": 1,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": "any"
+    },
+    {
+      "key": "G58:Memória:enfeiticado",
+      "technique": "G58",
+      "element": "Memória",
+      "condition": "enfeiticado",
+      "minimum_level": 35,
+      "save": "I",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": "source"
+    },
+    {
+      "key": "G58:Canção:enfeiticado",
+      "technique": "G58",
+      "element": "Canção",
+      "condition": "enfeiticado",
+      "minimum_level": 35,
+      "save": "I",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": "source"
+    },
+    {
+      "key": "G63:Alma:enfeiticado",
+      "technique": "G63",
+      "element": "Alma",
+      "condition": "enfeiticado",
+      "minimum_level": 65,
+      "save": "I",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": "source"
+    },
+    {
+      "key": "G64:Pedra:petrificado",
+      "technique": "G64",
+      "element": "Pedra",
+      "condition": "petrificado",
+      "minimum_level": 80,
+      "save": "V",
+      "duration": 1,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G64:Rocha:petrificado",
+      "technique": "G64",
+      "element": "Rocha",
+      "condition": "petrificado",
+      "minimum_level": 80,
+      "save": "V",
+      "duration": 1,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G64:Transmutação:petrificado",
+      "technique": "G64",
+      "element": "Transmutação",
+      "condition": "petrificado",
+      "minimum_level": 80,
+      "save": "V",
+      "duration": 1,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G63:Selamento:incapacitado",
+      "technique": "G63",
+      "element": "Selamento",
+      "condition": "incapacitado",
+      "minimum_level": 65,
+      "save": "I",
+      "duration": 1,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G58:Palavras:silenciado",
+      "technique": "G58",
+      "element": "Palavras",
+      "condition": "silenciado",
+      "minimum_level": 35,
+      "save": "I",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "break_on_damage": null
+    },
+    {
+      "key": "G63:Maldições:exaustao",
+      "technique": "G63",
+      "element": "Maldições",
+      "condition": "exaustao",
+      "minimum_level": 65,
+      "save": "V",
+      "duration": 1,
+      "trigger": "hit_save",
+      "repeat_save": null,
+      "break_on_damage": null
+    },
+    {
+      "key": "G65:Maldições:exaustao",
+      "technique": "G65",
+      "element": "Maldições",
+      "condition": "exaustao",
+      "minimum_level": 80,
+      "save": "V",
+      "duration": 1,
+      "trigger": "hit_save",
+      "repeat_save": null,
+      "break_on_damage": null
+    },
+    {
+      "key": "G75:Luz:invisivel",
+      "technique": "G75",
+      "element": "Luz",
+      "condition": "invisivel",
+      "minimum_level": 35,
+      "save": null,
+      "duration": 1,
+      "trigger": "self",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "break_on_attack": true
+    },
+    {
+      "key": "G81:Luz:invisivel",
+      "technique": "G81",
+      "element": "Luz",
+      "condition": "invisivel",
+      "minimum_level": 80,
+      "save": null,
+      "duration": 1,
+      "trigger": "self",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "break_on_attack": true
+    },
+    {
+      "key": "G75:Sombras:invisivel",
+      "technique": "G75",
+      "element": "Sombras",
+      "condition": "invisivel",
+      "minimum_level": 35,
+      "save": null,
+      "duration": 1,
+      "trigger": "self",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "break_on_attack": true
+    },
+    {
+      "key": "G81:Sombras:invisivel",
+      "technique": "G81",
+      "element": "Sombras",
+      "condition": "invisivel",
+      "minimum_level": 80,
+      "save": null,
+      "duration": 1,
+      "trigger": "self",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "break_on_attack": true
+    },
+    {
+      "key": "G75:Trevas:invisivel",
+      "technique": "G75",
+      "element": "Trevas",
+      "condition": "invisivel",
+      "minimum_level": 35,
+      "save": null,
+      "duration": 1,
+      "trigger": "self",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "break_on_attack": true
+    },
+    {
+      "key": "G81:Trevas:invisivel",
+      "technique": "G81",
+      "element": "Trevas",
+      "condition": "invisivel",
+      "minimum_level": 80,
+      "save": null,
+      "duration": 1,
+      "trigger": "self",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "break_on_attack": true
+    },
+    {
+      "key": "G75:Névoa:invisivel",
+      "technique": "G75",
+      "element": "Névoa",
+      "condition": "invisivel",
+      "minimum_level": 35,
+      "save": null,
+      "duration": 1,
+      "trigger": "self",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "break_on_attack": true
+    },
+    {
+      "key": "G81:Névoa:invisivel",
+      "technique": "G81",
+      "element": "Névoa",
+      "condition": "invisivel",
+      "minimum_level": 80,
+      "save": null,
+      "duration": 1,
+      "trigger": "self",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "break_on_attack": true
+    },
+    {
+      "key": "G75:Espelhos:invisivel",
+      "technique": "G75",
+      "element": "Espelhos",
+      "condition": "invisivel",
+      "minimum_level": 35,
+      "save": null,
+      "duration": 1,
+      "trigger": "self",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "break_on_attack": true
+    },
+    {
+      "key": "G81:Espelhos:invisivel",
+      "technique": "G81",
+      "element": "Espelhos",
+      "condition": "invisivel",
+      "minimum_level": 80,
+      "save": null,
+      "duration": 1,
+      "trigger": "self",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "break_on_attack": true
+    },
+    {
+      "key": "G75:Permeação:invisivel",
+      "technique": "G75",
+      "element": "Permeação",
+      "condition": "invisivel",
+      "minimum_level": 35,
+      "save": null,
+      "duration": 1,
+      "trigger": "self",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "break_on_attack": true
+    },
+    {
+      "key": "G81:Permeação:invisivel",
+      "technique": "G81",
+      "element": "Permeação",
+      "condition": "invisivel",
+      "minimum_level": 80,
+      "save": null,
+      "duration": 1,
+      "trigger": "self",
+      "repeat_save": null,
+      "break_on_damage": null,
+      "break_on_attack": true
+    },
+    {
+      "key": "G14:root",
+      "technique": "G14",
+      "element": null,
+      "condition": "contido",
+      "minimum_level": 1,
+      "save": "V",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "replace_ops": [
+        "root"
+      ],
+      "fallback": true
+    },
+    {
+      "key": "G52:root",
+      "technique": "G52",
+      "element": null,
+      "condition": "contido",
+      "minimum_level": 5,
+      "save": "V",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "replace_ops": [
+        "root"
+      ],
+      "fallback": true
+    },
+    {
+      "key": "G60:root",
+      "technique": "G60",
+      "element": null,
+      "condition": "contido",
+      "minimum_level": 50,
+      "save": "V",
+      "duration": 2,
+      "trigger": "hit_save",
+      "repeat_save": "end",
+      "replace_ops": [
+        "root"
+      ],
+      "fallback": true
+    }
+  ]
+}

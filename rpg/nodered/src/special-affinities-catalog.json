@@ -1,0 +1,2228 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "AF066",
+      "element": "Luz",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Facho Luminoso",
+          "theme": "cria feixes de luz que iluminam e atingem alvos em linha reta.",
+          "rule": "Feixe inicial: resistência D contra magia básica reduzida; ilumina a posição atingida sem apagar Invisível. Feixes seguem trajetórias válidas e Cego impede a localização visual. iluminar N permite repetir um feixe, com uma das 2 cargas restantes.",
+          "features": [
+            "special_light_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "light",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Refração Luminosa",
+          "theme": "altera trajetórias de feixes através de superfícies preparadas.",
+          "rule": "Feixe inicial: resistência D contra magia básica reduzida; ilumina a posição atingida sem apagar Invisível. Feixes seguem trajetórias válidas e Cego impede a localização visual. Dois prismas preparados permitem refratar N a partir de superfície íntegra, mantendo alcance 12 m desde ela e 18 m do autor.",
+          "features": [
+            "special_light_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "light",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Corpo de Luz Parcial",
+          "theme": "transforma temporariamente partes do corpo em manifestações luminosas para deslocamentos rápidos e evasão.",
+          "rule": "Feixe inicial: resistência D contra magia básica reduzida; ilumina a posição atingida sem apagar Invisível. Feixes seguem trajetórias válidas e Cego impede a localização visual. passo-luz POS usa ação e movimento seguro até 6 m; uma evasão consome carga para cobertura +1.",
+          "features": [
+            "special_light_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "light",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Domínio da Luz Celestial",
+          "theme": "estabelece uma região iluminada por feixes controlados, permitindo ataques de múltiplas direções e movimentação luminosa limitada.",
+          "rule": "Feixe inicial: resistência D contra magia básica reduzida; ilumina a posição atingida sem apagar Invisível. Feixes seguem trajetórias válidas e Cego impede a localização visual. Três prismas conectados compartilham quatro cargas entre feixes, refração, evasão e movimentação, sem ataques simultâneos gratuitos.",
+          "features": [
+            "special_light_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "light",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF067",
+      "element": "Trevas",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Absorção Sombria",
+          "theme": "cria massas de escuridão capazes de absorver parte de uma manifestação mágica.",
+          "rule": "Absorve apenas magia compatível: 20%/25%/30%/35%, até 50/50/75/75 por impacto, de reserva finita 100/150/200/250. Antimagia, dano devolvido e dano gradual não geram energia armazenada. Reserva absorvente é compartilhada na região preparada.",
+          "features": [
+            "special_darkness_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "darkness",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Gravidade Sombria",
+          "theme": "produz regiões que atraem objetos e interferem em trajetórias.",
+          "rule": "Absorve apenas magia compatível: 20%/25%/30%/35%, até 50/50/75/75 por impacto, de reserva finita 100/150/200/250. Antimagia, dano devolvido e dano gradual não geram energia armazenada. atrair N tenta puxar até 2 m com D; três controles não criam objetos ou dano de esmagamento.",
+          "features": [
+            "special_darkness_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "darkness",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Mar de Trevas",
+          "theme": "manifesta massas de escuridão que absorvem energia e dificultam deslocamentos.",
+          "rule": "Absorve apenas magia compatível: 20%/25%/30%/35%, até 50/50/75/75 por impacto, de reserva finita 100/150/200/250. Antimagia, dano devolvido e dano gradual não geram energia armazenada. A área custa +1 m por metro hostil; drenar N consome 50 de energia realmente absorvida para desgastar até 75 de proteção.",
+          "features": [
+            "special_darkness_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "darkness",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Abismo das Trevas",
+          "theme": "estabelece uma região de escuridão mágica que atrai, absorve parcialmente e enfraquece manifestações compatíveis.",
+          "rule": "Absorve apenas magia compatível: 20%/25%/30%/35%, até 50/50/75/75 por impacto, de reserva finita 100/150/200/250. Antimagia, dano devolvido e dano gradual não geram energia armazenada. dissolver N consome 50 de energia armazenada para desgastar 75 HP de uma estrutura destrutível visível; não apaga toda magia ou proteção absoluta.",
+          "features": [
+            "special_darkness_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "darkness",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF068",
+      "element": "Sombras",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Manipulação Sombria",
+          "theme": "movimenta pequenas sombras conectadas a superfícies.",
+          "rule": "Uma, duas, três ou quatro sombras preparadas de 50 HP criam uma rede física de combate. Sombras protegem por gasto do HP real das construções, sem copiar a ficha de criaturas. proteger aN converte até 50 HP de uma sombra em escudo, uma única vez por operação.",
+          "features": [
+            "special_shadows_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "shadows",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Passagem pelas Sombras",
+          "theme": "desloca-se entre duas sombras próximas e conectadas.",
+          "rule": "Uma, duas, três ou quatro sombras preparadas de 50 HP criam uma rede física de combate. Sombras protegem por gasto do HP real das construções, sem copiar a ficha de criaturas. sombrapasso POS percorre até 6 m entre pontos preparados, usando ação e movimento normal seguro.",
+          "features": [
+            "special_shadows_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "shadows",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Exército de Sombras",
+          "theme": "produz construções sombrias que acompanham movimentos e protegem regiões.",
+          "rule": "Uma, duas, três ou quatro sombras preparadas de 50 HP criam uma rede física de combate. Sombras protegem por gasto do HP real das construções, sem copiar a ficha de criaturas. ordenar N comanda uma projeção sombria, gasta 25 HP de uma sombra e permite D contra dano mágico reduzido.",
+          "features": [
+            "special_shadows_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "shadows",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Reino das Sombras",
+          "theme": "estabelece uma rede de sombras conectadas que permite movimentação e manifestação de estruturas sombrias em diferentes pontos.",
+          "rule": "Uma, duas, três ou quatro sombras preparadas de 50 HP criam uma rede física de combate. Sombras protegem por gasto do HP real das construções, sem copiar a ficha de criaturas. Quatro sombras conservam HP e prazo entre proteção, projeção e rotas; sem duplicação de personagens ou ações.",
+          "features": [
+            "special_shadows_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "shadows",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF069",
+      "element": "Espacial",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Distorção Local",
+          "theme": "altera pequenas distâncias entre posições definidas.",
+          "rule": "Portais preparados conectam pontos visíveis do mesmo encontro. Passagens usam ação, carga e movimento normal, até 4/4/6/6 m. Paredes, âncoras e contenção continuam relevantes; não transporta inventários ou conclui exploração. O primeiro portal conecta a origem do autor e o ponto escolhido, se a trajetória estiver desimpedida.",
+          "features": [
+            "special_space_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "space",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Passagem Espacial",
+          "theme": "cria portais de curta distância entre pontos visíveis ou preparados.",
+          "rule": "Portais preparados conectam pontos visíveis do mesmo encontro. Passagens usam ação, carga e movimento normal, até 4/4/6/6 m. Paredes, âncoras e contenção continuam relevantes; não transporta inventários ou conclui exploração. Mais um ponto preparado permite escolher a saída por portal POS.",
+          "features": [
+            "special_space_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "space",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Rede de Portais",
+          "theme": "estabelece várias passagens conectadas, permitindo reposicionamento de aliados e objetos.",
+          "rule": "Portais preparados conectam pontos visíveis do mesmo encontro. Passagens usam ação, carga e movimento normal, até 4/4/6/6 m. Paredes, âncoras e contenção continuam relevantes; não transporta inventários ou conclui exploração. resgatar aN:POS reposiciona outro aliado conectado até 3 m por ação, respeitando paredes e âncoras.",
+          "features": [
+            "special_space_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "space",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Domínio das Coordenadas",
+          "theme": "controla uma rede espacial limitada, alterando posições e trajetórias dentro de uma região delimitada.",
+          "rule": "Portais preparados conectam pontos visíveis do mesmo encontro. Passagens usam ação, carga e movimento normal, até 4/4/6/6 m. Paredes, âncoras e contenção continuam relevantes; não transporta inventários ou conclui exploração. desviar N tenta reposicionar um inimigo na rede em até 2 m, com resistência D, nunca para fora do encontro ou para morte automática.",
+          "features": [
+            "special_space_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "space",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF070",
+      "element": "Tempo",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Aceleração Momentânea",
+          "theme": "altera ligeiramente a velocidade de uma ação ou recuperação.",
+          "rule": "Na ativação, aceleração dá +2 de orçamento de movimento por até 2 turnos próprios. Não concede ação, turno ou Av extra e não repõe limites de recuperação. passo-temporal POS usa ação e movimento seguro até 4 m.",
+          "features": [
+            "special_time_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "time",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Aceleração Temporal",
+          "theme": "acelera processos temporários aplicados ao próprio personagem.",
+          "rule": "Na ativação, aceleração dá +2 de orçamento de movimento por até 2 turnos próprios. Não concede ação, turno ou Av extra e não repõe limites de recuperação. acelerar eu adianta uma recarga técnica elegível em 1 rodada, nunca para a atual; cada técnica só pode ser ajustada uma vez por manifestação.",
+          "features": [
+            "special_time_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "time",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Campo Temporal",
+          "theme": "cria regiões com velocidades temporais diferentes, afetando deslocamento e preparação.",
+          "rule": "Na ativação, aceleração dá +2 de orçamento de movimento por até 2 turnos próprios. Não concede ação, turno ou Av extra e não repõe limites de recuperação. retardar N permite D contra -2 de orçamento por 1 turno; o campo adiciona custo de deslocamento hostil. Não prolonga internação, treino ou profissões.",
+          "features": [
+            "special_time_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "time",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Soberania Temporal Limitada",
+          "theme": "estabelece um domínio no qual pode acelerar ou retardar determinados processos por intervalos curtos, sem retroceder mortes ou apagar turnos.",
+          "rule": "Na ativação, aceleração dá +2 de orçamento de movimento por até 2 turnos próprios. Não concede ação, turno ou Av extra e não repõe limites de recuperação. Pode acelerar também aliado aN conectado; a mesma técnica de cada pessoa não recebe aceleração repetida. Mortes, turnos passados e limites de cura nunca são revertidos.",
+          "features": [
+            "special_time_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "time",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF071",
+      "element": "Gravidade",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Pressão Gravitacional",
+          "theme": "aumenta ou reduz parcialmente a força gravitacional sobre um alvo.",
+          "rule": "Pressão inicial: resistência F contra Caído. Campos gravitacionais dificultam deslocamentos hostis por custo adicional, sem dano esmagador ilimitado nem mudança de atributos permanentes. Erguer um alvo não é voo livre: a aplicação inicial limita-se à condição Caído.",
+          "features": [
+            "special_gravity_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "gravity",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Campo Gravitacional",
+          "theme": "cria áreas que atraem ou dificultam movimentos.",
+          "rule": "Pressão inicial: resistência F contra Caído. Campos gravitacionais dificultam deslocamentos hostis por custo adicional, sem dano esmagador ilimitado nem mudança de atributos permanentes. vetor dentro ou fora define a direção; gravitar N permite F contra deslocamento de até 2 m.",
+          "features": [
+            "special_gravity_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "gravity",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Poço Gravitacional",
+          "theme": "concentra gravidade suficiente para puxar objetos e inimigos para um ponto.",
+          "rule": "Pressão inicial: resistência F contra Caído. Campos gravitacionais dificultam deslocamentos hostis por custo adicional, sem dano esmagador ilimitado nem mudança de atributos permanentes. O poço custa +2 por metro hostil e tem três cargas compartilhadas de gravitar.",
+          "features": [
+            "special_gravity_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "gravity",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Domínio da Gravidade Suprema",
+          "theme": "estabelece uma região com vetores gravitacionais controlados, alterando trajetórias e posições.",
+          "rule": "Pressão inicial: resistência F contra Caído. Campos gravitacionais dificultam deslocamentos hostis por custo adicional, sem dano esmagador ilimitado nem mudança de atributos permanentes. aterrar N permite F contra Caído, inclusive contra voo limitado; proteções canônicas continuam válidas e nenhuma ação extra é removida.",
+          "features": [
+            "special_gravity_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "gravity",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF072",
+      "element": "Estrelas",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Estrela Mágica",
+          "theme": "cria pequenos pontos luminosos que funcionam como marcas espaciais.",
+          "rule": "Uma a quatro estrelas de 50 HP marcam posições. irradiar N usa uma estrela íntegra como origem e consome 25 de seu HP para um feixe com resistência D. Não concede leitura de coordenadas secretas. Estrela é uma construção atacável, sem emissão autônoma.",
+          "features": [
+            "special_stars_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "stars",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Constelação",
+          "theme": "conecta estrelas mágicas para orientar ataques e movimentações.",
+          "rule": "Uma a quatro estrelas de 50 HP marcam posições. irradiar N usa uma estrela íntegra como origem e consome 25 de seu HP para um feixe com resistência D. Não concede leitura de coordenadas secretas. salto-estelar POS percorre até 6 m entre estrelas preparadas, com ação e movimento normal.",
+          "features": [
+            "special_stars_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "stars",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Rede Estelar",
+          "theme": "estabelece múltiplas estrelas conectadas que permitem reposicionamentos e ataques coordenados.",
+          "rule": "Uma a quatro estrelas de 50 HP marcam posições. irradiar N usa uma estrela íntegra como origem e consome 25 de seu HP para um feixe com resistência D. Não concede leitura de coordenadas secretas. ligar POS reposiciona uma estrela em até 4 m sem restaurar HP; irradiar ainda usa um único ataque por ação.",
+          "features": [
+            "special_stars_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "stars",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Firmamento Arcano",
+          "theme": "cria um domínio de constelações mágicas, permitindo utilizar suas conexões como rotas e pontos de manifestação.",
+          "rule": "Uma a quatro estrelas de 50 HP marcam posições. irradiar N usa uma estrela íntegra como origem e consome 25 de seu HP para um feixe com resistência D. Não concede leitura de coordenadas secretas. Alinhamento dá +1 a uma tentativa própria quando autor e alvo ocupam regiões estelares distintas, consumindo uma carga; sem acerto garantido.",
+          "features": [
+            "special_stars_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "stars",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF073",
+      "element": "Sonhos",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Ilusão Onírica",
+          "theme": "induz percepções ilusórias breves em alvos suscetíveis.",
+          "rule": "Ilusão inicial exige resistência I e enfraquece uma tentativa por -1. Não inventa pensamentos, altera posições reais, faz dormir automaticamente ou substitui a realidade física. O efeito enfraquecedor pode ser removido e não revela a história íntima do alvo.",
+          "features": [
+            "special_dreams_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "dreams",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Pesadelo Induzido",
+          "theme": "cria ilusões relacionadas a medos ou expectativas do alvo.",
+          "rule": "Ilusão inicial exige resistência I e enfraquece uma tentativa por -1. Não inventa pensamentos, altera posições reais, faz dormir automaticamente ou substitui a realidade física. pesadelo N tenta Amedrontado com I por 1 turno, sem escolher ou narrar trauma privado como fato.",
+          "features": [
+            "special_dreams_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "dreams",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Cenário Onírico",
+          "theme": "produz uma região ilusória compartilhada por alvos afetados.",
+          "rule": "Ilusão inicial exige resistência I e enfraquece uma tentativa por -1. Não inventa pensamentos, altera posições reais, faz dormir automaticamente ou substitui a realidade física. iludir N afeta um alvo selecionado na região, com resistência e carga individual.",
+          "features": [
+            "special_dreams_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "dreams",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Mundo dos Sonhos",
+          "theme": "estabelece um domínio onírico temporário em que cenários ilusórios interferem na percepção, sem substituir a realidade física.",
+          "rule": "Ilusão inicial exige resistência I e enfraquece uma tentativa por -1. Não inventa pensamentos, altera posições reais, faz dormir automaticamente ou substitui a realidade física. cenario nevoa ou labirinto altera somente cobertura limitada ou custo de terreno de alvos com marca ativa; /acao limpar e sair da área permitem resposta.",
+          "features": [
+            "special_dreams_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "dreams",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF074",
+      "element": "Memória",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Registro Mágico",
+          "theme": "registra temporariamente uma manifestação observada.",
+          "rule": "Registrar A1 usa somente ataques recentes observados no encontro. A capacidade é de 1/2/3/4 registros; padrão defensivo reduz 25% do mesmo tipo e autor observado, máximo 50, de reserva 75/100/150/200. Registros não copiam dano, nomes secretos ou técnicas não utilizadas.",
+          "features": [
+            "special_memory_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "memory",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Recordação de Movimento",
+          "theme": "reproduz parcialmente uma sequência de movimento previamente registrada.",
+          "rule": "Registrar A1 usa somente ataques recentes observados no encontro. A capacidade é de 1/2/3/4 registros; padrão defensivo reduz 25% do mesmo tipo e autor observado, máximo 50, de reserva 75/100/150/200. recordar POS repete somente o retorno de um movimento próprio realmente registrado, até 6 m, com ação e movimento normal.",
+          "features": [
+            "special_memory_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "memory",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Arquivo de Combate",
+          "theme": "armazena padrões observados para preparar respostas defensivas.",
+          "rule": "Registrar A1 usa somente ataques recentes observados no encontro. A capacidade é de 1/2/3/4 registros; padrão defensivo reduz 25% do mesmo tipo e autor observado, máximo 50, de reserva 75/100/150/200. Arquivo mantém até três autores/tipos; defesa só consome reserva quando corresponde ao padrão registrado.",
+          "features": [
+            "special_memory_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "memory",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Biblioteca das Memórias",
+          "theme": "manifesta um arquivo mágico temporário de padrões conhecidos, permitindo selecionar respostas contra técnicas registradas, sem copiá-las integralmente.",
+          "rule": "Registrar A1 usa somente ataques recentes observados no encontro. A capacidade é de 1/2/3/4 registros; padrão defensivo reduz 25% do mesmo tipo e autor observado, máximo 50, de reserva 75/100/150/200. selecionar A1 escolhe um dos quatro registros preservados e concentra a defesa desse padrão em 35%, máximo 75; nunca aprende a técnica de outro jogador nem repõe recarga.",
+          "features": [
+            "special_memory_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "memory",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF075",
+      "element": "Imitação",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Cópia Parcial",
+          "theme": "reproduz uma característica simples de uma manifestação observada.",
+          "rule": "Repertório de cópia: propriedade defensiva de magia básica observada e, a partir de NV30, projétil reduzido. Não copia técnicas de especialização, Antimagia, poderes exclusivos, folhas, contratos ou atributos permanentes. reproduzir eu converte o padrão observado em escudo de 25, usando carga e mana adicional de cópia.",
+          "features": [
+            "special_imitation_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "imitation",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Mimetismo Mágico",
+          "theme": "imita uma técnica compatível com potência limitada.",
+          "rule": "Repertório de cópia: propriedade defensiva de magia básica observada e, a partir de NV30, projétil reduzido. Não copia técnicas de especialização, Antimagia, poderes exclusivos, folhas, contratos ou atributos permanentes. reproduzir N usa projétil compatível reduzido, com D, dano limitado e custo adicional de 25 a 75 mana conforme o registro.",
+          "features": [
+            "special_imitation_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "imitation",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Reprodução Avançada",
+          "theme": "reproduz manifestações mais complexas após observação e preparação.",
+          "rule": "Repertório de cópia: propriedade defensiva de magia básica observada e, a partir de NV30, projétil reduzido. Não copia técnicas de especialização, Antimagia, poderes exclusivos, folhas, contratos ou atributos permanentes. Até três padrões de magia básica observada podem ser registrados; selecionar A1 escolhe o padrão ativo.",
+          "features": [
+            "special_imitation_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "imitation",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Espelho das Mil Magias",
+          "theme": "permite selecionar e reproduzir temporariamente uma técnica elegível registrada, respeitando custos, restrições e limites de cópia.",
+          "rule": "Repertório de cópia: propriedade defensiva de magia básica observada e, a partir de NV30, projétil reduzido. Não copia técnicas de especialização, Antimagia, poderes exclusivos, folhas, contratos ou atributos permanentes. Até quatro padrões e quatro cargas; potência limitada a 85% do básico próprio e teto bruto 250. Regras especiais e técnicas completas continuam fora do repertório.",
+          "features": [
+            "special_imitation_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "imitation",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF076",
+      "element": "Modificação",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Alteração Simples",
+          "theme": "altera uma propriedade limitada de um objeto mágico próprio.",
+          "rule": "Modifica somente construções temporárias criadas por esta manifestação: defesa, emissor ou, a partir de NV30, móvel. Configurar não renova HP; disparar consome 25 HP da construção. Não reescreve poderes de outro personagem. Uma peça de 100 HP só muda entre defesa e emissor.",
+          "features": [
+            "special_modification_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "modification",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Reconfiguração",
+          "theme": "modifica forma e função de uma construção mágica compatível.",
+          "rule": "Modifica somente construções temporárias criadas por esta manifestação: defesa, emissor ou, a partir de NV30, móvel. Configurar não renova HP; disparar consome 25 HP da construção. Não reescreve poderes de outro personagem. Duas peças de 75 HP podem ser reposicionadas em até 4 m por reconfigurar N:POS.",
+          "features": [
+            "special_modification_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "modification",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Adaptação Arcana",
+          "theme": "reorganiza propriedades permitidas de manifestações próprias durante o combate.",
+          "rule": "Modifica somente construções temporárias criadas por esta manifestação: defesa, emissor ou, a partir de NV30, móvel. Configurar não renova HP; disparar consome 25 HP da construção. Não reescreve poderes de outro personagem. Três peças de 65 HP podem assumir funções diferentes, cada uma com seus HP próprios.",
+          "features": [
+            "special_modification_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "modification",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Engenharia da Realidade Mágica",
+          "theme": "modifica temporariamente várias propriedades de construções mágicas próprias, sem alterar regras fundamentais ou poderes de outros personagens.",
+          "rule": "Modifica somente construções temporárias criadas por esta manifestação: defesa, emissor ou, a partir de NV30, móvel. Configurar não renova HP; disparar consome 25 HP da construção. Não reescreve poderes de outro personagem. Quatro peças de 60 HP mantêm funções independentes; toda modificação usa ação e recurso sem alterar regras fundamentais.",
+          "features": [
+            "special_modification_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "modification",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF077",
+      "element": "Transmutação",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Mudança de Matéria",
+          "theme": "transforma pequenas quantidades de material próprio em outra forma compatível.",
+          "rule": "Massa estrutural total de 100/150/200/250 HP é dividida entre 1/2/3/4 construções próprias. Material pedra oferece cobertura; borracha reduz impacto físico; metal pode virar projétil consumindo 25 HP reais. Nada entra no inventário. Somente pedra; HP total 100.",
+          "features": [
+            "special_transmutation_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "transmutation",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Transmutação Estrutural",
+          "theme": "altera propriedades físicas de materiais preparados.",
+          "rule": "Massa estrutural total de 100/150/200/250 HP é dividida entre 1/2/3/4 construções próprias. Material pedra oferece cobertura; borracha reduz impacto físico; metal pode virar projétil consumindo 25 HP reais. Nada entra no inventário. Permite pedra e borracha; a última absorve 20% físico, máximo 40, consumindo seus próprios HP.",
+          "features": [
+            "special_transmutation_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "transmutation",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Transmutação Complexa",
+          "theme": "transforma estruturas maiores em materiais previstos no repertório.",
+          "rule": "Massa estrutural total de 100/150/200/250 HP é dividida entre 1/2/3/4 construções próprias. Material pedra oferece cobertura; borracha reduz impacto físico; metal pode virar projétil consumindo 25 HP reais. Nada entra no inventário. Permite metal; projetar N usa 25 HP de uma peça metálica e permite D contra magia básica reduzida.",
+          "features": [
+            "special_transmutation_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "transmutation",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Alquimia Suprema",
+          "theme": "realiza transformações materiais extensas dentro de uma região, respeitando conservação de massa e limites mágicos.",
+          "rule": "Massa estrutural total de 100/150/200/250 HP é dividida entre 1/2/3/4 construções próprias. Material pedra oferece cobertura; borracha reduz impacto físico; metal pode virar projétil consumindo 25 HP reais. Nada entra no inventário. Quatro setores escolhem materiais independentemente por transmutar N:material; mudar material conserva HP atuais e máximos e não repara estruturas.",
+          "features": [
+            "special_transmutation_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "transmutation",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF078",
+      "element": "Recombinação",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "União de Partes",
+          "theme": "combina fragmentos de materiais mágicos compatíveis.",
+          "rule": "Duas a quatro peças repartem massa estrutural total de 100/150/200/250 HP. fundir N1,N2 conserva HP atuais e máximos e remove a peça consumida; não converte inimigos, cenário ou itens em matéria gratuita. Cada peça pode ser usada em guardar aN por até 25 de escudo, consumindo massa real.",
+          "features": [
+            "special_recombination_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "recombination",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Estrutura Recombinada",
+          "theme": "reorganiza materiais em construções com funções diferentes.",
+          "rule": "Duas a quatro peças repartem massa estrutural total de 100/150/200/250 HP. fundir N1,N2 conserva HP atuais e máximos e remove a peça consumida; não converte inimigos, cenário ou itens em matéria gratuita. dividir N:POS divide exatamente os HP atuais e máximos em duas peças dentro do limite de quantidade, sem reparo.",
+          "features": [
+            "special_recombination_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "recombination",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Síntese Adaptativa",
+          "theme": "combina estruturas próprias para gerar formações multifuncionais.",
+          "rule": "Duas a quatro peças repartem massa estrutural total de 100/150/200/250 HP. fundir N1,N2 conserva HP atuais e máximos e remove a peça consumida; não converte inimigos, cenário ou itens em matéria gratuita. funcao N:escudo, arma ou ponte define a função; arma permite projetar N, gastando 25 HP reais.",
+          "features": [
+            "special_recombination_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "recombination",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Arquitetura da Recombinação",
+          "theme": "desmonta e reconstrói rapidamente estruturas mágicas próprias, produzindo diferentes configurações sem gerar matéria ilimitada.",
+          "rule": "Duas a quatro peças repartem massa estrutural total de 100/150/200/250 HP. fundir N1,N2 conserva HP atuais e máximos e remove a peça consumida; não converte inimigos, cenário ou itens em matéria gratuita. Quatro peças podem ser fundidas e repartidas em configurações novas; a soma de HP nunca cresce por recombinação.",
+          "features": [
+            "special_recombination_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "recombination",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF079",
+      "element": "Permeação",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Passagem Parcial",
+          "theme": "torna uma parte do corpo capaz de atravessar obstáculos materiais compatíveis.",
+          "rule": "Cada uso de atravessar POS passa por no máximo uma muralha material registrada de até 100/175/250/300 HP máximos, em até 4 m, usando ação, carga e movimento normal. Mantém a parede íntegra para os demais. Não permite atravessar selos, muralhas imateriais, paredes absolutas ou cenários não registrados.",
+          "features": [
+            "special_permeation_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "permeation",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Corpo Permeável",
+          "theme": "permite atravessar estruturas por intervalos curtos.",
+          "rule": "Cada uso de atravessar POS passa por no máximo uma muralha material registrada de até 100/175/250/300 HP máximos, em até 4 m, usando ação, carga e movimento normal. Mantém a parede íntegra para os demais. Uma evasão física reduz 50%, máximo 50, de um impacto, consumindo carga.",
+          "features": [
+            "special_permeation_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "permeation",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Permeação Seletiva",
+          "theme": "escolhe quais partes do corpo atravessam matéria durante a ativação.",
+          "rule": "Cada uso de atravessar POS passa por no máximo uma muralha material registrada de até 100/175/250/300 HP máximos, em até 4 m, usando ação, carga e movimento normal. Mantém a parede íntegra para os demais. Até três cargas divididas entre travessia e evasão; efeitos mágicos continuam válidos.",
+          "features": [
+            "special_permeation_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "permeation",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Forma Intangível Limitada",
+          "theme": "permite atravessar estruturas complexas e evitar impactos físicos por intervalos controlados, sem imunidade permanente.",
+          "rule": "Cada uso de atravessar POS passa por no máximo uma muralha material registrada de até 100/175/250/300 HP máximos, em até 4 m, usando ação, carga e movimento normal. Mantém a parede íntegra para os demais. Quatro intervalos de permeação, máximo 75 de redução física por impacto; sem imunidade contínua, fuga automática ou movimento enquanto contido.",
+          "features": [
+            "special_permeation_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "permeation",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF080",
+      "element": "Selamento",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Selo Arcano",
+          "theme": "cria marcas que restringem temporariamente uma propriedade mágica específica.",
+          "rule": "Selo básico permite resistência P e bloqueia uma única próxima ativação de afinidade. A ativação selada paga o custo normal e consome o uso; não bloqueia ataques básicos, todas as magias ou o turno inteiro. Uma carga de lacrar N:afinidade adicional exige nova resistência P.",
+          "features": [
+            "special_sealing_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "sealing",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Lacre Especializado",
+          "theme": "produz selos capazes de dificultar determinadas ativações.",
+          "rule": "Selo básico permite resistência P e bloqueia uma única próxima ativação de afinidade. A ativação selada paga o custo normal e consome o uso; não bloqueia ataques básicos, todas as magias ou o turno inteiro. lacrar N:preparo cancela um golpe preparado de NPC após resistência P; não consome sua ação futura.",
+          "features": [
+            "special_sealing_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "sealing",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Prisão de Selos",
+          "theme": "estabelece uma rede de lacres que interfere em técnicas e deslocamentos mágicos.",
+          "rule": "Selo básico permite resistência P e bloqueia uma única próxima ativação de afinidade. A ativação selada paga o custo normal e consome o uso; não bloqueia ataques básicos, todas as magias ou o turno inteiro. lacrar N:rota aplica lentidão de orçamento removível por 1 turno, após P; não apaga todas as técnicas de movimento.",
+          "features": [
+            "special_sealing_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "sealing",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Grande Selo de Supressão",
+          "theme": "manifesta uma formação de selamento que restringe habilidades selecionadas dentro de uma região, mediante resistência.",
+          "rule": "Selo básico permite resistência P e bloqueia uma única próxima ativação de afinidade. A ativação selada paga o custo normal e consome o uso; não bloqueia ataques básicos, todas as magias ou o turno inteiro. Quatro alvos/seleções compartilham quatro cargas; cada lacre é aplicado em ação própria com resistência e prazo, sem supressão global automática.",
+          "features": [
+            "special_sealing_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "sealing",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF081",
+      "element": "Barreira",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Escudo Mágico",
+          "theme": "cria uma barreira de proteção localizada.",
+          "rule": "Setores de barreira dividem 100/150/200/250 HP reais. Cada impacto contra aliado próximo consome HP do setor, até 50/50/75/75. Setores podem ser rompidos; o nome Proteção Absoluta não concede imunidade. proteger aN converte até 50 HP de um setor em escudo temporário, sem copiar HP.",
+          "features": [
+            "special_barrier_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "barrier",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "creature",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Barreira Estrutural",
+          "theme": "manifesta domos e paredes de proteção.",
+          "rule": "Setores de barreira dividem 100/150/200/250 HP reais. Cada impacto contra aliado próximo consome HP do setor, até 50/50/75/75. Setores podem ser rompidos; o nome Proteção Absoluta não concede imunidade. muralha N:POS transforma um setor íntegro em parede com seus HP restantes, somente em ponto vazio.",
+          "features": [
+            "special_barrier_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "barrier",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Fortaleza de Barreiras",
+          "theme": "sustenta várias barreiras conectadas para proteger aliados.",
+          "rule": "Setores de barreira dividem 100/150/200/250 HP reais. Cada impacto contra aliado próximo consome HP do setor, até 50/50/75/75. Setores podem ser rompidos; o nome Proteção Absoluta não concede imunidade. Três setores protegem regiões distintas; cada setor paga os impactos que intercepta.",
+          "features": [
+            "special_barrier_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "barrier",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Domínio da Proteção Absoluta",
+          "theme": "manifesta uma grande fortaleza de barreiras com setores defensivos independentes, sem invulnerabilidade real.",
+          "rule": "Setores de barreira dividem 100/150/200/250 HP reais. Cada impacto contra aliado próximo consome HP do setor, até 50/50/75/75. Setores podem ser rompidos; o nome Proteção Absoluta não concede imunidade. Quatro setores têm HP independentes e limite total 250; muralhas e setores podem ser rompidos, sem proteção absoluta real.",
+          "features": [
+            "special_barrier_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "barrier",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF082",
+      "element": "Balança",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Equilíbrio de Recursos",
+          "theme": "redistribui pequenas quantidades de mana entre fontes elegíveis.",
+          "rule": "equilibrar aN transfere mana própria para um aliado com menos mana: até metade da diferença, limitada a 25/50/75/100, mantendo 1 mana além do controle. Não iguala níveis ou atributos. A diferença é calculada sobre mana atual e o custo de controle é separado.",
+          "features": [
+            "special_balance_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "balance",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Compensação Arcana",
+          "theme": "converte temporariamente uma vantagem própria em benefício diferente.",
+          "rule": "equilibrar aN transfere mana própria para um aliado com menos mana: até metade da diferença, limitada a 25/50/75/100, mantendo 1 mana além do controle. Não iguala níveis ou atributos. compensar eu converte até 50 do próprio escudo em metade dessa quantidade de mana, se houver espaço; o escudo é realmente consumido.",
+          "features": [
+            "special_balance_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "balance",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Equalização de Forças",
+          "theme": "estabelece vínculos que redistribuem quantidades limitadas de recursos.",
+          "rule": "equilibrar aN transfere mana própria para um aliado com menos mana: até metade da diferença, limitada a 25/50/75/100, mantendo 1 mana além do controle. Não iguala níveis ou atributos. Até três transferências compartilham orçamento total 150 e nunca retiram mana de aliados sem comando próprio.",
+          "features": [
+            "special_balance_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "balance",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Julgamento da Balança",
+          "theme": "cria um domínio de redistribuição controlada de recursos mágicos, sem igualar automaticamente atributos ou níveis.",
+          "rule": "equilibrar aN transfere mana própria para um aliado com menos mana: até metade da diferença, limitada a 25/50/75/100, mantendo 1 mana além do controle. Não iguala níveis ou atributos. pesar N permite I contra transferência hostil de até 25 mana, com perda de 25%, mantendo 1 no alvo; máximo quatro operações, sem roubar níveis ou HP.",
+          "features": [
+            "special_balance_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "balance",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF083",
+      "element": "Legião",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Soldado Mágico",
+          "theme": "manifesta uma pequena unidade de combate.",
+          "rule": "Uma a quatro unidades de 75 HP compartilham 2/3/4/5 ordens. ordenar N:ALVO comanda um único ataque resistido, gastando uma ordem e 25 HP da unidade. Não existem turnos autônomos de soldados. defender N:aN converte até 25 HP da unidade em escudo para aliado próximo.",
+          "features": [
+            "special_legion_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "legion",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Pelotão Arcano",
+          "theme": "cria várias unidades com funções especializadas.",
+          "rule": "Uma a quatro unidades de 75 HP compartilham 2/3/4/5 ordens. ordenar N:ALVO comanda um único ataque resistido, gastando uma ordem e 25 HP da unidade. Não existem turnos autônomos de soldados. Funções das unidades podem ser ataque ou guarda; nenhuma unidade age sem uma ordem do jogador.",
+          "features": [
+            "special_legion_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "legion",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Exército Coordenado",
+          "theme": "controla formações de soldados mágicos com tarefas simultâneas.",
+          "rule": "Uma a quatro unidades de 75 HP compartilham 2/3/4/5 ordens. ordenar N:ALVO comanda um único ataque resistido, gastando uma ordem e 25 HP da unidade. Não existem turnos autônomos de soldados. resgatar N:aN desloca outro aliado até 3 m em direção à unidade, com uma ordem e respeitando âncoras.",
+          "features": [
+            "special_legion_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "legion",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Grande Legião",
+          "theme": "manifesta um exército mágico temporário organizado em unidades ofensivas, defensivas e de suporte, com limite de ações compartilhado.",
+          "rule": "Uma a quatro unidades de 75 HP compartilham 2/3/4/5 ordens. ordenar N:ALVO comanda um único ataque resistido, gastando uma ordem e 25 HP da unidade. Não existem turnos autônomos de soldados. Quatro unidades compartilham cinco ordens; dano, defesa e resgate não geram ataques de oportunidade ou turnos extras de soldados.",
+          "features": [
+            "special_legion_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "legion",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF084",
+      "element": "Alma",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Percepção Espiritual",
+          "theme": "percebe assinaturas espirituais próximas.",
+          "rule": "Percepção espiritual localiza somente assinaturas mágicas vivas próximas a até 6 m, sem atravessar paredes ou acessar biografias e conversas. Não controla a vontade ou revela toda a ficha do alvo. sentir eu mostra somente assinaturas próximas e alterações gerais já observáveis.",
+          "features": [
+            "special_soul_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "soul",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Vínculo de Essência",
+          "theme": "estabelece uma conexão temporária para perceber alterações na energia espiritual de um alvo.",
+          "rule": "Percepção espiritual localiza somente assinaturas mágicas vivas próximas a até 6 m, sem atravessar paredes ou acessar biografias e conversas. Não controla a vontade ou revela toda a ficha do alvo. vincular aN registra um aliado vivo para perceber energia enfraquecida ou estável, sem ler pensamentos.",
+          "features": [
+            "special_soul_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "soul",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Ressonância das Almas",
+          "theme": "cria vínculos entre aliados para compartilhar sinais e fortalecer sua coordenação.",
+          "rule": "Percepção espiritual localiza somente assinaturas mágicas vivas próximas a até 6 m, sem atravessar paredes ou acessar biografias e conversas. Não controla a vontade ou revela toda a ficha do alvo. Aliados vinculados próximos recebem +1 em até três tentativas compartilhadas; a fonte precisa manter o vínculo e o alcance.",
+          "features": [
+            "special_soul_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "soul",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Santuário das Almas",
+          "theme": "manifesta uma região de ressonância espiritual capaz de proteger vínculos e enfraquecer interferências espirituais, sem controlar automaticamente a vontade de outros.",
+          "rule": "Percepção espiritual localiza somente assinaturas mágicas vivas próximas a até 6 m, sem atravessar paredes ou acessar biografias e conversas. Não controla a vontade ou revela toda a ficha do alvo. purificar aN tenta remover uma única fonte Amedrontado ou Enfeitiçado com I contra sua CD; não altera lealdade permanente ou desfaz todas as condições.",
+          "features": [
+            "special_soul_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "soul",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF085",
+      "element": "Cadáveres de Alma",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Vestígio Espiritual",
+          "theme": "utiliza resíduos mágicos de inimigos derrotados para criar pequenas manifestações.",
+          "rule": "Exige resíduo mágico de inimigo realmente derrotado nesta sala. Cada corpo só pode ser consumido uma vez na expedição; o vestígio gera um eco destrutível de 75 HP. Não ressuscita personagens ou gera loot/XP novamente. O primeiro resíduo disponível gera um eco. Ecos são construções, não personagens vivos.",
+          "features": [
+            "special_soul_corpses_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "soul_corpses",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Servos de Vestígios",
+          "theme": "produz construções temporárias baseadas em resíduos espirituais disponíveis.",
+          "rule": "Exige resíduo mágico de inimigo realmente derrotado nesta sala. Cada corpo só pode ser consumido uma vez na expedição; o vestígio gera um eco destrutível de 75 HP. Não ressuscita personagens ou gera loot/XP novamente. evocar ID consome outro corpo mágico derrotado elegível para um segundo eco, sem repetir corpo já usado.",
+          "features": [
+            "special_soul_corpses_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "soul_corpses",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Exército de Ecos",
+          "theme": "manifesta várias entidades temporárias a partir de vestígios registrados.",
+          "rule": "Exige resíduo mágico de inimigo realmente derrotado nesta sala. Cada corpo só pode ser consumido uma vez na expedição; o vestígio gera um eco destrutível de 75 HP. Não ressuscita personagens ou gera loot/XP novamente. Até três ecos compartilham ordens finitas; ordenar N consome 25 HP de um eco para um ataque resistido.",
+          "features": [
+            "special_soul_corpses_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "soul_corpses",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Necrópole dos Ecos",
+          "theme": "estabelece uma região sustentada por vestígios espirituais, permitindo controlar manifestações de combate sem ressuscitar personagens mortos.",
+          "rule": "Exige resíduo mágico de inimigo realmente derrotado nesta sala. Cada corpo só pode ser consumido uma vez na expedição; o vestígio gera um eco destrutível de 75 HP. Não ressuscita personagens ou gera loot/XP novamente. Até quatro ecos e cinco ordens. Expirar ou destruir ecos não devolve resíduo, não ressuscita o NPC e não gera recompensas.",
+          "features": [
+            "special_soul_corpses_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "soul_corpses",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF086",
+      "element": "Palavras",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Palavra Mágica",
+          "theme": "manifesta um efeito simples associado a uma palavra permitida.",
+          "rule": "Catálogo verbal fechado: repelir:ALVO e proteger:aN; a partir de NV30, ancorar:ALVO. Repelir permite F contra até 2 m; proteção é de 25; âncora permite D contra Agarrado por 1 turno. Voz é obrigatória. Cada palavra usa ação, carga e custo do controle; não existe comando livre matar, ressuscitar ou parar tempo.",
+          "features": [
+            "special_words_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "words",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Frase Arcana",
+          "theme": "combina duas instruções mágicas compatíveis para produzir um efeito composto.",
+          "rule": "Catálogo verbal fechado: repelir:ALVO e proteger:aN; a partir de NV30, ancorar:ALVO. Repelir permite F contra até 2 m; proteção é de 25; âncora permite D contra Agarrado por 1 turno. Voz é obrigatória. frase combina exatamente duas palavras permitidas, usa duas cargas e 25 mana adicionais; empurrão de frase é limitado a 1 m por palavra.",
+          "features": [
+            "special_words_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "words",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Comando Verbal",
+          "theme": "utiliza frases estruturadas para criar manifestações mais complexas dentro de seu repertório.",
+          "rule": "Catálogo verbal fechado: repelir:ALVO e proteger:aN; a partir de NV30, ancorar:ALVO. Repelir permite F contra até 2 m; proteção é de 25; âncora permite D contra Agarrado por 1 turno. Voz é obrigatória. Quatro cargas podem preparar respostas do catálogo em ações separadas; Silenciado impede a execução verbal.",
+          "features": [
+            "special_words_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "words",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Livro das Palavras Soberanas",
+          "theme": "manifesta uma sequência de comandos mágicos autorizados que modificam o ambiente, sem permitir ordens ilimitadas ou efeitos fora do catálogo.",
+          "rule": "Catálogo verbal fechado: repelir:ALVO e proteger:aN; a partir de NV30, ancorar:ALVO. Repelir permite F contra até 2 m; proteção é de 25; âncora permite D contra Agarrado por 1 turno. Voz é obrigatória. Cinco cargas para repertório autorizado; frases continuam com duas palavras, resistências por alvo e sem gerar eventos fora do catálogo.",
+          "features": [
+            "special_words_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "words",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF087",
+      "element": "Maldições",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Marca Amaldiçoada",
+          "theme": "aplica uma penalidade mágica temporária.",
+          "rule": "Marca permite resistência P e tem gatilho explícito ataque. Ao disparar, penaliza uma tentativa por -1 e se consome. A marca é um estado mágico removível por /acao limpar; não há penalidade permanente. Aplicar ou disparar não causa dano gradual de condição nem interfere em drops.",
+          "features": [
+            "special_curses_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "curses",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Maldição Vinculada",
+          "theme": "estabelece uma maldição condicionada a uma ação específica do inimigo.",
+          "rule": "Marca permite resistência P e tem gatilho explícito ataque. Ao disparar, penaliza uma tentativa por -1 e se consome. A marca é um estado mágico removível por /acao limpar; não há penalidade permanente. gatilho movimento ou magia prepara marcas novas: movimento aplica -2 de orçamento na próxima oportunidade; magia consome até 25 mana, mantendo 1.",
+          "features": [
+            "special_curses_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "curses",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Rede de Maldições",
+          "theme": "conecta várias marcas para criar consequências coordenadas.",
+          "rule": "Marca permite resistência P e tem gatilho explícito ataque. Ao disparar, penaliza uma tentativa por -1 e se consome. A marca é um estado mágico removível por /acao limpar; não há penalidade permanente. Até três alvos marcados na região têm gatilhos individuais e cada marca se consome ao disparar.",
+          "features": [
+            "special_curses_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "curses",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Grande Ritual de Maldição",
+          "theme": "estabelece uma região com maldições condicionais previamente definidas, todas sujeitas a resistência e remoção.",
+          "rule": "Marca permite resistência P e tem gatilho explícito ataque. Ao disparar, penaliza uma tentativa por -1 e se consome. A marca é um estado mágico removível por /acao limpar; não há penalidade permanente. Quatro marcas compartilham orçamento de cinco aplicações; mudar gatilho não reescreve marcas existentes, e cada efeito continua removível e resistível.",
+          "features": [
+            "special_curses_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "curses",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF088",
+      "element": "Árvore do Mundo",
+      "category": "special",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Raiz Dimensional",
+          "theme": "cria raízes mágicas que conectam pontos próximos.",
+          "rule": "Árvore de 150 HP e raízes de 50 HP conectam pontos do mesmo campo. Raízes não atravessam paredes nem alcançam outros grupos; romper o tronco encerra a rede. raiz POS reposiciona uma raiz até 4 m sem criar um ponto fora do alcance ou renovar HP.",
+          "features": [
+            "special_world_tree_1"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "world_tree",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Ramos de Passagem",
+          "theme": "estabelece conexões entre posições para transportar objetos ou energia.",
+          "rule": "Árvore de 150 HP e raízes de 50 HP conectam pontos do mesmo campo. Raízes não atravessam paredes nem alcançam outros grupos; romper o tronco encerra a rede. transferir aN leva até 50 da própria mana pela rede, com perda de 10%, custo de controle separado e 1 mana preservada.",
+          "features": [
+            "special_world_tree_30"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "world_tree",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Rede da Árvore do Mundo",
+          "theme": "conecta diversos pontos por raízes espaciais para deslocamento e proteção.",
+          "rule": "Árvore de 150 HP e raízes de 50 HP conectam pontos do mesmo campo. Raízes não atravessam paredes nem alcançam outros grupos; romper o tronco encerra a rede. percorrer POS usa a rede preparada com ação e movimento normal até 8 m; proteger aN converte 25 HP de uma raiz em escudo.",
+          "features": [
+            "special_world_tree_60"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "world_tree",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Yggdrasil Arcana",
+          "theme": "manifesta uma grande árvore dimensional que conecta regiões do campo e sustenta barreiras, rotas e transferências limitadas de mana.",
+          "rule": "Árvore de 150 HP e raízes de 50 HP conectam pontos do mesmo campo. Raízes não atravessam paredes nem alcançam outros grupos; romper o tronco encerra a rede. Três raízes e tronco compartilham quatro operações; rotas, proteção e transferência não duplicam recursos, atravessam paredes ou afetam outros canais.",
+          "features": [
+            "special_world_tree_90"
+          ],
+          "category": "special",
+          "behavior": {
+            "kind": "world_tree",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    }
+  ],
+  "condition_sources": {
+    "special_gravity_1": [
+      "caido"
+    ],
+    "special_gravity_30": [
+      "caido"
+    ],
+    "special_gravity_60": [
+      "caido"
+    ],
+    "special_gravity_90": [
+      "caido"
+    ],
+    "special_dreams_1": [
+      "amedrontado"
+    ],
+    "special_dreams_30": [
+      "amedrontado"
+    ],
+    "special_dreams_60": [
+      "amedrontado"
+    ],
+    "special_dreams_90": [
+      "amedrontado"
+    ],
+    "special_words_1": [
+      "agarrado"
+    ],
+    "special_words_30": [
+      "agarrado"
+    ],
+    "special_words_60": [
+      "agarrado"
+    ],
+    "special_words_90": [
+      "agarrado"
+    ]
+  }
+}

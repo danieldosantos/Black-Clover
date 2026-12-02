@@ -1,0 +1,262 @@
+{
+  "date": "2026-11-22",
+  "release": "naturezas-evolucoes-v1",
+  "status": "published_and_verified",
+  "scope": {
+    "natural_attributes": 23,
+    "manifestations": 92,
+    "levels": [
+      1,
+      30,
+      60,
+      90
+    ],
+    "other_individual_affinities_preserved": 81,
+    "registered_features": 101,
+    "control_modes_executed": 13,
+    "canonical_condition_source_features": 14
+  },
+  "validation": {
+    "local_suites": 32,
+    "regressions": [
+      {
+        "name": "rules",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "arena",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "dungeons",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "dungeon-waves",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "magic-conditions",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "unique-magic-hooks",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "all-magic-effects-v2",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "specialization-tactics-v2",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "creature-tactics",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "choice-menus",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "battle-coherence",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "enemy-voice-memory",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "enemy-reactions",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "turn-notifications",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "surprise",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "epic-criticals",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "grimoire-bonuses",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "devil-contracts",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "items",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "magic-families",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "professions",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "medical",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "rest-limits",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "dashboard",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "story",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "condition-sources-v2",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "battle-conditions",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "magic-signatures",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "unique-magic",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "magic-catalog",
+        "ok": true,
+        "error": ""
+      }
+    ],
+    "nature_suite": [
+      "{\"ok\":true,\"attributes\":23,\"manifestations\":92,\"features\":101,\"checks\":\"level gates, actual commands, costs, snapshots, terrain, structures, NPC counterplay, canonical conditions, no duplicate hazard, upkeep/interruption, networks, legacy\"}",
+      "OK controles executados: atravessar, avalanche, canalizar, capturar, detonar, disparar, empurrar, ligar, moldar, mover-foco, puxar, reformar, resgatar",
+      "OK masmorra sem premiação antecipada, aventura com prêmio único e Arena com fonte canônica.",
+      "OK menu: evolução bloqueada oculta, escolha de centro, confirmação e RNG preservado na navegação."
+    ],
+    "individual_v2_compatibility_suite": [
+      "{\"ok\":true,\"attributes\":104,\"distinctPrograms\":104,\"operations\":[\"aim\",\"allyCooldown\",\"anchor\",\"approachBudget\",\"avCooldown\",\"avCooldownTechnique\",\"avMana\",\"avShield\",\"bloodMana\",\"blur\",\"cancelPrepared\",\"chip\",\"cleanse\",\"consumeAnchor\",\"convert\",\"cooldown\",\"corpseShield\",\"drain\",\"equalizeMana\",\"exchangeAv\",\"expose\",\"extendShield\",\"haste\",\"invertShield\",\"mark\",\"moveTo\",\"nearMiss\",\"paidBurst\",\"paidCopyShield\",\"payHp\",\"pull\",\"push\",\"raw\",\"rememberShield\",\"rescue\",\"returnAnchor\",\"seal\",\"shield\",\"shieldToMana\",\"shieldToRaw\",\"slow\",\"spentEnemyMana\",\"splitShield\",\"stealShield\",\"strip\",\"swapAlly\",\"swapEnemy\",\"tag\",\"transferMana\",\"transferShield\",\"weaken\",\"woundMana\"],\"checks\":\"real commands, rollback, resource conservation, saves, no conditions/automatic duplication, movement, attack hooks, legacy\"}",
+      "OK integração pura: Aventuras/Masmorras/Arena, alvo vinculado, duração, escudo fixo, economia auxiliar e consulta sem mutação."
+    ],
+    "integration": [
+      "Schemas temporários próprios removidos: 0",
+      "OK runtime real: bootstrap, bestiário e 10.800 variantes no PostgreSQL",
+      "OK runtime real: autenticação HTTP",
+      "OK manifestação Fogo: área, fonte, custo, ação, snapshot e deduplicação persistidos no pipeline real.",
+      "OK condição avançada e custos persistidos; webhook duplicado não reaplica efeito.",
+      "OK menção ao próximo jogador entregue pela fila; Evolution exclusivamente simulada.",
+      "OK tratamento consome um item/ação; aviso de turno obsoleto é descartado sem envio.",
+      "OK painel autenticado recebe o catálogo de 19 condições e o estado real."
+    ],
+    "published_runtime": {
+      "engines_verified": 4,
+      "functions_compiled": 101,
+      "natural_attributes": 23,
+      "manifestations": 92,
+      "levels": [
+        1,
+        30,
+        60,
+        90
+      ],
+      "canonical_condition_executed": true,
+      "domain_upkeep_executed": true,
+      "legacy_v2_preserved": true,
+      "legacy_v1_available": true,
+      "announcement": [
+        {
+          "id": "1405",
+          "sent": 1,
+          "attempts": 1,
+          "failed": false,
+          "correct_destination": true
+        }
+      ]
+    }
+  },
+  "deployment": {
+    "updated": true,
+    "changed_nodes": 7,
+    "announcement": {
+      "event_id": "project-update:2026-11-22-naturezas-evolucoes-v1",
+      "job_id": "1405",
+      "status": "queued"
+    },
+    "existing_variables_preserved": true,
+    "weekly_enabled": "true",
+    "send_enabled": "true",
+    "backup": "/data/rpg-backups/flows-before-naturezas-evolucoes-v-1795366845384.json"
+  },
+  "documents": {
+    "player_book": {
+      "path": "Livro_do_Jogador_Black_Clover_RPG.pdf",
+      "pages": 177,
+      "chapters": 29,
+      "links": 496,
+      "validated": true
+    },
+    "technical_manual": {
+      "pages": 24,
+      "links": 168,
+      "changed": false,
+      "validated": true
+    }
+  },
+  "rules": [
+    "Uma manifestação desbloqueada por expedição, sem reset entre salas.",
+    "Manutenção NV90: 50 mana por turno seguinte, duração máxima de 3 rodadas.",
+    "Áreas e estruturas usam coordenadas do mapa linear; não simulam altura ou voo tridimensional.",
+    "Condições naturais registradas usam as mesmas instâncias e regras de não acúmulo das técnicas.",
+    "Estruturas têm HP e podem ser rompidas; NPCs gastam a ação ao enfrentar uma muralha bloqueando a trajetória.",
+    "Dano de afinidade resolve encerramento e premiações pelas rotas existentes, sem premiação antecipada entre salas.",
+    "Encontros já iniciados preservam regras e snapshots anteriores."
+  ],
+  "sha256": {
+    "rpg/nodered/black-clover-completo.json": "33c36877b1b58cf64f2599a9785d198f9724e236e9af4634e37016eda4420853",
+    "rpg/nodered/src/natural-affinities.js": "d355b808f45b1fa0e02e8840996acd40d5d270c4e04ab3a4068e5ecf42bf0dc8",
+    "rpg/nodered/src/natural-affinities-catalog.json": "a6cf70eb274668fd31785dcaa55279865aefc869af4cafda972d7a150f3c8bc2",
+    "Livro_do_Jogador_Black_Clover_RPG.pdf": "434d6670ddae821b791ab563d6d31476d521b28a630c171d85512e1231c19c4f"
+  }
+}

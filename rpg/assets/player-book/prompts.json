@@ -1,0 +1,25 @@
+{
+  "mode": "built-in image_gen",
+  "images": [
+    {
+      "key": "capa",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for the Portuguese Clover fantasy RPG Player's Book. Premium fantasy anime painted illustration, antique gold and emerald accents, rich charcoal shadows, cinematic light, detailed yet coherent composition. No text, no typography, no watermark, no page mockup. Portrait A4 book cover art. A young adult magical knight seen from behind in dark cloak, holding an open glowing emerald grimoire, on a hill overlooking the majestic Clover kingdom castle. Wind, floating golden mana motes, sense of beginning an epic adventure. Character and castle in middle and bottom two thirds; top quarter dark quiet sky reserved for title overlay. Strong silhouette. Full bleed."
+    },
+    {
+      "key": "contracapa",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for the Portuguese Clover fantasy RPG Player's Book. Premium fantasy anime painted illustration, antique gold and emerald accents, rich charcoal shadows, cinematic light, detailed yet coherent composition. No text, no typography, no watermark, no page mockup. Portrait A4 back cover art. A closed antique dark green leather grimoire with a gold four-leaf clover embossed on its cover lies on a stone desk beside a feather quill, a wax seal and a distant arched window overlooking the kingdom at night. Main objects in bottom half; upper half calm dark textured wall reserved for a typeset blurb overlay. Full bleed."
+    },
+    {
+      "key": "grimorios",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for the Portuguese Clover fantasy RPG Player's Book. Premium fantasy anime painted illustration, antique gold and emerald accents, rich charcoal shadows, cinematic light, detailed yet coherent composition. No text, no typography, no watermark, no page mockup. Landscape wide interior illustration. A magical library where three young adult apprentice knights with diverse appearances study floating open grimoires, fine streams of fire water and wind emerging from the pages. Warm golden shelves, emerald mana light, expressive wonder and careful training. No readable runes. Clear staged scene, hands natural."
+    },
+    {
+      "key": "combate",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for the Portuguese Clover fantasy RPG Player's Book. Premium fantasy anime painted illustration, antique gold and emerald accents, rich charcoal shadows, cinematic light, detailed yet coherent composition. No text, no typography, no watermark, no page mockup. Landscape wide interior illustration. A coordinated team of three young adult magical knights in a ruined forest arena: a female defender raises an amber magical shield, a male mage directs a flowing ribbon of water, and a companion shapes wind magic. Dynamic tactical teamwork against a shadowy stone guardian, no gore, no injury closeups. Clear readable choreography."
+    },
+    {
+      "key": "masmorra",
+      "prompt": "Use case: stylized-concept. Asset type: illustration for the Portuguese Clover fantasy RPG Player's Book. Premium fantasy anime painted illustration, antique gold and emerald accents, rich charcoal shadows, cinematic light, detailed yet coherent composition. No text, no typography, no watermark, no page mockup. Landscape wide interior illustration. An adventuring party of three adult magical knights at the entrance of an ancient underground dungeon: enormous carved stone gateway glowing turquoise, an open grimoire casting emerald light, golden treasure hinted in the distance, moss and mist. Awe and exploration, readable silhouettes, no text."
+    }
+  ]
+}

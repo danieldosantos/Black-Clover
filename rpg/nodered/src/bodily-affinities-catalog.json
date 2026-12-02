@@ -1,0 +1,1177 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "AF039",
+      "element": "Bestas",
+      "category": "body",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Instinto Animal",
+          "theme": "aprimora temporariamente sentidos e reflexos com características de animais.",
+          "rule": "Localiza movimentos recentes a até 6 m, sem atravessar paredes; cobertura +1 contra a primeira tentativa física próxima.",
+          "features": [
+            "body_beasts_1"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "beasts",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Aspectos Selvagens",
+          "theme": "manifesta garras, presas ou características físicas de feras.",
+          "rule": "Duas tentativas físicas desarmadas recebem +25 bruto; mantém sentidos de movimento.",
+          "features": [
+            "body_beasts_30"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "beasts",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Forma Bestial",
+          "theme": "assume uma transformação parcial ou completa inspirada em uma criatura escolhida.",
+          "rule": "Forma escolhida por controle: lobo (leitura de movimento), urso (25% físico, reserva 150) ou falcao (travessia segura com movimento normal). Nenhuma forma copia ficha de monstro.",
+          "features": [
+            "body_beasts_60"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "beasts",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Avatar da Besta Primordial",
+          "theme": "manifesta uma forma bestial superior, combinando sentidos, força e mobilidade em uma transformação avançada.",
+          "rule": "Combina as três funções; quatro cargas ofensivas de +50 desarmado e reserva defensiva 200. Não concede turnos ou ataques extras.",
+          "features": [
+            "body_beasts_90"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "beasts",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF040",
+      "element": "Sangue",
+      "category": "body",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Manipulação Sanguínea",
+          "theme": "controla pequenas quantidades de sangue próprio magicamente exteriorizado.",
+          "rule": "Paga 30 HP próprios, mantendo 1, e cria reserva sanguínea de 60. Duas tentativas podem gastar 25 de reserva por +25 bruto físico.",
+          "features": [
+            "body_blood_1"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "blood",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Arsenal Carmesim",
+          "theme": "transforma sangue em projéteis, lâminas e estruturas temporárias.",
+          "rule": "Paga 50 HP e recebe 100 de reserva; projetar N gasta 25 e permite resistência D contra magia básica +25.",
+          "features": [
+            "body_blood_30"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "blood",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Circulação Soberana",
+          "theme": "manipula o próprio fluxo sanguíneo para fortalecer respostas físicas e produzir construções complexas.",
+          "rule": "Paga 75 HP e recebe 150 de reserva; circular eu adianta uma recarga de Av D esgotada em 1 rodada, nunca para a atual, uma única vez, gastando 25 da reserva.",
+          "features": [
+            "body_blood_60"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "blood",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Domínio Hemático",
+          "theme": "estabelece uma rede de sangue mágico próprio, capaz de formar armas, armaduras e estruturas coordenadas.",
+          "rule": "Paga 100 HP e recebe 200 de reserva compartilhada em três pontos; proteger aN converte até 75 em escudo. Não controla sangue alheio, não cura HP e não cria itens.",
+          "features": [
+            "body_blood_90"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "blood",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF041",
+      "element": "Corpo",
+      "category": "body",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Reforço Corporal",
+          "theme": "fortalece temporariamente uma parte do corpo.",
+          "rule": "Duas tentativas físicas recebem +25 bruto, sem alterar Força permanente.",
+          "features": [
+            "body_body_1"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "body",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Reconfiguração Física",
+          "theme": "altera proporções e estruturas musculares dentro de limites definidos.",
+          "rule": "Pode configurar forca ou resistencia: quatro cargas ofensivas de +50 ou reserva 150 para absorver 25% físico, máximo 50 por impacto.",
+          "features": [
+            "body_body_30"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "body",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Corpo Adaptativo",
+          "theme": "reorganiza capacidades físicas para priorizar força, resistência ou mobilidade.",
+          "rule": "Também permite agilidade, que reduz custos adicionais de terreno dentro da própria região; deslocar POS usa ação e movimento normal seguro, até 6 m.",
+          "features": [
+            "body_body_60"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "body",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Corpo Supremo",
+          "theme": "assume uma forma corporal especializada, capaz de alternar configurações físicas durante o combate.",
+          "rule": "Quatro cargas de +75 e reserva 200 permitem alternar configurações sem recuperar cargas, HP ou reserva consumidos.",
+          "features": [
+            "body_body_90"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "body",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF042",
+      "element": "Ossos",
+      "category": "body",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Armadura Óssea",
+          "theme": "cria placas ósseas sobre partes do corpo.",
+          "rule": "Placas de reserva 100 absorvem até 50 físico por impacto.",
+          "features": [
+            "body_bones_1"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "bones",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Arsenal Esquelético",
+          "theme": "produz lanças, manoplas e espinhos ósseos articulados.",
+          "rule": "A mesma reserva 150 sustenta placas ou armas: cada tentativa desarmada pode gastar 25 por +50 bruto físico.",
+          "features": [
+            "body_bones_30"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "bones",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Fortaleza de Ossos",
+          "theme": "manifesta estruturas ósseas maiores, incluindo membros adicionais e barreiras articuladas.",
+          "rule": "Reserva 200 pode erguer uma barreira óssea de 100 HP por 100 de reserva. A barreira tem posição real e pode ser rompida.",
+          "features": [
+            "body_bones_60"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "bones",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Soberano de Marfim",
+          "theme": "manifesta uma gigantesca estrutura esquelética que funciona como armadura de combate e arsenal móvel.",
+          "rule": "Reserva 250 acompanha o autor; armadura, arsenal e barreiras continuam compartilhando a reserva, sem ataque independente de membros extras.",
+          "features": [
+            "body_bones_90"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "bones",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF043",
+      "element": "Cabelos",
+      "category": "body",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Fios Animados",
+          "theme": "movimenta e alonga cabelos magicamente produzidos.",
+          "rule": "Puxar N a até 6 m permite resistência D contra deslocamento de até 2 m.",
+          "features": [
+            "body_hair_1"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "hair",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Tranças de Captura",
+          "theme": "transforma cabelos em cordas, chicotes e redes resistentes.",
+          "rule": "Capturar N tenta Agarrado por 1 turno, resistência D e nova resistência ao final; vínculo rompe além de 6 m do autor.",
+          "features": [
+            "body_hair_30"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "hair",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Manto Capilar",
+          "theme": "manipula milhares de fios simultaneamente para ataque e proteção.",
+          "rule": "Reserva 150 amortece 25% físico, máximo 50; resgatar aN move outro aliado até 3 m, respeitando âncoras e paredes.",
+          "features": [
+            "body_hair_60"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "hair",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Domínio dos Mil Fios",
+          "theme": "estabelece uma rede capilar capaz de capturar, transportar e proteger alvos em diferentes posições.",
+          "rule": "Três pontos permitem prender até dois alvos por controle capturar, consumindo uma carga por alvo; quatro cargas totais. Vínculos limitados a 18 m, sem ação autônoma dos fios.",
+          "features": [
+            "body_hair_90"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "hair",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF044",
+      "element": "Pele",
+      "category": "body",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Endurecimento Cutâneo",
+          "theme": "fortalece a superfície corporal contra impactos.",
+          "rule": "Reserva cutânea 100 reduz em 20% dano físico, máximo 40 por impacto.",
+          "features": [
+            "body_skin_1"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "skin",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Pele Adaptativa",
+          "theme": "modifica textura, dureza e aderência conforme a necessidade.",
+          "rule": "Após sofrer um tipo de dano, adapta-se à próxima ocorrência desse tipo: 35%, máximo 50, da reserva 150. Não copia ataques nem fica imune.",
+          "features": [
+            "body_skin_30"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "skin",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Couraça Viva",
+          "theme": "manifesta camadas protetoras regeneráveis de pele mágica.",
+          "rule": "Pode trocar eu: gasta 25 mana adicionais para regenerar até 50 da reserva, até duas vezes, sem curar HP ou superar 200.",
+          "features": [
+            "body_skin_60"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "skin",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Corpo de Mil Peles",
+          "theme": "alterna diferentes propriedades de revestimento corporal para responder a ataques físicos, perfurantes ou térmicos.",
+          "rule": "Escolhe revestimento fisica, perfurante ou termica. Reduz 40%, máximo 60, apenas contra o tipo compatível, usando reserva 250; demais ataques continuam válidos.",
+          "features": [
+            "body_skin_90"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "skin",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF045",
+      "element": "Olhos",
+      "category": "body",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Visão Aprimorada",
+          "theme": "aumenta a percepção de movimentos e detalhes visuais.",
+          "rule": "Precisão +1 contra o último atacante registrado, se observável e até 10 m; não prevê o dado.",
+          "features": [
+            "body_eyes_1"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "eyes",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Leitura de Trajetórias",
+          "theme": "identifica padrões de ataque e pontos vulneráveis observáveis.",
+          "rule": "Observar N usa ação para ler um alvo; as próximas duas tentativas próprias contra ele recebem +1, respeitando paredes e sentidos.",
+          "features": [
+            "body_eyes_30"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "eyes",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Visão Analítica",
+          "theme": "acompanha simultaneamente diversos movimentos e reconhece alterações visíveis no fluxo mágico.",
+          "rule": "Pode registrar três alvos e exibir o último tipo de ataque observado; não revela técnicas não utilizadas ou pensamentos.",
+          "features": [
+            "body_eyes_60"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "eyes",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Olhos da Verdade",
+          "theme": "desenvolve percepção avançada do campo, revelando assinaturas e trajetórias mágicas dentro de seu alcance, sem garantir previsão absoluta.",
+          "rule": "Localiza emissões mágicas recentes a até 12 m, inclusive de alvo Invisível, sem apagar a condição. Cego e paredes sólidas impedem esta visão.",
+          "features": [
+            "body_eyes_90"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "eyes",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF046",
+      "element": "Globos Oculares",
+      "category": "body",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Olhos Flutuantes",
+          "theme": "cria pequenos olhos mágicos para observar diferentes direções.",
+          "rule": "Um olho destrutível de 50 HP observa seu ponto preparado. Linha de visão e opacidade continuam relevantes.",
+          "features": [
+            "body_eyeballs_1"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "eyeballs",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Vigilância Distribuída",
+          "theme": "posiciona vários olhos em locais distintos.",
+          "rule": "Dois olhos preparados observam posições distintas; cada olho tem HP próprio.",
+          "features": [
+            "body_eyeballs_30"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "eyeballs",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Rede Ocular",
+          "theme": "compartilha informações visuais entre olhos mágicos conectados.",
+          "rule": "Três olhos compartilham observação; conectar POS reposiciona um olho em ponto desimpedido, sem renovar HP ou prazo.",
+          "features": [
+            "body_eyeballs_60"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "eyeballs",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Observatório Vivo",
+          "theme": "estabelece uma rede de observação de grande alcance, permitindo acompanhar múltiplas regiões simultaneamente.",
+          "rule": "Quatro olhos detectam emissões mágicas recentes nos pontos observados. Destruir a fonte encerra a rede; não há visão através de paredes ou acesso a conversas privadas.",
+          "features": [
+            "body_eyeballs_90"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "eyeballs",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF047",
+      "element": "Unhas",
+      "category": "body",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Garras Mágicas",
+          "theme": "fortalece e alonga unhas para combate.",
+          "rule": "Duas tentativas desarmadas recebem +25 bruto. Arma equipada impede o bônus e não gasta carga.",
+          "features": [
+            "body_nails_1"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "nails",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Lâminas Retráteis",
+          "theme": "manifesta garras maiores e estruturas perfurantes.",
+          "rule": "Três cargas de garras retráteis concedem +50 bruto desarmado.",
+          "features": [
+            "body_nails_30"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "nails",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Arsenal de Garras",
+          "theme": "produz múltiplas lâminas articuladas e ataques de corte encadeados.",
+          "rule": "Retalhar 1,2 divide um único ataque entre até dois inimigos próximos: cada um resiste com D a metade do físico básico +25, consumindo uma carga por alvo.",
+          "features": [
+            "body_nails_60"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "nails",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Predador das Cem Garras",
+          "theme": "manifesta grandes extensões de garras mágicas que podem atacar e defender em diferentes direções.",
+          "rule": "Quatro cargas de +75 desarmado e reserva 150 para aparar 25% físico, máximo 50; não pode combinar com arma equipada nem ganhar ataques extras.",
+          "features": [
+            "body_nails_90"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "nails",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF048",
+      "element": "Língua",
+      "category": "body",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Extensão Lingual",
+          "theme": "alonga e manipula uma língua mágica para alcançar objetos ou adversários.",
+          "rule": "Puxar N a até 4 m permite resistência F contra tração de até 2 m.",
+          "features": [
+            "body_tongue_1"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "tongue",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Captura Lingual",
+          "theme": "utiliza extensões resistentes para prender e puxar inimigos.",
+          "rule": "Capturar N cria extensão de 75 HP e tenta Agarrado, resistência F por 1 turno e teste no fim. Romper a extensão liberta somente essa fonte.",
+          "features": [
+            "body_tongue_30"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "tongue",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Línguas Múltiplas",
+          "theme": "manifesta diversas extensões independentes para contenção e movimentação.",
+          "rule": "Duas extensões podem capturar alvos distintos; reserva de três capturas, sem turnos autônomos.",
+          "features": [
+            "body_tongue_60"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "tongue",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Domínio das Línguas Vivas",
+          "theme": "controla uma rede de extensões capazes de capturar vários alvos e transportar objetos simultaneamente.",
+          "rule": "Rede de três pontos e quatro capturas permite também resgatar aliados em até 3 m. Cada deslocamento usa controle e respeita âncoras e estruturas.",
+          "features": [
+            "body_tongue_90"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "tongue",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF049",
+      "element": "Asas",
+      "category": "body",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Asas Mágicas",
+          "theme": "manifesta pequenas asas capazes de planar ou amortecer quedas.",
+          "rule": "Planar POS usa ação de controle e movimento normal, até 6 m, sem oportunidade; não cria altitude de voo.",
+          "features": [
+            "body_wings_1"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "wings",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Voo Controlado",
+          "theme": "desenvolve asas maiores para deslocamento aéreo.",
+          "rule": "Voo a 3 m usa também o movimento da ativação. Ataques físicos exigem diferença vertical até 2 m; ataques à distância e áreas mágicas continuam válidos.",
+          "features": [
+            "body_wings_30"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "wings",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Asas de Combate",
+          "theme": "manifesta asas articuladas capazes de proteger e produzir rajadas.",
+          "rule": "Reserva 100 permite proteção física de 25%, máximo 50; rajada N tenta empurrão de 2 m com resistência F. Mergulhar N pousa e usa um único ataque, consumindo ação e movimento.",
+          "features": [
+            "body_wings_60"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "wings",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Serafim Alado",
+          "theme": "assume uma forma com múltiplas asas mágicas, combinando voo avançado, proteção e ataques aéreos.",
+          "rule": "Pode escolher altitude 0, 3 ou 6 m, conforme teto do encontro; mudar altitude usa ação e movimento. Sem atravessar paredes, completar exploração ou receber tesouro por voar. Ao terminar, pousa no mesmo ponto horizontal.",
+          "features": [
+            "body_wings_90"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "wings",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF050",
+      "element": "Veneno",
+      "category": "body",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Toxina Mágica",
+          "theme": "produz pequenas quantidades de veneno mágico que debilitam temporariamente um alvo.",
+          "rule": "Um alvo resiste com V contra Envenenado por 1 turno, sem dano automático.",
+          "features": [
+            "body_poison_1"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "poison",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Veneno Especializado",
+          "theme": "escolhe entre toxinas de lentidão, enfraquecimento ou dano gradual.",
+          "rule": "Pode selecionar debilitante (Envenenado), corrosivo (Envenenado com 20 por turno por 2 turnos) ou lento (redução de orçamento de 2 m por 2 turnos).",
+          "features": [
+            "body_poison_30"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "poison",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Nuvem Tóxica",
+          "theme": "cria regiões contaminadas com toxinas mágicas de efeito definido.",
+          "rule": "Área preparada aplica a toxina escolhida na entrada ou início do turno, com resistência V e recibo único por alvo/turno.",
+          "features": [
+            "body_poison_60"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "poison",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Jardim Venenoso",
+          "theme": "estabelece um território tóxico controlado, permitindo distribuir diferentes toxinas por regiões delimitadas.",
+          "rule": "Três regiões podem usar toxinas diferentes por controle toxina N:TIPO. Fontes de Envenenado não somam penalidade ou dano gradual; antídotos e resistências existentes continuam válidos.",
+          "features": [
+            "body_poison_90"
+          ],
+          "category": "body",
+          "behavior": {
+            "kind": "poison",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    }
+  ],
+  "condition_sources": {
+    "body_hair_30": [
+      "agarrado"
+    ],
+    "body_hair_60": [
+      "agarrado"
+    ],
+    "body_hair_90": [
+      "agarrado"
+    ],
+    "body_tongue_30": [
+      "agarrado"
+    ],
+    "body_tongue_60": [
+      "agarrado"
+    ],
+    "body_tongue_90": [
+      "agarrado"
+    ],
+    "body_poison_1": [
+      "envenenado"
+    ],
+    "body_poison_30": [
+      "envenenado"
+    ],
+    "body_poison_60": [
+      "envenenado"
+    ],
+    "body_poison_90": [
+      "envenenado"
+    ]
+  }
+}

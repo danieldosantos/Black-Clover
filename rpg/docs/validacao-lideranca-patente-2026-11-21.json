@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-21",
+  "feature": "lideranca-por-patente",
+  "selection": "maior patente entre participantes conscientes presentes, empate por ordem de entrada; sem reordenar membros",
+  "applies_to": [
+    "fila de quests",
+    "formação tradicional",
+    "inscrição de portal",
+    "aproximação",
+    "avanço de sala",
+    "missões de objetivos",
+    "exploração legada"
+  ],
+  "tests": [
+    {
+      "suite": "party-leadership",
+      "passed": true
+    },
+    {
+      "suite": "surprise",
+      "passed": true
+    },
+    {
+      "suite": "quest-selection",
+      "passed": true
+    },
+    {
+      "suite": "dungeon-waves",
+      "passed": true
+    },
+    {
+      "suite": "dungeons",
+      "passed": true
+    },
+    {
+      "suite": "dungeon-context",
+      "passed": true
+    },
+    {
+      "suite": "objectives",
+      "passed": true
+    },
+    {
+      "suite": "choice-menus",
+      "passed": true
+    },
+    {
+      "suite": "story",
+      "passed": true
+    },
+    {
+      "suite": "guidance-consistency",
+      "passed": true
+    },
+    {
+      "suite": "session-continuity",
+      "passed": true
+    },
+    {
+      "suite": "rules",
+      "passed": true
+    },
+    {
+      "suite": "turn-presentation",
+      "passed": true
+    },
+    {
+      "suite": "criticals",
+      "passed": true
+    },
+    {
+      "suite": "epic-criticals",
+      "passed": true
+    }
+  ],
+  "functions_compiled": 101,
+  "live_engines_verified": 4,
+  "changed_nodes": 4,
+  "backup": "/data/rpg-backups/flows-before-lideranca-por-patente-1795266158420.json",
+  "player_book": {
+    "pages": 161,
+    "divisions": 29,
+    "links": 491,
+    "check": "passed"
+  },
+  "descriptions": {
+    "ADVENTURE": {
+      "verified": true,
+      "utf16_length": 2033
+    },
+    "DUNGEON": {
+      "verified": true,
+      "utf16_length": 2022
+    }
+  },
+  "announcement": {
+    "key": "2026-11-21-lideranca-patente-v1",
+    "id": 973,
+    "sent": 1,
+    "attempts": 1,
+    "correct_destination": true
+  },
+  "gameplay_tests": "Estados fictícios; sem alterar partidas ou fichas reais."
+}

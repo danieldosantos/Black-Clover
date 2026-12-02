@@ -1,0 +1,2625 @@
+[
+  {
+    "id": "G01",
+    "name": "Pulso",
+    "specialization": "shared",
+    "kind": "basic",
+    "level": 1,
+    "choice_level": null,
+    "mana": 25,
+    "reach": 20,
+    "cooldown": 0,
+    "role": "Ataque econômico",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.5
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Fundamentos compartilhados. Marco: inicial, NV1.\nFunção: Ataque econômico.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 25. Recarga: 0 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 50% do dano mágico comum.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G01 1"
+  },
+  {
+    "id": "G02",
+    "name": "Rajada de Pressão",
+    "specialization": "shared",
+    "kind": "projectile",
+    "level": 1,
+    "choice_level": null,
+    "mana": 100,
+    "reach": 20,
+    "cooldown": 1,
+    "role": "Pressionar a aproximação",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 1
+      },
+      {
+        "op": "slow",
+        "amount": 2,
+        "save": "V",
+        "duration": 1
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Fundamentos compartilhados. Marco: inicial, NV1.\nFunção: Pressionar a aproximação.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 100. Recarga: 1 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 100% do dano mágico comum.\nReduz movimento em 2 m, máximo combinado 4 m. Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 0.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G02 1"
+  },
+  {
+    "id": "G03",
+    "name": "Escudo Persistente",
+    "specialization": "shared",
+    "kind": "ward",
+    "level": 1,
+    "choice_level": null,
+    "mana": 100,
+    "reach": 12,
+    "cooldown": 2,
+    "role": "Absorver uma ameaça",
+    "program": [
+      {
+        "op": "ward",
+        "scale": 1,
+        "charges": 1,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "ally",
+    "description": "Especialização: Fundamentos compartilhados. Marco: inicial, NV1.\nFunção: Absorver uma ameaça.\nTempo de conjuração: 1 ação principal.\nAlcance: 12 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 100. Recarga: 2 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nEscudo de (100 + 100P) × 1, 1 impacto(s). Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G03 eu"
+  },
+  {
+    "id": "G12",
+    "name": "Impacto Concentrado",
+    "specialization": "destruicao",
+    "kind": "strike",
+    "level": 1,
+    "choice_level": null,
+    "mana": 125,
+    "reach": 20,
+    "cooldown": 2,
+    "role": "Explosão em alvo único",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 1.25
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: inicial, NV1.\nFunção: Explosão em alvo único.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 125. Recarga: 2 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 125% do dano mágico comum.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G12 1"
+  },
+  {
+    "id": "G13",
+    "name": "Guarda de Vanguarda",
+    "specialization": "protecao",
+    "kind": "guard",
+    "level": 1,
+    "choice_level": null,
+    "mana": 100,
+    "reach": 12,
+    "cooldown": 3,
+    "role": "Sustentar dois impactos",
+    "program": [
+      {
+        "op": "guard",
+        "amount": 0.4,
+        "charges": 2,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "ally",
+    "description": "Especialização: Proteção. Marco: inicial, NV1.\nFunção: Sustentar dois impactos.\nTempo de conjuração: 1 ação principal.\nAlcance: 12 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 100. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nReduz 40% do dano residual de 2 impacto(s); não soma com defesa: vale a maior redução. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G13 eu"
+  },
+  {
+    "id": "G14",
+    "name": "Amarra de Aproximação",
+    "specialization": "controle",
+    "kind": "root",
+    "level": 1,
+    "choice_level": null,
+    "mana": 100,
+    "reach": 18,
+    "cooldown": 3,
+    "role": "Conter avanço físico",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.3
+      },
+      {
+        "op": "root",
+        "save": "V",
+        "duration": 1
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Controle. Marco: inicial, NV1.\nFunção: Conter avanço físico.\nTempo de conjuração: 1 ação principal.\nAlcance: 18 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 100. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 30% do dano mágico comum.\nContém movimento, sem retirar ataque. Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 0.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G14 1"
+  },
+  {
+    "id": "G15",
+    "name": "Quebra de Preparação",
+    "specialization": "controle",
+    "kind": "push",
+    "level": 1,
+    "choice_level": null,
+    "mana": 100,
+    "reach": 18,
+    "cooldown": 3,
+    "role": "Interromper golpe anunciado",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.4
+      },
+      {
+        "op": "interrupt",
+        "save": "I"
+      },
+      {
+        "op": "push",
+        "distance": 3,
+        "save": "D"
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Controle. Marco: inicial, NV1.\nFunção: Interromper golpe anunciado.\nTempo de conjuração: 1 ação principal.\nAlcance: 18 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 100. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 40% do dano mágico comum.\ninterrupt Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.\nEmpurra até 3 m. Resistência d20 + D + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G15 1"
+  },
+  {
+    "id": "G16",
+    "name": "Arrancada Mágica",
+    "specialization": "mobilidade",
+    "kind": "dash",
+    "level": 1,
+    "choice_level": null,
+    "mana": 50,
+    "reach": 6,
+    "cooldown": 2,
+    "role": "Ampliar movimento sem perder ataque",
+    "program": [
+      {
+        "op": "move",
+        "bonus": 6
+      }
+    ],
+    "action": "movement",
+    "version": 2,
+    "target_mode": "position",
+    "description": "Especialização: Mobilidade. Marco: inicial, NV1.\nFunção: Ampliar movimento sem perder ataque.\nTempo de conjuração: 1 movimento do turno, preserva a ação principal.\nAlcance: movimento normal + 6 m; destino absoluto no mapa.\nAlvos: coordenada inteira entre -30 e 30.\nCusto de mana: 50. Recarga: 2 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nUsa o movimento do turno com 6 m adicionais; preserva a ação principal.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G16 6"
+  },
+  {
+    "id": "G17",
+    "name": "Passo Velado",
+    "specialization": "mobilidade",
+    "kind": "evasion",
+    "level": 1,
+    "choice_level": null,
+    "mana": 75,
+    "reach": 0,
+    "cooldown": 3,
+    "role": "Mover com proteção de acerto",
+    "program": [
+      {
+        "op": "move",
+        "bonus": 0
+      },
+      {
+        "op": "cover",
+        "amount": 1,
+        "charges": 2,
+        "duration": 2
+      }
+    ],
+    "action": "movement",
+    "version": 2,
+    "target_mode": "position",
+    "description": "Especialização: Mobilidade. Marco: inicial, NV1.\nFunção: Mover com proteção de acerto.\nTempo de conjuração: 1 movimento do turno, preserva a ação principal.\nAlcance: movimento normal + 0 m; destino absoluto no mapa.\nAlvos: coordenada inteira entre -30 e 30.\nCusto de mana: 75. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nUsa o movimento do turno com 0 m adicionais; preserva a ação principal.\n+1 nas defesas, teto combinado +2; 2 acerto(s) ou prazo. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G17 6"
+  },
+  {
+    "id": "G18",
+    "name": "Recomposição",
+    "specialization": "recuperacao",
+    "kind": "heal",
+    "level": 1,
+    "choice_level": null,
+    "mana": 125,
+    "reach": 12,
+    "cooldown": 3,
+    "role": "Curar aliado consciente",
+    "program": [
+      {
+        "op": "heal",
+        "scale": 1
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "recovery": true,
+    "target_mode": "ally",
+    "description": "Especialização: Recuperação. Marco: inicial, NV1.\nFunção: Curar aliado consciente.\nTempo de conjuração: 1 ação principal.\nAlcance: 12 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 125. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nCura (100 + 50P) × 1; somente consciente.\nLimites: Consome recuperação do limite compartilhado por conjurador: 1 até NV34, 2 em NV35–79 e 3 no NV80+. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G18 eu"
+  },
+  {
+    "id": "G19",
+    "name": "Amparo Preventivo",
+    "specialization": "recuperacao",
+    "kind": "ward",
+    "level": 1,
+    "choice_level": null,
+    "mana": 75,
+    "reach": 12,
+    "cooldown": 2,
+    "role": "Proteger e tratar lentidão",
+    "program": [
+      {
+        "op": "ward",
+        "scale": 0.6,
+        "duration": 2
+      },
+      {
+        "op": "cleanse",
+        "types": [
+          "slow"
+        ]
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "ally",
+    "description": "Especialização: Recuperação. Marco: inicial, NV1.\nFunção: Proteger e tratar lentidão.\nTempo de conjuração: 1 ação principal.\nAlcance: 12 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 75. Recarga: 2 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nEscudo de (100 + 100P) × 0.6, 1 impacto(s). Prazo: até o fim da rodada de aplicação + 1.\nRemove lentidão; não altera internação/morte. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G19 eu"
+  },
+  {
+    "id": "G20",
+    "name": "Lança Perfurante",
+    "specialization": "destruicao",
+    "kind": "strike",
+    "level": 5,
+    "choice_level": 5,
+    "mana": 150,
+    "reach": 20,
+    "cooldown": 2,
+    "role": "Vencer Vigor",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 1.05,
+        "pierce": 0.4
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: NV5.\nFunção: Vencer Vigor.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 150. Recarga: 2 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 105% do dano mágico comum; ignora 40% da redução de Vigor.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G20 1"
+  },
+  {
+    "id": "G21",
+    "name": "Explosão de Cerco",
+    "specialization": "destruicao",
+    "kind": "area",
+    "level": 5,
+    "choice_level": 5,
+    "mana": 150,
+    "reach": 16,
+    "cooldown": 3,
+    "role": "Punir alvos agrupados",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.8
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "targets": 2,
+    "radius": 4,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: NV5.\nFunção: Punir alvos agrupados.\nTempo de conjuração: 1 ação principal.\nAlcance: 16 m.\nAlvos: inimigo identificado pelo número; máximo 2; separação máxima 4 m.\nCusto de mana: 150. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 80% do dano mágico comum.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G21 1,2"
+  },
+  {
+    "id": "G22",
+    "name": "Ruptura de Barreira",
+    "specialization": "destruicao",
+    "kind": "strike",
+    "level": 10,
+    "choice_level": 10,
+    "mana": 175,
+    "reach": 20,
+    "cooldown": 3,
+    "role": "Abrir proteção antes do impacto",
+    "program": [
+      {
+        "op": "shatter",
+        "amount": 250
+      },
+      {
+        "op": "attack",
+        "scale": 1
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: NV10.\nFunção: Abrir proteção antes do impacto.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 175. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nDissipa até 250 pontos de escudo, sem remover guarda.\nAtaque: 100% do dano mágico comum.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G22 1"
+  },
+  {
+    "id": "G23",
+    "name": "Execução Arcana",
+    "specialization": "destruicao",
+    "kind": "strike",
+    "level": 10,
+    "choice_level": 10,
+    "mana": 175,
+    "reach": 20,
+    "cooldown": 3,
+    "role": "Finalizar inimigo ferido",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 1,
+        "condition": "wounded",
+        "bonus": 0.6
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: NV10.\nFunção: Finalizar inimigo ferido.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 175. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 100% do dano mágico comum; +60 pontos percentuais contra alvo com HP até 50%.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G23 1"
+  },
+  {
+    "id": "G24",
+    "name": "Disparo de Supressão",
+    "specialization": "destruicao",
+    "kind": "strike",
+    "level": 20,
+    "choice_level": 20,
+    "mana": 200,
+    "reach": 22,
+    "cooldown": 3,
+    "role": "Punir conjurador que prepara ataque",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 1,
+        "condition": "prepared",
+        "bonus": 0.5
+      },
+      {
+        "op": "interrupt",
+        "save": "I"
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: NV20.\nFunção: Punir conjurador que prepara ataque.\nTempo de conjuração: 1 ação principal.\nAlcance: 22 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 200. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 100% do dano mágico comum; +50 pontos percentuais contra alvo preparando golpe.\ninterrupt Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G24 1"
+  },
+  {
+    "id": "G25",
+    "name": "Estilhaços Cruzados",
+    "specialization": "destruicao",
+    "kind": "area",
+    "level": 20,
+    "choice_level": 20,
+    "mana": 200,
+    "reach": 18,
+    "cooldown": 3,
+    "role": "Distribuir dano e abrir defesas",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.7
+      },
+      {
+        "op": "expose",
+        "amount": 0.15,
+        "charges": 1,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "targets": 3,
+    "radius": 5,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: NV20.\nFunção: Distribuir dano e abrir defesas.\nTempo de conjuração: 1 ação principal.\nAlcance: 18 m.\nAlvos: inimigo identificado pelo número; máximo 3; separação máxima 5 m.\nCusto de mana: 200. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 70% do dano mágico comum.\nAlvo recebe +15% bruto por 1 tentativa(s) ofensiva(s). Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G25 1,2"
+  },
+  {
+    "id": "G26",
+    "name": "Marca de Demolição",
+    "specialization": "destruicao",
+    "kind": "strike",
+    "level": 35,
+    "choice_level": 35,
+    "mana": 225,
+    "reach": 22,
+    "cooldown": 4,
+    "role": "Preparar foco ofensivo do grupo",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.8
+      },
+      {
+        "op": "expose",
+        "amount": 0.25,
+        "charges": 3,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: NV35.\nFunção: Preparar foco ofensivo do grupo.\nTempo de conjuração: 1 ação principal.\nAlcance: 22 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 225. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 80% do dano mágico comum.\nAlvo recebe +25% bruto por 3 tentativa(s) ofensiva(s). Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G26 1"
+  },
+  {
+    "id": "G27",
+    "name": "Ponto de Ruptura",
+    "specialization": "destruicao",
+    "kind": "strike",
+    "level": 35,
+    "choice_level": 35,
+    "mana": 225,
+    "reach": 20,
+    "cooldown": 3,
+    "role": "Explorar alvo contido ou lento",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 1.05,
+        "condition": "controlled",
+        "bonus": 0.6,
+        "pierce": 0.25
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: NV35.\nFunção: Explorar alvo contido ou lento.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 225. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 105% do dano mágico comum; ignora 25% da redução de Vigor; +60 pontos percentuais contra alvo contido/lento.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G27 1"
+  },
+  {
+    "id": "G28",
+    "name": "Bombardeio Dirigido",
+    "specialization": "destruicao",
+    "kind": "area",
+    "level": 50,
+    "choice_level": 50,
+    "mana": 250,
+    "reach": 24,
+    "cooldown": 4,
+    "role": "Alcançar posições separadas",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.85
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "targets": 3,
+    "radius": 60,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: NV50.\nFunção: Alcançar posições separadas.\nTempo de conjuração: 1 ação principal.\nAlcance: 24 m.\nAlvos: inimigo identificado pelo número; máximo 3; separação máxima 60 m.\nCusto de mana: 250. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 85% do dano mágico comum.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G28 1,2"
+  },
+  {
+    "id": "G29",
+    "name": "Colapso de Cobertura",
+    "specialization": "destruicao",
+    "kind": "strike",
+    "level": 50,
+    "choice_level": 50,
+    "mana": 250,
+    "reach": 22,
+    "cooldown": 4,
+    "role": "Desmontar proteção e punir defesa",
+    "program": [
+      {
+        "op": "shatter",
+        "amount": 500
+      },
+      {
+        "op": "attack",
+        "scale": 1.1,
+        "condition": "guarded",
+        "bonus": 0.4
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: NV50.\nFunção: Desmontar proteção e punir defesa.\nTempo de conjuração: 1 ação principal.\nAlcance: 22 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 250. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nDissipa até 500 pontos de escudo, sem remover guarda.\nAtaque: 110% do dano mágico comum; +40 pontos percentuais contra alvo protegido.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G29 1"
+  },
+  {
+    "id": "G30",
+    "name": "Detonação de Marca",
+    "specialization": "destruicao",
+    "kind": "strike",
+    "level": 65,
+    "choice_level": 65,
+    "mana": 275,
+    "reach": 24,
+    "cooldown": 4,
+    "role": "Converter vulnerabilidade em dano",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 1.15,
+        "condition": "marked",
+        "bonus": 0.65
+      },
+      {
+        "op": "consume_mark"
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: NV65.\nFunção: Converter vulnerabilidade em dano.\nTempo de conjuração: 1 ação principal.\nAlcance: 24 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 275. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 115% do dano mágico comum; +65 pontos percentuais contra alvo vulnerável.\nConsome vulnerabilidade após acerto.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G30 1"
+  },
+  {
+    "id": "G31",
+    "name": "Varredura de Vanguarda",
+    "specialization": "destruicao",
+    "kind": "area",
+    "level": 65,
+    "choice_level": 65,
+    "mana": 275,
+    "reach": 18,
+    "cooldown": 4,
+    "role": "Quebrar linha de frente",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.8
+      },
+      {
+        "op": "push",
+        "distance": 4,
+        "save": "D"
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "targets": 3,
+    "radius": 6,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: NV65.\nFunção: Quebrar linha de frente.\nTempo de conjuração: 1 ação principal.\nAlcance: 18 m.\nAlvos: inimigo identificado pelo número; máximo 3; separação máxima 6 m.\nCusto de mana: 275. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 80% do dano mágico comum.\nEmpurra até 4 m. Resistência d20 + D + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G31 1,2"
+  },
+  {
+    "id": "G32",
+    "name": "Execução em Cadeia",
+    "specialization": "destruicao",
+    "kind": "strike",
+    "level": 80,
+    "choice_level": 80,
+    "mana": 325,
+    "reach": 24,
+    "cooldown": 4,
+    "role": "Converter abate em pressão para a próxima ação",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 1.35,
+        "pierce": 0.3
+      },
+      {
+        "op": "on_defeat",
+        "amount": 0.25,
+        "mana": 50,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: NV80.\nFunção: Converter abate em pressão para a próxima ação.\nTempo de conjuração: 1 ação principal.\nAlcance: 24 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 325. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 135% do dano mágico comum; ignora 30% da redução de Vigor.\nSe o golpe derrotar o alvo, o conjurador recupera até 50 mana e prepara +25% bruto para a próxima tentativa; uma ativação por uso da técnica. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G32 1"
+  },
+  {
+    "id": "G33",
+    "name": "Fogo de Contenção",
+    "specialization": "destruicao",
+    "kind": "area",
+    "level": 80,
+    "choice_level": 80,
+    "mana": 300,
+    "reach": 20,
+    "cooldown": 4,
+    "role": "Punir agrupamento e reduzir resposta",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.85
+      },
+      {
+        "op": "weaken",
+        "amount": 0.2,
+        "charges": 1,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "targets": 3,
+    "radius": 6,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: NV80.\nFunção: Punir agrupamento e reduzir resposta.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: inimigo identificado pelo número; máximo 3; separação máxima 6 m.\nCusto de mana: 300. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 85% do dano mágico comum.\nReduz próximo dano bruto em 20%; 1 ataque(s). Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G33 1,2"
+  },
+  {
+    "id": "G34",
+    "name": "Cataclismo Coordenado",
+    "specialization": "destruicao",
+    "kind": "area",
+    "level": 100,
+    "choice_level": 100,
+    "mana": 450,
+    "reach": 26,
+    "cooldown": 6,
+    "role": "Abrir o caminho para o grupo",
+    "program": [
+      {
+        "op": "shatter",
+        "amount": 400
+      },
+      {
+        "op": "attack",
+        "scale": 1.15
+      },
+      {
+        "op": "expose",
+        "amount": 0.2,
+        "charges": 2,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "targets": 3,
+    "radius": 8,
+    "limit": 1,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: NV100.\nFunção: Abrir o caminho para o grupo.\nTempo de conjuração: 1 ação principal.\nAlcance: 26 m.\nAlvos: inimigo identificado pelo número; máximo 3; separação máxima 8 m.\nCusto de mana: 450. Recarga: 6 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nDissipa até 400 pontos de escudo, sem remover guarda.\nAtaque: 115% do dano mágico comum.\nAlvo recebe +20% bruto por 2 tentativa(s) ofensiva(s). Prazo: até o fim da rodada de aplicação + 1.\nLimites: Uma utilização desta técnica por expedição. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G34 1,2"
+  },
+  {
+    "id": "G35",
+    "name": "Sentença do Núcleo",
+    "specialization": "destruicao",
+    "kind": "strike",
+    "level": 100,
+    "choice_level": 100,
+    "mana": 450,
+    "reach": 24,
+    "cooldown": 6,
+    "role": "Decidir uma janela contra o boss",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 1.5,
+        "condition": "prepared_or_wounded",
+        "bonus": 0.75,
+        "pierce": 0.35
+      },
+      {
+        "op": "interrupt",
+        "save": "I"
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "limit": 1,
+    "target_mode": "enemy",
+    "description": "Especialização: Destruição. Marco: NV100.\nFunção: Decidir uma janela contra o boss.\nTempo de conjuração: 1 ação principal.\nAlcance: 24 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 450. Recarga: 6 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 150% do dano mágico comum; ignora 35% da redução de Vigor; +75 pontos percentuais contra alvo preparando golpe ou com HP até 50%.\ninterrupt Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.\nLimites: Uma utilização desta técnica por expedição. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G35 1"
+  },
+  {
+    "id": "G36",
+    "name": "Barreira de Reserva",
+    "specialization": "protecao",
+    "kind": "ward",
+    "level": 5,
+    "choice_level": 5,
+    "mana": 125,
+    "reach": 15,
+    "cooldown": 3,
+    "role": "Absorver dois ataques menores",
+    "program": [
+      {
+        "op": "ward",
+        "scale": 0.8,
+        "charges": 2,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "ally",
+    "description": "Especialização: Proteção. Marco: NV5.\nFunção: Absorver dois ataques menores.\nTempo de conjuração: 1 ação principal.\nAlcance: 15 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 125. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nEscudo de (100 + 100P) × 0.8, 2 impacto(s). Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G36 eu"
+  },
+  {
+    "id": "G37",
+    "name": "Vínculo de Interceptação",
+    "specialization": "protecao",
+    "kind": "guard",
+    "level": 5,
+    "choice_level": 5,
+    "mana": 125,
+    "reach": 12,
+    "cooldown": 3,
+    "role": "Dividir ameaça com o protetor",
+    "program": [
+      {
+        "op": "intercept",
+        "amount": 0.35,
+        "charges": 2,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "ally_only": true,
+    "target_mode": "ally",
+    "description": "Especialização: Proteção. Marco: NV5.\nFunção: Dividir ameaça com o protetor.\nTempo de conjuração: 1 ação principal.\nAlcance: 12 m.\nAlvos: outro aliado consciente (aN).\nCusto de mana: 125. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nEncaminha 35% do dano residual ao protetor ativo a até 12 m como dano não letal; 2 impacto(s), sem cadeias. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Exige outro aliado; indisponível na Arena 1×1. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G37 a2"
+  },
+  {
+    "id": "G38",
+    "name": "Escudo de Resposta",
+    "specialization": "protecao",
+    "kind": "ward",
+    "level": 10,
+    "choice_level": 10,
+    "mana": 150,
+    "reach": 15,
+    "cooldown": 3,
+    "role": "Amortecer e devolver parte do impacto",
+    "program": [
+      {
+        "op": "ward",
+        "scale": 0.8,
+        "duration": 2
+      },
+      {
+        "op": "retaliate",
+        "amount": 0.2,
+        "cap": 150,
+        "charges": 1,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "ally",
+    "description": "Especialização: Proteção. Marco: NV10.\nFunção: Amortecer e devolver parte do impacto.\nTempo de conjuração: 1 ação principal.\nAlcance: 15 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 150. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nEscudo de (100 + 100P) × 0.8, 1 impacto(s). Prazo: até o fim da rodada de aplicação + 1.\nSe sobreviver ao dano, devolve 20% do HP perdido, máximo 150; 1 vez(es), sem cadeia ou propriedades extras. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G38 eu"
+  },
+  {
+    "id": "G39",
+    "name": "Abrigo Compartilhado",
+    "specialization": "protecao",
+    "kind": "ward",
+    "level": 10,
+    "choice_level": 10,
+    "mana": 150,
+    "reach": 10,
+    "cooldown": 3,
+    "role": "Proteger até três companheiros próximos",
+    "program": [
+      {
+        "op": "ward",
+        "scale": 0.6,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "allies",
+    "targets": 3,
+    "radius": 6,
+    "description": "Especialização: Proteção. Marco: NV10.\nFunção: Proteger até três companheiros próximos.\nTempo de conjuração: 1 ação principal.\nAlcance: 10 m.\nAlvos: grupo ou aliados aN separados por vírgula; máximo 3; separação máxima 6 m.\nCusto de mana: 150. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nEscudo de (100 + 100P) × 0.6, 1 impacto(s). Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G39 grupo"
+  },
+  {
+    "id": "G40",
+    "name": "Guarda de Conjurador",
+    "specialization": "protecao",
+    "kind": "guard",
+    "level": 20,
+    "choice_level": 20,
+    "mana": 175,
+    "reach": 15,
+    "cooldown": 4,
+    "role": "Proteger preparação e reduzir pressão",
+    "program": [
+      {
+        "op": "guard",
+        "amount": 0.4,
+        "charges": 1,
+        "duration": 2
+      },
+      {
+        "op": "ward",
+        "scale": 0.7,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "ally",
+    "description": "Especialização: Proteção. Marco: NV20.\nFunção: Proteger preparação e reduzir pressão.\nTempo de conjuração: 1 ação principal.\nAlcance: 15 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 175. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nReduz 40% do dano residual de 1 impacto(s); não soma com defesa: vale a maior redução. Prazo: até o fim da rodada de aplicação + 1.\nEscudo de (100 + 100P) × 0.7, 1 impacto(s). Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G40 eu"
+  },
+  {
+    "id": "G41",
+    "name": "Dissipação Defensiva",
+    "specialization": "protecao",
+    "kind": "ward",
+    "level": 20,
+    "choice_level": 20,
+    "mana": 150,
+    "reach": 15,
+    "cooldown": 3,
+    "role": "Dispersar marcas adversárias e refazer escudo",
+    "program": [
+      {
+        "op": "cleanse",
+        "types": [
+          "expose",
+          "mark"
+        ]
+      },
+      {
+        "op": "ward",
+        "scale": 0.8,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "ally",
+    "description": "Especialização: Proteção. Marco: NV20.\nFunção: Dispersar marcas adversárias e refazer escudo.\nTempo de conjuração: 1 ação principal.\nAlcance: 15 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 150. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nRemove vulnerabilidade, marca adversária; não altera internação/morte. Prazo: até o fim da rodada de aplicação + 1.\nEscudo de (100 + 100P) × 0.8, 1 impacto(s). Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G41 eu"
+  },
+  {
+    "id": "G42",
+    "name": "Linha de Escudos",
+    "specialization": "protecao",
+    "kind": "ward",
+    "level": 35,
+    "choice_level": 35,
+    "mana": 200,
+    "reach": 14,
+    "cooldown": 4,
+    "role": "Cobrir aliados agrupados por dois impactos",
+    "program": [
+      {
+        "op": "ward",
+        "scale": 0.65,
+        "charges": 2,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "allies",
+    "targets": 3,
+    "radius": 5,
+    "description": "Especialização: Proteção. Marco: NV35.\nFunção: Cobrir aliados agrupados por dois impactos.\nTempo de conjuração: 1 ação principal.\nAlcance: 14 m.\nAlvos: grupo ou aliados aN separados por vírgula; máximo 3; separação máxima 5 m.\nCusto de mana: 200. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nEscudo de (100 + 100P) × 0.65, 2 impacto(s). Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G42 grupo"
+  },
+  {
+    "id": "G43",
+    "name": "Sentinela de Retaguarda",
+    "specialization": "protecao",
+    "kind": "guard",
+    "level": 35,
+    "choice_level": 35,
+    "mana": 200,
+    "reach": 18,
+    "cooldown": 4,
+    "role": "Interceptar e bloquear o golpe restante",
+    "program": [
+      {
+        "op": "intercept",
+        "amount": 0.4,
+        "charges": 2,
+        "duration": 2
+      },
+      {
+        "op": "ward",
+        "scale": 0.5,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "ally_only": true,
+    "target_mode": "ally",
+    "description": "Especialização: Proteção. Marco: NV35.\nFunção: Interceptar e bloquear o golpe restante.\nTempo de conjuração: 1 ação principal.\nAlcance: 18 m.\nAlvos: outro aliado consciente (aN).\nCusto de mana: 200. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nEncaminha 40% do dano residual ao protetor ativo a até 12 m como dano não letal; 2 impacto(s), sem cadeias. Prazo: até o fim da rodada de aplicação + 1.\nEscudo de (100 + 100P) × 0.5, 1 impacto(s). Prazo: até o fim da rodada de aplicação + 1.\nLimites: Exige outro aliado; indisponível na Arena 1×1. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G43 a2"
+  },
+  {
+    "id": "G44",
+    "name": "Refúgio Contra Magia",
+    "specialization": "protecao",
+    "kind": "ward",
+    "level": 50,
+    "choice_level": 50,
+    "mana": 225,
+    "reach": 15,
+    "cooldown": 4,
+    "role": "Reduzir três ameaças mágicas",
+    "program": [
+      {
+        "op": "guard",
+        "amount": 0.5,
+        "charges": 3,
+        "duration": 2,
+        "damage_kind": "magic"
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "ally",
+    "description": "Especialização: Proteção. Marco: NV50.\nFunção: Reduzir três ameaças mágicas.\nTempo de conjuração: 1 ação principal.\nAlcance: 15 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 225. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nReduz 50% do dano residual de 3 impacto(s) mágico; não soma com defesa: vale a maior redução. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G44 eu"
+  },
+  {
+    "id": "G45",
+    "name": "Bastião Corporal",
+    "specialization": "protecao",
+    "kind": "guard",
+    "level": 50,
+    "choice_level": 50,
+    "mana": 225,
+    "reach": 15,
+    "cooldown": 4,
+    "role": "Reduzir três ameaças físicas",
+    "program": [
+      {
+        "op": "guard",
+        "amount": 0.5,
+        "charges": 3,
+        "duration": 2,
+        "damage_kind": "physical"
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "ally",
+    "description": "Especialização: Proteção. Marco: NV50.\nFunção: Reduzir três ameaças físicas.\nTempo de conjuração: 1 ação principal.\nAlcance: 15 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 225. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nReduz 50% do dano residual de 3 impacto(s) físico; não soma com defesa: vale a maior redução. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G45 eu"
+  },
+  {
+    "id": "G46",
+    "name": "Círculo de Proteção",
+    "specialization": "protecao",
+    "kind": "ward",
+    "level": 65,
+    "choice_level": 65,
+    "mana": 250,
+    "reach": 16,
+    "cooldown": 4,
+    "role": "Sustentar posição defensiva do grupo",
+    "program": [
+      {
+        "op": "zone",
+        "mode": "guard",
+        "amount": 0.3,
+        "radius": 6,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "position",
+    "description": "Especialização: Proteção. Marco: NV65.\nFunção: Sustentar posição defensiva do grupo.\nTempo de conjuração: 1 ação principal.\nAlcance: 16 m.\nAlvos: coordenada inteira entre -30 e 30.\nCusto de mana: 250. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nZona de guarda, centro escolhido, raio 6 m: 30% de redução; vale somente dentro da área e por 2 rodadas. Zonas hostis não tiram ação; sair do raio elimina o efeito.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G46 6"
+  },
+  {
+    "id": "G47",
+    "name": "Reversão de Pressão",
+    "specialization": "protecao",
+    "kind": "guard",
+    "level": 65,
+    "choice_level": 65,
+    "mana": 250,
+    "reach": 18,
+    "cooldown": 4,
+    "role": "Proteger com resposta aos agressores",
+    "program": [
+      {
+        "op": "guard",
+        "amount": 0.35,
+        "charges": 2,
+        "duration": 2
+      },
+      {
+        "op": "retaliate",
+        "amount": 0.25,
+        "cap": 250,
+        "charges": 2,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "ally",
+    "description": "Especialização: Proteção. Marco: NV65.\nFunção: Proteger com resposta aos agressores.\nTempo de conjuração: 1 ação principal.\nAlcance: 18 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 250. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nReduz 35% do dano residual de 2 impacto(s); não soma com defesa: vale a maior redução. Prazo: até o fim da rodada de aplicação + 1.\nSe sobreviver ao dano, devolve 25% do HP perdido, máximo 250; 2 vez(es), sem cadeia ou propriedades extras. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G47 eu"
+  },
+  {
+    "id": "G48",
+    "name": "Muralha de Retomada",
+    "specialization": "protecao",
+    "kind": "ward",
+    "level": 80,
+    "choice_level": 80,
+    "mana": 300,
+    "reach": 20,
+    "cooldown": 5,
+    "role": "Limpar controle e refazer a proteção",
+    "program": [
+      {
+        "op": "cleanse",
+        "types": [
+          "slow",
+          "root",
+          "expose"
+        ]
+      },
+      {
+        "op": "ward",
+        "scale": 1.4,
+        "charges": 2,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "ally",
+    "description": "Especialização: Proteção. Marco: NV80.\nFunção: Limpar controle e refazer a proteção.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 300. Recarga: 5 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nRemove lentidão, contenção, vulnerabilidade; não altera internação/morte. Prazo: até o fim da rodada de aplicação + 1.\nEscudo de (100 + 100P) × 1.4, 2 impacto(s). Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G48 eu"
+  },
+  {
+    "id": "G49",
+    "name": "Âncora de Proteção",
+    "specialization": "protecao",
+    "kind": "guard",
+    "level": 80,
+    "choice_level": 80,
+    "mana": 300,
+    "reach": 18,
+    "cooldown": 5,
+    "role": "Preservar posição e preparação do aliado",
+    "program": [
+      {
+        "op": "anchor",
+        "charges": 2,
+        "duration": 3
+      },
+      {
+        "op": "guard",
+        "amount": 0.35,
+        "charges": 2,
+        "duration": 3
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "ally",
+    "description": "Especialização: Proteção. Marco: NV80.\nFunção: Preservar posição e preparação do aliado.\nTempo de conjuração: 1 ação principal.\nAlcance: 18 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 300. Recarga: 5 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nImpede 2 deslocamento(s) forçado(s), incluindo propriedades mágicas; não impede o movimento voluntário. Prazo: até o fim da rodada de aplicação + 2.\nReduz 35% do dano residual de 2 impacto(s); não soma com defesa: vale a maior redução. Prazo: até o fim da rodada de aplicação + 2.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G49 eu"
+  },
+  {
+    "id": "G50",
+    "name": "Cidadela dos Companheiros",
+    "specialization": "protecao",
+    "kind": "ward",
+    "level": 100,
+    "choice_level": 100,
+    "mana": 450,
+    "reach": 20,
+    "cooldown": 6,
+    "role": "Fortificar o grupo por uma janela",
+    "program": [
+      {
+        "op": "ward",
+        "scale": 1,
+        "charges": 2,
+        "duration": 3
+      },
+      {
+        "op": "cover",
+        "amount": 1,
+        "charges": 2,
+        "duration": 3
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "allies",
+    "targets": 3,
+    "radius": 10,
+    "limit": 1,
+    "description": "Especialização: Proteção. Marco: NV100.\nFunção: Fortificar o grupo por uma janela.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: grupo ou aliados aN separados por vírgula; máximo 3; separação máxima 10 m.\nCusto de mana: 450. Recarga: 6 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nEscudo de (100 + 100P) × 1, 2 impacto(s). Prazo: até o fim da rodada de aplicação + 2.\n+1 nas defesas, teto combinado +2; 2 acerto(s) ou prazo. Prazo: até o fim da rodada de aplicação + 2.\nLimites: Uma utilização desta técnica por expedição. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G50 grupo"
+  },
+  {
+    "id": "G51",
+    "name": "Última Linha",
+    "specialization": "protecao",
+    "kind": "guard",
+    "level": 100,
+    "choice_level": 100,
+    "mana": 425,
+    "reach": 20,
+    "cooldown": 6,
+    "role": "Sustentar aliado sob foco prolongado",
+    "program": [
+      {
+        "op": "ward",
+        "scale": 1,
+        "duration": 3
+      },
+      {
+        "op": "guard",
+        "amount": 0.5,
+        "charges": 3,
+        "duration": 3
+      },
+      {
+        "op": "cleanse",
+        "types": [
+          "slow",
+          "root",
+          "expose"
+        ]
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "limit": 1,
+    "target_mode": "ally",
+    "description": "Especialização: Proteção. Marco: NV100.\nFunção: Sustentar aliado sob foco prolongado.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 425. Recarga: 6 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nEscudo de (100 + 100P) × 1, 1 impacto(s). Prazo: até o fim da rodada de aplicação + 2.\nReduz 50% do dano residual de 3 impacto(s); não soma com defesa: vale a maior redução. Prazo: até o fim da rodada de aplicação + 2.\nRemove lentidão, contenção, vulnerabilidade; não altera internação/morte. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Uma utilização desta técnica por expedição. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G51 eu"
+  },
+  {
+    "id": "G52",
+    "name": "Prisão de Avanço",
+    "specialization": "controle",
+    "kind": "root",
+    "level": 5,
+    "choice_level": 5,
+    "mana": 125,
+    "reach": 20,
+    "cooldown": 3,
+    "role": "Conter e reduzir a perseguição",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.3
+      },
+      {
+        "op": "root",
+        "save": "V",
+        "duration": 1
+      },
+      {
+        "op": "slow",
+        "amount": 2,
+        "save": "V",
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Controle. Marco: NV5.\nFunção: Conter e reduzir a perseguição.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 125. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 30% do dano mágico comum.\nContém movimento, sem retirar ataque. Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 0.\nReduz movimento em 2 m, máximo combinado 4 m. Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G52 1"
+  },
+  {
+    "id": "G53",
+    "name": "Desarme de Ritmo",
+    "specialization": "controle",
+    "kind": "push",
+    "level": 5,
+    "choice_level": 5,
+    "mana": 125,
+    "reach": 18,
+    "cooldown": 3,
+    "role": "Reduzir a próxima ofensiva",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.35
+      },
+      {
+        "op": "weaken",
+        "amount": 0.25,
+        "charges": 1,
+        "save": "I",
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Controle. Marco: NV5.\nFunção: Reduzir a próxima ofensiva.\nTempo de conjuração: 1 ação principal.\nAlcance: 18 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 125. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 35% do dano mágico comum.\nReduz próximo dano bruto em 25%; 1 ataque(s). Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G53 1"
+  },
+  {
+    "id": "G54",
+    "name": "Arrasto Tático",
+    "specialization": "controle",
+    "kind": "push",
+    "level": 10,
+    "choice_level": 10,
+    "mana": 150,
+    "reach": 18,
+    "cooldown": 3,
+    "role": "Trazer inimigo para a linha de frente",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.35
+      },
+      {
+        "op": "pull",
+        "distance": 5,
+        "save": "D"
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Controle. Marco: NV10.\nFunção: Trazer inimigo para a linha de frente.\nTempo de conjuração: 1 ação principal.\nAlcance: 18 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 150. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 35% do dano mágico comum.\nPuxa até 5 m, mantendo pelo menos 2 m do conjurador. Resistência d20 + D + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G54 1"
+  },
+  {
+    "id": "G55",
+    "name": "Quebra de Mira",
+    "specialization": "controle",
+    "kind": "root",
+    "level": 10,
+    "choice_level": 10,
+    "mana": 150,
+    "reach": 20,
+    "cooldown": 3,
+    "role": "Prejudicar a precisão do inimigo",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.35
+      },
+      {
+        "op": "accuracy_down",
+        "amount": 2,
+        "charges": 2,
+        "save": "I",
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Controle. Marco: NV10.\nFunção: Prejudicar a precisão do inimigo.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 150. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 35% do dano mágico comum.\n-2 no acerto, máximo -2; 2 tentativa(s). Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G55 1"
+  },
+  {
+    "id": "G56",
+    "name": "Campo de Lentidão",
+    "specialization": "controle",
+    "kind": "root",
+    "level": 20,
+    "choice_level": 20,
+    "mana": 175,
+    "reach": 18,
+    "cooldown": 4,
+    "role": "Cobrar movimento ao atravessar posição",
+    "program": [
+      {
+        "op": "zone",
+        "mode": "slow",
+        "amount": 4,
+        "radius": 5,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "position",
+    "description": "Especialização: Controle. Marco: NV20.\nFunção: Cobrar movimento ao atravessar posição.\nTempo de conjuração: 1 ação principal.\nAlcance: 18 m.\nAlvos: coordenada inteira entre -30 e 30.\nCusto de mana: 175. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nZona de lentidão, centro escolhido, raio 5 m: 4 m; vale somente dentro da área e por 2 rodadas. Zonas hostis não tiram ação; sair do raio elimina o efeito.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G56 6"
+  },
+  {
+    "id": "G57",
+    "name": "Silenciamento de Alcance",
+    "specialization": "controle",
+    "kind": "root",
+    "level": 20,
+    "choice_level": 20,
+    "mana": 175,
+    "reach": 20,
+    "cooldown": 4,
+    "role": "Obrigar mago a se aproximar",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.3
+      },
+      {
+        "op": "range_lock",
+        "amount": 10,
+        "save": "I",
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Controle. Marco: NV20.\nFunção: Obrigar mago a se aproximar.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 175. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 30% do dano mágico comum.\nLimita alcance mágico a 10 m. Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G57 1"
+  },
+  {
+    "id": "G58",
+    "name": "Rompimento de Canalização",
+    "specialization": "controle",
+    "kind": "push",
+    "level": 35,
+    "choice_level": 35,
+    "mana": 200,
+    "reach": 22,
+    "cooldown": 3,
+    "role": "Interromper preparo e limitar resposta",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.5
+      },
+      {
+        "op": "interrupt",
+        "save": "I"
+      },
+      {
+        "op": "weaken",
+        "amount": 0.2,
+        "charges": 1,
+        "save": "I",
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Controle. Marco: NV35.\nFunção: Interromper preparo e limitar resposta.\nTempo de conjuração: 1 ação principal.\nAlcance: 22 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 200. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 50% do dano mágico comum.\ninterrupt Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.\nReduz próximo dano bruto em 20%; 1 ataque(s). Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G58 1"
+  },
+  {
+    "id": "G59",
+    "name": "Separação de Vanguarda",
+    "specialization": "controle",
+    "kind": "push",
+    "level": 35,
+    "choice_level": 35,
+    "mana": 200,
+    "reach": 20,
+    "cooldown": 4,
+    "role": "Afastar a linha inimiga agrupada",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.35
+      },
+      {
+        "op": "push",
+        "distance": 6,
+        "save": "D"
+      },
+      {
+        "op": "slow",
+        "amount": 2,
+        "save": "V",
+        "duration": 1
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "targets": 2,
+    "radius": 5,
+    "target_mode": "enemy",
+    "description": "Especialização: Controle. Marco: NV35.\nFunção: Afastar a linha inimiga agrupada.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: inimigo identificado pelo número; máximo 2; separação máxima 5 m.\nCusto de mana: 200. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 35% do dano mágico comum.\nEmpurra até 6 m. Resistência d20 + D + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.\nReduz movimento em 2 m, máximo combinado 4 m. Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 0.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G59 1,2"
+  },
+  {
+    "id": "G60",
+    "name": "Cerco de Mana",
+    "specialization": "controle",
+    "kind": "root",
+    "level": 50,
+    "choice_level": 50,
+    "mana": 225,
+    "reach": 22,
+    "cooldown": 4,
+    "role": "Conter vários inimigos sem tirar ataques",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.25
+      },
+      {
+        "op": "root",
+        "save": "V",
+        "duration": 1
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "targets": 3,
+    "radius": 6,
+    "target_mode": "enemy",
+    "description": "Especialização: Controle. Marco: NV50.\nFunção: Conter vários inimigos sem tirar ataques.\nTempo de conjuração: 1 ação principal.\nAlcance: 22 m.\nAlvos: inimigo identificado pelo número; máximo 3; separação máxima 6 m.\nCusto de mana: 225. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 25% do dano mágico comum.\nContém movimento, sem retirar ataque. Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 0.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G60 1,2"
+  },
+  {
+    "id": "G61",
+    "name": "Abertura Coordenada",
+    "specialization": "controle",
+    "kind": "push",
+    "level": 50,
+    "choice_level": 50,
+    "mana": 225,
+    "reach": 22,
+    "cooldown": 4,
+    "role": "Marcar alvo para os ataques dos aliados",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.4
+      },
+      {
+        "op": "expose",
+        "amount": 0.2,
+        "charges": 3,
+        "save": "I",
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Controle. Marco: NV50.\nFunção: Marcar alvo para os ataques dos aliados.\nTempo de conjuração: 1 ação principal.\nAlcance: 22 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 225. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 40% do dano mágico comum.\nAlvo recebe +20% bruto por 3 tentativa(s) ofensiva(s). Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G61 1"
+  },
+  {
+    "id": "G62",
+    "name": "Zona de Interdição",
+    "specialization": "controle",
+    "kind": "root",
+    "level": 65,
+    "choice_level": 65,
+    "mana": 250,
+    "reach": 22,
+    "cooldown": 4,
+    "role": "Limitar alcance em uma região",
+    "program": [
+      {
+        "op": "zone",
+        "mode": "range_lock",
+        "amount": 10,
+        "radius": 6,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "position",
+    "description": "Especialização: Controle. Marco: NV65.\nFunção: Limitar alcance em uma região.\nTempo de conjuração: 1 ação principal.\nAlcance: 22 m.\nAlvos: coordenada inteira entre -30 e 30.\nCusto de mana: 250. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nZona de alcance limitado, centro escolhido, raio 6 m: 10 m; vale somente dentro da área e por 2 rodadas. Zonas hostis não tiram ação; sair do raio elimina o efeito.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G62 6"
+  },
+  {
+    "id": "G63",
+    "name": "Desorganização do Núcleo",
+    "specialization": "controle",
+    "kind": "push",
+    "level": 65,
+    "choice_level": 65,
+    "mana": 250,
+    "reach": 22,
+    "cooldown": 4,
+    "role": "Apagar preparação e proteções do alvo",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.45
+      },
+      {
+        "op": "interrupt",
+        "save": "I"
+      },
+      {
+        "op": "shatter",
+        "amount": 500
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Controle. Marco: NV65.\nFunção: Apagar preparação e proteções do alvo.\nTempo de conjuração: 1 ação principal.\nAlcance: 22 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 250. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 45% do dano mágico comum.\ninterrupt Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.\nDissipa até 500 pontos de escudo, sem remover guarda.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G63 1"
+  },
+  {
+    "id": "G64",
+    "name": "Convergência Forçada",
+    "specialization": "controle",
+    "kind": "push",
+    "level": 80,
+    "choice_level": 80,
+    "mana": 300,
+    "reach": 24,
+    "cooldown": 5,
+    "role": "Agrupar inimigos para ataques de área",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.3
+      },
+      {
+        "op": "pull",
+        "distance": 8,
+        "save": "D"
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "targets": 3,
+    "radius": 60,
+    "target_mode": "enemy",
+    "description": "Especialização: Controle. Marco: NV80.\nFunção: Agrupar inimigos para ataques de área.\nTempo de conjuração: 1 ação principal.\nAlcance: 24 m.\nAlvos: inimigo identificado pelo número; máximo 3; separação máxima 60 m.\nCusto de mana: 300. Recarga: 5 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 30% do dano mágico comum.\nPuxa até 8 m, mantendo pelo menos 2 m do conjurador. Resistência d20 + D + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G64 1,2"
+  },
+  {
+    "id": "G65",
+    "name": "Esgotamento Ofensivo",
+    "specialization": "controle",
+    "kind": "root",
+    "level": 80,
+    "choice_level": 80,
+    "mana": 300,
+    "reach": 24,
+    "cooldown": 5,
+    "role": "Reduzir impactos e precisão de um alvo",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.4
+      },
+      {
+        "op": "weaken",
+        "amount": 0.3,
+        "charges": 2,
+        "save": "I",
+        "duration": 2
+      },
+      {
+        "op": "accuracy_down",
+        "amount": 1,
+        "charges": 2,
+        "save": "I",
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "enemy",
+    "description": "Especialização: Controle. Marco: NV80.\nFunção: Reduzir impactos e precisão de um alvo.\nTempo de conjuração: 1 ação principal.\nAlcance: 24 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 300. Recarga: 5 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 40% do dano mágico comum.\nReduz próximo dano bruto em 30%; 2 ataque(s). Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.\n-1 no acerto, máximo -2; 2 tentativa(s). Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G65 1"
+  },
+  {
+    "id": "G66",
+    "name": "Domínio de Interdição",
+    "specialization": "controle",
+    "kind": "root",
+    "level": 100,
+    "choice_level": 100,
+    "mana": 425,
+    "reach": 24,
+    "cooldown": 6,
+    "role": "Dominar espaço sem remover turnos",
+    "program": [
+      {
+        "op": "zone",
+        "mode": "slow",
+        "amount": 4,
+        "radius": 8,
+        "duration": 3
+      },
+      {
+        "op": "zone",
+        "mode": "range_lock",
+        "amount": 10,
+        "radius": 8,
+        "duration": 3
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "position",
+    "limit": 1,
+    "description": "Especialização: Controle. Marco: NV100.\nFunção: Dominar espaço sem remover turnos.\nTempo de conjuração: 1 ação principal.\nAlcance: 24 m.\nAlvos: coordenada inteira entre -30 e 30.\nCusto de mana: 425. Recarga: 6 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nZona de lentidão, centro escolhido, raio 8 m: 4 m; vale somente dentro da área e por 3 rodadas. Zonas hostis não tiram ação; sair do raio elimina o efeito.\nZona de alcance limitado, centro escolhido, raio 8 m: 10 m; vale somente dentro da área e por 3 rodadas. Zonas hostis não tiram ação; sair do raio elimina o efeito.\nLimites: Uma utilização desta técnica por expedição. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G66 6"
+  },
+  {
+    "id": "G67",
+    "name": "Ruptura de Formação",
+    "specialization": "controle",
+    "kind": "push",
+    "level": 100,
+    "choice_level": 100,
+    "mana": 425,
+    "reach": 24,
+    "cooldown": 6,
+    "role": "Desmontar preparos e dispersar três ameaças",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.6
+      },
+      {
+        "op": "interrupt",
+        "save": "I"
+      },
+      {
+        "op": "push",
+        "distance": 8,
+        "save": "D"
+      },
+      {
+        "op": "expose",
+        "amount": 0.15,
+        "charges": 1,
+        "save": "I",
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "targets": 3,
+    "radius": 8,
+    "limit": 1,
+    "target_mode": "enemy",
+    "description": "Especialização: Controle. Marco: NV100.\nFunção: Desmontar preparos e dispersar três ameaças.\nTempo de conjuração: 1 ação principal.\nAlcance: 24 m.\nAlvos: inimigo identificado pelo número; máximo 3; separação máxima 8 m.\nCusto de mana: 425. Recarga: 6 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 60% do dano mágico comum.\ninterrupt Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.\nEmpurra até 8 m. Resistência d20 + D + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.\nAlvo recebe +15% bruto por 1 tentativa(s) ofensiva(s). Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Uma utilização desta técnica por expedição. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G67 1,2"
+  },
+  {
+    "id": "G68",
+    "name": "Investida Encadeada",
+    "specialization": "mobilidade",
+    "kind": "strike",
+    "level": 5,
+    "choice_level": 5,
+    "mana": 100,
+    "reach": 10,
+    "cooldown": 3,
+    "role": "Avançar e golpear na mesma ação",
+    "program": [
+      {
+        "op": "approach",
+        "distance": 8
+      },
+      {
+        "op": "attack",
+        "scale": 0.8
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "uses_movement": true,
+    "target_mode": "enemy",
+    "description": "Especialização: Mobilidade. Marco: NV5.\nFunção: Avançar e golpear na mesma ação.\nTempo de conjuração: 1 ação principal e movimento disponível.\nAlcance: 10 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 100. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAvança até 8 m, ficando a 2 m do alvo; exige movimento livre.\nAtaque: 80% do dano mágico comum.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G68 1"
+  },
+  {
+    "id": "G69",
+    "name": "Retirada Coberta",
+    "specialization": "mobilidade",
+    "kind": "dash",
+    "level": 5,
+    "choice_level": 5,
+    "mana": 75,
+    "reach": 4,
+    "cooldown": 3,
+    "role": "Afastar-se com proteção ao próximo impacto",
+    "program": [
+      {
+        "op": "move",
+        "bonus": 4
+      },
+      {
+        "op": "guard",
+        "amount": 0.3,
+        "charges": 1,
+        "duration": 2
+      }
+    ],
+    "action": "movement",
+    "version": 2,
+    "target_mode": "position",
+    "description": "Especialização: Mobilidade. Marco: NV5.\nFunção: Afastar-se com proteção ao próximo impacto.\nTempo de conjuração: 1 movimento do turno, preserva a ação principal.\nAlcance: movimento normal + 4 m; destino absoluto no mapa.\nAlvos: coordenada inteira entre -30 e 30.\nCusto de mana: 75. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nUsa o movimento do turno com 4 m adicionais; preserva a ação principal.\nReduz 30% do dano residual de 1 impacto(s); não soma com defesa: vale a maior redução. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G69 6"
+  },
+  {
+    "id": "G70",
+    "name": "Extração Aliada",
+    "specialization": "mobilidade",
+    "kind": "dash",
+    "level": 10,
+    "choice_level": 10,
+    "mana": 125,
+    "reach": 14,
+    "cooldown": 3,
+    "role": "Retirar aliado de posição perigosa",
+    "program": [
+      {
+        "op": "rescue",
+        "distance": 10
+      },
+      {
+        "op": "ward",
+        "scale": 0.5,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "ally",
+    "description": "Especialização: Mobilidade. Marco: NV10.\nFunção: Retirar aliado de posição perigosa.\nTempo de conjuração: 1 ação principal.\nAlcance: 14 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 125. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nExtrai aliado até 10 m em direção ao conjurador; no próprio conjurador, retira-o da ameaça mais próxima.\nEscudo de (100 + 100P) × 0.5, 1 impacto(s). Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G70 eu"
+  },
+  {
+    "id": "G71",
+    "name": "Troca de Flanco",
+    "specialization": "mobilidade",
+    "kind": "dash",
+    "level": 10,
+    "choice_level": 10,
+    "mana": 100,
+    "reach": 12,
+    "cooldown": 3,
+    "role": "Trocar lugar com aliado sem perder ação",
+    "program": [
+      {
+        "op": "swap"
+      },
+      {
+        "op": "cover",
+        "amount": 1,
+        "charges": 1,
+        "duration": 2
+      }
+    ],
+    "action": "movement",
+    "version": 2,
+    "target_mode": "ally",
+    "description": "Especialização: Mobilidade. Marco: NV10.\nFunção: Trocar lugar com aliado sem perder ação.\nTempo de conjuração: 1 movimento do turno, preserva a ação principal.\nAlcance: 12 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 100. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nTroca posição com outro aliado.\n+1 nas defesas, teto combinado +2; 1 acerto(s) ou prazo. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Exige outro aliado; indisponível na Arena 1×1. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G71 a2"
+  },
+  {
+    "id": "G72",
+    "name": "Ruptura de Cerco",
+    "specialization": "mobilidade",
+    "kind": "area",
+    "level": 20,
+    "choice_level": 20,
+    "mana": 150,
+    "reach": 12,
+    "cooldown": 3,
+    "role": "Atacar inimigos próximos e recuar",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.5
+      },
+      {
+        "op": "retreat",
+        "distance": 8
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "targets": 2,
+    "radius": 4,
+    "uses_movement": true,
+    "target_mode": "enemy",
+    "description": "Especialização: Mobilidade. Marco: NV20.\nFunção: Atacar inimigos próximos e recuar.\nTempo de conjuração: 1 ação principal e movimento disponível.\nAlcance: 12 m.\nAlvos: inimigo identificado pelo número; máximo 2; separação máxima 4 m.\nCusto de mana: 150. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 50% do dano mágico comum.\nApós atacar, recua até 8 m; exige movimento livre.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G72 1,2"
+  },
+  {
+    "id": "G73",
+    "name": "Passagem Assistida",
+    "specialization": "mobilidade",
+    "kind": "dash",
+    "level": 20,
+    "choice_level": 20,
+    "mana": 150,
+    "reach": 14,
+    "cooldown": 3,
+    "role": "Avançar junto com um aliado",
+    "program": [
+      {
+        "op": "carry",
+        "distance": 10
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "ally_position",
+    "uses_movement": true,
+    "ally_only": true,
+    "description": "Especialização: Mobilidade. Marco: NV20.\nFunção: Avançar junto com um aliado.\nTempo de conjuração: 1 ação principal e movimento disponível.\nAlcance: 14 m.\nAlvos: outro aliado e coordenada (aN:POSIÇÃO).\nCusto de mana: 150. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nConjurador e aliado deslocam até 10 m; use aN:POSIÇÃO.\nLimites: Exige outro aliado; indisponível na Arena 1×1. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G73 a2:8"
+  },
+  {
+    "id": "G74",
+    "name": "Ataque de Passagem",
+    "specialization": "mobilidade",
+    "kind": "strike",
+    "level": 35,
+    "choice_level": 35,
+    "mana": 175,
+    "reach": 16,
+    "cooldown": 3,
+    "role": "Avançar sobre defesa resistente",
+    "program": [
+      {
+        "op": "approach",
+        "distance": 14
+      },
+      {
+        "op": "attack",
+        "scale": 0.95,
+        "pierce": 0.25
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "uses_movement": true,
+    "target_mode": "enemy",
+    "description": "Especialização: Mobilidade. Marco: NV35.\nFunção: Avançar sobre defesa resistente.\nTempo de conjuração: 1 ação principal e movimento disponível.\nAlcance: 16 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 175. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAvança até 14 m, ficando a 2 m do alvo; exige movimento livre.\nAtaque: 95% do dano mágico comum; ignora 25% da redução de Vigor.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G74 1"
+  },
+  {
+    "id": "G75",
+    "name": "Evasão de Contato",
+    "specialization": "mobilidade",
+    "kind": "evasion",
+    "level": 35,
+    "choice_level": 35,
+    "mana": 125,
+    "reach": 4,
+    "cooldown": 3,
+    "role": "Mover-se com proteção contra acerto",
+    "program": [
+      {
+        "op": "move",
+        "bonus": 4
+      },
+      {
+        "op": "cover",
+        "amount": 2,
+        "charges": 2,
+        "duration": 2
+      }
+    ],
+    "action": "movement",
+    "version": 2,
+    "target_mode": "position",
+    "description": "Especialização: Mobilidade. Marco: NV35.\nFunção: Mover-se com proteção contra acerto.\nTempo de conjuração: 1 movimento do turno, preserva a ação principal.\nAlcance: movimento normal + 4 m; destino absoluto no mapa.\nAlvos: coordenada inteira entre -30 e 30.\nCusto de mana: 125. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nUsa o movimento do turno com 4 m adicionais; preserva a ação principal.\n+2 nas defesas, teto combinado +2; 2 acerto(s) ou prazo. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G75 6"
+  },
+  {
+    "id": "G76",
+    "name": "Corredor de Retirada",
+    "specialization": "mobilidade",
+    "kind": "dash",
+    "level": 50,
+    "choice_level": 50,
+    "mana": 200,
+    "reach": 18,
+    "cooldown": 4,
+    "role": "Acelerar aliados dentro de uma região",
+    "program": [
+      {
+        "op": "zone",
+        "mode": "haste",
+        "amount": 4,
+        "radius": 6,
+        "duration": 2
+      },
+      {
+        "op": "zone",
+        "mode": "cover",
+        "amount": 1,
+        "radius": 6,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "position",
+    "description": "Especialização: Mobilidade. Marco: NV50.\nFunção: Acelerar aliados dentro de uma região.\nTempo de conjuração: 1 ação principal.\nAlcance: 18 m.\nAlvos: coordenada inteira entre -30 e 30.\nCusto de mana: 200. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nZona de passo ampliado, centro escolhido, raio 6 m: 4 m; vale somente dentro da área e por 2 rodadas. Zonas hostis não tiram ação; sair do raio elimina o efeito.\nZona de evasão, centro escolhido, raio 6 m: 1 de defesa; vale somente dentro da área e por 2 rodadas. Zonas hostis não tiram ação; sair do raio elimina o efeito.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G76 6"
+  },
+  {
+    "id": "G77",
+    "name": "Desvio de Ameaça",
+    "specialization": "mobilidade",
+    "kind": "dash",
+    "level": 50,
+    "choice_level": 50,
+    "mana": 200,
+    "reach": 18,
+    "cooldown": 4,
+    "role": "Extrair e amortecer ataques contra aliado",
+    "program": [
+      {
+        "op": "rescue",
+        "distance": 14
+      },
+      {
+        "op": "guard",
+        "amount": 0.5,
+        "charges": 1,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "ally",
+    "description": "Especialização: Mobilidade. Marco: NV50.\nFunção: Extrair e amortecer ataques contra aliado.\nTempo de conjuração: 1 ação principal.\nAlcance: 18 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 200. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nExtrai aliado até 14 m em direção ao conjurador; no próprio conjurador, retira-o da ameaça mais próxima.\nReduz 50% do dano residual de 1 impacto(s); não soma com defesa: vale a maior redução. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G77 eu"
+  },
+  {
+    "id": "G78",
+    "name": "Intercâmbio de Vanguarda",
+    "specialization": "mobilidade",
+    "kind": "push",
+    "level": 65,
+    "choice_level": 65,
+    "mana": 225,
+    "reach": 18,
+    "cooldown": 4,
+    "role": "Trocar posição com inimigo resistente",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.3
+      },
+      {
+        "op": "swap_hostile",
+        "save": "D"
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "uses_movement": true,
+    "target_mode": "enemy",
+    "description": "Especialização: Mobilidade. Marco: NV65.\nFunção: Trocar posição com inimigo resistente.\nTempo de conjuração: 1 ação principal e movimento disponível.\nAlcance: 18 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 225. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nAtaque: 30% do dano mágico comum.\nTroca posição com inimigo após resistência de D. Resistência d20 + D + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G78 1"
+  },
+  {
+    "id": "G79",
+    "name": "Ataque e Retirada",
+    "specialization": "mobilidade",
+    "kind": "strike",
+    "level": 65,
+    "choice_level": 65,
+    "mana": 225,
+    "reach": 20,
+    "cooldown": 4,
+    "role": "Golpear e sair da resposta física",
+    "program": [
+      {
+        "op": "attack",
+        "scale": 0.85
+      },
+      {
+        "op": "retreat",
+        "distance": 10
+      },
+      {
+        "op": "cover",
+        "amount": 1,
+        "charges": 1,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "uses_movement": true,
+    "target_mode": "enemy",
+    "description": "Especialização: Mobilidade. Marco: NV65.\nFunção: Golpear e sair da resposta física.\nTempo de conjuração: 1 ação principal e movimento disponível.\nAlcance: 20 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 225. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAtaque: 85% do dano mágico comum.\nApós atacar, recua até 10 m; exige movimento livre.\n+1 nas defesas, teto combinado +2; 1 acerto(s) ou prazo. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G79 1"
+  },
+  {
+    "id": "G80",
+    "name": "Ponte de Evacuação",
+    "specialization": "mobilidade",
+    "kind": "dash",
+    "level": 80,
+    "choice_level": 80,
+    "mana": 275,
+    "reach": 20,
+    "cooldown": 4,
+    "role": "Trazer até três aliados para perto",
+    "program": [
+      {
+        "op": "rescue",
+        "distance": 18
+      },
+      {
+        "op": "ward",
+        "scale": 0.5,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "allies",
+    "targets": 3,
+    "radius": 10,
+    "description": "Especialização: Mobilidade. Marco: NV80.\nFunção: Trazer até três aliados para perto.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: grupo ou aliados aN separados por vírgula; máximo 3; separação máxima 10 m.\nCusto de mana: 275. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nExtrai aliado até 18 m em direção ao conjurador; no próprio conjurador, retira-o da ameaça mais próxima.\nEscudo de (100 + 100P) × 0.5, 1 impacto(s). Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G80 grupo"
+  },
+  {
+    "id": "G81",
+    "name": "Fenda de Avanço",
+    "specialization": "mobilidade",
+    "kind": "dash",
+    "level": 80,
+    "choice_level": 80,
+    "mana": 225,
+    "reach": 12,
+    "cooldown": 4,
+    "role": "Romper contenção própria e reposicionar",
+    "program": [
+      {
+        "op": "cleanse",
+        "types": [
+          "root",
+          "slow"
+        ]
+      },
+      {
+        "op": "move",
+        "bonus": 12
+      }
+    ],
+    "action": "movement",
+    "version": 2,
+    "target_mode": "position",
+    "escape_root": true,
+    "description": "Especialização: Mobilidade. Marco: NV80.\nFunção: Romper contenção própria e reposicionar.\nTempo de conjuração: 1 movimento do turno, preserva a ação principal.\nAlcance: movimento normal + 12 m; destino absoluto no mapa.\nAlvos: coordenada inteira entre -30 e 30.\nCusto de mana: 225. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nRemove contenção, lentidão; não altera internação/morte. Prazo: até o fim da rodada de aplicação + 1.\nUsa o movimento do turno com 12 m adicionais; preserva a ação principal.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G81 6"
+  },
+  {
+    "id": "G82",
+    "name": "Assalto Coordenado",
+    "specialization": "mobilidade",
+    "kind": "strike",
+    "level": 100,
+    "choice_level": 100,
+    "mana": 400,
+    "reach": 24,
+    "cooldown": 6,
+    "role": "Abrir ofensiva conjunta sem ações extras",
+    "program": [
+      {
+        "op": "approach",
+        "distance": 22
+      },
+      {
+        "op": "attack",
+        "scale": 1.2
+      },
+      {
+        "op": "rally",
+        "amount": 0.2,
+        "charges": 1,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "uses_movement": true,
+    "limit": 1,
+    "target_mode": "enemy",
+    "description": "Especialização: Mobilidade. Marco: NV100.\nFunção: Abrir ofensiva conjunta sem ações extras.\nTempo de conjuração: 1 ação principal e movimento disponível.\nAlcance: 24 m.\nAlvos: inimigo identificado pelo número.\nCusto de mana: 400. Recarga: 6 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nAvança até 22 m, ficando a 2 m do alvo; exige movimento livre.\nAtaque: 120% do dano mágico comum.\nAliados a 8 m ganham +20% bruto na próxima tentativa, sem ação extra.\nLimites: Uma utilização desta técnica por expedição. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G82 1"
+  },
+  {
+    "id": "G83",
+    "name": "Retirada Impossível",
+    "specialization": "mobilidade",
+    "kind": "dash",
+    "level": 100,
+    "choice_level": 100,
+    "mana": 400,
+    "reach": 24,
+    "cooldown": 6,
+    "role": "Libertar e reunir aliados sob pressão",
+    "program": [
+      {
+        "op": "cleanse",
+        "types": [
+          "root",
+          "slow"
+        ]
+      },
+      {
+        "op": "rescue",
+        "distance": 22
+      },
+      {
+        "op": "guard",
+        "amount": 0.4,
+        "charges": 2,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "allies",
+    "targets": 3,
+    "radius": 12,
+    "limit": 1,
+    "description": "Especialização: Mobilidade. Marco: NV100.\nFunção: Libertar e reunir aliados sob pressão.\nTempo de conjuração: 1 ação principal.\nAlcance: 24 m.\nAlvos: grupo ou aliados aN separados por vírgula; máximo 3; separação máxima 12 m.\nCusto de mana: 400. Recarga: 6 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nRemove contenção, lentidão; não altera internação/morte. Prazo: até o fim da rodada de aplicação + 1.\nExtrai aliado até 22 m em direção ao conjurador; no próprio conjurador, retira-o da ameaça mais próxima.\nReduz 40% do dano residual de 2 impacto(s); não soma com defesa: vale a maior redução. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Uma utilização desta técnica por expedição. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G83 grupo"
+  },
+  {
+    "id": "G84",
+    "name": "Sutura e Limpeza",
+    "specialization": "recuperacao",
+    "kind": "heal",
+    "level": 5,
+    "choice_level": 5,
+    "mana": 150,
+    "reach": 15,
+    "cooldown": 3,
+    "role": "Curar e retirar dano persistente mágico",
+    "program": [
+      {
+        "op": "heal",
+        "scale": 1
+      },
+      {
+        "op": "cleanse",
+        "types": [
+          "dot"
+        ]
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "recovery": true,
+    "target_mode": "ally",
+    "description": "Especialização: Recuperação. Marco: NV5.\nFunção: Curar e retirar dano persistente mágico.\nTempo de conjuração: 1 ação principal.\nAlcance: 15 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 150. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nCura (100 + 50P) × 1; somente consciente.\nRemove dano mágico gradual; não altera internação/morte. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Consome recuperação do limite compartilhado por conjurador: 1 até NV34, 2 em NV35–79 e 3 no NV80+. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G84 eu"
+  },
+  {
+    "id": "G85",
+    "name": "Reserva Vital",
+    "specialization": "recuperacao",
+    "kind": "ward",
+    "level": 5,
+    "choice_level": 5,
+    "mana": 125,
+    "reach": 15,
+    "cooldown": 3,
+    "role": "Proteger e restaurar aos poucos",
+    "program": [
+      {
+        "op": "ward",
+        "scale": 0.5,
+        "duration": 2
+      },
+      {
+        "op": "regen",
+        "scale": 0.35,
+        "charges": 2,
+        "duration": 3
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "recovery": true,
+    "target_mode": "ally",
+    "description": "Especialização: Recuperação. Marco: NV5.\nFunção: Proteger e restaurar aos poucos.\nTempo de conjuração: 1 ação principal.\nAlcance: 15 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 125. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nEscudo de (100 + 100P) × 0.5, 1 impacto(s). Prazo: até o fim da rodada de aplicação + 1.\nRestaura (100 + 50P) × 0.35 por turno próprio, 2 vezes; para se incapacitado. Prazo: até o fim da rodada de aplicação + 2.\nLimites: Consome recuperação do limite compartilhado por conjurador: 1 até NV34, 2 em NV35–79 e 3 no NV80+. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G85 eu"
+  },
+  {
+    "id": "G86",
+    "name": "Tratamento de Choque",
+    "specialization": "recuperacao",
+    "kind": "heal",
+    "level": 10,
+    "choice_level": 10,
+    "mana": 175,
+    "reach": 15,
+    "cooldown": 3,
+    "role": "Retomar aliado ferido e desacelerado",
+    "program": [
+      {
+        "op": "heal",
+        "scale": 1.15
+      },
+      {
+        "op": "cleanse",
+        "types": [
+          "slow",
+          "root"
+        ]
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "recovery": true,
+    "target_mode": "ally",
+    "description": "Especialização: Recuperação. Marco: NV10.\nFunção: Retomar aliado ferido e desacelerado.\nTempo de conjuração: 1 ação principal.\nAlcance: 15 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 175. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nCura (100 + 50P) × 1.15; somente consciente.\nRemove lentidão, contenção; não altera internação/morte. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Consome recuperação do limite compartilhado por conjurador: 1 até NV34, 2 em NV35–79 e 3 no NV80+. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G86 eu"
+  },
+  {
+    "id": "G87",
+    "name": "Transfusão de Mana",
+    "specialization": "recuperacao",
+    "kind": "ward",
+    "level": 10,
+    "choice_level": 10,
+    "mana": 200,
+    "reach": 12,
+    "cooldown": 4,
+    "role": "Devolver reserva a um aliado",
+    "program": [
+      {
+        "op": "mana",
+        "amount": 100
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "limit": 1,
+    "ally_only": true,
+    "target_mode": "ally",
+    "description": "Especialização: Recuperação. Marco: NV10.\nFunção: Devolver reserva a um aliado.\nTempo de conjuração: 1 ação principal.\nAlcance: 12 m.\nAlvos: outro aliado consciente (aN).\nCusto de mana: 200. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nOutro aliado recupera até 100 mana; nunca cria mana líquida.\nLimites: Uma utilização desta técnica por expedição. Exige outro aliado; indisponível na Arena 1×1. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G87 a2"
+  },
+  {
+    "id": "G88",
+    "name": "Triagem Compartilhada",
+    "specialization": "recuperacao",
+    "kind": "heal",
+    "level": 20,
+    "choice_level": 20,
+    "mana": 225,
+    "reach": 15,
+    "cooldown": 4,
+    "role": "Tratar dois aliados próximos",
+    "program": [
+      {
+        "op": "heal",
+        "scale": 0.75
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "allies",
+    "targets": 2,
+    "radius": 6,
+    "recovery": true,
+    "description": "Especialização: Recuperação. Marco: NV20.\nFunção: Tratar dois aliados próximos.\nTempo de conjuração: 1 ação principal.\nAlcance: 15 m.\nAlvos: grupo ou aliados aN separados por vírgula; máximo 2; separação máxima 6 m.\nCusto de mana: 225. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nCura (100 + 50P) × 0.75; somente consciente.\nLimites: Consome recuperação do limite compartilhado por conjurador: 1 até NV34, 2 em NV35–79 e 3 no NV80+. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G88 grupo"
+  },
+  {
+    "id": "G89",
+    "name": "Amparo Purificante",
+    "specialization": "recuperacao",
+    "kind": "ward",
+    "level": 20,
+    "choice_level": 20,
+    "mana": 175,
+    "reach": 16,
+    "cooldown": 3,
+    "role": "Retirar prejuízo ofensivo e proteger",
+    "program": [
+      {
+        "op": "cleanse",
+        "types": [
+          "accuracy_down",
+          "weaken",
+          "range_lock"
+        ]
+      },
+      {
+        "op": "ward",
+        "scale": 0.8,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "ally",
+    "description": "Especialização: Recuperação. Marco: NV20.\nFunção: Retirar prejuízo ofensivo e proteger.\nTempo de conjuração: 1 ação principal.\nAlcance: 16 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 175. Recarga: 3 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nRemove precisão reduzida, ofensiva reduzida, alcance limitado; não altera internação/morte. Prazo: até o fim da rodada de aplicação + 1.\nEscudo de (100 + 100P) × 0.8, 1 impacto(s). Prazo: até o fim da rodada de aplicação + 1.\nLimites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G89 eu"
+  },
+  {
+    "id": "G90",
+    "name": "Recomposição de Emergência",
+    "specialization": "recuperacao",
+    "kind": "heal",
+    "level": 35,
+    "choice_level": 35,
+    "mana": 250,
+    "reach": 18,
+    "cooldown": 4,
+    "role": "Priorizar aliado abaixo de metade do HP",
+    "program": [
+      {
+        "op": "heal",
+        "scale": 1.2,
+        "condition": "wounded",
+        "bonus": 0.6
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "recovery": true,
+    "target_mode": "ally",
+    "description": "Especialização: Recuperação. Marco: NV35.\nFunção: Priorizar aliado abaixo de metade do HP.\nTempo de conjuração: 1 ação principal.\nAlcance: 18 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 250. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nCura (100 + 50P) × 1.2; bônus de escala 0.6 se o alvo tiver até 50% de HP; somente consciente.\nLimites: Consome recuperação do limite compartilhado por conjurador: 1 até NV34, 2 em NV35–79 e 3 no NV80+. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G90 eu"
+  },
+  {
+    "id": "G91",
+    "name": "Vigília Restauradora",
+    "specialization": "recuperacao",
+    "kind": "heal",
+    "level": 35,
+    "choice_level": 35,
+    "mana": 225,
+    "reach": 18,
+    "cooldown": 4,
+    "role": "Sustentar cura em três turnos próprios",
+    "program": [
+      {
+        "op": "regen",
+        "scale": 0.6,
+        "charges": 3,
+        "duration": 4
+      },
+      {
+        "op": "cleanse",
+        "types": [
+          "dot"
+        ]
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "recovery": true,
+    "target_mode": "ally",
+    "description": "Especialização: Recuperação. Marco: NV35.\nFunção: Sustentar cura em três turnos próprios.\nTempo de conjuração: 1 ação principal.\nAlcance: 18 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 225. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nRestaura (100 + 50P) × 0.6 por turno próprio, 3 vezes; para se incapacitado. Prazo: até o fim da rodada de aplicação + 3.\nRemove dano mágico gradual; não altera internação/morte. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Consome recuperação do limite compartilhado por conjurador: 1 até NV34, 2 em NV35–79 e 3 no NV80+. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G91 eu"
+  },
+  {
+    "id": "G92",
+    "name": "Resposta Vital",
+    "specialization": "recuperacao",
+    "kind": "heal",
+    "level": 50,
+    "choice_level": 50,
+    "mana": 275,
+    "reach": 20,
+    "cooldown": 4,
+    "role": "Restaurar quem sobreviver aos próximos impactos",
+    "program": [
+      {
+        "op": "heal",
+        "scale": 0.5
+      },
+      {
+        "op": "mend",
+        "scale": 0.6,
+        "charges": 2,
+        "duration": 3
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "recovery": true,
+    "target_mode": "ally",
+    "description": "Especialização: Recuperação. Marco: NV50.\nFunção: Restaurar quem sobreviver aos próximos impactos.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 275. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nCura (100 + 50P) × 0.5; somente consciente.\nApós perder HP sem ficar incapacitado, restaura (100 + 50P) × 0.6; 2 impacto(s), sem reviver. Prazo: até o fim da rodada de aplicação + 2.\nLimites: Consome recuperação do limite compartilhado por conjurador: 1 até NV34, 2 em NV35–79 e 3 no NV80+. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G92 eu"
+  },
+  {
+    "id": "G93",
+    "name": "Escudo de Convalescença",
+    "specialization": "recuperacao",
+    "kind": "ward",
+    "level": 50,
+    "choice_level": 50,
+    "mana": 250,
+    "reach": 18,
+    "cooldown": 4,
+    "role": "Manter aliado tratado sob proteção",
+    "program": [
+      {
+        "op": "heal",
+        "scale": 0.7
+      },
+      {
+        "op": "ward",
+        "scale": 1,
+        "charges": 2,
+        "duration": 2
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "recovery": true,
+    "target_mode": "ally",
+    "description": "Especialização: Recuperação. Marco: NV50.\nFunção: Manter aliado tratado sob proteção.\nTempo de conjuração: 1 ação principal.\nAlcance: 18 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 250. Recarga: 4 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nCura (100 + 50P) × 0.7; somente consciente.\nEscudo de (100 + 100P) × 1, 2 impacto(s). Prazo: até o fim da rodada de aplicação + 1.\nLimites: Consome recuperação do limite compartilhado por conjurador: 1 até NV34, 2 em NV35–79 e 3 no NV80+. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G93 eu"
+  },
+  {
+    "id": "G94",
+    "name": "Círculo de Recuperação",
+    "specialization": "recuperacao",
+    "kind": "heal",
+    "level": 65,
+    "choice_level": 65,
+    "mana": 325,
+    "reach": 20,
+    "cooldown": 5,
+    "role": "Tratar três aliados sem reviver",
+    "program": [
+      {
+        "op": "heal",
+        "scale": 0.8
+      },
+      {
+        "op": "cleanse",
+        "types": [
+          "dot"
+        ]
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "allies",
+    "targets": 3,
+    "radius": 8,
+    "recovery": true,
+    "description": "Especialização: Recuperação. Marco: NV65.\nFunção: Tratar três aliados sem reviver.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: grupo ou aliados aN separados por vírgula; máximo 3; separação máxima 8 m.\nCusto de mana: 325. Recarga: 5 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nCura (100 + 50P) × 0.8; somente consciente.\nRemove dano mágico gradual; não altera internação/morte. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Consome recuperação do limite compartilhado por conjurador: 1 até NV34, 2 em NV35–79 e 3 no NV80+. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G94 grupo"
+  },
+  {
+    "id": "G95",
+    "name": "Reposição Assistida",
+    "specialization": "recuperacao",
+    "kind": "ward",
+    "level": 65,
+    "choice_level": 65,
+    "mana": 300,
+    "reach": 18,
+    "cooldown": 5,
+    "role": "Dar reserva e liberar ataque enfraquecido",
+    "program": [
+      {
+        "op": "mana",
+        "amount": 150
+      },
+      {
+        "op": "cleanse",
+        "types": [
+          "weaken",
+          "accuracy_down"
+        ]
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "limit": 1,
+    "ally_only": true,
+    "target_mode": "ally",
+    "description": "Especialização: Recuperação. Marco: NV65.\nFunção: Dar reserva e liberar ataque enfraquecido.\nTempo de conjuração: 1 ação principal.\nAlcance: 18 m.\nAlvos: outro aliado consciente (aN).\nCusto de mana: 300. Recarga: 5 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nOutro aliado recupera até 150 mana; nunca cria mana líquida.\nRemove ofensiva reduzida, precisão reduzida; não altera internação/morte. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Uma utilização desta técnica por expedição. Exige outro aliado; indisponível na Arena 1×1. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G95 a2"
+  },
+  {
+    "id": "G96",
+    "name": "Restabelecimento Profundo",
+    "specialization": "recuperacao",
+    "kind": "heal",
+    "level": 80,
+    "choice_level": 80,
+    "mana": 350,
+    "reach": 22,
+    "cooldown": 5,
+    "role": "Curar alvo sob múltiplas condições",
+    "program": [
+      {
+        "op": "heal",
+        "scale": 1.5,
+        "condition": "debuffed",
+        "bonus": 0.5
+      },
+      {
+        "op": "cleanse",
+        "types": [
+          "dot",
+          "slow",
+          "root",
+          "weaken",
+          "accuracy_down",
+          "range_lock"
+        ]
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "recovery": true,
+    "target_mode": "ally",
+    "description": "Especialização: Recuperação. Marco: NV80.\nFunção: Curar alvo sob múltiplas condições.\nTempo de conjuração: 1 ação principal.\nAlcance: 22 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 350. Recarga: 5 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nCura (100 + 50P) × 1.5; bônus de escala 0.5 se o alvo estiver sob condição negativa; somente consciente.\nRemove dano mágico gradual, lentidão, contenção, ofensiva reduzida, precisão reduzida, alcance limitado; não altera internação/morte. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Consome recuperação do limite compartilhado por conjurador: 1 até NV34, 2 em NV35–79 e 3 no NV80+. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G96 eu"
+  },
+  {
+    "id": "G97",
+    "name": "Sustento da Retaguarda",
+    "specialization": "recuperacao",
+    "kind": "ward",
+    "level": 80,
+    "choice_level": 80,
+    "mana": 325,
+    "reach": 20,
+    "cooldown": 5,
+    "role": "Proteger grupo e recuperar em dois turnos",
+    "program": [
+      {
+        "op": "ward",
+        "scale": 0.7,
+        "duration": 2
+      },
+      {
+        "op": "regen",
+        "scale": 0.45,
+        "charges": 2,
+        "duration": 3
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "allies",
+    "targets": 3,
+    "radius": 8,
+    "recovery": true,
+    "description": "Especialização: Recuperação. Marco: NV80.\nFunção: Proteger grupo e recuperar em dois turnos.\nTempo de conjuração: 1 ação principal.\nAlcance: 20 m.\nAlvos: grupo ou aliados aN separados por vírgula; máximo 3; separação máxima 8 m.\nCusto de mana: 325. Recarga: 5 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nEscudo de (100 + 100P) × 0.7, 1 impacto(s). Prazo: até o fim da rodada de aplicação + 1.\nRestaura (100 + 50P) × 0.45 por turno próprio, 2 vezes; para se incapacitado. Prazo: até o fim da rodada de aplicação + 2.\nLimites: Consome recuperação do limite compartilhado por conjurador: 1 até NV34, 2 em NV35–79 e 3 no NV80+. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G97 grupo"
+  },
+  {
+    "id": "G98",
+    "name": "Renovação dos Companheiros",
+    "specialization": "recuperacao",
+    "kind": "heal",
+    "level": 100,
+    "choice_level": 100,
+    "mana": 500,
+    "reach": 24,
+    "cooldown": 6,
+    "role": "Recompor grupo consciente e retirar condições",
+    "program": [
+      {
+        "op": "heal",
+        "scale": 1.3
+      },
+      {
+        "op": "cleanse",
+        "types": [
+          "dot",
+          "slow",
+          "root",
+          "weaken",
+          "accuracy_down",
+          "range_lock"
+        ]
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "target_mode": "allies",
+    "targets": 3,
+    "radius": 10,
+    "recovery": true,
+    "limit": 1,
+    "description": "Especialização: Recuperação. Marco: NV100.\nFunção: Recompor grupo consciente e retirar condições.\nTempo de conjuração: 1 ação principal.\nAlcance: 24 m.\nAlvos: grupo ou aliados aN separados por vírgula; máximo 3; separação máxima 10 m.\nCusto de mana: 500. Recarga: 6 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea.\nEfeito:\nCura (100 + 50P) × 1.3; somente consciente.\nRemove dano mágico gradual, lentidão, contenção, ofensiva reduzida, precisão reduzida, alcance limitado; não altera internação/morte. Prazo: até o fim da rodada de aplicação + 1.\nLimites: Consome recuperação do limite compartilhado por conjurador: 1 até NV34, 2 em NV35–79 e 3 no NV80+. Uma utilização desta técnica por expedição. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G98 grupo"
+  },
+  {
+    "id": "G99",
+    "name": "Pacto de Continuidade",
+    "specialization": "recuperacao",
+    "kind": "ward",
+    "level": 100,
+    "choice_level": 100,
+    "mana": 475,
+    "reach": 22,
+    "cooldown": 6,
+    "role": "Sustentar aliado sem cancelar regras clínicas",
+    "program": [
+      {
+        "op": "heal",
+        "scale": 0.8
+      },
+      {
+        "op": "ward",
+        "scale": 1.3,
+        "charges": 2,
+        "duration": 3
+      },
+      {
+        "op": "regen",
+        "scale": 0.65,
+        "charges": 3,
+        "duration": 4
+      }
+    ],
+    "action": "primary",
+    "version": 2,
+    "recovery": true,
+    "limit": 1,
+    "target_mode": "ally",
+    "description": "Especialização: Recuperação. Marco: NV100.\nFunção: Sustentar aliado sem cancelar regras clínicas.\nTempo de conjuração: 1 ação principal.\nAlcance: 22 m.\nAlvos: você (eu) ou aliado consciente (aN).\nCusto de mana: 475. Recarga: 6 rodada(s), individual por técnica.\nConjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.\nDuração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.\nEfeito:\nCura (100 + 50P) × 0.8; somente consciente.\nEscudo de (100 + 100P) × 1.3, 2 impacto(s). Prazo: até o fim da rodada de aplicação + 2.\nRestaura (100 + 50P) × 0.65 por turno próprio, 3 vezes; para se incapacitado. Prazo: até o fim da rodada de aplicação + 3.\nLimites: Consome recuperação do limite compartilhado por conjurador: 1 até NV34, 2 em NV35–79 e 3 no NV80+. Uma utilização desta técnica por expedição. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.\nEvolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.\nUso: /usar G99 eu"
+  }
+]

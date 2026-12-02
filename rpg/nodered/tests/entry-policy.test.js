@@ -1,0 +1,7 @@
+const assert=require('node:assert/strict'),vm=require('node:vm'),{patch}=require('../tools/enable_join_approval.cjs');
+const source=`class Controller{async updateMemberAddMode(s,e){return await this.waMonitor.waInstances[s.instanceName].updateMemberAddMode(e)}}
+class Service{async updateMemberAddMode(e){try{return await this.client.groupMemberAddMode(e.groupJid,e.mode),{update:"success",mode:e.mode}}catch(t){throw new f("Error updating member add mode",t.toString())}}}
+class Router{mount(e){this.router.post(this.routerPath("updateMemberAddMode"),...e,async(t,o)=>{let i=await this.groupValidate({request:t,schema:Ip,ClassRef:si,execute:(n,r)=>se.updateMemberAddMode(n,r)});o.status(201).json(i)})}}
+function metadata(o,i){return [{restrict:o.restrict,announce:o.announce,participants:o.participants},{restrict:i.restrict,announce:i.announce,isCommunity:i.isCommunity}];}`;
+const result=patch(source);new vm.Script(result);assert(result.includes('this.routerPath("updateJoinApprovalMode"),...e'));assert(result.includes('enum:["on","off"]'));assert(result.includes('groupJoinApprovalMode(e.groupJid,e.mode)'));assert(result.includes('memberAddMode:o.memberAddMode,joinApprovalMode:o.joinApprovalMode'));assert.equal(patch(result),result);assert.throws(()=>patch('versão incompatível'),/incompatível/);
+console.log('Política de entrada: rota mantém autenticação, valida modo/grupo, usa Baileys nativo, expõe indicadores, instalação idempotente e recusa versão incompatível.');

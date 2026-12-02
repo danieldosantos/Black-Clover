@@ -1,0 +1,7 @@
+const assert=require('node:assert/strict'),{EventEmitter}=require('node:events');
+async function main(){let Type;const RED={settings:{userDir:'/data'},nodes:{registerType:(n,C)=>Type=C,createNode:n=>{EventEmitter.call(n);Object.setPrototypeOf(n,EventEmitter.prototype);n.status=()=>{};}}};require('../runtime/rpg-context-cache')(RED);const node=new Type({});
+ const invoke=cache=>new Promise((resolve,reject)=>{const msg={rpgCache:cache};node.emit('input',msg,result=>resolve(result.rpgCache),reject);});
+ try{const bad=await invoke({operation:'get',key:'bc:rpg:story:test:down',url:'redis://127.0.0.1:1'});assert(!bad.hit);assert(!bad.available);assert(!bad.url);console.log('OK Redis indisponível libera fallback sem expor conexão.');
+ if(process.env.REDIS_URL){const key='bc:rpg:story:test:'+Date.now(),value=JSON.stringify({event_id:'test',version:1});let r=await invoke({operation:'set',key,value,url:process.env.REDIS_URL});assert(r.available);r=await invoke({operation:'get',key,url:process.env.REDIS_URL});assert(r.hit);assert.equal(r.value,value);assert(!r.url);const {createClient}=require('/data/node_modules/redis'),client=createClient({url:process.env.REDIS_URL});client.on('error',()=>{});await client.connect();try{const ttl=await client.ttl(key);assert(ttl>0&&ttl<=1800);await client.del(key);}finally{await client.disconnect();}console.log('OK Redis real: escrita, leitura, TTL 30 minutos e namespace isolado.');}
+ }finally{node.emit('close');}}
+main().catch(e=>{console.error('FAIL cache:',e.message);process.exitCode=1;});

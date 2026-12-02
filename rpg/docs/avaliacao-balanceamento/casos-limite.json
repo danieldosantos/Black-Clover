@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "total_battles": 1000,
+  "seeds": "70901 + scenario_index*10000 + sample_index",
+  "scenarios": [
+    {
+      "id": 0,
+      "levels": [
+        1,
+        20,
+        20,
+        20
+      ],
+      "profile": "equipe_mista",
+      "mode": "referencia",
+      "difficulty": "normal",
+      "samples": 100,
+      "win_rate": 1,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization_rate": 0.93,
+          "deaths": 0,
+          "mean_hp_fraction": 0.024653333333333336
+        },
+        {
+          "level": 20,
+          "hospitalization_rate": 0,
+          "deaths": 0,
+          "mean_hp_fraction": 0.5975183673469385
+        },
+        {
+          "level": 20,
+          "hospitalization_rate": 0,
+          "deaths": 0,
+          "mean_hp_fraction": 0.9040326530612244
+        },
+        {
+          "level": 20,
+          "hospitalization_rate": 0,
+          "deaths": 0,
+          "mean_hp_fraction": 0.9984244897959184
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "levels": [
+        1,
+        20,
+        20,
+        20
+      ],
+      "profile": "equipe_mista",
+      "mode": "referencia",
+      "difficulty": "dificil",
+      "samples": 100,
+      "win_rate": 0.9,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization_rate": 0.4,
+          "deaths": 0,
+          "mean_hp_fraction": 0.08863999999999997
+        },
+        {
+          "level": 20,
+          "hospitalization_rate": 0.13,
+          "deaths": 0,
+          "mean_hp_fraction": 0.08216326530612235
+        },
+        {
+          "level": 20,
+          "hospitalization_rate": 0.13,
+          "deaths": 0,
+          "mean_hp_fraction": 0.2012326530612244
+        },
+        {
+          "level": 20,
+          "hospitalization_rate": 0.1,
+          "deaths": 0,
+          "mean_hp_fraction": 0.6269877551020411
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "levels": [
+        20,
+        50,
+        50,
+        50
+      ],
+      "profile": "equipe_mista",
+      "mode": "referencia",
+      "difficulty": "normal",
+      "samples": 100,
+      "win_rate": 1,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization_rate": 0.48,
+          "deaths": 0,
+          "mean_hp_fraction": 0.01905306122448979
+        },
+        {
+          "level": 50,
+          "hospitalization_rate": 0,
+          "deaths": 0,
+          "mean_hp_fraction": 0.6310126582278486
+        },
+        {
+          "level": 50,
+          "hospitalization_rate": 0,
+          "deaths": 0,
+          "mean_hp_fraction": 0.9546632911392406
+        },
+        {
+          "level": 50,
+          "hospitalization_rate": 0,
+          "deaths": 0,
+          "mean_hp_fraction": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "levels": [
+        20,
+        50,
+        50,
+        50
+      ],
+      "profile": "equipe_mista",
+      "mode": "referencia",
+      "difficulty": "dificil",
+      "samples": 100,
+      "win_rate": 0.8,
+      "participants": [
+        {
+          "level": 20,
+          "hospitalization_rate": 1,
+          "deaths": 0,
+          "mean_hp_fraction": 0
+        },
+        {
+          "level": 50,
+          "hospitalization_rate": 0.28,
+          "deaths": 0,
+          "mean_hp_fraction": 0.1485772151898734
+        },
+        {
+          "level": 50,
+          "hospitalization_rate": 0.25,
+          "deaths": 0,
+          "mean_hp_fraction": 0.3324708860759495
+        },
+        {
+          "level": 50,
+          "hospitalization_rate": 0.22,
+          "deaths": 0,
+          "mean_hp_fraction": 0.6501164556962026
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "profile": "equipe_mista",
+      "mode": "referencia",
+      "difficulty": "normal",
+      "samples": 100,
+      "win_rate": 1,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization_rate": 0.87,
+          "deaths": 0,
+          "mean_hp_fraction": 0.016640000000000005
+        },
+        {
+          "level": 20,
+          "hospitalization_rate": 0.33,
+          "deaths": 0,
+          "mean_hp_fraction": 0.24603265306122438
+        },
+        {
+          "level": 50,
+          "hospitalization_rate": 0,
+          "deaths": 0,
+          "mean_hp_fraction": 0.8829316455696204
+        },
+        {
+          "level": 100,
+          "hospitalization_rate": 0,
+          "deaths": 0,
+          "mean_hp_fraction": 1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "levels": [
+        1,
+        20,
+        50,
+        100
+      ],
+      "profile": "equipe_mista",
+      "mode": "referencia",
+      "difficulty": "dificil",
+      "samples": 100,
+      "win_rate": 1,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization_rate": 0.56,
+          "deaths": 0,
+          "mean_hp_fraction": 0.008213333333333343
+        },
+        {
+          "level": 20,
+          "hospitalization_rate": 0.61,
+          "deaths": 0,
+          "mean_hp_fraction": 0.03592653061224491
+        },
+        {
+          "level": 50,
+          "hospitalization_rate": 0,
+          "deaths": 0,
+          "mean_hp_fraction": 0.22531139240506326
+        },
+        {
+          "level": 100,
+          "hospitalization_rate": 0,
+          "deaths": 0,
+          "mean_hp_fraction": 0.9342542635658913
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "levels": [
+        1,
+        100
+      ],
+      "profile": "equipe_mista",
+      "mode": "referencia",
+      "difficulty": "normal",
+      "samples": 100,
+      "win_rate": 1,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization_rate": 0.94,
+          "deaths": 0,
+          "mean_hp_fraction": 0.0020800000000000003
+        },
+        {
+          "level": 100,
+          "hospitalization_rate": 0,
+          "deaths": 0,
+          "mean_hp_fraction": 0.9517333333333332
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "levels": [
+        1,
+        100
+      ],
+      "profile": "equipe_mista",
+      "mode": "referencia",
+      "difficulty": "dificil",
+      "samples": 100,
+      "win_rate": 1,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization_rate": 1,
+          "deaths": 0,
+          "mean_hp_fraction": 0
+        },
+        {
+          "level": 100,
+          "hospitalization_rate": 0,
+          "deaths": 0,
+          "mean_hp_fraction": 0.8274108527131783
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "levels": [
+        1,
+        100,
+        100,
+        100
+      ],
+      "profile": [
+        "destruicao",
+        "fisico",
+        "fisico",
+        "protecao"
+      ],
+      "mode": [
+        "sem_treino",
+        "todos_5",
+        "todos_5",
+        "todos_5"
+      ],
+      "difficulty": "normal",
+      "samples": 100,
+      "win_rate": 1,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization_rate": 1,
+          "deaths": 0,
+          "mean_hp_fraction": 0
+        },
+        {
+          "level": 100,
+          "hospitalization_rate": 0.02,
+          "deaths": 0,
+          "mean_hp_fraction": 0.518502325581395
+        },
+        {
+          "level": 100,
+          "hospitalization_rate": 0,
+          "deaths": 0,
+          "mean_hp_fraction": 0.9527503875968995
+        },
+        {
+          "level": 100,
+          "hospitalization_rate": 0,
+          "deaths": 0,
+          "mean_hp_fraction": 1
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "levels": [
+        1,
+        100,
+        100,
+        100
+      ],
+      "profile": [
+        "destruicao",
+        "fisico",
+        "fisico",
+        "protecao"
+      ],
+      "mode": [
+        "sem_treino",
+        "todos_5",
+        "todos_5",
+        "todos_5"
+      ],
+      "difficulty": "dificil",
+      "samples": 100,
+      "win_rate": 0.91,
+      "participants": [
+        {
+          "level": 1,
+          "hospitalization_rate": 1,
+          "deaths": 0,
+          "mean_hp_fraction": 0
+        },
+        {
+          "level": 100,
+          "hospitalization_rate": 0.45,
+          "deaths": 0,
+          "mean_hp_fraction": 0.18230387596899209
+        },
+        {
+          "level": 100,
+          "hospitalization_rate": 0.17,
+          "deaths": 0,
+          "mean_hp_fraction": 0.5738325581395354
+        },
+        {
+          "level": 100,
+          "hospitalization_rate": 0.09,
+          "deaths": 0,
+          "mean_hp_fraction": 0.8559782945736434
+        }
+      ]
+    }
+  ],
+  "boundary_reproducer": {
+    "seed": 21211108,
+    "scenario": 95,
+    "max_enemy_position": 34,
+    "player_allowed_positions": [
+      -30,
+      30
+    ],
+    "setup": {
+      "levels": [
+        20
+      ],
+      "profile": "fisico",
+      "mode": "referencia",
+      "difficulty": "dificil"
+    }
+  }
+}

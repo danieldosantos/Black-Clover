@@ -1,0 +1,209 @@
+{
+  "date": "2026-11-26",
+  "category": "AF051–AF065",
+  "local_suites": [
+    {
+      "name": "rules",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "arena",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "dungeons",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "dungeon-waves",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "magic-conditions",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "unique-magic-hooks",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "all-magic-effects-v2",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "specialization-tactics-v2",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "creature-tactics",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "choice-menus",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "battle-coherence",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "enemy-voice-memory",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "enemy-reactions",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "turn-notifications",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "surprise",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "epic-criticals",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "grimoire-bonuses",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "devil-contracts",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "items",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "magic-families",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "professions",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "medical",
+      "ok": true,
+      "error": "",
+      "rechecked": true
+    },
+    {
+      "name": "rest-limits",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "dashboard",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "story",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "condition-sources-v2",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "battle-conditions",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "magic-signatures",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "unique-magic",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "magic-catalog",
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "additional_suites": [
+    "individual-affinities",
+    "natural-affinities",
+    "material-affinities",
+    "bodily-affinities",
+    "expression-affinities"
+  ],
+  "expression_controls": 46,
+  "integration": "Node-RED e PostgreSQL isolados, Evolution e IA simulados: custo, lâminas, ataques e deduplicação persistidos; painel autenticado com os 15 atributos validado",
+  "published": {
+    "engines_verified": 4,
+    "functions_compiled": 101,
+    "expression_attributes": 15,
+    "expression_manifestations": 60,
+    "body_attributes_preserved": 12,
+    "body_manifestations_preserved": 48,
+    "material_attributes_preserved": 15,
+    "material_manifestations_preserved": 60,
+    "natural_attributes_preserved": 23,
+    "natural_manifestations_preserved": 92,
+    "levels": [
+      1,
+      30,
+      60,
+      90
+    ],
+    "charged_attack_executed_once": true,
+    "no_inventory_generated": true,
+    "pre_expression_encounters_preserved": true,
+    "announcement": [
+      {
+        "id": "1889",
+        "sent": 1,
+        "attempts": 1,
+        "failed": false,
+        "correct_destination": true
+      }
+    ]
+  },
+  "recent_live_changes_preserved_by_three_way_check": true,
+  "player_book": {
+    "pages": 186,
+    "divisions": 29,
+    "links": 496,
+    "all_60_manifestations_present": true
+  },
+  "sha256": {
+    "rpg/nodered/src/expression-affinities.js": "157adbba85352fc029792ff5da6d0eb40949746d9cf575afc0825fbe8e43db9d",
+    "rpg/nodered/src/expression-affinities-catalog.json": "889ffcd660711e1903657d1d44e7737f768920bcd7af692291f02e6d5e3ebca4",
+    "rpg/nodered/black-clover-completo.json": "64c15d17bcfcfb55ed4f7ca65329d5b83e55eaee1d511b8a5cf5e507774aa1f8",
+    "Livro_do_Jogador_Black_Clover_RPG.pdf": "d1e77e248dd4c95f1a626f55660932172d3c9cec127339a5b015ad71e56ff361"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-21",
+  "release_key": "2026-11-21-narracao-criticos-epicos-v1",
+  "announcement": "dispensado explicitamente pelo usuário nesta entrega",
+  "suites_passed": 13,
+  "compiled_functions": 101,
+  "checks": [
+    "crítico físico e mágico",
+    "arma e atributo reais",
+    "nomes personalizados quando registrados",
+    "jogador e inimigo",
+    "Arena",
+    "resolução depois da reação",
+    "esquiva retira crítico",
+    "absorção completa sem ferimento inventado",
+    "golpe final",
+    "controle sem dano extra",
+    "consultas sem repetir descrição",
+    "sem alterar estado ou sorteios",
+    "deploy sem outbox com dispensa explícita"
+  ],
+  "game_mechanics_changed": false,
+  "external_ai_calls_in_tests": false,
+  "real_game_commands_in_tests": false
+}

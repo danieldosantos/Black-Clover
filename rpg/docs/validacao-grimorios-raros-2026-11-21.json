@@ -1,0 +1,215 @@
+{
+  "date": "2026-11-21",
+  "feature": "grimorios-raros-v1",
+  "enabled": true,
+  "scope": "Novos combates; folhas de fichas existentes preservadas. Um orçamento por atividade inteira, inclusive as três salas de masmorra.",
+  "tests": [
+    {
+      "suite": "grimoire-bonuses",
+      "passed": true
+    },
+    {
+      "suite": "rules",
+      "passed": true
+    },
+    {
+      "suite": "choice-menus",
+      "passed": true
+    },
+    {
+      "suite": "surprise",
+      "passed": true
+    },
+    {
+      "suite": "party-leadership",
+      "passed": true
+    },
+    {
+      "suite": "dungeon-waves",
+      "passed": true
+    },
+    {
+      "suite": "dungeons",
+      "passed": true
+    },
+    {
+      "suite": "dungeon-context",
+      "passed": true
+    },
+    {
+      "suite": "dungeon-inventory-status",
+      "passed": true
+    },
+    {
+      "suite": "quest-selection",
+      "passed": true
+    },
+    {
+      "suite": "objectives",
+      "passed": true
+    },
+    {
+      "suite": "basic-attacks",
+      "passed": true
+    },
+    {
+      "suite": "defense",
+      "passed": true
+    },
+    {
+      "suite": "criticals",
+      "passed": true
+    },
+    {
+      "suite": "epic-criticals",
+      "passed": true
+    },
+    {
+      "suite": "engagement",
+      "passed": true
+    },
+    {
+      "suite": "arena",
+      "passed": true
+    },
+    {
+      "suite": "arena-ranking",
+      "passed": true
+    },
+    {
+      "suite": "arena-announcements",
+      "passed": true
+    },
+    {
+      "suite": "specialization-tactics-v2",
+      "passed": true
+    },
+    {
+      "suite": "specializations",
+      "passed": true
+    },
+    {
+      "suite": "tactics",
+      "passed": true
+    },
+    {
+      "suite": "magic-conditions",
+      "passed": true
+    },
+    {
+      "suite": "combinations",
+      "passed": true
+    },
+    {
+      "suite": "items",
+      "passed": true
+    },
+    {
+      "suite": "spirits",
+      "passed": true
+    },
+    {
+      "suite": "ki-control",
+      "passed": true
+    },
+    {
+      "suite": "rest-limits",
+      "passed": true
+    },
+    {
+      "suite": "professions",
+      "passed": true
+    },
+    {
+      "suite": "material-rewards",
+      "passed": true
+    },
+    {
+      "suite": "festivals",
+      "passed": true
+    },
+    {
+      "suite": "festival-details",
+      "passed": true
+    },
+    {
+      "suite": "story",
+      "passed": true
+    },
+    {
+      "suite": "session-continuity",
+      "passed": true
+    },
+    {
+      "suite": "punishments",
+      "passed": true
+    },
+    {
+      "suite": "moderation",
+      "passed": true
+    },
+    {
+      "suite": "guidance-consistency",
+      "passed": true
+    },
+    {
+      "suite": "random-creation",
+      "passed": true
+    },
+    {
+      "suite": "turn-presentation",
+      "passed": true
+    },
+    {
+      "suite": "weapon-arsenal",
+      "passed": true
+    }
+  ],
+  "additional_validation": [
+    "Sorte após esquiva NPC: dois novos dados, menor resultado, Av cobrado uma vez",
+    "Arena: decisão pelo atacante após reação do adversário, sem duplicar mana ou dano",
+    "Transgressão preservada como gasta entre as três salas de todos os níveis de masmorra",
+    "Bônus habilitado pelo início nativo de quests e fechamento de portais",
+    "Fichas legadas: custo e potência das técnicas básicas/projéteis",
+    "Oferta de sorte persistente: dados originais reutilizados ao recusar; mudanças não concedem nova rolagem gratuita",
+    "Trilha proibida consulta somente conclusões com elegibilidade do personagem"
+  ],
+  "deployment": {
+    "engines_verified": 4,
+    "functions_compiled": 101,
+    "changed_nodes": 41,
+    "backup": "/data/rpg-backups/flows-before-grimorios-raros-1795269732070.json"
+  },
+  "player_book": {
+    "pages": 162,
+    "divisions": 29,
+    "links": 491,
+    "split_document_check": "passed"
+  },
+  "group_descriptions": {
+    "ADVENTURE": {
+      "verified": true,
+      "utf16_length": 2043
+    },
+    "DUNGEON": {
+      "verified": true,
+      "utf16_length": 2021
+    },
+    "ARENA": {
+      "verified": true,
+      "utf16_length": 1851
+    },
+    "GRIMOIRE": {
+      "verified": true,
+      "utf16_length": 1623
+    }
+  },
+  "announcement": {
+    "key": "2026-11-21-grimorios-raros-v1",
+    "outbox_id": 976,
+    "sent": 1,
+    "attempts": 1,
+    "correct_destination": true
+  },
+  "validation_policy": "Estados fictícios, relógio e RNG injetados; sem comandos de jogo em personagens reais ou chamadas a provedores de IA."
+}

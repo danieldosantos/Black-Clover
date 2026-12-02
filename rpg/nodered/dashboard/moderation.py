@@ -1,0 +1,12 @@
+"""Fila durável de exclusão; todos os efeitos vêm de eventos autenticados."""
+def append_moderation(add,function,pg,inject,snippets):
+    cfg=snippets['configuration']
+    inject('moderation-clock','Apagar spam e links · 1 s',260,5480,[['moderation-claim']],repeat='1',once=True)
+    function('moderation-claim','Reservar mensagem para exclusão',650,5480,cfg+"\nif(msg._rpgCfg.MODERATION_ENABLED!=='true'||msg._rpgCfg.SEND_ENABLED!=='true')return null;msg.query='SELECT rpg_claim_moderation_deletion($1::jsonb) AS job';msg.params=[JSON.stringify(Object.fromEntries(Object.entries(msg._rpgCfg).filter(([k])=>k.endsWith('_GROUP_JID'))))];return msg;",[['moderation-claim-pg']])
+    pg('moderation-claim-pg','PostgreSQL · fila de moderação',1010,5480,[['moderation-delete']])
+    function('moderation-delete','Apagar mensagem como administrador',1370,5480,"const job=msg.payload?.[0]?.job;if(!job)return null;msg.moderationJob=job;msg.method='DELETE';msg.url=msg._rpgCfg.EVOLUTION_URL.replace(/\\/$/,'')+'/chat/deleteMessageForEveryone/'+encodeURIComponent(msg._rpgCfg.EVOLUTION_INSTANCE);msg.headers={apikey:msg._rpgCfg.EVOLUTION_API_KEY,'Content-Type':'application/json'};msg.payload=job.key;msg.requestTimeout=15000;return msg;",[['moderation-delete-http']])
+    add('moderation-delete-http','http request','Evolution · apagar spam e links',1750,5480,[['moderation-result']],method='use',ret='obj',paytoqs='ignore',url='',tls='',persist=False,proxy='',insecureHTTPParser=False,authType='',senderr=False,headers=[])
+    function('moderation-result','Registrar exclusão ou falha',650,5600,"const ok=msg.statusCode>=200&&msg.statusCode<300&&!!msg.payload?.key?.id;msg.query='SELECT rpg_finish_moderation_deletion($1,$2,$3)';msg.params=[msg.moderationJob.id,ok,ok?null:'Evolution não confirmou exclusão: HTTP '+(msg.statusCode||0)];delete msg.headers;return msg;",[['moderation-result-pg']])
+    pg('moderation-result-pg','PostgreSQL · resultado da moderação',1010,5600,[[]])
+    add('moderation-catch','catch','Falha de conexão ao apagar mensagem',1750,5600,[['moderation-transport']],scope=['bc-full-moderation-delete-http'],uncaught=False)
+    function('moderation-transport','Reagendar exclusão após falha de conexão',650,5720,"if(!msg.moderationJob)return null;msg.query='SELECT rpg_finish_moderation_deletion($1,false,$2)';msg.params=[msg.moderationJob.id,'Falha de conexão ou tempo de resposta da Evolution'];delete msg.headers;delete msg.error;return msg;",[['moderation-result-pg']])

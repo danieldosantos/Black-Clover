@@ -1,0 +1,1486 @@
+{
+  "version": 1,
+  "levels": [
+    1,
+    30,
+    60,
+    90
+  ],
+  "entries": [
+    {
+      "id": "AF024",
+      "element": "Vidro",
+      "category": "material",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Fragmentação Vítrea",
+          "theme": "cria fragmentos transparentes e pequenos painéis cortantes.",
+          "rule": "Um inimigo resiste com D a fragmentos físicos: magia básica + 25 de dano bruto. Não cria itens de vidro no inventário. Se perder HP e sobreviver, o primeiro movimento entre os fragmentos permite resistência V contra Sangrando por 1 turno (15), sem acumular com outra fonte.",
+          "features": [
+            "material_shards"
+          ],
+          "behavior": {
+            "kind": "glass",
+            "tier": 0
+          },
+          "category": "material",
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Refração Mágica",
+          "theme": "cria painéis que desviam parcialmente ataques luminosos e dificultam a identificação da posição real do usuário.",
+          "rule": "Painéis destrutíveis impõem -2 a ataques mágicos de Luz contra aliados na área e absorvem 30% desses impactos, até 50 por golpe, com reserva de 150.",
+          "features": [
+            "material_light_panels"
+          ],
+          "behavior": {
+            "kind": "glass",
+            "tier": 1
+          },
+          "category": "material",
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Labirinto de Vidro",
+          "theme": "manifesta superfícies reflexivas e corredores transparentes que confundem trajetórias.",
+          "rule": "Três painéis ligados dão cobertura +1 contra tiros e encarecem passagem inimiga em 1 m por metro; remodelar muda um painel sem renovar HP ou prazo.",
+          "features": [
+            "material_glass_maze"
+          ],
+          "behavior": {
+            "kind": "glass",
+            "tier": 2
+          },
+          "category": "material",
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Palácio dos Mil Reflexos",
+          "theme": "cria uma estrutura vítrea extensa, permitindo redirecionar ataques compatíveis e ocultar posições por reflexos.",
+          "rule": "Além dos painéis, até 100 da luz efetivamente absorvida pode ser armazenada. Controle refratar N usa ação e energia armazenada, com resistência D; não copia a magia nem cria contra-ataque gratuito.",
+          "features": [
+            "material_refraction_palace"
+          ],
+          "behavior": {
+            "kind": "glass",
+            "tier": 3
+          },
+          "category": "material",
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF025",
+      "element": "Cristal",
+      "category": "material",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Cristalização",
+          "theme": "cria cristais resistentes para ataques e defesa.",
+          "rule": "Escudo universal de 75 no autor, debitado de uma reserva cristalina de 100.",
+          "features": [
+            "material_crystal_guard"
+          ],
+          "behavior": {
+            "kind": "crystal",
+            "tier": 0
+          },
+          "category": "material",
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Ressonância Cristalina",
+          "theme": "produz cristais que transmitem vibrações e permitem identificar impactos próximos.",
+          "rule": "Reserva defensiva de 150 absorve até 50 por impacto em aliados na área e registra a posição do último impacto; não revela um atacante distante.",
+          "features": [
+            "material_impact_signal"
+          ],
+          "behavior": {
+            "kind": "crystal",
+            "tier": 1
+          },
+          "category": "material",
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Rede de Cristais",
+          "theme": "conecta formações cristalinas para compartilhar energia defensiva e transmitir sinais.",
+          "rule": "Três cristais partilham uma única reserva de 200; controle cristalizar aN entrega até 75 de escudo, descontados da reserva. A mesma energia não é duplicada.",
+          "features": [
+            "material_defense_network"
+          ],
+          "behavior": {
+            "kind": "crystal",
+            "tier": 2
+          },
+          "category": "material",
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Catedral Cristalina",
+          "theme": "manifesta uma estrutura cristalina gigantesca, capaz de sustentar barreiras e redistribuir impactos entre pontos conectados.",
+          "rule": "Três estruturas podem receber até 40% de um impacto aliado, máximo 75 por golpe, perdendo HP real. Controle ancorar N escolhe o cristal receptor; a reserva de 200 para escudos é finita.",
+          "features": [
+            "material_impact_relay"
+          ],
+          "behavior": {
+            "kind": "crystal",
+            "tier": 3
+          },
+          "category": "material",
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF026",
+      "element": "Coríndon",
+      "category": "material",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Dureza Mineral",
+          "theme": "manifesta placas de grande resistência.",
+          "rule": "Uma placa absorve até 80 de um impacto físico, consumindo sua reserva de 100.",
+          "features": [
+            "material_hard_plate"
+          ],
+          "behavior": {
+            "kind": "corundum",
+            "tier": 0
+          },
+          "category": "material",
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Armadura de Coríndon",
+          "theme": "reveste partes do corpo com placas resistentes a perfuração.",
+          "rule": "Placas de reserva 150 amortecem 30% físico, máximo 60 por golpe; contra arma explicitamente perfurante o limite sobe a 80.",
+          "features": [
+            "material_piercing_armor"
+          ],
+          "behavior": {
+            "kind": "corundum",
+            "tier": 1
+          },
+          "category": "material",
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Núcleo Indestrutível",
+          "theme": "concentra proteção em regiões específicas, aumentando a resistência contra golpes diretos.",
+          "rule": "Reserva 200 concentra 45% de proteção no tipo escolhido (fisico ou magico), máximo 80 por impacto. Controle focar muda o tipo; não há invulnerabilidade.",
+          "features": [
+            "material_focused_core"
+          ],
+          "behavior": {
+            "kind": "corundum",
+            "tier": 2
+          },
+          "category": "material",
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Fortaleza Adamantina",
+          "theme": "manifesta uma armadura mineral monumental, com placas substituíveis e grande resistência a impactos.",
+          "rule": "Reserva 240 protege como o núcleo; controle repor eu gasta mais 50 mana além do controle e repõe até 80, uma única vez, sem ultrapassar 240.",
+          "features": [
+            "material_replaceable_plates"
+          ],
+          "behavior": {
+            "kind": "corundum",
+            "tier": 3
+          },
+          "category": "material",
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF027",
+      "element": "Ferro",
+      "category": "material",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Forja Instantânea",
+          "theme": "cria pequenas ferramentas, correntes e armas de ferro mágico.",
+          "rule": "Ferramenta mágica temporária concede +25 bruto a até dois ataques físicos desarmados; controle acorrentar N tenta Agarrado com resistência F por 1 turno. Não concede arma permanente.",
+          "features": [
+            "material_iron_tool"
+          ],
+          "behavior": {
+            "kind": "iron",
+            "tier": 0
+          },
+          "category": "material",
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Arsenal de Ferro",
+          "theme": "produz e movimenta diversas armas simultaneamente.",
+          "rule": "Arsenal concede +50 bruto às próximas três tentativas físicas do autor; arremessar N usa ação, mana e uma carga, com resistência D.",
+          "features": [
+            "material_iron_arsenal"
+          ],
+          "behavior": {
+            "kind": "iron",
+            "tier": 1
+          },
+          "category": "material",
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Legião de Ferro",
+          "theme": "cria construções articuladas, escudos e armamentos controlados pelo usuário.",
+          "rule": "Legião possui estrutura destrutível: modo guarda absorve até 75 por golpe aliado e perde esse HP; modo ataque usa as três cargas ofensivas. Construtos não têm turno próprio.",
+          "features": [
+            "material_iron_legion"
+          ],
+          "behavior": {
+            "kind": "iron",
+            "tier": 2
+          },
+          "category": "material",
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Reino da Forja",
+          "theme": "transforma uma área em uma oficina mágica de ferro, produzindo e remodelando armamentos temporários durante o combate.",
+          "rule": "Oficina pode forjar até três cargas ou remendar a estrutura em até 75 por operação, usando ação e mana; limite de três operações por domínio. Tudo desaparece ao terminar.",
+          "features": [
+            "material_combat_forge"
+          ],
+          "behavior": {
+            "kind": "iron",
+            "tier": 3
+          },
+          "category": "material",
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF028",
+      "element": "Aço",
+      "category": "material",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Têmpera",
+          "theme": "fortalece armas e proteções produzidas por magia.",
+          "rule": "Têmpera prepara +25 bruto para uma tentativa física e reforça em até 25 um escudo temporário próprio existente, sem modificar equipamento permanente.",
+          "features": [
+            "material_temper"
+          ],
+          "behavior": {
+            "kind": "steel",
+            "tier": 0
+          },
+          "category": "material",
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Lâminas Temperadas",
+          "theme": "cria armas de aço com maior resistência e capacidade de corte.",
+          "rule": "Duas tentativas físicas com arma equipada recebem +50 bruto; desarmado recebe +25. Não concede uma arma nova.",
+          "features": [
+            "material_tempered_edges"
+          ],
+          "behavior": {
+            "kind": "steel",
+            "tier": 1
+          },
+          "category": "material",
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Armadura de Guerra",
+          "theme": "manifesta uma armadura articulada e armamentos adaptáveis.",
+          "rule": "Três segmentos podem ser usados em modo defensivo (30% físico, máximo 60) ou ofensivo (+75 bruto físico). Cada tentativa/impacto elegível consome um segmento.",
+          "features": [
+            "material_war_armor"
+          ],
+          "behavior": {
+            "kind": "steel",
+            "tier": 2
+          },
+          "category": "material",
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Cavaleiro de Aço Supremo",
+          "theme": "cria uma armadura de combate completa, capaz de reconfigurar partes defensivas e ofensivas durante a ativação.",
+          "rule": "Quatro segmentos permitem modo hibrido (25% físico ou mágico, máximo 60), ofensivo ou defensivo. Reconfigurar não restaura segmentos consumidos.",
+          "features": [
+            "material_steel_reconfigure"
+          ],
+          "behavior": {
+            "kind": "steel",
+            "tier": 3
+          },
+          "category": "material",
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF029",
+      "element": "Mercúrio",
+      "category": "material",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Metal Líquido",
+          "theme": "manipula pequenas massas de mercúrio mágico.",
+          "rule": "Reserva líquida de 100 assume modo escudo (até 50 por impacto físico) ou lamina (+50 bruto físico por 50 de reserva). Controle capturar usa 50 de reserva e resistência F contra Agarrado.",
+          "features": [
+            "material_liquid_form"
+          ],
+          "behavior": {
+            "kind": "mercury",
+            "tier": 0
+          },
+          "category": "material",
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Corpo Mercurial",
+          "theme": "cria extensões líquidas que envolvem obstáculos e adversários.",
+          "rule": "Reserva 150 acompanha o corpo; mover-se na própria região ignora até 1 m de custo adicional por metro, sem atravessar paredes. Escudo, lâmina e captura compartilham reserva.",
+          "features": [
+            "material_liquid_extensions"
+          ],
+          "behavior": {
+            "kind": "mercury",
+            "tier": 1
+          },
+          "category": "material",
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Mar de Mercúrio",
+          "theme": "controla grandes massas de metal líquido para ataque, defesa e aprisionamento.",
+          "rule": "Região de reserva 250 permite proteger aN com até 75 ou capturar inimigo próximo. Transferências e ataques gastam a mesma massa mágica.",
+          "features": [
+            "material_mercury_sea"
+          ],
+          "behavior": {
+            "kind": "mercury",
+            "tier": 2
+          },
+          "category": "material",
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Soberania Mercurial",
+          "theme": "estabelece uma região de metal líquido controlado, capaz de formar armas, armaduras e estruturas móveis.",
+          "rule": "Reserva 300 pode formar uma estrutura de 100 HP por controle estruturar POS. Até duas estruturas, descontadas da reserva, sem reembolso ao serem destruídas.",
+          "features": [
+            "material_liquid_structures"
+          ],
+          "behavior": {
+            "kind": "mercury",
+            "tier": 3
+          },
+          "category": "material",
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF030",
+      "element": "Bronze",
+      "category": "material",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Liga Defensiva",
+          "theme": "cria peças de bronze resistentes.",
+          "rule": "Reserva de bronze de 100 absorve até 60 de dano físico por golpe.",
+          "features": [
+            "material_bronze_guard"
+          ],
+          "behavior": {
+            "kind": "bronze",
+            "tier": 0
+          },
+          "category": "material",
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Armadura Ressonante",
+          "theme": "utiliza placas metálicas para distribuir impactos e produzir vibrações.",
+          "rule": "Armadura de reserva 150 absorve 25% físico até 60; só a parcela realmente absorvida gera vibração, até 75 armazenados.",
+          "features": [
+            "material_resonant_armor"
+          ],
+          "behavior": {
+            "kind": "bronze",
+            "tier": 1
+          },
+          "category": "material",
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Sinos de Guerra",
+          "theme": "manifesta grandes estruturas de bronze que propagam ondas de choque por vibração.",
+          "rule": "Sinos destrutíveis registram dano efetivo recebido por aliados na região, até 100. Controle ressoar N usa até 75 da vibração e permite resistência V; sem retaliação automática.",
+          "features": [
+            "material_war_bells"
+          ],
+          "behavior": {
+            "kind": "bronze",
+            "tier": 2
+          },
+          "category": "material",
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Templo de Bronze",
+          "theme": "estabelece uma estrutura ressonante que transforma impactos recebidos em ondas defensivas ou ofensivas limitadas.",
+          "rule": "Templo permite ressoar ou pulso aN: a energia armazenada vira dano ou escudo de até 100, nunca ambos. Danos devolvidos e dano gradual não realimentam vibrações.",
+          "features": [
+            "material_resonant_temple"
+          ],
+          "behavior": {
+            "kind": "bronze",
+            "tier": 3
+          },
+          "category": "material",
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF031",
+      "element": "Cobre",
+      "category": "material",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Condução Metálica",
+          "theme": "cria fios de cobre capazes de conduzir energia mágica compatível.",
+          "rule": "Fio preparado transfere até 50 de mana própria a outro aliado conectado, com perda de 20%, além do custo do controle. Não cria mana.",
+          "features": [
+            "material_copper_wire"
+          ],
+          "behavior": {
+            "kind": "copper",
+            "tier": 0
+          },
+          "category": "material",
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Circuito Condutor",
+          "theme": "conecta pontos e aliados para transmitir descargas ou sinais mágicos.",
+          "rule": "Três pontos conduzem sinais e capturam 25% de ataques mágicos de Raio recebidos, até 50 por impacto e 100 armazenados. Controle conduzir N libera energia com perda de 20% e resistência V.",
+          "features": [
+            "material_conducting_circuit"
+          ],
+          "behavior": {
+            "kind": "copper",
+            "tier": 1
+          },
+          "category": "material",
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Rede de Condução",
+          "theme": "cria uma infraestrutura de fios mágicos para direcionar energia entre posições preparadas.",
+          "rule": "Rede permite conectar um ponto adicional, máximo quatro. Carregar eu converte até 50 de mana própria em carga, com perda de 10%; transmissão de mana também perde 10%.",
+          "features": [
+            "material_conducting_network"
+          ],
+          "behavior": {
+            "kind": "copper",
+            "tier": 2
+          },
+          "category": "material",
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Grande Circuito de Cobre",
+          "theme": "estabelece uma rede condutora que redistribui descargas e energia entre pontos conectados, com perdas e limites definidos.",
+          "rule": "Circuito mantém as perdas de 10% e permite isolar aN com energia armazenada: proteção vale somente contra magia de Raio e é consumida. Não reflete ataques ilimitadamente.",
+          "features": [
+            "material_great_circuit"
+          ],
+          "behavior": {
+            "kind": "copper",
+            "tier": 3
+          },
+          "category": "material",
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF032",
+      "element": "Shakudo",
+      "category": "material",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Pátina Protetora",
+          "theme": "reveste superfícies com uma liga mágica que dificulta sua leitura.",
+          "rule": "Pátina remove uma marca automática própria e bloqueia a próxima marca automática ou pigmentação hostil. Não remove nem concede Invisível.",
+          "features": [
+            "material_patina"
+          ],
+          "behavior": {
+            "kind": "shakudo",
+            "tier": 0
+          },
+          "category": "material",
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Camuflagem Metálica",
+          "theme": "altera aparência e reflexão de revestimentos para ocultar objetos ou armamentos.",
+          "rule": "Além da pátina, o primeiro ataque físico contra um alvo ainda não atacado pelo autor ganha +1 no acerto, uma única vez. Equipamentos não ficam invisíveis permanentemente.",
+          "features": [
+            "material_weapon_camouflage"
+          ],
+          "behavior": {
+            "kind": "shakudo",
+            "tier": 1
+          },
+          "category": "material",
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Armadura de Pátina",
+          "theme": "cria uma proteção que dificulta a identificação de suas propriedades mágicas.",
+          "rule": "A primeira tentativa mágica de cada atacante contra o autor sofre -2; após a leitura inicial, aquele atacante não sofre novamente. Placa de camuflagem pode ser destruída.",
+          "features": [
+            "material_opaque_armor"
+          ],
+          "behavior": {
+            "kind": "shakudo",
+            "tier": 2
+          },
+          "category": "material",
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Domínio da Liga Oculta",
+          "theme": "estabelece revestimentos metálicos que confundem análises e ocultam a posição de mecanismos preparados.",
+          "rule": "Estende a leitura difícil aos aliados na região. A primeira tentativa de romper uma estrutura aliada exige teste I; falhar usa a ação. Coordenadas já públicas não são ocultadas do chat.",
+          "features": [
+            "material_hidden_mechanisms"
+          ],
+          "behavior": {
+            "kind": "shakudo",
+            "tier": 3
+          },
+          "category": "material",
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF033",
+      "element": "Ocre Vermelho",
+      "category": "material",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Pigmentação Mágica",
+          "theme": "marca superfícies e adversários com pigmentos persistentes.",
+          "rule": "Resistência D evita pigmento no alvo. Enquanto estiver até 10 m e sem parede entre ele e o autor, o pigmento permite localizar mesmo um alvo Invisível, sem remover a condição.",
+          "features": [
+            "material_pigment"
+          ],
+          "behavior": {
+            "kind": "ochre",
+            "tier": 0
+          },
+          "category": "material",
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Selos Pigmentados",
+          "theme": "utiliza marcas para identificar posições e ativar pequenas manifestações mágicas.",
+          "rule": "Três selos preparados permitem ativar N: consome uma das três doses de tinta e exige resistência D contra 50 de dano mágico.",
+          "features": [
+            "material_pigment_seals"
+          ],
+          "behavior": {
+            "kind": "ochre",
+            "tier": 1
+          },
+          "category": "material",
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Território Marcado",
+          "theme": "conecta símbolos de pigmento e permite efeitos entre pontos preparados.",
+          "rule": "Ativar usa um selo próximo do alvo como origem: magia básica + 25 bruto, resistência D e trajetória desimpedida a partir do selo. Reserva de três doses.",
+          "features": [
+            "material_marked_territory"
+          ],
+          "behavior": {
+            "kind": "ochre",
+            "tier": 2
+          },
+          "category": "material",
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Grande Pintura Carmesim",
+          "theme": "transforma uma região marcada em uma rede de selos, permitindo controle coordenado das superfícies pigmentadas.",
+          "rule": "Pode pintar um ponto novo, máximo quatro, ou transpor N entre selos em até 4 m após resistência D. Cada controle usa uma dose; não renova duração.",
+          "features": [
+            "material_crimson_network"
+          ],
+          "behavior": {
+            "kind": "ochre",
+            "tier": 3
+          },
+          "category": "material",
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF034",
+      "element": "Óleo Negro",
+      "category": "material",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Lubrificação",
+          "theme": "cria superfícies escorregadias que alteram movimentações.",
+          "rule": "Ao percorrer mais de 2 m pelo óleo, inimigos resistem com D contra Caído. Não aplica dano ou incêndio sozinho.",
+          "features": [
+            "material_lubrication"
+          ],
+          "behavior": {
+            "kind": "oil",
+            "tier": 0
+          },
+          "category": "material",
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Fluxo Oleoso",
+          "theme": "espalha óleo mágico por trajetórias e estruturas para acelerar ou dificultar deslocamentos.",
+          "rule": "Aliados percorrem o óleo a meio custo; inimigos gastam 1 m adicional por metro. Travessia aplica marcador de óleo, consumido por uma fonte real de Queimando para drenar 10 mana, sem duplicar queimadura.",
+          "features": [
+            "material_oil_routes"
+          ],
+          "behavior": {
+            "kind": "oil",
+            "tier": 1
+          },
+          "category": "material",
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Mar Negro",
+          "theme": "controla grandes massas de óleo, criando correntes e superfícies instáveis.",
+          "rule": "Duas cargas de corrente permitem escoar N até 3 m após resistência D. Movimento acelerado e escorregamento continuam sujeitos ao orçamento e ao limite por turno.",
+          "features": [
+            "material_oil_current"
+          ],
+          "behavior": {
+            "kind": "oil",
+            "tier": 2
+          },
+          "category": "material",
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Domínio do Petróleo Negro",
+          "theme": "transforma uma região em terreno oleoso manipulável, capaz de transportar objetos e gerar barreiras fluidas.",
+          "rule": "Três volumes são compartilhados entre corrente e modo barreira: este absorve 30% físico, até 75 por golpe, consumindo um volume. Reconfigurar não restaura volumes.",
+          "features": [
+            "material_fluid_barrier"
+          ],
+          "behavior": {
+            "kind": "oil",
+            "tier": 3
+          },
+          "category": "material",
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF035",
+      "element": "Algodão",
+      "category": "material",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Amortecimento",
+          "theme": "produz massas macias que absorvem impactos.",
+          "rule": "Reserva de algodão 100 absorve até 50 de dano físico; pode gastar 50 para amortecer uma aplicação de Caído após a resistência falhar.",
+          "features": [
+            "material_padding"
+          ],
+          "behavior": {
+            "kind": "cotton",
+            "tier": 0
+          },
+          "category": "material",
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Nuvens de Algodão",
+          "theme": "cria plataformas e barreiras flexíveis.",
+          "rule": "Plataformas dão cobertura +1 e evitam gatilhos de chão em travessias totalmente preparadas. Reserva de 150 continua finita.",
+          "features": [
+            "material_cloud_platforms"
+          ],
+          "behavior": {
+            "kind": "cotton",
+            "tier": 1
+          },
+          "category": "material",
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Fortaleza Acolchoada",
+          "theme": "manifesta grandes estruturas capazes de amortecer quedas e golpes.",
+          "rule": "Fortaleza destrutível usa seu próprio HP como acolchoamento: até 75 por impacto físico ou 50 para amortecer uma queda. Romper a estrutura encerra a proteção.",
+          "features": [
+            "material_padded_fortress"
+          ],
+          "behavior": {
+            "kind": "cotton",
+            "tier": 2
+          },
+          "category": "material",
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Céu de Algodão",
+          "theme": "estabelece uma região de nuvens densas e plataformas elásticas, permitindo movimentação e proteção de aliados.",
+          "rule": "Três plataformas partilham o mesmo acolchoamento; flutuar POS usa ação e movimento normal até 6 m, sem voo tridimensional. Acolchoar aN transfere até 75 da reserva para escudo físico.",
+          "features": [
+            "material_cotton_sky"
+          ],
+          "behavior": {
+            "kind": "cotton",
+            "tier": 3
+          },
+          "category": "material",
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF036",
+      "element": "Gel",
+      "category": "material",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Elasticidade",
+          "theme": "cria massas gelatinosas que absorvem impactos.",
+          "rule": "Reserva elástica 120 absorve 20% de dano físico, até 50 por impacto.",
+          "features": [
+            "material_elasticity"
+          ],
+          "behavior": {
+            "kind": "gel",
+            "tier": 0
+          },
+          "category": "material",
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Rebote Gelatinoso",
+          "theme": "utiliza superfícies elásticas para devolver parte da força de impactos.",
+          "rule": "A força física efetivamente absorvida gera até 100 de energia. Rebater N gasta energia e ação, com resistência F; impactos devolvidos não geram nova carga.",
+          "features": [
+            "material_rebound"
+          ],
+          "behavior": {
+            "kind": "gel",
+            "tier": 1
+          },
+          "category": "material",
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Corpo de Gel",
+          "theme": "manifesta uma estrutura maleável que se deforma para amortecer ataques e atravessar aberturas.",
+          "rule": "Corpo acompanha o autor e reduz custos adicionais de terreno dentro da própria região; não atravessa paredes sólidas nem inventa aberturas.",
+          "features": [
+            "material_gel_body"
+          ],
+          "behavior": {
+            "kind": "gel",
+            "tier": 2
+          },
+          "category": "material",
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Domínio Elástico",
+          "theme": "estabelece uma região com superfícies gelatinosas que armazenam e devolvem energia cinética dentro de limites definidos.",
+          "rule": "Região armazena até 100; rebater usa energia em ataque ou impulsionar POS gasta 25 para movimento seguro até 6 m. Cada controle usa ação e não concede movimento extra.",
+          "features": [
+            "material_elastic_domain"
+          ],
+          "behavior": {
+            "kind": "gel",
+            "tier": 3
+          },
+          "category": "material",
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF037",
+      "element": "Muco",
+      "category": "material",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Adesão",
+          "theme": "cria substâncias viscosas que grudam em superfícies.",
+          "rule": "Aderência acrescenta 2 m ao custo para sair da região, em vez de encarecer cada metro. Não arranca equipamento nem tira a ação.",
+          "features": [
+            "material_adhesion"
+          ],
+          "behavior": {
+            "kind": "mucus",
+            "tier": 0
+          },
+          "category": "material",
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Película Protetora",
+          "theme": "reveste corpos e objetos com camadas que amortecem e dificultam agarrões.",
+          "rule": "Película de reserva 100 absorve até 25 físico e pode gastar 50 para impedir uma aplicação de Agarrado após falha na resistência; não bloqueia Contido.",
+          "features": [
+            "material_protective_film"
+          ],
+          "behavior": {
+            "kind": "mucus",
+            "tier": 1
+          },
+          "category": "material",
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Membrana Adaptativa",
+          "theme": "cria revestimentos com diferentes graus de aderência e flexibilidade.",
+          "rule": "Modo deslizante preserva a defesa; modo aderente encarece a saída em 4 m e pode enfraquecer a próxima tentativa física de um atacante corpo a corpo que acertar. Reserva compartilhada de 150.",
+          "features": [
+            "material_adaptive_membrane"
+          ],
+          "behavior": {
+            "kind": "mucus",
+            "tier": 2
+          },
+          "category": "material",
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Matriz Viscosa",
+          "theme": "estabelece uma rede de membranas capazes de prender objetos, absorver impactos e alterar aderência.",
+          "rule": "Três membranas permitem colar N: gasta 50 da reserva 200 e exige resistência F contra Contido por 1 turno, com resistência no fim. Não acumula prisões.",
+          "features": [
+            "material_viscous_matrix"
+          ],
+          "behavior": {
+            "kind": "mucus",
+            "tier": 3
+          },
+          "category": "material",
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF038",
+      "element": "Bolhas",
+      "category": "material",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Bolhas Mágicas",
+          "theme": "cria esferas que transportam pequenos objetos ou amortecem impactos.",
+          "rule": "Três bolhas podem entregar escudo universal de 50; uma é usada inicialmente no aliado mais próximo dentro da região. Não cria nem transfere itens de inventário.",
+          "features": [
+            "material_small_bubbles"
+          ],
+          "behavior": {
+            "kind": "bubbles",
+            "tier": 0
+          },
+          "category": "material",
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Cápsulas Flutuantes",
+          "theme": "envolve aliados ou inimigos em bolhas de contenção temporária.",
+          "rule": "Um inimigo resiste com D à cápsula: Contido por 1 turno, com resistência ao final. A cápsula tem HP e rompê-la liberta somente essa fonte. Em aliado, a cápsula acompanha sua posição e oferece escudo de 75 mais até 50 de absorção por impacto, consumindo os 150 HP da esfera; não aplica Contido ao aliado.",
+          "features": [
+            "material_floating_capsule"
+          ],
+          "behavior": {
+            "kind": "bubbles",
+            "tier": 1
+          },
+          "category": "material",
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "creature",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Esferas de Pressão",
+          "theme": "controla diversas bolhas com pressões internas diferentes, produzindo deslocamentos e barreiras.",
+          "rule": "Três esferas são gastas em proteger aN (75 de escudo) ou pressurizar N (até 2 m, resistência F). Não há ataque autônomo.",
+          "features": [
+            "material_pressure_spheres"
+          ],
+          "behavior": {
+            "kind": "bubbles",
+            "tier": 2
+          },
+          "category": "material",
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Oceano de Esferas",
+          "theme": "estabelece um campo de bolhas interligadas que permite transportar, isolar e reposicionar alvos dentro de limites estabelecidos.",
+          "rule": "Campo de quatro esferas permite isolar N em cápsula ou transportar um alvo já encapsulado em até 4 m, após resistência F para inimigos. Respeita âncoras, paredes e prazo original. A prisão de NV90 dura até 2 turnos, com resistência ao final, permitindo transportar no turno seguinte se ainda estiver contido.",
+          "features": [
+            "material_linked_bubbles"
+          ],
+          "behavior": {
+            "kind": "bubbles",
+            "tier": 3
+          },
+          "category": "material",
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    }
+  ],
+  "condition_sources": {
+    "material_iron_tool": [
+      "agarrado"
+    ],
+    "material_iron_arsenal": [
+      "agarrado"
+    ],
+    "material_iron_legion": [
+      "agarrado"
+    ],
+    "material_combat_forge": [
+      "agarrado"
+    ],
+    "material_liquid_form": [
+      "agarrado"
+    ],
+    "material_liquid_extensions": [
+      "agarrado"
+    ],
+    "material_mercury_sea": [
+      "agarrado"
+    ],
+    "material_liquid_structures": [
+      "agarrado"
+    ],
+    "material_lubrication": [
+      "caido"
+    ],
+    "material_oil_routes": [
+      "caido"
+    ],
+    "material_oil_current": [
+      "caido"
+    ],
+    "material_fluid_barrier": [
+      "caido"
+    ],
+    "material_viscous_matrix": [
+      "contido"
+    ],
+    "material_floating_capsule": [
+      "contido"
+    ],
+    "material_linked_bubbles": [
+      "contido"
+    ],
+    "material_shards": [
+      "sangrando"
+    ]
+  }
+}

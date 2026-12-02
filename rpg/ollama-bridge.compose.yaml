@@ -1,0 +1,17 @@
+services:
+  ollama-bridge:
+    image: nodered/node-red:4.1.1
+    container_name: clover-ollama-bridge
+    restart: unless-stopped
+    network_mode: host
+    entrypoint: [node, /app/ollama-bridge.js]
+    environment:
+      OLLAMA_BRIDGE_BIND: 172.18.0.1
+      OLLAMA_BRIDGE_PORT: '11435'
+    volumes:
+      - ./nodered/runtime/ollama-bridge.js:/app/ollama-bridge.js:ro
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 96m
+    pids_limit: 32

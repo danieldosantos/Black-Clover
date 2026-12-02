@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "AF089",
+      "element": "Papel",
+      "category": "additional",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Folhas Animadas",
+          "rule": "Dois conjuntos de folhas compartilham 100 HP reais. lancar ALVO consome 25 HP de um conjunto para ataque mágico reduzido, com resistência D; guiar N:POS desloca um conjunto até 2 m sem atravessar paredes. Não cria inventário ou ações autônomas.",
+          "theme": "Dois conjuntos de folhas compartilham 100 HP reais. lancar ALVO consome 25 HP de um conjunto para ataque mágico reduzido, com resistência D; guiar N:POS desloca um conjunto até 2 m sem atravessar paredes. Não cria inventário ou ações autônomas.",
+          "features": [
+            "additional_paper_1"
+          ],
+          "category": "additional",
+          "behavior": {
+            "kind": "paper",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Origami Arcano",
+          "rule": "Três origamis dividem 150 HP e começam como folha, ave e escudo. dobrar N:folha, N:ave ou N:escudo troca função sem reparar HP; aves projetam até 12 m, folhas até 6 m. Escudos próximos interceptam 30% físico, máximo 50, consumindo HP do próprio origami. Guiar permite até 4 m.",
+          "theme": "Três origamis dividem 150 HP e começam como folha, ave e escudo. dobrar N:folha, N:ave ou N:escudo troca função sem reparar HP; aves projetam até 12 m, folhas até 6 m. Escudos próximos interceptam 30% físico, máximo 50, consumindo HP do próprio origami. Guiar permite até 4 m.",
+          "features": [
+            "additional_paper_30"
+          ],
+          "category": "additional",
+          "behavior": {
+            "kind": "paper",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Biblioteca de Papel",
+          "rule": "Quatro conjuntos dividem 200 HP, começando como folha, escudo, ponte e laço; centenas de folhas são representadas por esses conjuntos, sem centenas de turnos. Ponte reduz custos adicionais do terreno na região preparada. Laco permite aprisionar N:ALVO por Contido, com D, nova resistência ao fim e custo de 25 HP, mantendo ao menos 1 HP na prisão.",
+          "theme": "Quatro conjuntos dividem 200 HP, começando como folha, escudo, ponte e laço; centenas de folhas são representadas por esses conjuntos, sem centenas de turnos. Ponte reduz custos adicionais do terreno na região preparada. Laco permite aprisionar N:ALVO por Contido, com D, nova resistência ao fim e custo de 25 HP, mantendo ao menos 1 HP na prisão.",
+          "features": [
+            "additional_paper_60"
+          ],
+          "category": "additional",
+          "behavior": {
+            "kind": "paper",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Mundo do Origami",
+          "rule": "Quatro conjuntos dividem 250 HP, começando como folha, ave, escudo e laço, e podem alternar funções. erguer N:POS transforma um conjunto livre em parede de papel em ponto vazio até 4 m, preservando HP; dobrar pode desfazer a parede. Romper uma prisão remove somente sua própria contenção. Sem gerar matéria, recursos permanentes ou ataques gratuitos.",
+          "theme": "Quatro conjuntos dividem 250 HP, começando como folha, ave, escudo e laço, e podem alternar funções. erguer N:POS transforma um conjunto livre em parede de papel em ponto vazio até 4 m, preservando HP; dobrar pode desfazer a parede. Romper uma prisão remove somente sua própria contenção. Sem gerar matéria, recursos permanentes ou ataques gratuitos.",
+          "features": [
+            "additional_paper_90"
+          ],
+          "category": "additional",
+          "behavior": {
+            "kind": "paper",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF090",
+      "element": "Catalisador",
+      "category": "additional",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Amplificação Controlada",
+          "rule": "Duas cargas preparam amplificação de +25 bruto para a próxima tentativa mágica própria paga que tenha rolagem de acerto. Cada amplificação consome 25 mana adicionais do autor da afinidade, mantendo 1. Erro também gasta a carga; físico, afinidade de dano direto, dano gradual e ataque gratuito não recebem bônus.",
+          "theme": "Duas cargas preparam amplificação de +25 bruto para a próxima tentativa mágica própria paga que tenha rolagem de acerto. Cada amplificação consome 25 mana adicionais do autor da afinidade, mantendo 1. Erro também gasta a carga; físico, afinidade de dano direto, dano gradual e ataque gratuito não recebem bônus.",
+          "features": [
+            "additional_catalyst_1"
+          ],
+          "category": "additional",
+          "behavior": {
+            "kind": "catalyst",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Reação Catalítica",
+          "rule": "Três cargas; regular potencia ou precisao escolhe +50 bruto ou +1 na precisão, respeitando o teto comum. Cada tentativa compatível consome 40 mana adicionais do catalisador. Não multiplica dano nem adianta turnos ou recargas; alterar modo não restaura cargas.",
+          "theme": "Três cargas; regular potencia ou precisao escolhe +50 bruto ou +1 na precisão, respeitando o teto comum. Cada tentativa compatível consome 40 mana adicionais do catalisador. Não multiplica dano nem adianta turnos ou recargas; alterar modo não restaura cargas.",
+          "features": [
+            "additional_catalyst_30"
+          ],
+          "category": "additional",
+          "behavior": {
+            "kind": "catalyst",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Catalisação Compartilhada",
+          "rule": "Quatro cargas permitem vincular até três jogadores, incluindo o autor, a até 6 m. vincular grupo conecta os aliados elegíveis em uma ação, dentro desse limite. Uma tentativa mágica paga vinculada recebe +50 bruto ou +1 de precisão, consumindo 50 mana do autor da afinidade, nunca do aliado. A mesma tentativa recebe no máximo um catalisador; ficar fora do alcance suspende o bônus.",
+          "theme": "Quatro cargas permitem vincular até três jogadores, incluindo o autor, a até 6 m. vincular grupo conecta os aliados elegíveis em uma ação, dentro desse limite. Uma tentativa mágica paga vinculada recebe +50 bruto ou +1 de precisão, consumindo 50 mana do autor da afinidade, nunca do aliado. A mesma tentativa recebe no máximo um catalisador; ficar fora do alcance suspende o bônus.",
+          "features": [
+            "additional_catalyst_60"
+          ],
+          "category": "additional",
+          "behavior": {
+            "kind": "catalyst",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Grande Reator Arcano",
+          "rule": "Reator destrutível de 150 HP, cinco cargas e até quatro vínculos na região; vincular grupo prepara os aliados elegíveis em uma ação. Cada amplificação consome 75 mana e 25 HP do reator, mantendo 1 HP e 1 mana, para +75 bruto ou +1 precisão. Autor e beneficiado precisam permanecer na região. Destruir o reator encerra os bônus; nenhum recurso, limite de cura ou ação extra é restaurado.",
+          "theme": "Reator destrutível de 150 HP, cinco cargas e até quatro vínculos na região; vincular grupo prepara os aliados elegíveis em uma ação. Cada amplificação consome 75 mana e 25 HP do reator, mantendo 1 HP e 1 mana, para +75 bruto ou +1 precisão. Autor e beneficiado precisam permanecer na região. Destruir o reator encerra os bônus; nenhum recurso, limite de cura ou ação extra é restaurado.",
+          "features": [
+            "additional_catalyst_90"
+          ],
+          "category": "additional",
+          "behavior": {
+            "kind": "catalyst",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    }
+  ],
+  "condition_sources": {
+    "additional_paper_60": [
+      "contido"
+    ],
+    "additional_paper_90": [
+      "contido"
+    ]
+  }
+}

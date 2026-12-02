@@ -1,0 +1,135 @@
+{
+  "date": "2026-11-21",
+  "version": 2,
+  "registered_sources": 77,
+  "tests": [
+    {
+      "suite": "battle-conditions",
+      "passed": true
+    },
+    {
+      "suite": "rules",
+      "passed": true
+    },
+    {
+      "suite": "arena",
+      "passed": true
+    },
+    {
+      "suite": "dungeon-waves",
+      "passed": true
+    },
+    {
+      "suite": "magic-conditions",
+      "passed": true
+    },
+    {
+      "suite": "unique-magic-hooks",
+      "passed": true
+    },
+    {
+      "suite": "all-magic-effects-v2",
+      "passed": true
+    },
+    {
+      "suite": "specialization-tactics-v2",
+      "passed": true
+    },
+    {
+      "suite": "creature-tactics",
+      "passed": true
+    },
+    {
+      "suite": "choice-menus",
+      "passed": true
+    },
+    {
+      "suite": "battle-coherence",
+      "passed": true
+    },
+    {
+      "suite": "enemy-voice-memory",
+      "passed": true
+    },
+    {
+      "suite": "turn-notifications",
+      "passed": true
+    },
+    {
+      "suite": "surprise",
+      "passed": true
+    },
+    {
+      "suite": "epic-criticals",
+      "passed": true
+    },
+    {
+      "suite": "grimoire-bonuses",
+      "passed": true
+    },
+    {
+      "suite": "devil-contracts",
+      "passed": true
+    },
+    {
+      "suite": "items",
+      "passed": true
+    },
+    {
+      "suite": "magic-families",
+      "passed": true
+    },
+    {
+      "suite": "professions",
+      "passed": true
+    },
+    {
+      "suite": "medical",
+      "passed": true
+    },
+    {
+      "suite": "rest-limits",
+      "passed": true
+    },
+    {
+      "suite": "dashboard",
+      "passed": true
+    },
+    {
+      "suite": "story",
+      "passed": true
+    },
+    {
+      "suite": "condition-sources-v2",
+      "passed": true
+    }
+  ],
+  "isolated_integration": {
+    "passed": true,
+    "scenario": "Comando, persistência/idempotência, menção, tratamento, descarte de aviso antigo e painel, em Node-RED separado com schema temporário e Evolution simulada",
+    "cleanup": "schema próprio removido; retentativa limitada em caso de deadlock no encerramento"
+  },
+  "live": {
+    "engines_verified": 4,
+    "registered_sources": 77,
+    "pure_save_executed": true,
+    "legacy_preserved": true,
+    "functions_compiled": 101,
+    "announcement": [
+      {
+        "id": "1304",
+        "sent": 1,
+        "attempts": 1,
+        "last_error": null,
+        "correct_destination": true
+      }
+    ]
+  },
+  "documents": {
+    "player_book": "Livro_do_Jogador_Black_Clover_RPG.pdf",
+    "technical_manual_unchanged": true,
+    "legacy_automatic_condition_claims_removed": true
+  },
+  "backup": "/data/rpg-backups/flows-before-condicoes-fontes-v-1795308965113.json",
+  "real_gameplay_modified_by_tests": false
+}

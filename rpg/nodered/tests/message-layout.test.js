@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),{formatRpgMessage}=require('../src/message-layout');
+const body='Dano: 375. Mana: 100. Recompensa: 25 ouros.\n/treinar-com BC_YAMI I | Pratico movimentos e concentro a minha percepção sob supervisão.';
+const job={body,narration:'A chama alcança o guardião. Ele permanece de pé.'},before=JSON.stringify(job),message=formatRpgMessage(job);
+assert(message.startsWith('*Cena*\n'));assert(message.includes('\n\n*Registro do RPG*\n'+body));assert.equal(JSON.stringify(job),before);
+const long='O guardião acompanha o movimento dos cavaleiros e permanece junto ao portão, atento ao que acontece diante dele. A equipe observa a estrada enquanto aguarda o próximo movimento registrado. A passagem continua bloqueada e os moradores aguardam no abrigo. Nenhum novo ataque foi realizado.';
+const formatted=formatRpgMessage({body:long});assert(formatted.includes('\n\n'));assert.equal(formatted.replace(/\s+/g,' '),long);
+for(const text of [body,'Erro: mana insuficiente.','https://exemplo.com/rota?a=1&b=2','```\n'+long+'\n```','/comando '+long+' | '+long])assert.equal(formatRpgMessage({body:text}),text);
+const flow=JSON.parse(fs.readFileSync(path.join(__dirname,'../black-clover-completo.json'))),send=flow.find(n=>n.id==='bc-full-send');const run=new Function('msg',"const flow={get(){},set(){}},node={send(){}};\n"+send.func);
+const cfg={EVOLUTION_URL:'http://mock',EVOLUTION_INSTANCE:'teste',EVOLUTION_API_KEY:'fake'};
+let msg=run({_rpgCfg:cfg,rpgDelivery:{job:{...job,jid:'a@g.us'}}});assert.equal(msg.payload.text,message);assert(msg.url.includes('/sendText/'));
+const cached=run({_rpgCfg:cfg,rpgDelivery:{job:{...job,jid:'a@g.us'}},payload:[{cached:{body,narration:job.narration}}]});assert.equal(cached.payload.text,message);
+console.log('Layout WhatsApp: blocos separados, parágrafos legíveis, fatos/comandos intactos, estado imutável e cache consistente OK.');

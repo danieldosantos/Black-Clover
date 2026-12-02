@@ -1,0 +1,42 @@
+{
+  "data": "2026-11-20",
+  "modalidades": [
+    "quests",
+    "missoes_objetivos",
+    "masmorras",
+    "atividades_eventos"
+  ],
+  "materiais": 12,
+  "planos_testados": 3000,
+  "suites_aprovadas": [
+    "material-rewards",
+    "professions",
+    "objectives",
+    "festivals",
+    "dungeon-waves",
+    "items",
+    "trading",
+    "christmas-rewards",
+    "newyear-event",
+    "quest-board",
+    "specialization-tactics-v2"
+  ],
+  "garantias": [
+    "sorteio congelado ao formar",
+    "nao consome RNG de combate",
+    "somente participantes elegiveis",
+    "masmorra entrega somente na conclusao final",
+    "sem premio por derrota ou cancelamento",
+    "sucesso parcial reduz lote",
+    "recibo evita duplicacao",
+    "excedente preservado para recolher-materiais",
+    "atividades anteriores preservadas",
+    "limite diario de tres atividades com material",
+    "Natal nao duplica itens"
+  ],
+  "publicacao": {
+    "motores": 4,
+    "materiais_sincronizados": 12,
+    "backup_flow": "/data/rpg-backups/flows-before-materiais-premios----1795183595324.json"
+  }
+}

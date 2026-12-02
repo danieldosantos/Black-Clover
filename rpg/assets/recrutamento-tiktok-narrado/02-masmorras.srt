@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:06,000
+Você chegaria ao tesouro? Nesta masmorra, sua equipe encara três salas.
+
+2
+00:00:06,000 --> 00:00:12,000
+Na primeira sala, vença a onda de inimigos e prepare o avanço.
+
+3
+00:00:12,000 --> 00:00:18,000
+Na segunda, cuide dos recursos. Sua mana não volta entre salas.
+
+4
+00:00:18,000 --> 00:00:24,000
+Na última, derrote a onda e o chefe para revelar o tesouro.
+
+5
+00:00:24,000 --> 00:00:30,000
+Quem você levaria? Comente masmorra e peça o convite para jogar.

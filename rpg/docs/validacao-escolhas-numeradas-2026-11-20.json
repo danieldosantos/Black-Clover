@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-20",
+  "suites_passed": 38,
+  "compiled_functions": 101,
+  "configured_game_channels_verified_read_only": 8,
+  "player_book": {
+    "pages": 159,
+    "divisions": 29,
+    "links": 477
+  },
+  "ui_scope": "jogador e canal",
+  "expires_minutes": 5,
+  "validation": "motor completo em cópias locais com RNG separado; execução confirmada atravessa os bloqueios normais",
+  "checks": [
+    "custo e confirmação",
+    "alcance, recarga e ação disponível",
+    "seleção de alvos",
+    "movimento e oportunidade",
+    "proprietário, canal, código e expiração",
+    "punição e pausa",
+    "criação e treino guiados",
+    "compra sem duplicação",
+    "webhook numérico com narração desligada",
+    "saída factual e auditoria do comando executado"
+  ],
+  "real_game_actions_in_tests": false,
+  "external_ai_calls_in_tests": false
+}

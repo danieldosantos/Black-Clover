@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-21",
+  "feature": "memoria-falas-inimigos-v1",
+  "tests": [
+    {
+      "suite": "enemy-voice-memory",
+      "passed": true
+    },
+    {
+      "suite": "enemy-reactions",
+      "passed": true
+    },
+    {
+      "suite": "enemy-dialogue",
+      "passed": true
+    },
+    {
+      "suite": "battle-coherence",
+      "passed": true
+    },
+    {
+      "suite": "story",
+      "passed": true
+    },
+    {
+      "suite": "turn-presentation",
+      "passed": true
+    },
+    {
+      "suite": "epic-criticals",
+      "passed": true
+    },
+    {
+      "suite": "surprise",
+      "passed": true
+    },
+    {
+      "suite": "devil-contracts",
+      "passed": true
+    },
+    {
+      "suite": "grimoire-bonuses",
+      "passed": true
+    },
+    {
+      "suite": "dungeons",
+      "passed": true
+    },
+    {
+      "suite": "choice-menus",
+      "passed": true
+    },
+    {
+      "suite": "rules",
+      "passed": true
+    },
+    {
+      "suite": "session-continuity",
+      "passed": true
+    },
+    {
+      "suite": "deletion",
+      "passed": true
+    }
+  ],
+  "regression": "Sequência de rolagens 1/2/3/4 nas rodadas 1/1/2/2 produz quatro falas distintas; provocação específica retomada sem repetir frases anteriores.",
+  "additional_tests": [
+    "Resposta da IA repetida rejeitada",
+    "Resposta genérica para provocação específica rejeitada",
+    "Reconexão com memória preservada",
+    "Histórico público isolado por confronto e inimigo",
+    "Silêncio quando não há alternativa pertinente",
+    "Nenhuma mudança de combate ou RNG"
+  ],
+  "read_only_sql_check": {
+    "valid": true,
+    "history_rows": 12,
+    "state_written": false,
+    "messages_sent": false
+  },
+  "deployment": {
+    "changed_nodes": 13,
+    "engines_verified": 4,
+    "functions_compiled": 101,
+    "public_history_reader_installed": true,
+    "repeat_filter_installed": true,
+    "narrative_enabled": true,
+    "backup": "/data/rpg-backups/flows-before-memoria-falas-inimigos-1795284058554.json"
+  },
+  "player_book": {
+    "pages": 171,
+    "divisions": 29,
+    "links": 500,
+    "check": "passed"
+  },
+  "announcement": {
+    "key": "2026-11-21-memoria-falas-inimigos-v1",
+    "outbox_id": 1118,
+    "sent": 1,
+    "attempts": 1,
+    "correct_destination": true
+  },
+  "validation_policy": "Reprodução com estados fictícios; histórico real consultado somente para diagnóstico. Nenhuma ação executada na batalha ou ficha real e nenhuma chamada de teste a provedores de IA."
+}

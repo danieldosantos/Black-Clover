@@ -1,0 +1,465 @@
+{
+  "version": 1,
+  "samples_per_scenario": 100,
+  "total_duels": 2400,
+  "seeds": "30901 + scenario_index*10000 + sample_index",
+  "policy": "Ataques comuns e técnicas concentradas aprendidas; escolhe dano esperado, reserva mana positiva; reage quando elegível. Sem equipamentos, consumíveis, espíritos, cura ou apostas.",
+  "scenarios": [
+    {
+      "id": 0,
+      "levels": [
+        1,
+        1
+      ],
+      "builds": [
+        "destruicao",
+        "destruicao"
+      ],
+      "samples": 100,
+      "a_wins": 45,
+      "b_wins": 55,
+      "censored": 0,
+      "mean_rounds": 4.84,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 1,
+      "levels": [
+        1,
+        1
+      ],
+      "builds": [
+        "destruicao",
+        "fisico"
+      ],
+      "samples": 100,
+      "a_wins": 45,
+      "b_wins": 55,
+      "censored": 0,
+      "mean_rounds": 6.13,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 2,
+      "levels": [
+        1,
+        1
+      ],
+      "builds": [
+        "fisico",
+        "fisico"
+      ],
+      "samples": 100,
+      "a_wins": 57,
+      "b_wins": 43,
+      "censored": 0,
+      "mean_rounds": 9.04,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 3,
+      "levels": [
+        20,
+        20
+      ],
+      "builds": [
+        "destruicao",
+        "destruicao"
+      ],
+      "samples": 100,
+      "a_wins": 54,
+      "b_wins": 46,
+      "censored": 0,
+      "mean_rounds": 4.3,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 4,
+      "levels": [
+        20,
+        20
+      ],
+      "builds": [
+        "destruicao",
+        "fisico"
+      ],
+      "samples": 100,
+      "a_wins": 49,
+      "b_wins": 51,
+      "censored": 0,
+      "mean_rounds": 3.26,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 5,
+      "levels": [
+        20,
+        20
+      ],
+      "builds": [
+        "fisico",
+        "fisico"
+      ],
+      "samples": 100,
+      "a_wins": 50,
+      "b_wins": 50,
+      "censored": 0,
+      "mean_rounds": 5.48,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 6,
+      "levels": [
+        50,
+        50
+      ],
+      "builds": [
+        "destruicao",
+        "destruicao"
+      ],
+      "samples": 100,
+      "a_wins": 47,
+      "b_wins": 53,
+      "censored": 0,
+      "mean_rounds": 2.91,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 7,
+      "levels": [
+        50,
+        50
+      ],
+      "builds": [
+        "destruicao",
+        "fisico"
+      ],
+      "samples": 100,
+      "a_wins": 70,
+      "b_wins": 30,
+      "censored": 0,
+      "mean_rounds": 1.53,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 8,
+      "levels": [
+        50,
+        50
+      ],
+      "builds": [
+        "fisico",
+        "fisico"
+      ],
+      "samples": 100,
+      "a_wins": 45,
+      "b_wins": 55,
+      "censored": 0,
+      "mean_rounds": 4.23,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 9,
+      "levels": [
+        100,
+        100
+      ],
+      "builds": [
+        "destruicao",
+        "destruicao"
+      ],
+      "samples": 100,
+      "a_wins": 46,
+      "b_wins": 54,
+      "censored": 0,
+      "mean_rounds": 2.66,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 10,
+      "levels": [
+        100,
+        100
+      ],
+      "builds": [
+        "destruicao",
+        "fisico"
+      ],
+      "samples": 100,
+      "a_wins": 18,
+      "b_wins": 82,
+      "censored": 0,
+      "mean_rounds": 2.29,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 11,
+      "levels": [
+        100,
+        100
+      ],
+      "builds": [
+        "fisico",
+        "fisico"
+      ],
+      "samples": 100,
+      "a_wins": 58,
+      "b_wins": 42,
+      "censored": 0,
+      "mean_rounds": 2.39,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 12,
+      "levels": [
+        1,
+        20
+      ],
+      "builds": [
+        "destruicao",
+        "destruicao"
+      ],
+      "samples": 100,
+      "a_wins": 0,
+      "b_wins": 100,
+      "censored": 0,
+      "mean_rounds": 1.52,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 13,
+      "levels": [
+        1,
+        20
+      ],
+      "builds": [
+        "destruicao",
+        "fisico"
+      ],
+      "samples": 100,
+      "a_wins": 0,
+      "b_wins": 100,
+      "censored": 0,
+      "mean_rounds": 1.44,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 14,
+      "levels": [
+        1,
+        20
+      ],
+      "builds": [
+        "fisico",
+        "fisico"
+      ],
+      "samples": 100,
+      "a_wins": 0,
+      "b_wins": 100,
+      "censored": 0,
+      "mean_rounds": 3.47,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 15,
+      "levels": [
+        20,
+        50
+      ],
+      "builds": [
+        "destruicao",
+        "destruicao"
+      ],
+      "samples": 100,
+      "a_wins": 0,
+      "b_wins": 100,
+      "censored": 0,
+      "mean_rounds": 1.4,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 16,
+      "levels": [
+        20,
+        50
+      ],
+      "builds": [
+        "destruicao",
+        "fisico"
+      ],
+      "samples": 100,
+      "a_wins": 0,
+      "b_wins": 100,
+      "censored": 0,
+      "mean_rounds": 1.1,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 17,
+      "levels": [
+        20,
+        50
+      ],
+      "builds": [
+        "fisico",
+        "fisico"
+      ],
+      "samples": 100,
+      "a_wins": 0,
+      "b_wins": 100,
+      "censored": 0,
+      "mean_rounds": 1.34,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 18,
+      "levels": [
+        50,
+        100
+      ],
+      "builds": [
+        "destruicao",
+        "destruicao"
+      ],
+      "samples": 100,
+      "a_wins": 9,
+      "b_wins": 91,
+      "censored": 0,
+      "mean_rounds": 2.98,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 19,
+      "levels": [
+        50,
+        100
+      ],
+      "builds": [
+        "destruicao",
+        "fisico"
+      ],
+      "samples": 100,
+      "a_wins": 0,
+      "b_wins": 100,
+      "censored": 0,
+      "mean_rounds": 1.14,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 20,
+      "levels": [
+        50,
+        100
+      ],
+      "builds": [
+        "fisico",
+        "fisico"
+      ],
+      "samples": 100,
+      "a_wins": 2,
+      "b_wins": 98,
+      "censored": 0,
+      "mean_rounds": 2.33,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 21,
+      "levels": [
+        1,
+        100
+      ],
+      "builds": [
+        "destruicao",
+        "destruicao"
+      ],
+      "samples": 100,
+      "a_wins": 0,
+      "b_wins": 100,
+      "censored": 0,
+      "mean_rounds": 1,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 22,
+      "levels": [
+        1,
+        100
+      ],
+      "builds": [
+        "destruicao",
+        "fisico"
+      ],
+      "samples": 100,
+      "a_wins": 0,
+      "b_wins": 100,
+      "censored": 0,
+      "mean_rounds": 1.1,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    },
+    {
+      "id": 23,
+      "levels": [
+        1,
+        100
+      ],
+      "builds": [
+        "fisico",
+        "fisico"
+      ],
+      "samples": 100,
+      "a_wins": 0,
+      "b_wins": 100,
+      "censored": 0,
+      "mean_rounds": 1,
+      "hospitalizations": 100,
+      "deaths": 0,
+      "mean_winner_rating_gain": 16
+    }
+  ]
+}

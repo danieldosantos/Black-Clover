@@ -1,0 +1,229 @@
+{
+  "date": "2026-11-21",
+  "update": "surpresa-aproximacao-v1",
+  "new_encounters_only": true,
+  "surprise_enabled": true,
+  "new_tests_passed": true,
+  "regression": {
+    "passed": 43,
+    "suites": 45,
+    "results": [
+      {
+        "suite": "surprise",
+        "passed": true
+      },
+      {
+        "suite": "rules",
+        "passed": true
+      },
+      {
+        "suite": "basic-attacks",
+        "passed": true
+      },
+      {
+        "suite": "defense",
+        "passed": true
+      },
+      {
+        "suite": "dungeons",
+        "passed": true
+      },
+      {
+        "suite": "dungeon-waves",
+        "passed": true
+      },
+      {
+        "suite": "dungeon-context",
+        "passed": true
+      },
+      {
+        "suite": "dungeon-inventory-status",
+        "passed": true
+      },
+      {
+        "suite": "quest-selection",
+        "passed": true
+      },
+      {
+        "suite": "quest-board",
+        "passed": true
+      },
+      {
+        "suite": "objectives",
+        "passed": true
+      },
+      {
+        "suite": "choice-menus",
+        "passed": true
+      },
+      {
+        "suite": "guidance-consistency",
+        "passed": true
+      },
+      {
+        "suite": "story",
+        "passed": true
+      },
+      {
+        "suite": "engagement",
+        "passed": true
+      },
+      {
+        "suite": "criticals",
+        "passed": true
+      },
+      {
+        "suite": "epic-criticals",
+        "passed": true
+      },
+      {
+        "suite": "turn-presentation",
+        "passed": true
+      },
+      {
+        "suite": "specialization-tactics-v2",
+        "passed": true
+      },
+      {
+        "suite": "tactics",
+        "passed": true
+      },
+      {
+        "suite": "techniques",
+        "passed": false
+      },
+      {
+        "suite": "combinations",
+        "passed": true
+      },
+      {
+        "suite": "magic-conditions",
+        "passed": true
+      },
+      {
+        "suite": "mana-control",
+        "passed": false
+      },
+      {
+        "suite": "ki-control",
+        "passed": true
+      },
+      {
+        "suite": "bestiary",
+        "passed": true
+      },
+      {
+        "suite": "creature-tactics",
+        "passed": true
+      },
+      {
+        "suite": "items",
+        "passed": true
+      },
+      {
+        "suite": "weapon-arsenal",
+        "passed": true
+      },
+      {
+        "suite": "arena",
+        "passed": true
+      },
+      {
+        "suite": "arena-ranking",
+        "passed": true
+      },
+      {
+        "suite": "arena-announcements",
+        "passed": true
+      },
+      {
+        "suite": "festivals",
+        "passed": true
+      },
+      {
+        "suite": "festival-details",
+        "passed": true
+      },
+      {
+        "suite": "rest-limits",
+        "passed": true
+      },
+      {
+        "suite": "material-rewards",
+        "passed": true
+      },
+      {
+        "suite": "professions",
+        "passed": true
+      },
+      {
+        "suite": "medical",
+        "passed": true
+      },
+      {
+        "suite": "timed-training",
+        "passed": true
+      },
+      {
+        "suite": "punishments",
+        "passed": true
+      },
+      {
+        "suite": "moderation",
+        "passed": true
+      },
+      {
+        "suite": "offtopic-moderation",
+        "passed": true
+      },
+      {
+        "suite": "session-continuity",
+        "passed": true
+      },
+      {
+        "suite": "entry-policy",
+        "passed": true
+      },
+      {
+        "suite": "training-mentors",
+        "passed": true
+      }
+    ],
+    "preexisting_failures_confirmed_on_previous_published_flow": {
+      "techniques": "Catálogo legado: teste espera 3 técnicas iniciais e recebe 11; mesma falha antes da atualização.",
+      "mana-control": "Comparação de estado após comando inválido diverge também na versão anterior; não introduzida pela surpresa."
+    },
+    "session_continuity_rechecked_after_hidden_roster_fix": true
+  },
+  "flow": {
+    "nodes": 203,
+    "functions_compiled": 101,
+    "live_engines_verified": 4,
+    "changed_nodes": 43,
+    "backup": "/data/rpg-backups/flows-before-surpresa-aproximacao-1795265732951.json"
+  },
+  "player_book": {
+    "pages": 161,
+    "divisions": 29,
+    "links": 491,
+    "split_document_check": "passed"
+  },
+  "group_descriptions": {
+    "ADVENTURE": {
+      "verified": true,
+      "utf16_length": 1995
+    },
+    "DUNGEON": {
+      "verified": true,
+      "utf16_length": 2044
+    }
+  },
+  "announcement": {
+    "key": "2026-11-21-surpresa-aproximacao-v1",
+    "outbox_id": 971,
+    "sent": 1,
+    "attempts": 1,
+    "correct_destination": true
+  },
+  "validation_policy": "Testes de regras com estados fictícios e RNG/relógio injetados; sem comandos de jogo em fichas reais ou chamadas a provedores de IA."
+}

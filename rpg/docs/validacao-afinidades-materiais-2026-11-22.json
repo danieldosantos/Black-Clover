@@ -1,0 +1,270 @@
+{
+  "date": "2026-11-22",
+  "release": "materiais-evolucoes-v1",
+  "status": "published_and_verified",
+  "scope": {
+    "material_attributes": 15,
+    "ids": "AF024–AF038",
+    "manifestations": 60,
+    "levels": [
+      1,
+      30,
+      60,
+      90
+    ],
+    "control_modes": 31,
+    "material_condition_source_features": 16,
+    "natural_attributes_preserved": 23,
+    "natural_manifestations_preserved": 92,
+    "other_individual_affinities": 66
+  },
+  "validation": {
+    "local_suites": 33,
+    "regressions": [
+      {
+        "name": "rules",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "arena",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "dungeons",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "dungeon-waves",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "magic-conditions",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "unique-magic-hooks",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "all-magic-effects-v2",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "specialization-tactics-v2",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "creature-tactics",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "choice-menus",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "battle-coherence",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "enemy-voice-memory",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "enemy-reactions",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "turn-notifications",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "surprise",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "epic-criticals",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "grimoire-bonuses",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "devil-contracts",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "items",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "magic-families",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "professions",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "medical",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "rest-limits",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "dashboard",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "story",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "condition-sources-v2",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "battle-conditions",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "magic-signatures",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "unique-magic",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "magic-catalog",
+        "ok": true,
+        "error": ""
+      }
+    ],
+    "materials": [
+      "{\"ok\":true,\"material_attributes\":15,\"manifestations\":60,\"checks\":\"activation, levels, conservation, actual absorption/energy/typed compatibility, one charge per roll, canonical sources, no inventory generation, old snapshots\"}",
+      "OK controles materiais: acolchoar, acorrentar, ancorar, arremessar, ativar, capturar, carregar, colar, conduzir, conectar, cristalizar, escoar, estruturar, flutuar, focar, forjar, impulsionar, isolar, modo, painel, pintar, pressurizar, proteger, pulso, rebater, refratar, repor, ressoar, transmitir, transpor, transportar",
+      "OK FINAL: 60 manifestações, 31 controles, cápsulas amigas/hostis e snapshots anteriores preservados.",
+      "OK FINAL COMPLETO: menu material, alvo aliado, reparo limitado e cobertura líquida funcional."
+    ],
+    "nature_compatibility": [
+      "{\"ok\":true,\"attributes\":23,\"manifestations\":92,\"features\":101,\"checks\":\"level gates, actual commands, costs, snapshots, terrain, structures, NPC counterplay, canonical conditions, no duplicate hazard, upkeep/interruption, networks, legacy\"}",
+      "OK controles executados: atravessar, avalanche, canalizar, capturar, detonar, disparar, empurrar, ligar, moldar, mover-foco, puxar, reformar, resgatar",
+      "OK masmorra sem premiação antecipada, aventura com prêmio único e Arena com fonte canônica.",
+      "OK menu: evolução bloqueada oculta, escolha de centro, confirmação e RNG preservado na navegação."
+    ],
+    "individual_compatibility": [
+      "{\"ok\":true,\"attributes\":104,\"distinctPrograms\":104,\"operations\":[\"aim\",\"allyCooldown\",\"anchor\",\"approachBudget\",\"avCooldown\",\"avCooldownTechnique\",\"avMana\",\"avShield\",\"bloodMana\",\"blur\",\"cancelPrepared\",\"chip\",\"cleanse\",\"consumeAnchor\",\"convert\",\"cooldown\",\"corpseShield\",\"drain\",\"equalizeMana\",\"exchangeAv\",\"expose\",\"extendShield\",\"haste\",\"invertShield\",\"mark\",\"moveTo\",\"nearMiss\",\"paidBurst\",\"paidCopyShield\",\"payHp\",\"pull\",\"push\",\"raw\",\"rememberShield\",\"rescue\",\"returnAnchor\",\"seal\",\"shield\",\"shieldToMana\",\"shieldToRaw\",\"slow\",\"spentEnemyMana\",\"splitShield\",\"stealShield\",\"strip\",\"swapAlly\",\"swapEnemy\",\"tag\",\"transferMana\",\"transferShield\",\"weaken\",\"woundMana\"],\"checks\":\"real commands, rollback, resource conservation, saves, no conditions/automatic duplication, movement, attack hooks, legacy\"}",
+      "OK integração pura: Aventuras/Masmorras/Arena, alvo vinculado, duração, escudo fixo, economia auxiliar e consulta sem mutação."
+    ],
+    "integration": [
+      "Schemas temporários próprios removidos: 0",
+      "OK runtime real: bootstrap, bestiário e 10.800 variantes no PostgreSQL",
+      "OK runtime real: autenticação HTTP",
+      "OK manifestação Fogo: área, fonte, custo, ação, snapshot e deduplicação persistidos no pipeline real.",
+      "OK material Ferro: construção temporária, bônus de ataque, uma carga consumida e webhook deduplicado no pipeline real.",
+      "OK condição avançada e custos persistidos; webhook duplicado não reaplica efeito.",
+      "OK menção ao próximo jogador entregue pela fila; Evolution exclusivamente simulada.",
+      "OK tratamento consome um item/ação; aviso de turno obsoleto é descartado sem envio.",
+      "OK painel autenticado recebe o catálogo de 19 condições e o estado real."
+    ],
+    "published": {
+      "engines_verified": 4,
+      "functions_compiled": 101,
+      "material_attributes": 15,
+      "material_manifestations": 60,
+      "natural_attributes_preserved": 23,
+      "natural_manifestations_preserved": 92,
+      "levels": [
+        1,
+        30,
+        60,
+        90
+      ],
+      "charged_attack_executed_once": true,
+      "no_inventory_generated": true,
+      "pre_material_encounters_preserved": true,
+      "announcement": [
+        {
+          "id": "1407",
+          "sent": 1,
+          "attempts": 1,
+          "failed": false,
+          "correct_destination": true
+        }
+      ]
+    }
+  },
+  "deployment": {
+    "updated": true,
+    "changed_nodes": 6,
+    "announcement": {
+      "event_id": "project-update:2026-11-22-materiais-evolucoes-v1",
+      "job_id": "1407",
+      "status": "queued"
+    },
+    "existing_variables_preserved": true,
+    "weekly_enabled": "true",
+    "send_enabled": "true",
+    "backup": "/data/rpg-backups/flows-before-materiais-evolucoes-v-1795384715429.json"
+  },
+  "documents": {
+    "player_book": {
+      "path": "Livro_do_Jogador_Black_Clover_RPG.pdf",
+      "pages": 179,
+      "chapters": 29,
+      "links": 496,
+      "all_60_material_manifestation_names_verified": true
+    },
+    "technical_manual": {
+      "pages": 24,
+      "links": 168,
+      "changed": false,
+      "validated": true
+    }
+  },
+  "rules": [
+    "Sem criação de itens permanentes, matéria-prima ou ouro por construções de combate.",
+    "Reservas defensivas e energia são compartilhadas entre pontos; retornos não realimentam armazenamento.",
+    "Condições usam fontes canônicas; cápsulas amigas não aplicam Contido e cápsulas rompidas removem apenas sua própria fonte.",
+    "Novos encontros recebem snapshot com 38 atributos evoluídos; encontros anteriores preservam versões e catálogos.",
+    "Mapa linear; sem voo tridimensional, paredes atravessáveis inventadas ou coordenadas secretas no chat."
+  ],
+  "sha256": {
+    "rpg/nodered/black-clover-completo.json": "836a472d26443579942a3c00c160623c4a7977f8d45f567b687d1200fb66e43d",
+    "rpg/nodered/src/material-affinities.js": "f62e31aef133230aa210be2477de7ba5973c21a0817737a9c4f7e9a7da4a670e",
+    "rpg/nodered/src/material-affinities-catalog.json": "7fb9c7fdcf82327116c894d11057b9c503eeb475593db0c99cc7ffc443841f65",
+    "Livro_do_Jogador_Black_Clover_RPG.pdf": "4809bef02738eeed7846d08d10fdcff2d2c971f3aa1c7a5cdd6db163b5fee570"
+  }
+}

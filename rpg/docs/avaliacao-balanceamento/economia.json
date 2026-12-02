@@ -1,0 +1,1594 @@
+{
+  "version": 1,
+  "assumptions": [
+    "Oito personagens sintéticos por cenário, carteira e Tesouro iniciais zero; patente/cargo fixos.",
+    "Ativos: uma vitória R01 por dia, garantida, sem dano ou internação; não é previsão de desempenho.",
+    "Compras: I02 no dia 3, P01 semanal; revenda P01 quinzenal. Presente de 100 semanal, uma troca item/100 ouros no dia 14 e taxa de Arena semanal com desistência imediata.",
+    "Operações só ocorrem com saldo e inventário suficientes; dias são modelados, não datas de lançamentos da campanha.",
+    "Snapshots em 30 e 90 dias usam o trigger e extrato reais de economia em banco descartável; projeções complementares são desabilitadas para isolar a contabilidade. Todas as transições verificam conservação.",
+    "Moedas no Tesouro continuam em circulação; compras e taxas não destroem ouro.",
+    "Salários e recompras emitem ouro se o Tesouro não tiver saldo, conforme implementação atual."
+  ],
+  "cases": [
+    {
+      "name": "aprendizes_inativos",
+      "players": 8,
+      "rank_fixed": true,
+      "checks": 91,
+      "snapshots": [
+        {
+          "days": 30,
+          "treasury": 0,
+          "issued": 2400,
+          "retired": 0,
+          "wallets": 2400,
+          "players": [
+            {
+              "rank": 0,
+              "office": null,
+              "level": 1,
+              "coins": 300
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 1,
+              "coins": 300
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 1,
+              "coins": 300
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 1,
+              "coins": 300
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 1,
+              "coins": 300
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 1,
+              "coins": 300
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 1,
+              "coins": 300
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 1,
+              "coins": 300
+            }
+          ],
+          "difference": 0,
+          "categories": [
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-2",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-6",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-3",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-1",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-4",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-5",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-7",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-0",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "treasury_issuance",
+              "source": "issuance",
+              "destination": "kingdom",
+              "amount": 2400,
+              "count": 240
+            }
+          ]
+        },
+        {
+          "days": 90,
+          "treasury": 0,
+          "issued": 7200,
+          "retired": 0,
+          "wallets": 7200,
+          "players": [
+            {
+              "rank": 0,
+              "office": null,
+              "level": 1,
+              "coins": 900
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 1,
+              "coins": 900
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 1,
+              "coins": 900
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 1,
+              "coins": 900
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 1,
+              "coins": 900
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 1,
+              "coins": 900
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 1,
+              "coins": 900
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 1,
+              "coins": 900
+            }
+          ],
+          "difference": 0,
+          "categories": [
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-2",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-6",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-3",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-1",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-4",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-5",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-7",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-0",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "treasury_issuance",
+              "source": "issuance",
+              "destination": "kingdom",
+              "amount": 7200,
+              "count": 720
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "aprendizes_ativos",
+      "players": 8,
+      "rank_fixed": true,
+      "checks": 383,
+      "snapshots": [
+        {
+          "days": 30,
+          "treasury": 70,
+          "issued": 6740,
+          "retired": 0,
+          "wallets": 6670,
+          "players": [
+            {
+              "rank": 0,
+              "office": null,
+              "level": 5,
+              "coins": 450
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 5,
+              "coins": 1320
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 5,
+              "coins": 750
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 5,
+              "coins": 750
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 5,
+              "coins": 850
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 5,
+              "coins": 850
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 5,
+              "coins": 850
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 5,
+              "coins": 850
+            }
+          ],
+          "difference": 0,
+          "categories": [
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-7",
+              "amount": 750,
+              "count": 30
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-2",
+              "amount": 750,
+              "count": 30
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-6",
+              "amount": 750,
+              "count": 30
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-5",
+              "amount": 750,
+              "count": 30
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-1",
+              "amount": 750,
+              "count": 30
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-0",
+              "amount": 750,
+              "count": 30
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-4",
+              "amount": 750,
+              "count": 30
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-3",
+              "amount": 750,
+              "count": 30
+            },
+            {
+              "kind": "arena_fee",
+              "source": "player:sintetico-3",
+              "destination": "kingdom",
+              "amount": 100,
+              "count": 4
+            },
+            {
+              "kind": "gift_tax",
+              "source": "player:sintetico-0",
+              "destination": "kingdom",
+              "amount": 20,
+              "count": 4
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-0",
+              "destination": "kingdom",
+              "amount": 250,
+              "count": 5
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-1",
+              "destination": "kingdom",
+              "amount": 250,
+              "count": 5
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-2",
+              "destination": "kingdom",
+              "amount": 250,
+              "count": 5
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-3",
+              "destination": "kingdom",
+              "amount": 250,
+              "count": 5
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-4",
+              "destination": "kingdom",
+              "amount": 250,
+              "count": 5
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-5",
+              "destination": "kingdom",
+              "amount": 250,
+              "count": 5
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-6",
+              "destination": "kingdom",
+              "amount": 250,
+              "count": 5
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-7",
+              "destination": "kingdom",
+              "amount": 250,
+              "count": 5
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-1",
+              "amount": 50,
+              "count": 2
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-6",
+              "amount": 50,
+              "count": 2
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-0",
+              "amount": 50,
+              "count": 2
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-2",
+              "amount": 50,
+              "count": 2
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-4",
+              "amount": 50,
+              "count": 2
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-7",
+              "amount": 50,
+              "count": 2
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-3",
+              "amount": 50,
+              "count": 2
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-5",
+              "amount": 50,
+              "count": 2
+            },
+            {
+              "kind": "player_transfer",
+              "source": "player:sintetico-0",
+              "destination": "player:sintetico-1",
+              "amount": 380,
+              "count": 4
+            },
+            {
+              "kind": "player_transfer",
+              "source": "player:sintetico-2",
+              "destination": "player:sintetico-1",
+              "amount": 90,
+              "count": 1
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-0",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-3",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-5",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-7",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-1",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-6",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-2",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-4",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "trade_tax",
+              "source": "player:sintetico-2",
+              "destination": "kingdom",
+              "amount": 10,
+              "count": 1
+            },
+            {
+              "kind": "treasury_issuance",
+              "source": "issuance",
+              "destination": "kingdom",
+              "amount": 740,
+              "count": 74
+            }
+          ]
+        },
+        {
+          "days": 90,
+          "treasury": 0,
+          "issued": 20830,
+          "retired": 0,
+          "wallets": 20830,
+          "players": [
+            {
+              "rank": 0,
+              "office": null,
+              "level": 8,
+              "coins": 1450
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 8,
+              "coins": 3880
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 8,
+              "coins": 2550
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 8,
+              "coins": 2350
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 8,
+              "coins": 2650
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 8,
+              "coins": 2650
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 8,
+              "coins": 2650
+            },
+            {
+              "rank": 0,
+              "office": null,
+              "level": 8,
+              "coins": 2650
+            }
+          ],
+          "difference": 0,
+          "categories": [
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-7",
+              "amount": 2250,
+              "count": 90
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-2",
+              "amount": 2250,
+              "count": 90
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-6",
+              "amount": 2250,
+              "count": 90
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-5",
+              "amount": 2250,
+              "count": 90
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-1",
+              "amount": 2250,
+              "count": 90
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-0",
+              "amount": 2250,
+              "count": 90
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-4",
+              "amount": 2250,
+              "count": 90
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-3",
+              "amount": 2250,
+              "count": 90
+            },
+            {
+              "kind": "arena_fee",
+              "source": "player:sintetico-3",
+              "destination": "kingdom",
+              "amount": 300,
+              "count": 12
+            },
+            {
+              "kind": "gift_tax",
+              "source": "player:sintetico-0",
+              "destination": "kingdom",
+              "amount": 60,
+              "count": 12
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-0",
+              "destination": "kingdom",
+              "amount": 650,
+              "count": 13
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-1",
+              "destination": "kingdom",
+              "amount": 650,
+              "count": 13
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-2",
+              "destination": "kingdom",
+              "amount": 650,
+              "count": 13
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-3",
+              "destination": "kingdom",
+              "amount": 650,
+              "count": 13
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-4",
+              "destination": "kingdom",
+              "amount": 650,
+              "count": 13
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-5",
+              "destination": "kingdom",
+              "amount": 650,
+              "count": 13
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-6",
+              "destination": "kingdom",
+              "amount": 650,
+              "count": 13
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-7",
+              "destination": "kingdom",
+              "amount": 650,
+              "count": 13
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-1",
+              "amount": 150,
+              "count": 6
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-6",
+              "amount": 150,
+              "count": 6
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-0",
+              "amount": 150,
+              "count": 6
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-2",
+              "amount": 150,
+              "count": 6
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-4",
+              "amount": 150,
+              "count": 6
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-7",
+              "amount": 150,
+              "count": 6
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-3",
+              "amount": 150,
+              "count": 6
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-5",
+              "amount": 150,
+              "count": 6
+            },
+            {
+              "kind": "player_transfer",
+              "source": "player:sintetico-0",
+              "destination": "player:sintetico-1",
+              "amount": 1140,
+              "count": 12
+            },
+            {
+              "kind": "player_transfer",
+              "source": "player:sintetico-2",
+              "destination": "player:sintetico-1",
+              "amount": 90,
+              "count": 1
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-0",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-3",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-5",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-7",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-1",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-6",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-2",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-4",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "trade_tax",
+              "source": "player:sintetico-2",
+              "destination": "kingdom",
+              "amount": 10,
+              "count": 1
+            },
+            {
+              "kind": "treasury_issuance",
+              "source": "issuance",
+              "destination": "kingdom",
+              "amount": 2830,
+              "count": 283
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hierarquia_ativa",
+      "players": 8,
+      "rank_fixed": true,
+      "checks": 383,
+      "snapshots": [
+        {
+          "days": 30,
+          "treasury": 0,
+          "issued": 35680,
+          "retired": 0,
+          "wallets": 35680,
+          "players": [
+            {
+              "rank": 0,
+              "office": null,
+              "level": 5,
+              "coins": 450
+            },
+            {
+              "rank": 5,
+              "office": null,
+              "level": 18,
+              "coins": 2130
+            },
+            {
+              "rank": 10,
+              "office": null,
+              "level": 37,
+              "coins": 2430
+            },
+            {
+              "rank": 15,
+              "office": null,
+              "level": 65,
+              "coins": 3360
+            },
+            {
+              "rank": 16,
+              "office": null,
+              "level": 71,
+              "coins": 4300
+            },
+            {
+              "rank": 15,
+              "office": "vice-capitao",
+              "level": 65,
+              "coins": 5410
+            },
+            {
+              "rank": 16,
+              "office": "capitao",
+              "level": 71,
+              "coins": 7300
+            },
+            {
+              "rank": 16,
+              "office": "rei-mago",
+              "level": 100,
+              "coins": 10300
+            }
+          ],
+          "difference": 0,
+          "categories": [
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-7",
+              "amount": 1500,
+              "count": 30
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-2",
+              "amount": 930,
+              "count": 30
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-6",
+              "amount": 1500,
+              "count": 30
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-5",
+              "amount": 1110,
+              "count": 30
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-1",
+              "amount": 810,
+              "count": 30
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-0",
+              "amount": 750,
+              "count": 30
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-4",
+              "amount": 1500,
+              "count": 30
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-3",
+              "amount": 1110,
+              "count": 30
+            },
+            {
+              "kind": "arena_fee",
+              "source": "player:sintetico-3",
+              "destination": "kingdom",
+              "amount": 100,
+              "count": 4
+            },
+            {
+              "kind": "gift_tax",
+              "source": "player:sintetico-0",
+              "destination": "kingdom",
+              "amount": 20,
+              "count": 4
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-0",
+              "destination": "kingdom",
+              "amount": 250,
+              "count": 5
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-1",
+              "destination": "kingdom",
+              "amount": 250,
+              "count": 5
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-2",
+              "destination": "kingdom",
+              "amount": 250,
+              "count": 5
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-3",
+              "destination": "kingdom",
+              "amount": 250,
+              "count": 5
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-4",
+              "destination": "kingdom",
+              "amount": 250,
+              "count": 5
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-5",
+              "destination": "kingdom",
+              "amount": 250,
+              "count": 5
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-6",
+              "destination": "kingdom",
+              "amount": 250,
+              "count": 5
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-7",
+              "destination": "kingdom",
+              "amount": 250,
+              "count": 5
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-1",
+              "amount": 50,
+              "count": 2
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-6",
+              "amount": 50,
+              "count": 2
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-0",
+              "amount": 50,
+              "count": 2
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-2",
+              "amount": 50,
+              "count": 2
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-4",
+              "amount": 50,
+              "count": 2
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-7",
+              "amount": 50,
+              "count": 2
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-3",
+              "amount": 50,
+              "count": 2
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-5",
+              "amount": 50,
+              "count": 2
+            },
+            {
+              "kind": "player_transfer",
+              "source": "player:sintetico-0",
+              "destination": "player:sintetico-1",
+              "amount": 380,
+              "count": 4
+            },
+            {
+              "kind": "player_transfer",
+              "source": "player:sintetico-2",
+              "destination": "player:sintetico-1",
+              "amount": 90,
+              "count": 1
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-0",
+              "amount": 300,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-3",
+              "amount": 2550,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-5",
+              "amount": 4500,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-7",
+              "amount": 9000,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-1",
+              "amount": 1050,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-6",
+              "amount": 6000,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-2",
+              "amount": 1800,
+              "count": 30
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-4",
+              "amount": 3000,
+              "count": 30
+            },
+            {
+              "kind": "trade_tax",
+              "source": "player:sintetico-2",
+              "destination": "kingdom",
+              "amount": 10,
+              "count": 1
+            },
+            {
+              "kind": "treasury_issuance",
+              "source": "issuance",
+              "destination": "kingdom",
+              "amount": 26470,
+              "count": 217
+            }
+          ]
+        },
+        {
+          "days": 90,
+          "treasury": 0,
+          "issued": 107860,
+          "retired": 0,
+          "wallets": 107860,
+          "players": [
+            {
+              "rank": 0,
+              "office": null,
+              "level": 8,
+              "coins": 1450
+            },
+            {
+              "rank": 5,
+              "office": null,
+              "level": 19,
+              "coins": 6310
+            },
+            {
+              "rank": 10,
+              "office": null,
+              "level": 37,
+              "coins": 7590
+            },
+            {
+              "rank": 15,
+              "office": null,
+              "level": 65,
+              "coins": 10180
+            },
+            {
+              "rank": 16,
+              "office": null,
+              "level": 71,
+              "coins": 13000
+            },
+            {
+              "rank": 15,
+              "office": "vice-capitao",
+              "level": 65,
+              "coins": 16330
+            },
+            {
+              "rank": 16,
+              "office": "capitao",
+              "level": 71,
+              "coins": 22000
+            },
+            {
+              "rank": 16,
+              "office": "rei-mago",
+              "level": 100,
+              "coins": 31000
+            }
+          ],
+          "difference": 0,
+          "categories": [
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-0",
+              "amount": 2250,
+              "count": 90
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-1",
+              "amount": 2430,
+              "count": 90
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-3",
+              "amount": 3330,
+              "count": 90
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-2",
+              "amount": 2790,
+              "count": 90
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-6",
+              "amount": 4500,
+              "count": 90
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-7",
+              "amount": 4500,
+              "count": 90
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-4",
+              "amount": 4500,
+              "count": 90
+            },
+            {
+              "kind": "adventure_reward",
+              "source": "issuance",
+              "destination": "player:sintetico-5",
+              "amount": 3330,
+              "count": 90
+            },
+            {
+              "kind": "arena_fee",
+              "source": "player:sintetico-3",
+              "destination": "kingdom",
+              "amount": 300,
+              "count": 12
+            },
+            {
+              "kind": "gift_tax",
+              "source": "player:sintetico-0",
+              "destination": "kingdom",
+              "amount": 60,
+              "count": 12
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-0",
+              "destination": "kingdom",
+              "amount": 650,
+              "count": 13
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-1",
+              "destination": "kingdom",
+              "amount": 650,
+              "count": 13
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-2",
+              "destination": "kingdom",
+              "amount": 650,
+              "count": 13
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-3",
+              "destination": "kingdom",
+              "amount": 650,
+              "count": 13
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-4",
+              "destination": "kingdom",
+              "amount": 650,
+              "count": 13
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-5",
+              "destination": "kingdom",
+              "amount": 650,
+              "count": 13
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-6",
+              "destination": "kingdom",
+              "amount": 650,
+              "count": 13
+            },
+            {
+              "kind": "market_purchase",
+              "source": "player:sintetico-7",
+              "destination": "kingdom",
+              "amount": 650,
+              "count": 13
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-0",
+              "amount": 150,
+              "count": 6
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-2",
+              "amount": 150,
+              "count": 6
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-4",
+              "amount": 150,
+              "count": 6
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-7",
+              "amount": 150,
+              "count": 6
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-5",
+              "amount": 150,
+              "count": 6
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-3",
+              "amount": 150,
+              "count": 6
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-1",
+              "amount": 150,
+              "count": 6
+            },
+            {
+              "kind": "market_sale",
+              "source": "kingdom",
+              "destination": "player:sintetico-6",
+              "amount": 150,
+              "count": 6
+            },
+            {
+              "kind": "player_transfer",
+              "source": "player:sintetico-0",
+              "destination": "player:sintetico-1",
+              "amount": 1140,
+              "count": 12
+            },
+            {
+              "kind": "player_transfer",
+              "source": "player:sintetico-2",
+              "destination": "player:sintetico-1",
+              "amount": 90,
+              "count": 1
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-1",
+              "amount": 3150,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-4",
+              "amount": 9000,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-6",
+              "amount": 18000,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-7",
+              "amount": 27000,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-3",
+              "amount": 7650,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-2",
+              "amount": 5400,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-5",
+              "amount": 13500,
+              "count": 90
+            },
+            {
+              "kind": "salary",
+              "source": "kingdom",
+              "destination": "player:sintetico-0",
+              "amount": 900,
+              "count": 90
+            },
+            {
+              "kind": "trade_tax",
+              "source": "player:sintetico-2",
+              "destination": "kingdom",
+              "amount": 10,
+              "count": 1
+            },
+            {
+              "kind": "treasury_issuance",
+              "source": "issuance",
+              "destination": "kingdom",
+              "amount": 80230,
+              "count": 661
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "free_encounter_reward_ledger": {
+    "kind": "adjustment",
+    "source": "issuance",
+    "destination": "player:u",
+    "amount": 25
+  }
+}

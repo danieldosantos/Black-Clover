@@ -1,0 +1,217 @@
+{
+  "date": "2026-11-21",
+  "feature": "19 condições unificadas de combate",
+  "tests": [
+    {
+      "suite": "battle-conditions",
+      "passed": true
+    },
+    {
+      "suite": "rules",
+      "passed": true
+    },
+    {
+      "suite": "arena",
+      "passed": true
+    },
+    {
+      "suite": "dungeons",
+      "passed": true
+    },
+    {
+      "suite": "dungeon-waves",
+      "passed": true
+    },
+    {
+      "suite": "magic-conditions",
+      "passed": true
+    },
+    {
+      "suite": "unique-magic",
+      "passed": true
+    },
+    {
+      "suite": "unique-magic-hooks",
+      "passed": true
+    },
+    {
+      "suite": "all-magic-effects-v2",
+      "passed": true
+    },
+    {
+      "suite": "specialization-tactics-v2",
+      "passed": true
+    },
+    {
+      "suite": "creature-tactics",
+      "passed": true
+    },
+    {
+      "suite": "choice-menus",
+      "passed": true
+    },
+    {
+      "suite": "battle-coherence",
+      "passed": true
+    },
+    {
+      "suite": "enemy-voice-memory",
+      "passed": true
+    },
+    {
+      "suite": "enemy-reactions",
+      "passed": true
+    },
+    {
+      "suite": "turn-notifications",
+      "passed": true
+    },
+    {
+      "suite": "surprise",
+      "passed": true
+    },
+    {
+      "suite": "epic-criticals",
+      "passed": true
+    },
+    {
+      "suite": "grimoire-bonuses",
+      "passed": true
+    },
+    {
+      "suite": "devil-contracts",
+      "passed": true
+    },
+    {
+      "suite": "items",
+      "passed": true
+    },
+    {
+      "suite": "professions",
+      "passed": true
+    },
+    {
+      "suite": "material-rewards",
+      "passed": true
+    },
+    {
+      "suite": "objectives",
+      "passed": true
+    },
+    {
+      "suite": "medical",
+      "passed": true
+    },
+    {
+      "suite": "rest-limits",
+      "passed": true
+    },
+    {
+      "suite": "profile",
+      "passed": true
+    },
+    {
+      "suite": "weapon-arsenal",
+      "passed": true
+    },
+    {
+      "suite": "dashboard",
+      "passed": true
+    },
+    {
+      "suite": "story",
+      "passed": true
+    },
+    {
+      "suite": "christmas-rewards",
+      "passed": true
+    },
+    {
+      "suite": "weekend-xp",
+      "passed": true
+    }
+  ],
+  "isolated_integration": {
+    "passed": true,
+    "runtime": "Node-RED separado, schema PostgreSQL temporário e Evolution simulada",
+    "scenarios": [
+      "técnica aprendida e resistência",
+      "persistência de condição e custos",
+      "idempotência do webhook",
+      "menção real na fila simulada",
+      "consumível com ação e estoque",
+      "descarte de aviso antigo",
+      "painel autenticado com 19 condições"
+    ]
+  },
+  "live": {
+    "engines_verified": 4,
+    "conditions": 19,
+    "functions_compiled": 101,
+    "panel_conditions_installed": true,
+    "narrative_enabled": true,
+    "announcement": [
+      {
+        "id": "1302",
+        "sent": 1,
+        "attempts": 1,
+        "last_error": null,
+        "correct_destination": true
+      }
+    ]
+  },
+  "group_descriptions": {
+    "date": "2026-11-21",
+    "backup": "/data/rpg-backups/group-descriptions-before-1795306687449.json",
+    "groups": 5,
+    "verified": 5,
+    "changed": 5,
+    "results": [
+      {
+        "key": "ADVENTURE",
+        "name": "⚔️ Clover — Aventuras e Quests",
+        "changed": true,
+        "verified": true,
+        "characters": 2046
+      },
+      {
+        "key": "DUNGEON",
+        "name": "🗝️ Clover — Portões da Masmorra",
+        "changed": true,
+        "verified": true,
+        "characters": 2029
+      },
+      {
+        "key": "ARENA",
+        "name": "⚔️ Clover — Arena de Duelos",
+        "changed": true,
+        "verified": true,
+        "characters": 2028
+      },
+      {
+        "key": "GRIMOIRE",
+        "name": "📜 Clover — Páginas do Grimório",
+        "changed": true,
+        "verified": true,
+        "characters": 1951
+      },
+      {
+        "key": "SHEETS",
+        "name": "🍀 Clover — Fichas e Esquadrões",
+        "changed": true,
+        "verified": true,
+        "characters": 1827
+      }
+    ]
+  },
+  "documents": {
+    "player_pages": 174,
+    "divisions": 29,
+    "links": 516,
+    "technical_pages": 24,
+    "split_check": "passed"
+  },
+  "backup": "/data/rpg-backups/flows-before-condicoes-combate-v-1795306658392.json",
+  "existing_characters_modified_for_tests": false,
+  "real_gameplay_or_provider_calls_for_tests": false
+}

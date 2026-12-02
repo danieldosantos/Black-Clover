@@ -1,0 +1,233 @@
+{
+  "date": "2026-11-22",
+  "release": "afinidades-individuais-v1",
+  "status": "published_and_verified",
+  "catalog": {
+    "attributes": 104,
+    "initial": 90,
+    "restricted": 14,
+    "structurally_distinct_programs_ignoring_numbers_and_names": 104,
+    "restricted_effect_execution": "somente fixture isolada; acesso público bloqueado validado"
+  },
+  "validation": {
+    "individual_suite": "104 regras ativadas em fixtures; conservação de mana/HP/proteção, rollback, resistência, duração, alvo vinculado, orçamento de movimento, consultas, três modalidades e legado",
+    "regression_suites": [
+      {
+        "name": "rules",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "arena",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "dungeons",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "dungeon-waves",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "magic-conditions",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "unique-magic-hooks",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "all-magic-effects-v2",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "specialization-tactics-v2",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "creature-tactics",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "choice-menus",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "battle-coherence",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "enemy-voice-memory",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "enemy-reactions",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "turn-notifications",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "surprise",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "epic-criticals",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "grimoire-bonuses",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "devil-contracts",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "items",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "magic-families",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "professions",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "medical",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "rest-limits",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "dashboard",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "story",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "condition-sources-v2",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "battle-conditions",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "magic-signatures",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "unique-magic",
+        "ok": true,
+        "error": ""
+      },
+      {
+        "name": "magic-catalog",
+        "ok": true,
+        "error": ""
+      }
+    ],
+    "integration": [
+      "Schemas temporários próprios removidos: 0",
+      "OK runtime real: bootstrap, bestiário e 10.800 variantes no PostgreSQL",
+      "OK runtime real: autenticação HTTP",
+      "OK afinidade Fogo individual: custo, ação preservada, bônus no ataque e deduplicação persistidos no pipeline real.",
+      "OK condição avançada e custos persistidos; webhook duplicado não reaplica efeito.",
+      "OK menção ao próximo jogador entregue pela fila; Evolution exclusivamente simulada.",
+      "OK tratamento consome um item/ação; aviso de turno obsoleto é descartado sem envio.",
+      "OK painel autenticado recebe o catálogo de 19 condições e o estado real."
+    ],
+    "live": {
+      "engines_verified": 4,
+      "functions_compiled": 101,
+      "individual_affinities": 104,
+      "initial_attributes": 90,
+      "restricted_references": 14,
+      "new_combat_activation_and_attack": true,
+      "legacy_preserved": true,
+      "announcement": [
+        {
+          "id": "1307",
+          "sent": 1,
+          "attempts": 1,
+          "last_error": null,
+          "correct_destination": true
+        }
+      ]
+    }
+  },
+  "deployment": {
+    "updated": true,
+    "changed_nodes": 6,
+    "announcement": {
+      "event_id": "project-update:2026-11-22-afinidades-individuais-v1",
+      "job_id": "1307",
+      "status": "queued"
+    },
+    "existing_variables_preserved": true,
+    "weekly_enabled": "true",
+    "send_enabled": "true",
+    "backup": "/data/rpg-backups/flows-before-afinidades-individuais-v-1795348722548.json"
+  },
+  "documents": {
+    "player_book": {
+      "path": "Livro_do_Jogador_Black_Clover_RPG.pdf",
+      "pages": 171,
+      "chapters": 29,
+      "links": 496
+    },
+    "technical_manual": {
+      "pages": 24,
+      "links": 168,
+      "modified": false
+    }
+  },
+  "compatibility": [
+    "Encontros existentes conservam versão e snapshots.",
+    "Uma ativação por encontro/expedição, sem reset entre salas.",
+    "Condições canônicas pertencem às técnicas; afinidade não aplica nem duplica as 19 condições.",
+    "Sem segunda propriedade automática para jogadores; traços registrados de criaturas preservados.",
+    "Primitivas de recursos e combate são compartilhadas; programas completos não são cópias diferenciadas apenas por nomes ou números."
+  ],
+  "sha256": {
+    "rpg/nodered/black-clover-completo.json": "e1b6c796d2158c3407bbc81766566ea937e97d71904462d2b8410231eb5bcf6f",
+    "rpg/nodered/src/individual-affinities-catalog.js": "371e22ab24d300f43391c7d2b212fe3caf9d080b51782bef3d5534b5bf9483da",
+    "Livro_do_Jogador_Black_Clover_RPG.pdf": "871a198a080864961fe30e015bb6292b184e3c763ed7396a270c10092029a17d"
+  }
+}

@@ -1,0 +1,1 @@
+{"name":"clover-runtime","private":true,"dependencies":{"@flowfuse/node-red-dashboard":"1.33.0","node-red-contrib-postgresql":"0.16.2","pg":"8.16.3","redis":"4.7.1","bcryptjs":"3.0.3"}}

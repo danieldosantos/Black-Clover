@@ -1,0 +1,1426 @@
+{
+  "version": 1,
+  "creation_allowed": false,
+  "automatic_level_unlock": false,
+  "entries": [
+    {
+      "id": "AF091",
+      "element": "Antimagia",
+      "category": "restricted",
+      "requires_campaign_authorization": true,
+      "stages": [
+        {
+          "level": 1,
+          "name": "Anulação por Contato",
+          "theme": "utiliza energia antimagia para cancelar parcialmente manifestações mágicas atingidas.",
+          "rule": "Anulação por contato a até 2 m, com resistência P, consome carga e reserva para reduzir até 50/75/100/125 de escudo mágico. Não apaga atributos, personagens ou todas as magias. Usa a reserva operacional existente; não concede armas ou criação com Antimagia. Reserva antimagia 100 e duas operações por manifestação.",
+          "features": [
+            "restricted_antimagic_1"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "antimagic",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Lâmina Antimágica",
+          "theme": "estende a anulação por armas compatíveis, permitindo cortar determinadas construções mágicas.",
+          "rule": "Anulação por contato a até 2 m, com resistência P, consome carga e reserva para reduzir até 50/75/100/125 de escudo mágico. Não apaga atributos, personagens ou todas as magias. Usa a reserva operacional existente; não concede armas ou criação com Antimagia. cortar N usa lâmina física cortante equipada de alcance até 2 m para desgastar até 100 HP de construção mágica destrutível; reserva 150.",
+          "features": [
+            "restricted_antimagic_30"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "antimagic",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Campo de Supressão",
+          "theme": "produz uma região limitada que enfraquece manifestações mágicas em contato.",
+          "rule": "Anulação por contato a até 2 m, com resistência P, consome carga e reserva para reduzir até 50/75/100/125 de escudo mágico. Não apaga atributos, personagens ou todas as magias. Usa a reserva operacional existente; não concede armas ou criação com Antimagia. Região de contato permite desgaste de proteção de alvos selecionados próximos; não há supressão passiva de todas as técnicas. Reserva 200.",
+          "features": [
+            "restricted_antimagic_60"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "antimagic",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Domínio da Antimagia",
+          "theme": "assume uma manifestação superior capaz de neutralizar grande quantidade de energia mágica, respeitando alcance, resistência e limites de utilização.",
+          "rule": "Anulação por contato a até 2 m, com resistência P, consome carga e reserva para reduzir até 50/75/100/125 de escudo mágico. Não apaga atributos, personagens ou todas as magias. Usa a reserva operacional existente; não concede armas ou criação com Antimagia. Até cinco operações e reserva 250; cortar ainda exige contato e lâmina compatível. Não suprime habilidades de outros canais ou cenários não registrados.",
+          "features": [
+            "restricted_antimagic_90"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "antimagic",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF092",
+      "element": "Fogo Demoníaco",
+      "category": "restricted",
+      "requires_campaign_authorization": true,
+      "stages": [
+        {
+          "level": 1,
+          "name": "Chama Infernal",
+          "theme": "cria fogo demoníaco com propriedades superiores de combustão.",
+          "rule": "Chama demoníaca usa Queimando canônico: resistência V e dano gradual 30/35/40/50 por turno por até 2 turnos, sem acumular com outras fontes. /apagar e as limpezas mágicas existentes continuam válidas; nome infernal não torna o estado irremovível. Uma carga de inflamar N inicial prepara pressão incendiária, sem dano automático de área.",
+          "features": [
+            "restricted_devil_fire_1"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_fire",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Combustão Profana",
+          "theme": "produz chamas persistentes que exigem métodos mágicos específicos para serem apagadas.",
+          "rule": "Chama demoníaca usa Queimando canônico: resistência V e dano gradual 30/35/40/50 por turno por até 2 turnos, sem acumular com outras fontes. /apagar e as limpezas mágicas existentes continuam válidas; nome infernal não torna o estado irremovível. romper N combina desgaste de escudo até 50 com Queimando após resistência V, em uma única ação e carga.",
+          "features": [
+            "restricted_devil_fire_30"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_fire",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Inferno Demoníaco",
+          "theme": "manifesta grandes massas de fogo demoníaco capazes de pressionar proteções e regiões.",
+          "rule": "Chama demoníaca usa Queimando canônico: resistência V e dano gradual 30/35/40/50 por turno por até 2 turnos, sem acumular com outras fontes. /apagar e as limpezas mágicas existentes continuam válidas; nome infernal não torna o estado irremovível. Três focos de 75 HP podem ser preparados; inflamar exige alvo junto a um foco e trajetória válida.",
+          "features": [
+            "restricted_devil_fire_60"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_fire",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Mar das Chamas Infernais",
+          "theme": "estabelece um domínio de combustão demoníaca com focos incendiários controlados e grande pressão ofensiva.",
+          "rule": "Chama demoníaca usa Queimando canônico: resistência V e dano gradual 30/35/40/50 por turno por até 2 turnos, sem acumular com outras fontes. /apagar e as limpezas mágicas existentes continuam válidas; nome infernal não torna o estado irremovível. Quatro focos e cinco cargas compartilhadas; guiar N:POS move um foco até 3 m sem renovar HP, cargas ou duração.",
+          "features": [
+            "restricted_devil_fire_90"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_fire",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF093",
+      "element": "Gelo Demoníaco",
+      "category": "restricted",
+      "requires_campaign_authorization": true,
+      "stages": [
+        {
+          "level": 1,
+          "name": "Geada Abissal",
+          "theme": "cria gelo demoníaco que dificulta a circulação de mana em superfícies atingidas.",
+          "rule": "Geada interfere em orçamento e mana: lentidão de 2 por 1 turno, com resistência V. Cada interferência adicional só consome até 20 mana, mantendo 1; não desliga o grimório ou todos os movimentos. geada N aplica a lentidão após resistência V.",
+          "features": [
+            "restricted_devil_ice_1"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_ice",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Prisão Glacial Demoníaca",
+          "theme": "manifesta estruturas congeladas que interferem em movimentações mágicas.",
+          "rule": "Geada interfere em orçamento e mana: lentidão de 2 por 1 turno, com resistência V. Cada interferência adicional só consome até 20 mana, mantendo 1; não desliga o grimório ou todos os movimentos. aprisionar N:ALVO usa prisão de 100 HP e permite D contra Contido por 1 turno; reserva de três operações.",
+          "features": [
+            "restricted_devil_ice_30"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_ice",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Inverno do Submundo",
+          "theme": "estabelece regiões de gelo demoníaco que dificultam preparação e deslocamento.",
+          "rule": "Geada interfere em orçamento e mana: lentidão de 2 por 1 turno, com resistência V. Cada interferência adicional só consome até 20 mana, mantendo 1; não desliga o grimório ou todos os movimentos. Região preparada permite interferir N contra até 20 mana de um alvo, com V, mantendo 1.",
+          "features": [
+            "restricted_devil_ice_60"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_ice",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Sepulcro do Zero Infernal",
+          "theme": "cria uma grande fortaleza glacial demoníaca, com aprisionamentos e interferência limitada nas manifestações mágicas dos alvos.",
+          "rule": "Geada interfere em orçamento e mana: lentidão de 2 por 1 turno, com resistência V. Cada interferência adicional só consome até 20 mana, mantendo 1; não desliga o grimório ou todos os movimentos. Quatro prisões de 100 HP e cinco operações; não remove ações ou técnicas automaticamente ao entrar na região.",
+          "features": [
+            "restricted_devil_ice_90"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_ice",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF094",
+      "element": "Luz Demoníaca",
+      "category": "restricted",
+      "requires_campaign_authorization": true,
+      "stages": [
+        {
+          "level": 1,
+          "name": "Radiação Profana",
+          "theme": "produz feixes luminosos demoníacos capazes de enfraquecer proteções.",
+          "rule": "Feixe profano permite D contra dano mágico reduzido e desgasta até 25/40/50/75 de proteção, usando carga. Não ignora barreiras, não remove todas as marcas e respeita percepção. Uma projeção usa trajetória direta e não atravessa estrutura sólida.",
+          "features": [
+            "restricted_devil_light_1"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_light",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Fachos Corruptores",
+          "theme": "cria feixes que desestabilizam barreiras e marcas mágicas.",
+          "rule": "Feixe profano permite D contra dano mágico reduzido e desgasta até 25/40/50/75 de proteção, usando carga. Não ignora barreiras, não remove todas as marcas e respeita percepção. dissipar N remove uma única marca tática removível após resistência I; condições canônicas permanecem.",
+          "features": [
+            "restricted_devil_light_30"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_light",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Céu da Luz Profana",
+          "theme": "manifesta diversos pontos luminosos capazes de atacar de direções diferentes.",
+          "rule": "Feixe profano permite D contra dano mágico reduzido e desgasta até 25/40/50/75 de proteção, usando carga. Não ignora barreiras, não remove todas as marcas e respeita percepção. Três prismas de 50 HP permitem emitir feixe de um ponto preparado, até 12 m do foco e 18 m do autor.",
+          "features": [
+            "restricted_devil_light_60"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_light",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Julgamento da Luz Abissal",
+          "theme": "estabelece uma região de iluminação demoníaca que concentra feixes e enfraquece proteções mágicas dentro de limites definidos.",
+          "rule": "Feixe profano permite D contra dano mágico reduzido e desgasta até 25/40/50/75 de proteção, usando carga. Não ignora barreiras, não remove todas as marcas e respeita percepção. Quatro prismas e cinco cargas; origem e alvo continuam respeitando paredes, alcance e energia disponível.",
+          "features": [
+            "restricted_devil_light_90"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_light",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF095",
+      "element": "Água Demoníaca",
+      "category": "restricted",
+      "requires_campaign_authorization": true,
+      "stages": [
+        {
+          "level": 1,
+          "name": "Maré Abissal",
+          "theme": "cria água demoníaca que interfere na reserva de mana do adversário.",
+          "rule": "Drenagem aquática permite V para negar transferência de até 25/40/50/60 mana do alvo; alvo mantém 1, autor recebe metade e respeita sua reserva máxima. Cada operação usa carga, ação e custo normal de controle. Uma transferência usa mana real, sem criar ouro ou itens.",
+          "features": [
+            "restricted_devil_water_1"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_water",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Corrente Drenante",
+          "theme": "estabelece fluxos de água que drenam quantidades limitadas de mana.",
+          "rule": "Drenagem aquática permite V para negar transferência de até 25/40/50/60 mana do alvo; alvo mantém 1, autor recebe metade e respeita sua reserva máxima. Cada operação usa carga, ação e custo normal de controle. Cada alvo só pode ter mana drenada uma vez por turno da mesma fonte, mesmo mudando de foco.",
+          "features": [
+            "restricted_devil_water_30"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_water",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Oceano Corrompido",
+          "theme": "manifesta grandes massas de água demoníaca com zonas de drenagem controladas.",
+          "rule": "Drenagem aquática permite V para negar transferência de até 25/40/50/60 mana do alvo; alvo mantém 1, autor recebe metade e respeita sua reserva máxima. Cada operação usa carga, ação e custo normal de controle. Três canais de 75 HP delimitam pontos de drenagem; não drena todos os alvos automaticamente.",
+          "features": [
+            "restricted_devil_water_60"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_water",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Abismo das Marés Demoníacas",
+          "theme": "estabelece uma região inundada capaz de deslocar adversários e realizar drenagens limitadas de mana.",
+          "rule": "Drenagem aquática permite V para negar transferência de até 25/40/50/60 mana do alvo; alvo mantém 1, autor recebe metade e respeita sua reserva máxima. Cada operação usa carga, ação e custo normal de controle. arrastar N permite D contra 3 m em direção à maré, consumindo uma das cinco cargas; drenagem e deslocamento são ações separadas.",
+          "features": [
+            "restricted_devil_water_90"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_water",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF096",
+      "element": "Bestas Demoníacas",
+      "category": "restricted",
+      "requires_campaign_authorization": true,
+      "stages": [
+        {
+          "level": 1,
+          "name": "Instinto Demoníaco",
+          "theme": "manifesta características físicas de uma besta demoníaca.",
+          "rule": "Transformação temporária dá 2/3/4/5 cargas de ataque desarmado, com +25/50/75/100 bruto físico por tentativa. Arma equipada impede esse bônus. Não altera atributos permanentes nem copia a ficha de um demônio. Instinto localiza movimento recente até 6 m, sem atravessar paredes.",
+          "features": [
+            "restricted_devil_beasts_1"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_beasts",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Predador Infernal",
+          "theme": "desenvolve garras, presas e sentidos mágicos superiores.",
+          "rule": "Transformação temporária dá 2/3/4/5 cargas de ataque desarmado, com +25/50/75/100 bruto físico por tentativa. Arma equipada impede esse bônus. Não altera atributos permanentes nem copia a ficha de um demônio. presa N usa uma carga para ataque físico básico com D, sem ataques adicionais automáticos.",
+          "features": [
+            "restricted_devil_beasts_30"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_beasts",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Transformação Bestial Demoníaca",
+          "theme": "assume uma forma monstruosa temporária especializada em combate.",
+          "rule": "Transformação temporária dá 2/3/4/5 cargas de ataque desarmado, com +25/50/75/100 bruto físico por tentativa. Arma equipada impede esse bônus. Não altera atributos permanentes nem copia a ficha de um demônio. Forma monstruosa usa reserva defensiva 150 para reduzir 25% físico, máximo 50 por impacto; ofensiva continua desarmada.",
+          "features": [
+            "restricted_devil_beasts_60"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_beasts",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Avatar da Besta Abissal",
+          "theme": "manifesta uma transformação demoníaca superior, combinando poder físico, sentidos e ataques bestiais.",
+          "rule": "Transformação temporária dá 2/3/4/5 cargas de ataque desarmado, com +25/50/75/100 bruto físico por tentativa. Arma equipada impede esse bônus. Não altera atributos permanentes nem copia a ficha de um demônio. Reserva defensiva 200 e cinco cargas ofensivas; furtividade, crítico e oportunidade seguem suas próprias regras.",
+          "features": [
+            "restricted_devil_beasts_90"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "devil_beasts",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF097",
+      "element": "Espinheiros Verdadeiros",
+      "category": "restricted",
+      "requires_campaign_authorization": true,
+      "stages": [
+        {
+          "level": 1,
+          "name": "Espinhos Primordiais",
+          "theme": "manifesta espinhos naturais reforçados por mana verdadeira.",
+          "rule": "Espinhos verdadeiros usam 150/300/600/900 HP totais em setores destrutíveis. Captura permite D contra Contido por 1 turno e consome 25 HP do setor, mantendo 1; romper a fonte liberta apenas sua própria contenção. Dois conjuntos de espinhos preparados, sem crescimento fora do mapa.",
+          "features": [
+            "restricted_true_thorns_1"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_thorns",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Jardim de Espinhos Verdadeiros",
+          "theme": "cria barreiras e regiões de aprisionamento mais resistentes.",
+          "rule": "Espinhos verdadeiros usam 150/300/600/900 HP totais em setores destrutíveis. Captura permite D contra Contido por 1 turno e consome 25 HP do setor, mantendo 1; romper a fonte liberta apenas sua própria contenção. erguer N:POS transforma setor livre em parede com HP restantes, em ponto vazio.",
+          "features": [
+            "restricted_true_thorns_30"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_thorns",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Floresta Primordial",
+          "theme": "estabelece uma rede de estruturas espinhosas conectadas e alimentadas por mana natural.",
+          "rule": "Espinhos verdadeiros usam 150/300/600/900 HP totais em setores destrutíveis. Captura permite D contra Contido por 1 turno e consome 25 HP do setor, mantendo 1; romper a fonte liberta apenas sua própria contenção. Três setores permitem puxar N com F até 2 m em direção a setor preparado, consumindo carga.",
+          "features": [
+            "restricted_true_thorns_60"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_thorns",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Catedral dos Espinhos Primordiais",
+          "theme": "manifesta uma gigantesca construção de espinhos verdadeiros que divide o campo e restringe deslocamentos.",
+          "rule": "Espinhos verdadeiros usam 150/300/600/900 HP totais em setores destrutíveis. Captura permite D contra Contido por 1 turno e consome 25 HP do setor, mantendo 1; romper a fonte liberta apenas sua própria contenção. Quatro setores e cinco controles; mover N:POS reposiciona setor livre até 3 m sem renovar matéria ou aprisionar por narrativa.",
+          "features": [
+            "restricted_true_thorns_90"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_thorns",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF098",
+      "element": "Algodão Verdadeiros",
+      "category": "restricted",
+      "requires_campaign_authorization": true,
+      "stages": [
+        {
+          "level": 1,
+          "name": "Algodão Primordial",
+          "theme": "cria massas de algodão reforçadas por mana natural.",
+          "rule": "Algodão primordial reparte 150/300/450/600 HP entre nuvens. Cada impacto físico contra aliado próximo absorve até 50/60/75/100 dos HP reais da nuvem; nada é indestrutível e proteção não cura HP. Uma nuvem protege a região onde foi preparada.",
+          "features": [
+            "restricted_true_cotton_1"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_cotton",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Nuvens Protetoras Verdadeiras",
+          "theme": "produz plataformas e barreiras de grande capacidade de amortecimento.",
+          "rule": "Algodão primordial reparte 150/300/450/600 HP entre nuvens. Cada impacto físico contra aliado próximo absorve até 50/60/75/100 dos HP reais da nuvem; nada é indestrutível e proteção não cura HP. amortecer eu dá uma resposta contra Caído por consumo de 50 HP da nuvem, uma vez, após falha na resistência.",
+          "features": [
+            "restricted_true_cotton_30"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_cotton",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Fortaleza das Nuvens",
+          "theme": "manifesta construções flutuantes capazes de proteger vários aliados.",
+          "rule": "Algodão primordial reparte 150/300/450/600 HP entre nuvens. Cada impacto físico contra aliado próximo absorve até 50/60/75/100 dos HP reais da nuvem; nada é indestrutível e proteção não cura HP. Três nuvens permitem acolher aN, convertendo até 75 HP de uma nuvem em escudo para aliado próximo.",
+          "features": [
+            "restricted_true_cotton_60"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_cotton",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Céu Primordial",
+          "theme": "estabelece uma região de nuvens mágicas resistentes que oferecem proteção, mobilidade e amortecimento coordenados.",
+          "rule": "Algodão primordial reparte 150/300/450/600 HP entre nuvens. Cada impacto físico contra aliado próximo absorve até 50/60/75/100 dos HP reais da nuvem; nada é indestrutível e proteção não cura HP. Quatro nuvens permitem flutuar POS entre regiões preparadas até 6 m, com ação e movimento normal; não cria altitude, atravessa paredes ou conclui objetivos.",
+          "features": [
+            "restricted_true_cotton_90"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_cotton",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF099",
+      "element": "Terra Verdadeiros",
+      "category": "restricted",
+      "requires_campaign_authorization": true,
+      "stages": [
+        {
+          "level": 1,
+          "name": "Solo Primordial",
+          "theme": "manipula terra reforçada por mana natural.",
+          "rule": "Terra primordial reparte 300/600/900/1200 HP entre fortificações. Muralhas ocupam pontos vazios, bloqueiam trajetórias e podem ser rompidas; reposicionar não restaura HP ou move criaturas dentro de paredes. Duas estruturas começam como cobertura de terra, sem muralha sobre personagem.",
+          "features": [
+            "restricted_true_earth_1"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_earth",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Fortificações Verdadeiras",
+          "theme": "cria estruturas terrestres alimentadas por mana natural.",
+          "rule": "Terra primordial reparte 300/600/900/1200 HP entre fortificações. Muralhas ocupam pontos vazios, bloqueiam trajetórias e podem ser rompidas; reposicionar não restaura HP ou move criaturas dentro de paredes. erguer N:POS converte setor em muralha destrutível com HP atuais, somente em ponto vazio.",
+          "features": [
+            "restricted_true_earth_30"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_earth",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Domínio Geológico Primordial",
+          "theme": "altera grandes extensões do terreno com estruturas móveis e reforçadas.",
+          "rule": "Terra primordial reparte 300/600/900/1200 HP entre fortificações. Muralhas ocupam pontos vazios, bloqueiam trajetórias e podem ser rompidas; reposicionar não restaura HP ou move criaturas dentro de paredes. mover N:POS desloca fortificação livre até 3 m; muralha não pode cruzar criaturas ou outra parede.",
+          "features": [
+            "restricted_true_earth_60"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_earth",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Grande Continente Primordial",
+          "theme": "manifesta um território de terra verdadeira que permite construir fortificações e controlar obstáculos em larga escala.",
+          "rule": "Terra primordial reparte 300/600/900/1200 HP entre fortificações. Muralhas ocupam pontos vazios, bloqueiam trajetórias e podem ser rompidas; reposicionar não restaura HP ou move criaturas dentro de paredes. Quatro setores compartilham massa total 1200; aterrar N tenta Caído com F e uma carga, sem dano esmagador ilimitado.",
+          "features": [
+            "restricted_true_earth_90"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_earth",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF100",
+      "element": "Fogo Verdadeiros",
+      "category": "restricted",
+      "requires_campaign_authorization": true,
+      "stages": [
+        {
+          "level": 1,
+          "name": "Combustão Verdadeira",
+          "theme": "cria fogo alimentado por mana natural.",
+          "rule": "Combustão verdadeira aplica Queimando com D, 30/35/40/50 por turno por até 2 turnos, usando o mesmo estado das técnicas. Não cria mana infinita ou torna impossível apagar fogo. Dois braseiros de 50 HP delimitam ignição: inflamar N tem resistência D.",
+          "features": [
+            "restricted_true_fire_1"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_fire",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Chamas Primordiais",
+          "theme": "manifesta combustão mais intensa e difícil de dissipar por meios mágicos comuns.",
+          "rule": "Combustão verdadeira aplica Queimando com D, 30/35/40/50 por turno por até 2 turnos, usando o mesmo estado das técnicas. Não cria mana infinita ou torna impossível apagar fogo. concentrar N consome 25 HP de um braseiro para dano mágico reduzido com D, sem aplicar outra cópia de Queimando.",
+          "features": [
+            "restricted_true_fire_30"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_fire",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Inferno Natural",
+          "theme": "utiliza mana natural para sustentar grandes formações de fogo.",
+          "rule": "Combustão verdadeira aplica Queimando com D, 30/35/40/50 por turno por até 2 turnos, usando o mesmo estado das técnicas. Não cria mana infinita ou torna impossível apagar fogo. Três focos mantêm chama e emissão com recursos compartilhados; não ignoram estruturas.",
+          "features": [
+            "restricted_true_fire_60"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_fire",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Sol Primordial",
+          "theme": "estabelece um domínio de combustão verdadeira com chamas concentradas e grande capacidade ofensiva.",
+          "rule": "Combustão verdadeira aplica Queimando com D, 30/35/40/50 por turno por até 2 turnos, usando o mesmo estado das técnicas. Não cria mana infinita ou torna impossível apagar fogo. Quatro focos e cinco cargas; mana natural é temática e não reabastece mana, charges ou HP automaticamente.",
+          "features": [
+            "restricted_true_fire_90"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_fire",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF101",
+      "element": "Raio Verdadeiros",
+      "category": "restricted",
+      "requires_campaign_authorization": true,
+      "stages": [
+        {
+          "level": 1,
+          "name": "Descarga Primordial",
+          "theme": "manifesta eletricidade reforçada por mana natural.",
+          "rule": "Descarga verdadeira exige uma rede de condutores preparados e resistência D. Cada ataque consome 25 HP de um condutor e uma carga; ramificação divide um ataque entre dois alvos, com resistência individual e energia compartilhada. Dois condutores de 50 HP, sem atravessar muralha ou atingir alvo de outro campo.",
+          "features": [
+            "restricted_true_lightning_1"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_lightning",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Circuito Natural",
+          "theme": "utiliza superfícies e condutores naturais para propagar descargas.",
+          "rule": "Descarga verdadeira exige uma rede de condutores preparados e resistência D. Cada ataque consome 25 HP de um condutor e uma carga; ramificação divide um ataque entre dois alvos, com resistência individual e energia compartilhada. conectar N:POS reposiciona condutor até 3 m, sem renovar seus HP.",
+          "features": [
+            "restricted_true_lightning_30"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_lightning",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Tempestade Primordial",
+          "theme": "cria uma rede de descargas elétricas alimentada por mana natural.",
+          "rule": "Descarga verdadeira exige uma rede de condutores preparados e resistência D. Cada ataque consome 25 HP de um condutor e uma carga; ramificação divide um ataque entre dois alvos, com resistência individual e energia compartilhada. ramificar 1,2 exige alvos distintos ligados a condutores; um consumo de 25 HP e uma carga por alvo, dano reduzido por ramificação.",
+          "features": [
+            "restricted_true_lightning_60"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_lightning",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Julgamento do Trovão Verdadeiro",
+          "theme": "estabelece uma tempestade elétrica de alta precisão, capaz de atingir múltiplos pontos conectados.",
+          "rule": "Descarga verdadeira exige uma rede de condutores preparados e resistência D. Cada ataque consome 25 HP de um condutor e uma carga; ramificação divide um ataque entre dois alvos, com resistência individual e energia compartilhada. Quatro condutores e cinco cargas; múltiplas direções não concedem acerto automático, rolagens extras gratuitas ou dano periódico duplicado.",
+          "features": [
+            "restricted_true_lightning_90"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_lightning",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF102",
+      "element": "Plantas Verdadeiros",
+      "category": "restricted",
+      "requires_campaign_authorization": true,
+      "stages": [
+        {
+          "level": 1,
+          "name": "Germinação Primordial",
+          "theme": "desenvolve vegetação reforçada por mana natural.",
+          "rule": "Flora verdadeira reparte 200/350/550/800 HP entre plantas com função abrigo ou raiz. Escudos e capturas consomem HP reais; não ressuscita, gera comida vendável ou restaura limites de cura. Dois abrigos orgânicos: proteger aN converte até 50 HP da planta em escudo.",
+          "features": [
+            "restricted_true_plants_1"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_plants",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Flora Verdadeira",
+          "theme": "produz plantas resistentes e estruturas orgânicas especializadas.",
+          "rule": "Flora verdadeira reparte 200/350/550/800 HP entre plantas com função abrigo ou raiz. Escudos e capturas consomem HP reais; não ressuscita, gera comida vendável ou restaura limites de cura. funcao N:raiz ou N:abrigo troca função sem reparar HP; raiz permite Contido com D e consumo de 25 HP.",
+          "features": [
+            "restricted_true_plants_30"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_plants",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Floresta Primordial",
+          "theme": "estabelece uma rede de vegetação alimentada por mana natural.",
+          "rule": "Flora verdadeira reparte 200/350/550/800 HP entre plantas com função abrigo ou raiz. Escudos e capturas consomem HP reais; não ressuscita, gera comida vendável ou restaura limites de cura. Três plantas permitem resgatar aN até 3 m em direção à rede, usando carga e respeitando âncoras.",
+          "features": [
+            "restricted_true_plants_60"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_plants",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Grande Floresta da Vida",
+          "theme": "manifesta um ecossistema vegetal mágico capaz de proteger aliados e controlar vastas regiões.",
+          "rule": "Flora verdadeira reparte 200/350/550/800 HP entre plantas com função abrigo ou raiz. Escudos e capturas consomem HP reais; não ressuscita, gera comida vendável ou restaura limites de cura. Quatro plantas sustentam setores independentes; nenhuma regeneração infinita, atributo extra ou ecossistema com recursos vendáveis.",
+          "features": [
+            "restricted_true_plants_90"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_plants",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF103",
+      "element": "Água Verdadeiros",
+      "category": "restricted",
+      "requires_campaign_authorization": true,
+      "stages": [
+        {
+          "level": 1,
+          "name": "Corrente Primordial",
+          "theme": "cria água reforçada por mana natural.",
+          "rule": "Água verdadeira cria fluxos preparados. Corrente permite F contra reposicionamento de até 3 m; aliados podem ser resgatados em até 3 m com ação e carga, sem atravessar paredes ou âncoras. Dois pontos aquáticos, com duas cargas de controle.",
+          "features": [
+            "restricted_true_water_1"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_water",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Marés Verdadeiras",
+          "theme": "desenvolve correntes mais resistentes e controladas.",
+          "rule": "Água verdadeira cria fluxos preparados. Corrente permite F contra reposicionamento de até 3 m; aliados podem ser resgatados em até 3 m com ação e carga, sem atravessar paredes ou âncoras. resgatar aN exige origem e destino dentro da rede, com ação e carga.",
+          "features": [
+            "restricted_true_water_30"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_water",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Oceano Natural",
+          "theme": "sustenta grandes volumes de água por meio da mana natural.",
+          "rule": "Água verdadeira cria fluxos preparados. Corrente permite F contra reposicionamento de até 3 m; aliados podem ser resgatados em até 3 m com ação e carga, sem atravessar paredes ou âncoras. Três setores podem consumir uma carga para absorver até 50 dano mágico de aliado conectado.",
+          "features": [
+            "restricted_true_water_60"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_water",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Mar Primordial",
+          "theme": "estabelece um domínio aquático alimentado por mana natural, com controle de correntes, pressão e estruturas aquáticas.",
+          "rule": "Água verdadeira cria fluxos preparados. Corrente permite F contra reposicionamento de até 3 m; aliados podem ser resgatados em até 3 m com ação e carga, sem atravessar paredes ou âncoras. Quatro setores de 75 HP permitem moldar N:POS para reposicionar um setor até 3 m, sem inundar outros canais ou alterar inventários.",
+          "features": [
+            "restricted_true_water_90"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_water",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF104",
+      "element": "Vento Verdadeiros",
+      "category": "restricted",
+      "requires_campaign_authorization": true,
+      "stages": [
+        {
+          "level": 1,
+          "name": "Corrente Primordial",
+          "theme": "cria ventos reforçados por mana natural.",
+          "rule": "Vento verdadeiro sustenta correntes preparadas, com cargas finitas. Desvio reduz até 25/40/50/75 de um golpe distante, consumindo carga; impulso usa ação e movimento normal seguro, sem voo ilimitado. Duas correntes de 50 HP e duas cargas, sem proteção contra golpe corpo a corpo.",
+          "features": [
+            "restricted_true_wind_1"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_wind",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Ventos Verdadeiros",
+          "theme": "manifesta correntes capazes de desviar ataques e impulsionar aliados.",
+          "rule": "Vento verdadeiro sustenta correntes preparadas, com cargas finitas. Desvio reduz até 25/40/50/75 de um golpe distante, consumindo carga; impulso usa ação e movimento normal seguro, sem voo ilimitado. impulsionar POS permite até 6 m entre regiões preparadas, usando ação e movimento normal.",
+          "features": [
+            "restricted_true_wind_30"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_wind",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Tempestade Natural",
+          "theme": "utiliza mana natural para sustentar grandes correntes atmosféricas.",
+          "rule": "Vento verdadeiro sustenta correntes preparadas, com cargas finitas. Desvio reduz até 25/40/50/75 de um golpe distante, consumindo carga; impulso usa ação e movimento normal seguro, sem voo ilimitado. Quatro cargas compartilhadas entre desvio e impulso; sair da região encerra o benefício local.",
+          "features": [
+            "restricted_true_wind_60"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_wind",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Soberania dos Ventos Primordiais",
+          "theme": "estabelece uma extensa tempestade de vento verdadeiro, com trajetórias controladas e grande mobilidade aérea.",
+          "rule": "Vento verdadeiro sustenta correntes preparadas, com cargas finitas. Desvio reduz até 25/40/50/75 de um golpe distante, consumindo carga; impulso usa ação e movimento normal seguro, sem voo ilimitado. Quatro correntes de 75 HP e cinco cargas; redirecionar N permite F contra deslocamento de 3 m, sem perda automática de turno.",
+          "features": [
+            "restricted_true_wind_90"
+          ],
+          "category": "restricted",
+          "behavior": {
+            "kind": "true_wind",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    }
+  ],
+  "condition_sources": {
+    "restricted_devil_fire_1": [
+      "queimando"
+    ],
+    "restricted_devil_fire_30": [
+      "queimando"
+    ],
+    "restricted_devil_fire_60": [
+      "queimando"
+    ],
+    "restricted_devil_fire_90": [
+      "queimando"
+    ],
+    "restricted_devil_ice_1": [
+      "contido"
+    ],
+    "restricted_devil_ice_30": [
+      "contido"
+    ],
+    "restricted_devil_ice_60": [
+      "contido"
+    ],
+    "restricted_devil_ice_90": [
+      "contido"
+    ],
+    "restricted_true_thorns_1": [
+      "contido"
+    ],
+    "restricted_true_thorns_30": [
+      "contido"
+    ],
+    "restricted_true_thorns_60": [
+      "contido"
+    ],
+    "restricted_true_thorns_90": [
+      "contido"
+    ],
+    "restricted_true_earth_1": [
+      "caido"
+    ],
+    "restricted_true_earth_30": [
+      "caido"
+    ],
+    "restricted_true_earth_60": [
+      "caido"
+    ],
+    "restricted_true_earth_90": [
+      "caido"
+    ],
+    "restricted_true_fire_1": [
+      "queimando"
+    ],
+    "restricted_true_fire_30": [
+      "queimando"
+    ],
+    "restricted_true_fire_60": [
+      "queimando"
+    ],
+    "restricted_true_fire_90": [
+      "queimando"
+    ],
+    "restricted_true_plants_1": [
+      "contido"
+    ],
+    "restricted_true_plants_30": [
+      "contido"
+    ],
+    "restricted_true_plants_60": [
+      "contido"
+    ],
+    "restricted_true_plants_90": [
+      "contido"
+    ]
+  },
+  "requires_explicit_stage_cap": true
+}

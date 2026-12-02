@@ -1,0 +1,1496 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "AF051",
+      "element": "Plantas Venenosas",
+      "category": "expression",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Espinhos Tóxicos",
+          "theme": "cria plantas que liberam pequenas quantidades de toxinas mágicas.",
+          "rule": "Uma planta destrutível de 75 HP; contato hostil na entrada/início permite V contra Envenenado por 1 turno. Não cria nuvem de veneno.",
+          "features": [
+            "expression_toxic_plants_1"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "toxic_plants",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Jardim Venenoso",
+          "theme": "produz plantas com toxinas distintas para lentidão, enfraquecimento ou dano gradual.",
+          "rule": "Duas plantas compartilham quatro doses; especie N:toxica, lenta ou debilitante escolhe Envenenado, -2 m de orçamento ou -1 na próxima tentativa, com resistência V.",
+          "features": [
+            "expression_toxic_plants_30"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "toxic_plants",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Floresta Tóxica",
+          "theme": "estabelece regiões com vegetação venenosa e armadilhas orgânicas.",
+          "rule": "Três plantas conectadas usam seis doses; brotar POS reposiciona uma planta sem restaurar HP, doses ou prazo.",
+          "features": [
+            "expression_toxic_plants_60"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "toxic_plants",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Éden Venenoso",
+          "theme": "transforma uma grande região em um jardim de plantas tóxicas controladas, com diferentes efeitos conforme a espécie criada.",
+          "rule": "Quatro espécies preparadas compartilham oito doses. Espinhosa causa 15 HP de contato após falha em V; toxica usa Envenenado com 15 por turno. Dano da mesma condição não acumula.",
+          "features": [
+            "expression_toxic_plants_90"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "toxic_plants",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF052",
+      "element": "Correntes",
+      "category": "expression",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Grilhões Mágicos",
+          "theme": "manifesta correntes para prender ou puxar adversários.",
+          "rule": "Uma corrente de 100 HP tenta Agarrado, resistência F, novo teste ao fim e vínculo até 6 m; romper a corrente liberta somente essa fonte.",
+          "features": [
+            "expression_chains_1"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "chains",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Correntes de Supressão",
+          "theme": "cria grilhões que dificultam movimentos e preparação de magias enquanto mantêm contato.",
+          "rule": "Além da captura, suprimir N cancela um golpe preparado de NPC preso pela própria corrente, com resistência P e uma carga; não retira ações ou magias comuns.",
+          "features": [
+            "expression_chains_30"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "chains",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Prisão de Correntes",
+          "theme": "manifesta uma rede articulada de correntes capaz de dividir o campo em regiões de contenção.",
+          "rule": "Três regiões permitem prender alvos por controles separados, com três cargas compartilhadas e correntes de 125 HP.",
+          "features": [
+            "expression_chains_60"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "chains",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Julgamento das Mil Correntes",
+          "theme": "estabelece uma grande estrutura de correntes interligadas que restringe deslocamentos e interfere nas preparações mágicas dos alvos presos.",
+          "rule": "Quatro regiões e quatro cargas permitem captura e supressão coordenadas; cada operação usa uma ação, resistência e carga. Não silencia nem sela permanentemente.",
+          "features": [
+            "expression_chains_90"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "chains",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF053",
+      "element": "Espadas",
+      "category": "expression",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Arsenal Mágico",
+          "theme": "manifesta uma espada de energia ou matéria mágica.",
+          "rule": "Duas espadas temporárias: cada tentativa física sem arma equipada gasta uma por +25 bruto. Não cria item de inventário.",
+          "features": [
+            "expression_swords_1"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "swords",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Espadas Flutuantes",
+          "theme": "controla várias espadas simultaneamente.",
+          "rule": "Três lâminas podem executar lancar N: uma única projeção com resistência D, dano mágico básico +25 e uma lâmina consumida.",
+          "features": [
+            "expression_swords_30"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "swords",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Arsenal Celestial",
+          "theme": "produz espadas especializadas em ataque, defesa e interceptação.",
+          "rule": "Quatro lâminas alternam ataque ou interceptacao. Interceptação protege aliados na região: consome uma lâmina para absorver até 50 de um golpe à distância.",
+          "features": [
+            "expression_swords_60"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "swords",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Domínio das Mil Lâminas",
+          "theme": "estabelece uma região com espadas flutuantes controladas individualmente, capazes de formar barreiras e executar ataques coordenados.",
+          "rule": "Cinco lâminas distribuídas por três pontos compartilham ataque e defesa. coordenar 1,2 divide um único golpe em até dois alvos; uma lâmina por alvo, resistência D individual.",
+          "features": [
+            "expression_swords_90"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "swords",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF054",
+      "element": "Corte",
+      "category": "expression",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Fenda Cortante",
+          "theme": "cria cortes mágicos em trajetórias definidas.",
+          "rule": "Um corte mágico em um inimigo permite resistência D contra metade do dano mágico básico +25. Não atravessa parede.",
+          "features": [
+            "expression_cut_1"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "cut",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Corte de Precisão",
+          "theme": "concentra energia para explorar pequenas aberturas em proteções.",
+          "rule": "fender N desgasta estrutura material temporária em até 125 HP; aparar N desgasta até 50 de escudo temporário do alvo, com resistência D.",
+          "features": [
+            "expression_cut_30"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "cut",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Corte Dimensional Limitado",
+          "theme": "produz fendas cortantes de longo alcance que atravessam obstáculos materiais compatíveis, sem ignorar defesas mágicas.",
+          "rule": "Fendas alcançam 15 m a partir do autor e causam até 175 à estrutura material. Atacar uma barreira não atinge automaticamente quem está atrás; defesas mágicas continuam válidas.",
+          "features": [
+            "expression_cut_60"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "cut",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Julgamento da Lâmina Absoluta",
+          "theme": "manifesta uma grande trajetória de corte que divide estruturas e rompe proteções dentro dos limites de resistência.",
+          "rule": "Duas cargas de cisao N atingem até 250 HP de estrutura ; aparar pode desgastar até 75 de proteção em uma ação separada. Não corta espaço, objetivos, selos absolutos ou inventários.",
+          "features": [
+            "expression_cut_90"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "cut",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF055",
+      "element": "Fios",
+      "category": "expression",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Fios Mágicos",
+          "theme": "cria filamentos para prender, puxar e manipular objetos.",
+          "rule": "Um carretel destrutível de 75 HP conecta fios: puxar N tenta deslocar 2 m com resistência D; capturar N tenta Agarrado por 1 turno, com resistência F e vínculo de 6 m.",
+          "features": [
+            "expression_threads_1"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "threads",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Marionetes de Fios",
+          "theme": "movimenta objetos preparados por meio de filamentos conectados.",
+          "rule": "Duas marionetes temporárias de 75 HP permitem projetar N a partir de uma construção preparada: resistência D contra metade do mágico básico +25; três cargas de fio.",
+          "features": [
+            "expression_threads_30"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "threads",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Teia de Controle",
+          "theme": "estabelece uma rede de fios quase invisíveis para captura e manipulação de trajetórias.",
+          "rule": "Três pontos permitem redirecionar uma marionete sem renovar HP e interceptar uma trajetória à distância por até 40, gastando uma carga.",
+          "features": [
+            "expression_threads_60"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "threads",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Grande Tear Arcano",
+          "theme": "controla uma extensa rede de filamentos, permitindo movimentar estruturas e coordenar ataques a partir de pontos conectados.",
+          "rule": "Quatro pontos e cinco cargas permitem costurar N:POS para deslocar uma própria marionete até 4 m e projetar um único ataque a partir dela. Não controla corpos ou itens de outros jogadores.",
+          "features": [
+            "expression_threads_90"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "threads",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF056",
+      "element": "Espelhos",
+      "category": "expression",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Reflexo Mágico",
+          "theme": "cria espelhos que reproduzem imagens e confundem posições.",
+          "rule": "Um espelho destrutível de 75 HP concede cobertura +1 contra uma tentativa à distância contra o autor próximo, sem esconder coordenadas.",
+          "features": [
+            "expression_mirrors_1"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "mirrors",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Passagem Espelhada",
+          "theme": "permite atravessar uma curta distância entre dois espelhos preparados.",
+          "rule": "Dois espelhos permitem atravessar POS: até 4 m entre pontos preparados, usando ação e movimento normal seguro. Paredes sólidas e contenção impedem a travessia.",
+          "features": [
+            "expression_mirrors_30"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "mirrors",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Dimensão de Reflexos",
+          "theme": "conecta vários espelhos e cria rotas limitadas de deslocamento.",
+          "rule": "Três espelhos permitem rotas de até 6 m entre pontos preparados e desviar eu para trocar o foco ilusório sem restaurar a única cobertura disponível.",
+          "features": [
+            "expression_mirrors_60"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "mirrors",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Palácio dos Espelhos",
+          "theme": "manifesta um domínio de superfícies espelhadas conectadas, permitindo reposicionamentos e reflexos ilusórios.",
+          "rule": "Quatro espelhos conectados permitem resgatar aN, deslocando voluntariamente outro aliado até 3 m entre pontos; âncoras e paredes continuam bloqueando. Não duplica personagens nem reflete dano automaticamente.",
+          "features": [
+            "expression_mirrors_90"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "mirrors",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF057",
+      "element": "Pintura",
+      "category": "expression",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Pintura Animada",
+          "theme": "transforma desenhos simples em manifestações mágicas temporárias.",
+          "rule": "Uma pintura de abrigo tem 100 HP e oferece cobertura +1 a aliado próximo. Sem item permanente ou criatura com turno próprio.",
+          "features": [
+            "expression_painting_1"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "painting",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Criação Artística",
+          "theme": "produz criaturas e objetos mágicos a partir de pinturas.",
+          "rule": "Duas construções compartilham 150 de tinta: pintar guardiao ou abrigo muda a função sem renovar HP; animar N usa uma ação, 25 de tinta e resistência D contra mágico básico reduzido.",
+          "features": [
+            "expression_painting_30"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "painting",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Tela Viva",
+          "theme": "manifesta várias construções pintadas simultaneamente, cada uma com função definida.",
+          "rule": "Três construções e 200 de tinta permitem função ponte, reduzindo custos adicionais de terreno somente dentro das regiões pintadas; paredes continuam bloqueando.",
+          "features": [
+            "expression_painting_60"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "painting",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Mundo Ilustrado",
+          "theme": "cria uma grande paisagem mágica a partir de pinturas, permitindo materializar construções e criaturas dentro dos limites da técnica.",
+          "rule": "Quatro construções e 250 de tinta mantêm paisagem funcional. restaurar N gasta 50 de tinta para reparar até 50 HP, sem renovar duração ou criar recursos de profissão.",
+          "features": [
+            "expression_painting_90"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "painting",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF058",
+      "element": "Comida",
+      "category": "expression",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Alimento Mágico",
+          "theme": "cria pequenas porções que oferecem benefícios temporários.",
+          "rule": "Uma porção concede 50 de escudo temporário a aliado consciente e ativo; uma porção por pessoa nesta manifestação, sem item vendável.",
+          "features": [
+            "expression_food_1"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "food",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "creature",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Banquete Restaurador",
+          "theme": "prepara alimentos capazes de recuperar recursos limitados ou fortalecer aliados.",
+          "rule": "Duas porções e reserva nutritiva total 75; receita caldo recupera até 50 mana, mingau concede 50 escudo. Somente uma porção por pessoa, mantendo saldo total menor que o custo da ativação.",
+          "features": [
+            "expression_food_30"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "food",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "creature",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Culinária Arcana",
+          "theme": "cria receitas com efeitos específicos de resistência, recuperação e suporte.",
+          "rule": "Três porções e reserva 100; receita fisica ou magica concede até 75 de escudo apenas contra esse dano. Consumo não remove condições nem restaura Av.",
+          "features": [
+            "expression_food_60"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "food",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "creature",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Grande Banquete Mágico",
+          "theme": "manifesta um conjunto de alimentos encantados para fortalecer temporariamente uma equipe, respeitando limites individuais de consumo.",
+          "rule": "Quatro porções e reserva 150 atendem a equipe. servir aN usa ação, mana de controle e reserva restante; não cura HP, não ressuscita e não repõe a própria reserva nutritiva.",
+          "features": [
+            "expression_food_90"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "food",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "creature",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF059",
+      "element": "Som",
+      "category": "expression",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Ondas Sonoras",
+          "theme": "manipula vibrações para atacar ou interferir na percepção auditiva.",
+          "rule": "Uma onda direcional permite V contra Surdo por 1 turno; não é Silenciado e não impede magias por si só.",
+          "features": [
+            "expression_sound_1"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "sound",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Ressonância Destrutiva",
+          "theme": "identifica frequências capazes de enfraquecer estruturas compatíveis.",
+          "rule": "ressoar N explora estruturas de vidro, cristal, bronze ou gelo: teste P contra CD da estrutura, até 150 HP de desgaste; outras estruturas sofrem até 50.",
+          "features": [
+            "expression_sound_30"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "sound",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Domínio Acústico",
+          "theme": "controla propagação, intensidade e direção de ondas sonoras em uma região.",
+          "rule": "Região acústica permite onda N: resistência F contra empurrão de 2 m e V independente contra Surdo, com três pulsos compartilhados.",
+          "features": [
+            "expression_sound_60"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "sound",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Sinfonia da Ruptura",
+          "theme": "estabelece um campo de ressonâncias que permite produzir ondas de choque e interferir em estruturas por vibração.",
+          "rule": "Quatro pulsos compartilhados e três focos; afinar N:POS reposiciona um foco até 4 m sem renovar recursos. Ondas não atravessam paredes e Surdo não torna imune a impactos.",
+          "features": [
+            "expression_sound_90"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "sound",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF060",
+      "element": "Canção",
+      "category": "expression",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Melodia Encantada",
+          "theme": "utiliza música mágica para fortalecer temporariamente um aliado.",
+          "rule": "Uma melodia concede +1 à próxima tentativa de ataque de um aliado a até 6 m que consiga ouvir. Silenciado interrompe a fonte, Surdo impede receber o benefício.",
+          "features": [
+            "expression_song_1"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "song",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "creature",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Harmonia Coletiva",
+          "theme": "produz canções que beneficiam vários aliados próximos.",
+          "rule": "Até três ouvintes podem ser harmonizados; três batidas compartilhadas alimentam bônus +1 em tentativas. harmonizar aN usa ação e controle, não cria batidas.",
+          "features": [
+            "expression_song_30"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "song",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "creature",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Orquestra Mágica",
+          "theme": "combina melodias com efeitos diferentes de suporte e proteção.",
+          "rule": "Pode alternar melodia inspiracao, marcha ou amparo: precisão, redução de custos adicionais do terreno ou escudo de até 50 consumindo reserva 150 e uma batida.",
+          "features": [
+            "expression_song_60"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "song",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "creature",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Grande Sinfonia Arcana",
+          "theme": "estabelece uma área de influência musical que sustenta efeitos coordenados sobre aliados enquanto a canção permanece ativa.",
+          "rule": "Quatro ouvintes compartilham quatro batidas e reserva 200. Os benefícios exigem permanecer a até 12 m, ouvir e ter a canção ativa; não concedem ação ou ataque extra.",
+          "features": [
+            "expression_song_90"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "song",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "creature",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF061",
+      "element": "Bússola",
+      "category": "expression",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Orientação Mágica",
+          "theme": "identifica direções, rotas e posições marcadas.",
+          "rule": "Registra posições de aliados presentes como pontos conhecidos; orientar eu mostra o mapa observado sem revelar salas, inimigos ocultos ou conversas.",
+          "features": [
+            "expression_compass_1"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "compass",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Rota de Perseguição",
+          "theme": "utiliza uma marca para acompanhar a direção geral de um alvo próximo.",
+          "rule": "marcar N exige resistência I e registra direção de um inimigo observável a até 12 m; acompanhar eu informa apenas sua direção geral enquanto estiver próximo, sem visão através de parede.",
+          "features": [
+            "expression_compass_30"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "compass",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Cartografia Arcana",
+          "theme": "cria um mapa mágico temporário das regiões exploradas e identifica rotas alternativas.",
+          "rule": "tracar POS prepara até três posições já visitadas por aliados; seguir POS usa ação e movimento normal seguro até 6 m por uma rota conhecida, sem teleporte.",
+          "features": [
+            "expression_compass_60"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "compass",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Domínio dos Caminhos",
+          "theme": "estabelece uma rede de rotas marcadas, permitindo orientar aliados e facilitar deslocamentos entre pontos conhecidos.",
+          "rule": "Quatro rotas conhecidas reduzem custos adicionais de terreno a aliados na rede. Não revela áreas inexploradas nem conclui objetivos de missão por orientação.",
+          "features": [
+            "expression_compass_90"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "compass",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF062",
+      "element": "Chaves",
+      "category": "expression",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Abertura Mágica",
+          "theme": "produz chaves capazes de interagir com fechaduras e selos compatíveis.",
+          "rule": "Duas operações de chave tentam abrir passagem em estrutura material temporária de até 150 HP máximos: teste I contra CD da estrutura. Não afeta cenário sem mecanismo registrado.",
+          "features": [
+            "expression_keys_1"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "keys",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Chave de Libertação",
+          "theme": "tenta abrir prisões e mecanismos mágicos de nível adequado.",
+          "rule": "libertar aN tenta remover uma única fonte Agarrado ou Contido originada de estrutura mágica destrutível compatível até 200 HP máximos, com teste I; demais fontes permanecem.",
+          "features": [
+            "expression_keys_30"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "keys",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Chaves de Passagem",
+          "theme": "cria aberturas temporárias em barreiras e portas mágicas compatíveis.",
+          "rule": "Três operações abrem até duas passagens temporárias em barreiras compatíveis de até 300 HP máximos; HP e propriedade da barreira são preservados.",
+          "features": [
+            "expression_keys_60"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "keys",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Chave Mestra Arcana",
+          "theme": "manifesta uma chave superior capaz de abrir estruturas e selos complexos mediante testes de resistência, sem anular proteções absolutas.",
+          "rule": "Quatro operações e até três passagens em barreiras de até 400 HP máximos. Passagem fecha ao terminar a chave; resistência, limites de estrutura e proteção absoluta continuam válidos.",
+          "features": [
+            "expression_keys_90"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "keys",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF063",
+      "element": "Dados",
+      "category": "expression",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Sorte Manipulada",
+          "theme": "altera ligeiramente o resultado de uma tentativa dentro de limites definidos.",
+          "rule": "Uma carga corrige erro por margem exatamente 1 em ataque próprio. Preserva o d20, 1 natural, 20 natural e bloqueios físicos.",
+          "features": [
+            "expression_dice_1"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "dice",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Aposta Arcana",
+          "theme": "escolhe uma condição arriscada para receber uma vantagem maior caso seja cumprida.",
+          "rule": "Duas cargas; apostar par ou impar prepara a próxima tentativa própria: +2 se cumprir a aposta e -2 se não cumprir. Gasta carga no risco, sem garantir acerto.",
+          "features": [
+            "expression_dice_30"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "dice",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Probabilidade Condicionada",
+          "theme": "prepara resultados favoráveis ou desfavoráveis vinculados a eventos específicos.",
+          "rule": "Três cargas e condicionar ataque ou defesa: corrige uma margem de 1 em ataque próprio ou reduz em 1 o total de uma tentativa recebida que acertou por margem zero. Nunca altera críticos.",
+          "features": [
+            "expression_dice_60"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "dice",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Jogo do Destino",
+          "theme": "estabelece um conjunto limitado de regras probabilísticas que afetam tentativas dentro de uma área, sem garantir sucesso automático.",
+          "rule": "Quatro cargas na região preparada; regra aliados ou inimigos aplica a correção limitada ao lado escolhido. Só uma regra probabilística evoluída resolve cada rolagem; não altera resistência, tesouro ou tabelas de drop.",
+          "features": [
+            "expression_dice_90"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "dice",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF064",
+      "element": "Dança Butoh",
+      "category": "expression",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Movimento Ritualístico",
+          "theme": "fortalece uma movimentação ou esquiva após uma sequência de dança.",
+          "rule": "Um movimento normal voluntário no próprio turno prepara uma esquiva ritual: cobertura +1 contra uma tentativa física, uma vez na manifestação. Movimento forçado não conta.",
+          "features": [
+            "expression_dance_1"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "dance",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Dança de Combate",
+          "theme": "combina movimentos ritualísticos com ataques e reposicionamentos.",
+          "rule": "Após movimento próprio voluntário, a postura ataque prepara +50 bruto no próximo ataque mágico. Duas sequências compartilhadas; o ataque continua usando sua ação normal.",
+          "features": [
+            "expression_dance_30"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "dance",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Ritual das Formas",
+          "theme": "alterna posturas mágicas especializadas em defesa, ataque ou mobilidade.",
+          "rule": "postura ataque, defesa ou mobilidade alterna função; mobilidade permite passo POS seguro até 4 m com ação e movimento, sem recuperar cargas.",
+          "features": [
+            "expression_dance_60"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "dance",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Dança da Transcendência",
+          "theme": "executa uma sequência ritual que concede grande mobilidade e permite encadear manifestações específicas, sem criar ações extras.",
+          "rule": "Três sequências permitem encadear POS:ALVO: após um movimento ritual anterior, avança até 4 m e faz um único golpe com resistência D, usando ação e movimento; não concede novo turno.",
+          "features": [
+            "expression_dance_90"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "dance",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50
+        }
+      ]
+    },
+    {
+      "id": "AF065",
+      "element": "Cunhas de Gelo",
+      "category": "expression",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Estacas Congeladas",
+          "theme": "produz pequenas cunhas capazes de perfurar ou prender objetos.",
+          "rule": "Uma estaca de 100 HP; cravar N tenta Agarrado com D, vínculo até 4 m e teste ao fim. Destruir a estaca libera somente sua própria fonte.",
+          "features": [
+            "expression_ice_wedges_1"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "ice_wedges",
+            "tier": 0
+          },
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 30,
+          "name": "Ancoragem Glacial",
+          "theme": "fixa alvos e estruturas ao terreno por meio de estacas de gelo.",
+          "rule": "Duas estacas de 125 HP podem fixar N por Contido com D por 1 turno; reserva de três fixações. Não aplica Congelado automaticamente.",
+          "features": [
+            "expression_ice_wedges_30"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "ice_wedges",
+            "tier": 1
+          },
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 60,
+          "name": "Campo de Estacas",
+          "theme": "manifesta múltiplas cunhas conectadas que formam barreiras e armadilhas.",
+          "rule": "Três estacas de 150 HP definem posições de defesa; conectar POS reposiciona uma estaca sem renovar HP ou prazo; quatro fixações compartilhadas.",
+          "features": [
+            "expression_ice_wedges_60"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "ice_wedges",
+            "tier": 2
+          },
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25
+        },
+        {
+          "level": 90,
+          "name": "Sepulcro Glacial",
+          "theme": "ergue uma gigantesca formação de estacas congeladas para aprisionar regiões e bloquear trajetórias.",
+          "rule": "Quatro estacas de 175 HP e cinco fixações permitem muralha POS: converte uma estaca em barreira de HP restante, em posição vazia e até 4 m. O bloqueio é físico e pode ser rompido.",
+          "features": [
+            "expression_ice_wedges_90"
+          ],
+          "category": "expression",
+          "behavior": {
+            "kind": "ice_wedges",
+            "tier": 3
+          },
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50
+        }
+      ]
+    }
+  ],
+  "condition_sources": {
+    "expression_toxic_plants_1": [
+      "envenenado"
+    ],
+    "expression_toxic_plants_30": [
+      "envenenado"
+    ],
+    "expression_toxic_plants_60": [
+      "envenenado"
+    ],
+    "expression_toxic_plants_90": [
+      "envenenado"
+    ],
+    "expression_chains_1": [
+      "agarrado"
+    ],
+    "expression_chains_30": [
+      "agarrado"
+    ],
+    "expression_chains_60": [
+      "agarrado"
+    ],
+    "expression_chains_90": [
+      "agarrado"
+    ],
+    "expression_threads_1": [
+      "agarrado"
+    ],
+    "expression_threads_30": [
+      "agarrado"
+    ],
+    "expression_threads_60": [
+      "agarrado"
+    ],
+    "expression_threads_90": [
+      "agarrado"
+    ],
+    "expression_sound_1": [
+      "surdo"
+    ],
+    "expression_sound_30": [
+      "surdo"
+    ],
+    "expression_sound_60": [
+      "surdo"
+    ],
+    "expression_sound_90": [
+      "surdo"
+    ],
+    "expression_ice_wedges_1": [
+      "agarrado",
+      "contido"
+    ],
+    "expression_ice_wedges_30": [
+      "agarrado",
+      "contido"
+    ],
+    "expression_ice_wedges_60": [
+      "agarrado",
+      "contido"
+    ],
+    "expression_ice_wedges_90": [
+      "agarrado",
+      "contido"
+    ]
+  }
+}

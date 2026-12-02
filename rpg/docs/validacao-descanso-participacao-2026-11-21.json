@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-21",
+  "suites_passed": 43,
+  "compiled_functions": 101,
+  "player_book": {
+    "pages": 160,
+    "divisions": 29,
+    "links": 491
+  },
+  "quest_daily_limit": null,
+  "squad_model_daily_limit": null,
+  "personal_mission_daily_attempt_limit": null,
+  "activity_material_daily_limit": null,
+  "rest": {
+    "daily_limit": 4,
+    "timezone": "America/Sao_Paulo",
+    "reset": "00:00",
+    "persistent": true,
+    "counts_only_successful_recovery": true,
+    "usage_queries": [
+      "/ficha",
+      "/perfil"
+    ]
+  },
+  "cases": [
+    "cota legada de quests não bloqueia",
+    "sucessivas edições no mesmo dia",
+    "prêmio único",
+    "mais de 100 lotes com deduplicação",
+    "quarta e quinta recuperação",
+    "jogadores independentes",
+    "persistência após reinício",
+    "meia-noite de São Paulo",
+    "recursos completos e canal errado",
+    "bloqueios clínicos e atividades",
+    "saldo nas consultas e menu"
+  ],
+  "real_game_commands_in_tests": false,
+  "external_ai_calls_in_tests": false
+}

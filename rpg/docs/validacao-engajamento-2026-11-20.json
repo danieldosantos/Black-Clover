@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-20",
+  "feature": "engagement_version:1",
+  "suites_passed": 37,
+  "compiled_functions": 101,
+  "player_book": {
+    "pages": 158,
+    "divisions": 29,
+    "links": 471
+  },
+  "cases": [
+    "limites e travessia",
+    "reação compartilhada",
+    "sem Av ou mana",
+    "desengajar e expiração",
+    "encontros antigos",
+    "proteções e armas",
+    "movimento de NPCs",
+    "múltiplos adversários",
+    "incapacitação",
+    "mobilidade segura",
+    "Arena não letal e estatísticas"
+  ],
+  "network_or_real_game_commands_in_tests": false
+}

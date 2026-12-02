@@ -1,0 +1,262 @@
+{
+  "date": "2026-11-26",
+  "release_key": "2026-11-26-afinidades-restritas-evolucoes-v1",
+  "live": {
+    "engines_verified": 4,
+    "functions_compiled": 101,
+    "restricted_attributes": 14,
+    "restricted_manifestations": 56,
+    "total_attributes": 104,
+    "total_manifestations": 416,
+    "initial_attributes_preserved": 90,
+    "levels": [
+      1,
+      30,
+      60,
+      90
+    ],
+    "creation_and_random_pool_locked": true,
+    "explicit_campaign_and_stage_cap_required": true,
+    "authorization_does_not_change_attribute": true,
+    "level_alone_does_not_raise_stage_cap": true,
+    "revocation_cancels_manifestations_without_refund": true,
+    "pre_restricted_encounters_preserved": true,
+    "production_characters_not_modified": true,
+    "announcement": [
+      {
+        "id": "1920",
+        "sent": 1,
+        "attempts": 1,
+        "failed": false,
+        "correct_destination": true
+      }
+    ]
+  },
+  "test_suites": [
+    {
+      "name": "rules",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "arena",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "dungeons",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "dungeon-waves",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "magic-conditions",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "unique-magic-hooks",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "all-magic-effects-v2",
+      "ok": true,
+      "error": "",
+      "rechecked": true
+    },
+    {
+      "name": "specialization-tactics-v2",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "creature-tactics",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "choice-menus",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "battle-coherence",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "enemy-voice-memory",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "enemy-reactions",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "turn-notifications",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "surprise",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "epic-criticals",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "grimoire-bonuses",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "devil-contracts",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "items",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "magic-families",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "professions",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "medical",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "rest-limits",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "dashboard",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "story",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "condition-sources-v2",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "battle-conditions",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "magic-signatures",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "unique-magic",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "magic-catalog",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "individual-affinities",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "natural-affinities",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "material-affinities",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "bodily-affinities",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "expression-affinities",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "special-affinities",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "additional-affinities",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "restricted-affinities",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "awakenings",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "awakening-channel",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "awakening-generation",
+      "ok": true,
+      "error": "",
+      "environment": "isolated_container_schema",
+      "rechecked": true
+    }
+  ],
+  "runtime_integration": {
+    "passed": true,
+    "environment": "isolated_container_schema",
+    "log": "/tmp/restricted-affinities-integration.log"
+  },
+  "control_modes_tested": 34,
+  "player_book": {
+    "pages": 198,
+    "divisions": 29,
+    "links": 496
+  },
+  "sha256": {
+    "rpg/nodered/src/restricted-affinities.js": "0c8b65f16d57d5568f361300a36f657f2375cb3ebeb42ff73b477fa533709714",
+    "rpg/nodered/src/restricted-affinities-catalog.json": "666172695ae1780c150b24c1ecfb526c9fd838f32cd484d6cccb894ada932a2c",
+    "rpg/nodered/black-clover-completo.json": "cb13365fbbc98ab78b164f71d7329e7b1b93020caab930f2a6cb7e159143aa81",
+    "Livro_do_Jogador_Black_Clover_RPG.pdf": "af94d1aa9be954266c3005f86a9a947cb6d635f15f42f36143467acf68af07ba"
+  }
+}

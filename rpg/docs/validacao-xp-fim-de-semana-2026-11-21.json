@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-21",
+  "tests": [
+    {
+      "suite": "weekend-xp",
+      "passed": true
+    },
+    {
+      "suite": "christmas-rewards",
+      "passed": true
+    },
+    {
+      "suite": "dungeons",
+      "passed": true
+    },
+    {
+      "suite": "dungeon-waves",
+      "passed": true
+    },
+    {
+      "suite": "objectives",
+      "passed": true
+    },
+    {
+      "suite": "festivals",
+      "passed": true
+    },
+    {
+      "suite": "material-rewards",
+      "passed": true
+    }
+  ],
+  "live": {
+    "engines_verified": 4,
+    "functions_compiled": 101,
+    "rewards": [
+      {
+        "active": true,
+        "xp": 6,
+        "coins": 25
+      },
+      {
+        "active": true,
+        "xp": 6,
+        "coins": 25
+      },
+      {
+        "active": true,
+        "xp": 6,
+        "coins": 25
+      },
+      {
+        "active": true,
+        "xp": 6,
+        "coins": 25
+      }
+    ],
+    "announcement": [
+      {
+        "id": "1196",
+        "sent": 1,
+        "attempts": 1,
+        "last_error": null,
+        "correct_destination": true
+      }
+    ]
+  },
+  "documents": "Livro do Jogador atualizado; separação do manual técnico validada",
+  "excluded_check": "reward-receipts requer PostgreSQL do container; não executado localmente",
+  "backup": "/data/rpg-backups/flows-before-xp-fim-de-semana-1795293146933.json"
+}

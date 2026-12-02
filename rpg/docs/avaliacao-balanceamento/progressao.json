@@ -1,0 +1,822 @@
+{
+  "version": 1,
+  "support_initial_techniques": [
+    {
+      "level": 1,
+      "ward": 200,
+      "ward_cost": 100,
+      "P": 1,
+      "heal": 150,
+      "heal_cost": 125
+    },
+    {
+      "level": 20,
+      "ward": 400,
+      "ward_cost": 100,
+      "P": 3,
+      "heal": 250,
+      "heal_cost": 125
+    },
+    {
+      "level": 50,
+      "ward": 600,
+      "ward_cost": 100,
+      "P": 5,
+      "heal": 350,
+      "heal_cost": 125
+    },
+    {
+      "level": 100,
+      "ward": 600,
+      "ward_cost": 100,
+      "P": 5,
+      "heal": 350,
+      "heal_cost": 125
+    }
+  ],
+  "automatic_dungeon_xp_upper_bound": [
+    {
+      "level": 1,
+      "opportunities_per_day": 2,
+      "open_probability": 0.25,
+      "tier_probabilities": [
+        0.89,
+        0.1,
+        0.01
+      ],
+      "maximum_expected_xp_per_day": 1.7349999999999999
+    },
+    {
+      "level": 20,
+      "opportunities_per_day": 2,
+      "open_probability": 0.25,
+      "tier_probabilities": [
+        0.89,
+        0.1,
+        0.01
+      ],
+      "maximum_expected_xp_per_day": 5.45
+    },
+    {
+      "level": 50,
+      "opportunities_per_day": 2,
+      "open_probability": 0.25,
+      "tier_probabilities": [
+        0.89,
+        0.1,
+        0.01
+      ],
+      "maximum_expected_xp_per_day": 13.625
+    },
+    {
+      "level": 71,
+      "opportunities_per_day": 2,
+      "open_probability": 0.25,
+      "tier_probabilities": [
+        0.89,
+        0.1,
+        0.01
+      ],
+      "maximum_expected_xp_per_day": 20.28
+    },
+    {
+      "level": 100,
+      "opportunities_per_day": 2,
+      "open_probability": 0.25,
+      "tier_probabilities": [
+        0.89,
+        0.1,
+        0.01
+      ],
+      "maximum_expected_xp_per_day": 28.25
+    }
+  ],
+  "annual_festival_xp_upper_bound": 39,
+  "assumptions": [
+    "Vitórias garantidas apenas na projeção de XP; não é uma previsão de sucesso em combate.",
+    "Diárias respeitam um contrato por esquadrão/dia, até duas vitórias por jogador/dia e nível/patente.",
+    "Com promoção assume validação administrativa imediata quando existem provas elegíveis; não inclui cargos, festivais, masmorras ou contratos únicos.",
+    "Encontros livres não usam o limite de recompensas das operações diárias.",
+    "Treino usa o módulo de uma hora, dois inícios por dia e sem bloqueio clínico."
+  ],
+  "exact_xp_to_level": {
+    "2": 3,
+    "5": 30,
+    "10": 135,
+    "20": 570,
+    "50": 3675,
+    "71": 7455,
+    "100": 14850
+  },
+  "progression": [
+    {
+      "policy": "livre_1_dia",
+      "party_size": 1,
+      "days": 14850,
+      "victories": 14850,
+      "final_level": 100,
+      "final_rank": 0,
+      "milestones": {
+        "2": {
+          "day": 3,
+          "victories": 3,
+          "rank": 0
+        },
+        "5": {
+          "day": 30,
+          "victories": 30,
+          "rank": 0
+        },
+        "10": {
+          "day": 135,
+          "victories": 135,
+          "rank": 0
+        },
+        "20": {
+          "day": 570,
+          "victories": 570,
+          "rank": 0
+        },
+        "50": {
+          "day": 3675,
+          "victories": 3675,
+          "rank": 0
+        },
+        "71": {
+          "day": 7455,
+          "victories": 7455,
+          "rank": 0
+        },
+        "100": {
+          "day": 14850,
+          "victories": 14850,
+          "rank": 0
+        }
+      },
+      "quests": {}
+    },
+    {
+      "policy": "livre_2_dia",
+      "party_size": 1,
+      "days": 7425,
+      "victories": 14850,
+      "final_level": 100,
+      "final_rank": 0,
+      "milestones": {
+        "2": {
+          "day": 2,
+          "victories": 3,
+          "rank": 0
+        },
+        "5": {
+          "day": 15,
+          "victories": 30,
+          "rank": 0
+        },
+        "10": {
+          "day": 68,
+          "victories": 135,
+          "rank": 0
+        },
+        "20": {
+          "day": 285,
+          "victories": 570,
+          "rank": 0
+        },
+        "50": {
+          "day": 1838,
+          "victories": 3675,
+          "rank": 0
+        },
+        "71": {
+          "day": 3728,
+          "victories": 7455,
+          "rank": 0
+        },
+        "100": {
+          "day": 7425,
+          "victories": 14850,
+          "rank": 0
+        }
+      },
+      "quests": {}
+    },
+    {
+      "policy": "diarias_sem_promocao",
+      "party_size": 1,
+      "days": 4970,
+      "victories": 9911,
+      "final_level": 100,
+      "final_rank": 0,
+      "milestones": {
+        "2": {
+          "day": 3,
+          "victories": 3,
+          "rank": 0
+        },
+        "5": {
+          "day": 30,
+          "victories": 30,
+          "rank": 0
+        },
+        "10": {
+          "day": 65,
+          "victories": 100,
+          "rank": 0
+        },
+        "20": {
+          "day": 210,
+          "victories": 390,
+          "rank": 0
+        },
+        "50": {
+          "day": 1245,
+          "victories": 2460,
+          "rank": 0
+        },
+        "71": {
+          "day": 2505,
+          "victories": 4980,
+          "rank": 0
+        },
+        "100": {
+          "day": 4970,
+          "victories": 9910,
+          "rank": 0
+        }
+      },
+      "quests": {
+        "R01": 4970,
+        "R02": 4941
+      }
+    },
+    {
+      "policy": "diarias_com_promocao",
+      "party_size": 1,
+      "days": 575,
+      "victories": 1121,
+      "final_level": 100,
+      "final_rank": 16,
+      "milestones": {
+        "2": {
+          "day": 3,
+          "victories": 3,
+          "rank": 1
+        },
+        "5": {
+          "day": 30,
+          "victories": 30,
+          "rank": 1
+        },
+        "10": {
+          "day": 65,
+          "victories": 100,
+          "rank": 3
+        },
+        "20": {
+          "day": 112,
+          "victories": 194,
+          "rank": 5
+        },
+        "50": {
+          "day": 226,
+          "victories": 423,
+          "rank": 12
+        },
+        "71": {
+          "day": 344,
+          "victories": 659,
+          "rank": 16
+        },
+        "100": {
+          "day": 575,
+          "victories": 1121,
+          "rank": 16
+        }
+      },
+      "quests": {
+        "R01": 64,
+        "R02": 61,
+        "R03": 47,
+        "R04": 40,
+        "R05": 38,
+        "R06": 37,
+        "R07": 426,
+        "R08": 408
+      }
+    },
+    {
+      "policy": "diarias_grupo4_com_promocao",
+      "party_size": 4,
+      "days": 379,
+      "victories": 729,
+      "final_level": 100,
+      "final_rank": 16,
+      "milestones": {
+        "2": {
+          "day": 3,
+          "victories": 3,
+          "rank": 1
+        },
+        "5": {
+          "day": 30,
+          "victories": 30,
+          "rank": 1
+        },
+        "10": {
+          "day": 65,
+          "victories": 100,
+          "rank": 3
+        },
+        "20": {
+          "day": 112,
+          "victories": 194,
+          "rank": 5
+        },
+        "50": {
+          "day": 218,
+          "victories": 407,
+          "rank": 12
+        },
+        "71": {
+          "day": 287,
+          "victories": 544,
+          "rank": 16
+        },
+        "100": {
+          "day": 379,
+          "victories": 729,
+          "rank": 16
+        }
+      },
+      "quests": {
+        "R01": 64,
+        "R02": 61,
+        "R03": 47,
+        "R04": 40,
+        "R05": 38,
+        "R06": 37,
+        "R07": 35,
+        "R08": 34,
+        "R09": 34,
+        "R10": 33,
+        "R11": 33,
+        "R12": 33,
+        "R13": 32,
+        "R14": 32,
+        "R15": 32,
+        "R16": 32,
+        "R17": 32,
+        "R18": 32,
+        "R19": 32,
+        "R20": 16
+      }
+    },
+    {
+      "policy": "contratos_e_diarias_grupo4",
+      "party_size": 4,
+      "days": 372,
+      "victories": 728,
+      "final_level": 100,
+      "final_rank": 16,
+      "milestones": {
+        "2": {
+          "day": 2,
+          "victories": 3,
+          "rank": 1
+        },
+        "5": {
+          "day": 23,
+          "victories": 29,
+          "rank": 1
+        },
+        "10": {
+          "day": 57,
+          "victories": 98,
+          "rank": 3
+        },
+        "20": {
+          "day": 104,
+          "victories": 191,
+          "rank": 5
+        },
+        "50": {
+          "day": 211,
+          "victories": 405,
+          "rank": 12
+        },
+        "71": {
+          "day": 279,
+          "victories": 542,
+          "rank": 16
+        },
+        "100": {
+          "day": 372,
+          "victories": 727,
+          "rank": 16
+        }
+      },
+      "quests": {
+        "Q01": 1,
+        "Q02": 1,
+        "Q03": 1,
+        "Q04": 1,
+        "Q05": 1,
+        "Q06": 1,
+        "R01": 52,
+        "Q07": 1,
+        "Q08": 1,
+        "Q09": 1,
+        "Q10": 1,
+        "Q11": 1,
+        "Q12": 1,
+        "R02": 58,
+        "Q13": 1,
+        "R03": 46,
+        "R04": 41,
+        "Q14": 1,
+        "R05": 37,
+        "R06": 36,
+        "Q15": 1,
+        "R07": 34,
+        "R08": 34,
+        "Q16": 1,
+        "R09": 33,
+        "R10": 34,
+        "Q17": 1,
+        "R11": 32,
+        "R12": 32,
+        "Q18": 1,
+        "R13": 32,
+        "R14": 32,
+        "Q19": 1,
+        "R15": 32,
+        "R16": 31,
+        "Q20": 1,
+        "R17": 32,
+        "R18": 30,
+        "Q21": 1,
+        "R19": 31,
+        "R20": 17,
+        "Q22": 1
+      }
+    },
+    {
+      "policy": "diarias_mais_livre",
+      "party_size": 1,
+      "days": 532,
+      "victories": 1580,
+      "final_level": 100,
+      "final_rank": 16,
+      "milestones": {
+        "2": {
+          "day": 2,
+          "victories": 3,
+          "rank": 1
+        },
+        "5": {
+          "day": 15,
+          "victories": 30,
+          "rank": 1
+        },
+        "10": {
+          "day": 42,
+          "victories": 109,
+          "rank": 3
+        },
+        "20": {
+          "day": 83,
+          "victories": 234,
+          "rank": 5
+        },
+        "50": {
+          "day": 194,
+          "victories": 565,
+          "rank": 12
+        },
+        "71": {
+          "day": 308,
+          "victories": 908,
+          "rank": 16
+        },
+        "100": {
+          "day": 532,
+          "victories": 1580,
+          "rank": 16
+        }
+      },
+      "quests": {
+        "R01": 41,
+        "R02": 48,
+        "R03": 42,
+        "R04": 38,
+        "R05": 36,
+        "R06": 35,
+        "R07": 413,
+        "R08": 396
+      }
+    }
+  ],
+  "training": [
+    {
+      "target": "P",
+      "sessions": 55,
+      "days": 28,
+      "blocked_hours": 55,
+      "final_stats": {
+        "F": 0,
+        "D": 0,
+        "V": 0,
+        "P": 5,
+        "I": 1,
+        "M": 1
+      }
+    },
+    {
+      "target": "F",
+      "sessions": 58,
+      "days": 29,
+      "blocked_hours": 58,
+      "final_stats": {
+        "F": 5,
+        "D": 0,
+        "V": 0,
+        "P": 1,
+        "I": 1,
+        "M": 1
+      }
+    },
+    {
+      "target": "todos",
+      "sessions": 339,
+      "days": 170,
+      "blocked_hours": 339,
+      "final_stats": {
+        "F": 5,
+        "D": 5,
+        "V": 5,
+        "P": 5,
+        "I": 5,
+        "M": 5
+      }
+    }
+  ],
+  "availability": [
+    {
+      "risk_per_participation": 0,
+      "hospital_hours": 24,
+      "people": 1000,
+      "days": 90,
+      "opportunities_per_day": 2,
+      "participation_fraction": 1
+    },
+    {
+      "risk_per_participation": 0,
+      "hospital_hours": 48,
+      "people": 1000,
+      "days": 90,
+      "opportunities_per_day": 2,
+      "participation_fraction": 1
+    },
+    {
+      "risk_per_participation": 0.05,
+      "hospital_hours": 24,
+      "people": 1000,
+      "days": 90,
+      "opportunities_per_day": 2,
+      "participation_fraction": 0.9521777777777778
+    },
+    {
+      "risk_per_participation": 0.05,
+      "hospital_hours": 48,
+      "people": 1000,
+      "days": 90,
+      "opportunities_per_day": 2,
+      "participation_fraction": 0.8693111111111111
+    },
+    {
+      "risk_per_participation": 0.15,
+      "hospital_hours": 24,
+      "people": 1000,
+      "days": 90,
+      "opportunities_per_day": 2,
+      "participation_fraction": 0.8698944444444444
+    },
+    {
+      "risk_per_participation": 0.15,
+      "hospital_hours": 48,
+      "people": 1000,
+      "days": 90,
+      "opportunities_per_day": 2,
+      "participation_fraction": 0.6928833333333333
+    },
+    {
+      "risk_per_participation": 0.3,
+      "hospital_hours": 24,
+      "people": 1000,
+      "days": 90,
+      "opportunities_per_day": 2,
+      "participation_fraction": 0.7701833333333333
+    },
+    {
+      "risk_per_participation": 0.3,
+      "hospital_hours": 48,
+      "people": 1000,
+      "days": 90,
+      "opportunities_per_day": 2,
+      "participation_fraction": 0.5304333333333333
+    }
+  ],
+  "reference_stats": [
+    {
+      "level": 1,
+      "hp": 750,
+      "mana": 950,
+      "magic": 300,
+      "physical": 150,
+      "vigor_reduction": 0,
+      "common_magic_cost": 100,
+      "full_common_casts_while_remaining_active": 9,
+      "training": 2,
+      "stats": {
+        "F": 0,
+        "D": 0,
+        "V": 0,
+        "P": 1,
+        "I": 1,
+        "M": 1
+      }
+    },
+    {
+      "level": 5,
+      "hp": 850,
+      "mana": 1100,
+      "magic": 400,
+      "physical": 250,
+      "vigor_reduction": 0,
+      "common_magic_cost": 100,
+      "full_common_casts_while_remaining_active": 10,
+      "training": 2,
+      "stats": {
+        "F": 0,
+        "D": 0,
+        "V": 0,
+        "P": 1,
+        "I": 1,
+        "M": 1
+      }
+    },
+    {
+      "level": 15,
+      "hp": 1100,
+      "mana": 1350,
+      "magic": 625,
+      "physical": 450,
+      "vigor_reduction": 0,
+      "common_magic_cost": 100,
+      "full_common_casts_while_remaining_active": 13,
+      "training": 2,
+      "stats": {
+        "F": 0,
+        "D": 0,
+        "V": 0,
+        "P": 1,
+        "I": 1,
+        "M": 1
+      }
+    },
+    {
+      "level": 20,
+      "hp": 1225,
+      "mana": 1550,
+      "magic": 850,
+      "physical": 450,
+      "vigor_reduction": 0,
+      "common_magic_cost": 100,
+      "full_common_casts_while_remaining_active": 15,
+      "training": 2,
+      "stats": {
+        "F": 0,
+        "D": 0,
+        "V": 0,
+        "P": 3,
+        "I": 3,
+        "M": 3
+      }
+    },
+    {
+      "level": 25,
+      "hp": 1350,
+      "mana": 1900,
+      "magic": 1150,
+      "physical": 750,
+      "vigor_reduction": 0,
+      "common_magic_cost": 100,
+      "full_common_casts_while_remaining_active": 18,
+      "training": 3,
+      "stats": {
+        "F": 0,
+        "D": 0,
+        "V": 0,
+        "P": 3,
+        "I": 3,
+        "M": 3
+      }
+    },
+    {
+      "level": 45,
+      "hp": 1850,
+      "mana": 2350,
+      "magic": 1575,
+      "physical": 1150,
+      "vigor_reduction": 0,
+      "common_magic_cost": 100,
+      "full_common_casts_while_remaining_active": 23,
+      "training": 4,
+      "stats": {
+        "F": 0,
+        "D": 0,
+        "V": 0,
+        "P": 3,
+        "I": 3,
+        "M": 3
+      }
+    },
+    {
+      "level": 50,
+      "hp": 1975,
+      "mana": 2550,
+      "magic": 1775,
+      "physical": 1150,
+      "vigor_reduction": 0,
+      "common_magic_cost": 100,
+      "full_common_casts_while_remaining_active": 25,
+      "training": 4,
+      "stats": {
+        "F": 0,
+        "D": 0,
+        "V": 0,
+        "P": 5,
+        "I": 5,
+        "M": 5
+      }
+    },
+    {
+      "level": 75,
+      "hp": 2600,
+      "mana": 3100,
+      "magic": 2300,
+      "physical": 1650,
+      "vigor_reduction": 0,
+      "common_magic_cost": 100,
+      "full_common_casts_while_remaining_active": 30,
+      "training": 5,
+      "stats": {
+        "F": 0,
+        "D": 0,
+        "V": 0,
+        "P": 5,
+        "I": 5,
+        "M": 5
+      }
+    },
+    {
+      "level": 85,
+      "hp": 2850,
+      "mana": 3850,
+      "magic": 2950,
+      "physical": 2300,
+      "vigor_reduction": 0,
+      "common_magic_cost": 100,
+      "full_common_casts_while_remaining_active": 38,
+      "training": 6,
+      "stats": {
+        "F": 0,
+        "D": 0,
+        "V": 0,
+        "P": 5,
+        "I": 5,
+        "M": 5
+      }
+    },
+    {
+      "level": 100,
+      "hp": 3225,
+      "mana": 3950,
+      "magic": 2975,
+      "physical": 2300,
+      "vigor_reduction": 0,
+      "common_magic_cost": 100,
+      "full_common_casts_while_remaining_active": 39,
+      "training": 6,
+      "stats": {
+        "F": 0,
+        "D": 0,
+        "V": 0,
+        "P": 5,
+        "I": 5,
+        "M": 5
+      }
+    }
+  ]
+}

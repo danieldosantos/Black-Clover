@@ -1,0 +1,472 @@
+ BLACK CLOVER RPG
+ Manual ampliado de consulta • Sistemas, perícias, progresso, regras de participação e
+ cenário
+
+ Natureza do documento. Guia independente redigido em linguagem própria a partir das páginas públicas
+ do projeto RPG Black Clover hospedado no Wix. Este não é o livro oficial dos autores, nem uma reprodução
+ integral de seu texto ou das imagens. A versão consultada pode conter regras desatualizadas e trechos que
+ dependem de moderação. Consulta: 6 de novembro de 2026.
+
+ Site original: https://rpgblackclover.wixsite.com/bcrpg
+
+
+
+ Mapa do conteúdo
+ 1. Funcionamento geral e regras sociais • 2. Interpretação por texto • 3. Atributos e especialidades • 4.
+ Avanços e descanso • 5. Combate, danos e mana • 6. Entrada e grimórios • 7. Treinos e registro • 8.
+ Fichário e evolução • 9. Especializações mágicas • 10. Universo e esquadrões • 11. Formulário de ingresso
+ • 12. Exemplos práticos, dúvidas e fontes.
+
+
+
+ 1. Proposta do RPG e regras de convivência
+ Trata-se de uma experiência narrativa por WhatsApp. A história acontece em grupos diferentes, separados
+ conforme sua função: interpretação, organização e comunicação informal. Os participantes criam magos,
+ desenvolvem atributos e feitiços e podem ingressar em esquadrões do Reino Clover. Narradores e
+ administradores, chamados aqui de Base, supervisionam desafios e autorizam determinadas melhorias.
+
+ As regras de convivência publicadas proíbem discriminação, desrespeito e conflitos pessoais fora da
+ encenação. Exigem personagens com aparência de anime, orientam procurar os administradores diante de
+ perda de personagem e desaconselham hostilidade quando um grimório ou esquadrão não corresponde às
+ expectativas. Inatividade prolongada pode causar exclusão, e o uso do modelo de múltiplos grupos é parte
+ obrigatória da experiência.
+
+
+
+ 2. Como escrever cenas no WhatsApp
+ O guia de iniciantes apresenta uma convenção simples: ações são narradas em trechos delimitados por
+ asteriscos; falas aparecem introduzidas por travessão; pensamentos podem ser identificados entre
+ parênteses, incorporados à descrição da ação. Conversas fora do personagem devem ser diferenciadas da
+ cena, conforme a convenção do grupo.
+
+
+ Exemplo original de interpretação
+ *O aprendiz ajeita o grimório e recua dois passos, observando a trajetória da chama.*
+ — Magia de Água: Cortina Protetora!
+ *(Preciso poupar energia para a próxima investida.)*
+ [Av de Inteligência, se o narrador autorizar o uso na situação]
+
+ Este exemplo foi criado exclusivamente para o presente manual; não corresponde a um feitiço previamente
+ aprovado pelo projeto.
+
+
+
+
+BLACK CLOVER RPG | GUIA INDEPENDENTE DE CONSULTA                                                             1
+ 3. Os seis atributos e suas funções
+ O núcleo separa o desenvolvimento em duas árvores: física (F, D, V) e mágica (P, I, M). Os pontos indicam
+ competência; o XP registrado ao lado de cada característica alimenta a evolução específica daquela
+ característica. O nível total do personagem não é a mesma coisa que o nível de cada atributo.
+
+
+   Sigla      Nome                Uso prático
+
+
+   F          Força               Potência corporal, ações físicas exigentes e acréscimo ao dano de golpes sem magia.
+
+
+   D          Destreza            Locomoção, precisão corporal, velocidade física e esquivas.
+
+
+   V          Vigor               Redução de dano sofrido, físico ou mágico.
+
+
+   P          Proficiência        Eficácia de feitiços: dano, resistência de barreiras, cura e outros efeitos aprovados.
+
+
+   I          Inteligência        Controle e velocidade da magia, movimentos mágicos e resposta a feitiços.
+
+
+   M          Mana                Reserva total de energia usada nos feitiços.
+
+
+ Ao atingir o nível 5 de determinado atributo, a página apresenta o desbloqueio de uma faculdade especial
+ associada a ele: Força → Fortificação; Destreza → Ki; Vigor → Esperança; Proficiência → Ascensão de Mana;
+ Inteligência → Zona de Mana; Mana → Pele de Mana. Os nomes são disponibilizados, mas a página não
+ descreve inteiramente as regras numéricas de cada poder.
+
+
+ Testes de capacidade
+ O site usa exemplos narrativos em que determinada ação demanda um nível mínimo do atributo adequado.
+ Em uma cena supervisionada, alguém com Força 2 pode cumprir uma exigência de F=2; quem tem nível
+ inferior não a supera automaticamente. O mesmo raciocínio é usado para escaladas, precisão e outros
+ feitos. Em interpretação livre, o texto indica que não é necessário exigir todos esses testes.
+
+
+ Força
+ Acrescenta valor aos ataques físicos de contato. O exemplo didático da página considera golpe básico de
+ 100 pontos e bônus hipotético de 100 por nível de Força: com F=2, o resultado seria 300. Não extrapole
+ esse bônus como regra universal: os valores efetivos dependem da tabela de nivelamento.
+
+
+ Vigor
+ Funciona como absorção do dano antes da subtração do HP. Um exemplo do site usa 150 pontos de dano
+ contra um defensor com V=1 que absorve 100, restando 50 pontos efetivos. O valor defensivo por nível
+ precisa ser consultado na tabela aplicável.
+
+
+ Proficiência
+ Determina a potência de aplicações mágicas. Nos exemplos, ela incrementa um ataque, dá resistência a
+ uma defesa ou amplia uma cura, sempre com escala definida e aprovada pela Base. Uma magia de defesa
+ ou cura pode ter custo de mana maior que um feitiço puramente ofensivo, sobretudo quando a Proficiência
+ produz efeitos não relacionados diretamente ao dano.
+
+
+
+
+BLACK CLOVER RPG | GUIA INDEPENDENTE DE CONSULTA                                                                           2
+ Inteligência e Mana
+ Inteligência organiza a rapidez e o domínio de feitiços e pode ser usada em ataque, proteção e resposta
+ mágica. Mana é a reserva consumida: se o personagem tem 1.500 e utiliza uma técnica de custo 150,
+ passa a possuir 1.350. Atingindo zero, entra em inconsciência e a Base define por quanto tempo não
+ poderá atuar. Fora de combate, trama ou treinamento, o site permite desconsiderar a contagem em certas
+ encenações sociais.
+
+
+
+ 4. Avanços (Av) e Descanso (Desc)
+ Destreza e Inteligência possuem o mecanismo de Av, acionamento explícito da velocidade física ou mágica.
+ Cada Av tem uma velocidade estipulada em km/h pela tabela de atributos, e uma quantidade limitada de
+ usos. Após o uso do limite, há recarga em turnos, chamada Desc. Apenas descrever uma esquiva já
+ consome um Av físico, mesmo que o jogador esqueça de declarar a sigla.
+
+ Os exemplos publicados incluem D=2 com duas utilizações e sete turnos de recarga; I=2 com uma
+ utilização e cinco turnos de recarga. São combinações exemplificadas, não uma tabela completa de todos
+ os níveis. Na narrativa, deve-se identificar o tipo de Av usado, físico ou mágico.
+
+ Movimento corporal e esquiva consomem Av de Destreza. Impulsionar a velocidade de uma magia
+ consome Av de Inteligência. Um feitiço que proteja o corpo continua sendo uma aplicação mágica,
+ enquanto escapar fisicamente do projétil é ação de Destreza.
+
+
+
+ 5. Critérios de confronto e cálculos
+ Velocidade e distância
+ A defesa contra ataques acelerados leva em conta o nível de velocidade de quem ataca e de quem
+ defende, as distâncias do cenário, a natureza da reação e recursos especiais como Ki. A página apresenta
+ uma referência de superioridade de dois níveis, que pode tornar a defesa muito difícil ou inviável. Em
+ confronto corpo a corpo, a margem de resposta é menor do que diante de um projétil vindo de longe. Não
+ há uma fórmula única que descarte todas essas circunstâncias.
+
+
+ Cálculo de dano
+ O esquema geral é: dano bruto de um ataque = dano básico da ação ou feitiço + bônus pertinente de Força
+ ou Proficiência; dano efetivo recebido = dano bruto - absorção de Vigor ou outra defesa válida. Os valores
+ não podem ficar negativos; em cenas concretas, a Base verifica proteções, resistências e exceções. O site
+ não apresenta nesta seção uma regra universal de arredondamento ou prioridade de múltiplos escudos.
+
+
+ Cálculo de gasto mágico
+ Mana atual após um feitiço = mana atual anterior - custo daquele feitiço. O jogador atualiza seu marcador
+ de recursos de forma contínua em lutas e eventos. Feitiços possuem nome, finalidade, custo e efeito
+ definidos previamente no grimório e validados pelos administradores.
+
+
+ Exemplo de dois personagens
+ Um atacante dispõe de um golpe mágico com dano básico 150, cujo incremento de Proficiência de nível 2
+ no exemplo equivale a 200: dano bruto 350. O alvo possui uma absorção ilustrativa de 100 de Vigor; assim,
+ sofre 250 de dano de HP caso a magia acerte e nenhuma outra proteção interfira. Os números vêm de
+ exemplos isolados do site e não substituem as tabelas oficiais de todos os níveis.
+
+
+
+
+BLACK CLOVER RPG | GUIA INDEPENDENTE DE CONSULTA                                                              3
+ 6. Ingresso: da inscrição ao esquadrão
+ Primeiro, o interessado estuda as regras e completa um formulário de entrada, no qual demonstra
+ capacidade de interpretação textual. Após aprovação, entra no grupo de recepção Hall de Entrada, recebe
+ orientações e participa da cerimônia de grimório. Mais tarde, convive nos grupos de jogadores, acompanha
+ os registros e realiza o exame para se tornar Cavaleiro Mágico.
+
+
+ Escolha de grimório e atributos iniciais
+ A mecânica publicada permite escolher três números, que geram três alternativas de atributo mágico; o
+ participante seleciona apenas uma. Há divergência entre páginas: Sistemas cita o intervalo 1–200 como
+ exemplo, enquanto Perícias descreve 1–220. O procedimento deve ser confirmado com a Base antes de
+ jogar. O personagem recebe três atributos com um ponto inicial cada, enquanto os outros permanecem no
+ zero, e pode elaborar um feitiço de nível 0, sujeito a balanceamento.
+
+
+ O exame de entrada
+ O processo narrativo de seleção tem três fases. A última inclui um combate supervisionado, contra
+ adversário ou NPC. Um capitão pode então aceitar o personagem, que passa a integrar o respectivo
+ esquadrão e é apresentado à sua sede.
+
+
+ Grimórios do cenário
+ No universo descrito pelo site, grimórios são livros mágicos individualizados que registram feitiços e
+ acompanham o crescimento do mago. Clover utiliza o emblema do trevo; Diamond, o diamante; Heart, o
+ coração; e Spade, a espada. Grimórios de quatro folhas são tratados como particularmente raros. A fonte
+ ressalta que a capacidade mágica existe mesmo sem o grimório, mas que seu uso amplia a aptidão do
+ portador.
+
+
+
+ 7. Treinamento e oficialização dos ganhos
+ Treinos de atributos
+ Cada personagem pode realizar dois treinos diários de atributos. É permitido concentrar as duas sessões no
+ mesmo atributo, se esse for o objetivo da evolução. O jogador narra a atividade, acumula XP da
+ característica e registra a mudança em sua ficha. Quando o XP alcança o limite daquele nível, a
+ característica sobe e inicia nova exigência.
+
+ Exemplo: um atributo em nível 0 com marcação 0/3 precisará somar três XP; ao subir para nível 1, o
+ indicador se torna 0/5. A fonte ilustra explicitamente essa passagem, mas não apresenta uma progressão
+ completa de XP em texto para todos os níveis.
+
+
+ Aprimoramento de feitiços
+ Melhorias dependem de oportunidade apropriada: recompensa por nível, evento ou treinamento com NPC
+ orientador. A atividade costuma durar de dois a cinco dias, com interações orientadas, em geral uma por
+ período de 24 horas. Um capitão atende um aprendiz de cada vez e dá prioridade a participantes que se
+ destacam. Melhorias conquistadas apenas por nível podem ser treinadas sem mestre, mas são
+ apresentadas como menos potentes do que as supervisionadas.
+
+
+
+
+BLACK CLOVER RPG | GUIA INDEPENDENTE DE CONSULTA                                                              4
+ Grupo de registro
+ Após treinos, missões ou eventos, a evolução deve ser lançada no grupo Registro, copiando a versão mais
+ recente do fichário e alterando os campos correspondentes. Ganhos sem lançamento podem deixar de ser
+ reconhecidos. O grupo não é espaço para conversas; avisos e penalidades, inclusive eventual exclusão, são
+ previstos para uso incorreto ou repetição de falhas.
+
+
+
+ 8. Fichário: modelo e leitura
+ O cabeçalho reúne nível do personagem, nome, tipo de grimório, atributo mágico, HP atual/máximo e Mana
+ atual/máxima. Na sequência aparecem as seis estatísticas físicas/mágicas, cada uma com seu nível entre
+ colchetes e XP atual/necessário entre parênteses. A ficha também descreve habilidade básica e feitiços
+ aprovados, com indicação de custo e dano/efeito.
+
+
+   Elemento                        Como interpretar
+
+
+   NV 00                           Nível geral do personagem; pode progredir em tramas, eventos ou episódios.
+
+
+   F [01] (2/5)                    Força no nível 1, com 2 dos 5 XP necessários ao próximo nível.
+
+
+   HP 650/750                      Vida atual e limite de vida no momento.
+
+
+   Mana 500/750                    Energia mágica restante e reserva máxima.
+
+
+   Habilidade básica               Aplicação elemental inicial; pode ganhar novas possibilidades com Inteligência e
+                                   autorização.
+
+
+   Feitiço                         Nome, descrição, custo de mana e potência/efeito previamente aprovado.
+
+
+
+
+ Modelo em branco para copiar
+ [ NV __ ] — Personagem: ___________________
+ Grimório: ______ trevos | Atributo mágico: __________
+ HP: ____ / ____ | Mana: ____ / ____
+ F [__] (__/__) | P [__] (__/__)
+ D [__] (__/__) | I [__] (__/__)
+ V [__] (__/__) | M [__] (__/__)
+
+
+ Habilidade básica: _________________________
+ Descrição: _________________________________
+ Feitiço 01: _________________________________
+ Efeito: ____________________________________
+ Custo: ______ | Dano/Defesa/Cura: _________
+ Última atualização: ________________________
+
+
+
+
+BLACK CLOVER RPG | GUIA INDEPENDENTE DE CONSULTA                                                                      5
+ 9. Ganhos por nível e especializações
+ A página Perícias exibe uma lista de marcos com aumentos de dano (D), mana (M), XP ou possibilidades de
+ melhorar magias. A relação abaixo corresponde aos marcos apresentados na página; não equivale a uma
+ tabela exaustiva de todos os níveis.
+
+
+   Nível              Benefício citado
+
+
+   1                  +50 D; +100 M
+
+
+   5                  +100 D; +150 M
+
+
+   10                 Melhoria de feitiço
+
+
+   15                 +200 D; +250 M
+
+
+   20                 Melhoria de feitiço
+
+
+   25                 +300 D; +350 M
+
+
+   30                 Melhoria de feitiço e +2 XP
+
+
+   45                 +400 D; +450 M
+
+
+   60                 Melhoria de feitiço e +3 XP
+
+
+   75                 +500 D; +550 M
+
+
+   85                 +650 D; +750 M
+
+
+   99                 Melhoria de feitiço e +5 XP
+
+
+   100                Especialização, com condição mencionada de dados de nível 80 + 100 M
+
+
+ A escada de XP de atributo publicada em texto informa: nível 0→1 exige 3 XP; 1→2, 5; 2→3, 10; 3→4, 15;
+ 4→5, 25; no nível 5 há liberação de habilidade especial. O restante é referido com reticências e por uma
+ tabela em imagem; portanto, este manual não inventa níveis posteriores.
+
+
+
+
+BLACK CLOVER RPG | GUIA INDEPENDENTE DE CONSULTA                                                            6
+ Especializações disponíveis
+
+   Área                  Propósito resumido                                                  Orientador indicado
+
+
+   Restrição             Contenção e imobilização mágica de alvos.                           Jefre
+
+
+   Cura                  Recuperação física, regeneração e intervenções complexas.           Irmã Penélope
+
+
+   Criação               Construção de entidades e formas de mana; efeitos adicionais        Nayu
+                         podem exigir dupla especialização.
+
+
+   Maldição              Debilitação progressiva e efeitos negativos severos; tratada como   Grande Bruxa
+                         ramo proibido.
+
+
+   Invocação             Convocação de espíritos elementais como parte de feitiços.          Ozlo
+
+
+ Especializações são adquiridas em eventos com professores e provas ou missões específicas, não apenas
+ por escolha livre. O texto prevê atividades com cerca de três dias fora da narrativa normal, vagas limitadas
+ e eventuais testes de acesso. Faltar às tarefas pode invalidar a aprendizagem. A especialização precisa
+ aparecer na identificação do feitiço criado, e pode permitir antecipar um feitiço que normalmente viria com
+ o nível.
+
+
+
+ 10. Visão geral do universo do site
+ A ambientação apresenta os reinos Clover, Diamond, Heart e Spade. Clover é hierarquizado em regiões
+ socialmente diferenciadas e conta com casas reais como Kira, Silva e Vermillion. Diamond dá destaque ao
+ poder militar, seus generais e modificações mágicas. Heart possui intensa mana natural, guardiões
+ espirituais e classificação própria de poder mágico. Spade é representado como uma potência militar de
+ clima rigoroso associada a forças obscuras.
+
+ Essas descrições reproduzem apenas informações de ambientação em paráfrase: não são regras numéricas
+ de campanha, nem garantem que a cronologia do site coincida com as fases mais recentes do anime ou
+ mangá.
+
+
+
+
+BLACK CLOVER RPG | GUIA INDEPENDENTE DE CONSULTA                                                                   7
+ Os nove esquadrões de Clover
+
+   Esquadrão                          Perfil retratado no site
+
+
+   Touros Negros                      Equipe heterodoxa comandada por Yami Sukehiro.
+
+
+   Louva-a-Deus Verdes                Grupo liderado por Jack, o Estripador.
+
+
+   Alvorecer Dourado                  Esquadrão de prestígio liderado por William Vangeance.
+
+
+   Reis Leões Carmesins               Cavaleiros voltados a força e disciplina; liderança de Fuegoleon Vermillion.
+
+
+   Pavões Corais                      Grupo de afinidade artística associado a Dorothy Unsworth.
+
+
+   Orcas Púrpuras                     Esquadrão marcado por problemas de reputação; Kaiser Granvorka.
+
+
+   Rosa Azul                          Esquadrão centrado em mulheres sob Charlotte Roselei.
+
+
+   Cervos Cianos                      Grupo sob Rill Boismortier, voltado a expressão artística.
+
+
+   Águias de Prata                    Grupo aristocrático comandado por Nozel Silva.
+
+
+ O site descreve rivalidade entre esquadrões por estrelas conquistadas, distintivos e mantos diferentes. A
+ hierarquia de Cavaleiros Mágicos tem capitães e, acima deles, o Rei Mago.
+
+
+
+ 11. Formulário de ingresso
+ O formulário solicita informações básicas do jogador e do personagem, inclusive telefone para contato no
+ WhatsApp, esquadrão de interesse, vivência anterior em RPG e imagem opcional. A história do personagem
+ deve apresentar origem social, família, contexto de vida e objetivos. Também há teste de interpretação
+ para avaliar clareza e coerência das cenas. A seleção de esquadrão desejado não assegura que ele será o
+ esquadrão definitivo.
+
+ Não é necessário demonstrar domínio acadêmico ou experiência prévia em RPG. Após a inscrição, a equipe
+ pode contatar o participante pelo WhatsApp para recepção, distribuição inicial de habilidades e realização
+ do exame.
+
+
+
+ 12. Questões importantes e lacunas das fontes
+ Faixa de grimórios: há referências distintas, 1–200 e 1–220. Verificar a regra vigente com a administração.
+ Tabelas detalhadas: parte das velocidades, descansos e atributos é disponibilizada em imagem, não
+ integralmente por texto. Este guia não deduz valores ocultos.
+ Autoridade das regras: diferentes usos de Proficiência, feitiços, especializações e situações limítrofes
+ dependem de validação da Base.
+ Treino: a narrativa e o lançamento formal são ações diferentes e ambas importam.
+ Atualidade: a existência das páginas não comprova que o RPG está aceitando novos participantes hoje.
+
+
+
+
+BLACK CLOVER RPG | GUIA INDEPENDENTE DE CONSULTA                                                                     8
+ Páginas de referência
+ Início e regras: https://rpgblackclover.wixsite.com/bcrpg
+
+ Sistemas: https://rpgblackclover.wixsite.com/bcrpg/sistemas
+
+ Perícias: https://rpgblackclover.wixsite.com/bcrpg/per%C3%ADcias
+
+ Universo: https://rpgblackclover.wixsite.com/bcrpg/universo
+
+ Formulário: https://rpgblackclover.wixsite.com/bcrpg/formul%C3%A1rio
+
+ Narrativa: https://rpgblackclover.wixsite.com/bcrpg/narrativa
+
+ Nota editorial: guia de estudo e consulta não afiliado aos administradores do RPG nem aos titulares de Black Clover. Todos
+ os exemplos didáticos novos foram escritos para este PDF. Para o regulamento original, detalhes visuais e confirmação de
+ valores, consulte os endereços acima.
+
+
+
+
+BLACK CLOVER RPG | GUIA INDEPENDENTE DE CONSULTA                                                                              9
+

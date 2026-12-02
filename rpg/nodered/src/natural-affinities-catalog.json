@@ -1,0 +1,1938 @@
+{
+  "version": 1,
+  "levels": [
+    1,
+    30,
+    60,
+    90
+  ],
+  "entries": [
+    {
+      "id": "AF001",
+      "element": "Fogo",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Combustão",
+          "theme": "ataques podem incendiar uma pequena área, causando queimadura temporária.",
+          "features": [
+            "ignite"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Na entrada ou início do turno, resistência D contra Queimando por 2 turnos; dano gradual 25/37/50/50 conforme estágio, sem somar com outra fonte de Queimando."
+        },
+        {
+          "level": 30,
+          "name": "Chamas Persistentes",
+          "theme": "cria regiões incendiadas que dificultam a movimentação e causam dano enquanto ocupadas.",
+          "features": [
+            "ignite",
+            "fire_lane"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Na entrada ou início do turno, resistência D contra Queimando por 2 turnos; dano gradual 25/37/50/50 conforme estágio, sem somar com outra fonte de Queimando. A faixa incendiada acrescenta 1 m de custo por metro percorrido."
+        },
+        {
+          "level": 60,
+          "name": "Combustão Superior",
+          "theme": "concentra chamas de alta temperatura, capazes de enfraquecer proteções e provocar explosões controladas.",
+          "features": [
+            "ignite",
+            "corrode",
+            "detonate"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Na entrada ou início do turno, resistência D contra Queimando por 2 turnos; dano gradual 25/37/50/50 conforme estágio, sem somar com outra fonte de Queimando. Na exposição ao fogo, resistência V evita desgaste de até 50 de uma proteção temporária. /afinidade controlar detonar N consome um foco; inimigos no raio resistem com D ao dano bruto de metade da magia comum + potência e ao desgaste de 50 de proteção."
+        },
+        {
+          "level": 90,
+          "name": "Domínio Solar",
+          "theme": "transforma uma grande região em um campo de calor extremo, permitindo direcionar chamas e explosões contra inimigos dentro da área.",
+          "features": [
+            "ignite",
+            "detonate",
+            "split_focus",
+            "steer"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Na entrada ou início do turno, resistência D contra Queimando por 2 turnos; dano gradual 25/37/50/50 conforme estágio, sem somar com outra fonte de Queimando. /afinidade controlar detonar N consome um foco; inimigos no raio resistem com D ao dano bruto de metade da magia comum + potência e ao desgaste de 50 de proteção. Cria três focos conectados; exposições dos focos compartilham o limite de uma resolução por alvo e turno. /afinidade controlar mover-foco POS desloca o foco central até 4 m, sem renovar a duração."
+        }
+      ]
+    },
+    {
+      "id": "AF002",
+      "element": "Água",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Fluxo Manipulado",
+          "theme": "cria correntes para empurrar, puxar ou deslocar água.",
+          "features": [
+            "current"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25,
+          "rule": "Resistência D evita empurrão de até 3 m; âncoras e obstáculos podem impedir o deslocamento."
+        },
+        {
+          "level": 30,
+          "name": "Pressão Hidráulica",
+          "theme": "utiliza jatos concentrados para romper proteções e deslocar adversários.",
+          "features": [
+            "current",
+            "hydraulic_break"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25,
+          "rule": "Resistência D evita empurrão de até 3 m; âncoras e obstáculos podem impedir o deslocamento. Resistência V evita desgaste de até 100 de proteção temporária antes da tentativa de deslocamento; não altera equipamento permanente."
+        },
+        {
+          "level": 60,
+          "name": "Domínio das Marés",
+          "theme": "controla grandes volumes de água simultaneamente, criando ondas, correntes e barreiras móveis.",
+          "features": [
+            "tidal_ward",
+            "current_control"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Aliados na corrente gastam metade do orçamento por metro; recebem escudo mágico de 50 no início do próprio turno, sem acumular a mesma fonte. /afinidade controlar empurrar ou puxar N reposiciona inimigo na área em até 3 m após resistência D."
+        },
+        {
+          "level": 90,
+          "name": "Oceano Soberano",
+          "theme": "estabelece um território inundado sob controle mágico, alterando movimentação e pressão sobre os inimigos.",
+          "features": [
+            "flood",
+            "tidal_ward",
+            "current_control"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "No início do turno inimigo dentro da inundação, resistência F evita deslocamento de 2 m para fora do centro. Aliados na corrente gastam metade do orçamento por metro; recebem escudo mágico de 50 no início do próprio turno, sem acumular a mesma fonte. /afinidade controlar empurrar ou puxar N reposiciona inimigo na área em até 3 m após resistência D."
+        }
+      ]
+    },
+    {
+      "id": "AF003",
+      "element": "Vento",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Corrente Aérea",
+          "theme": "utiliza rajadas para deslocar-se ou empurrar alvos.",
+          "features": [
+            "gust_step"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "move",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Deslocamento seguro até 6 m usando movimento normal; respeita orçamento, impedimentos e estruturas."
+        },
+        {
+          "level": 30,
+          "name": "Ventos Cortantes",
+          "theme": "comprime correntes de ar em lâminas e altera trajetórias de ataques físicos.",
+          "features": [
+            "wind_blades",
+            "deflect"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Uma descarga na ativação: inimigos no raio resistem com D ao dano bruto da magia básica + potência. Ataques físicos à distância contra aliados na área têm -2 no acerto, respeitando o teto de penalidades naturais."
+        },
+        {
+          "level": 60,
+          "name": "Domínio Atmosférico",
+          "theme": "manipula correntes ascendentes, redemoinhos e pressões atmosféricas em uma região.",
+          "features": [
+            "updraft",
+            "wind_control"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Aliados sustentados na área evitam os gatilhos de chão durante uma travessia inteiramente contida nela; também desvia ataques físicos à distância. Permite empurrar ou puxar um inimigo dentro da área por ação de controle."
+        },
+        {
+          "level": 90,
+          "name": "Soberania dos Céus",
+          "theme": "cria uma tempestade de correntes controladas, dominando trajetórias e movimentações aéreas no campo.",
+          "features": [
+            "storm_routes",
+            "deflect",
+            "wind_control"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Aliados percorrem a área a meio custo e podem atravessar a rede com controle; ataques físicos distantes sofrem desvio. Ataques físicos à distância contra aliados na área têm -2 no acerto, respeitando o teto de penalidades naturais. Permite empurrar ou puxar um inimigo dentro da área por ação de controle."
+        }
+      ]
+    },
+    {
+      "id": "AF004",
+      "element": "Terra",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Moldagem Terrestre",
+          "theme": "ergue pequenas estruturas e obstáculos de solo.",
+          "features": [
+            "earth_wall"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 0,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Ergue estrutura com HP que bloqueia passagem e ataques entre lados. Não pode nascer sobre criaturas. Pode ser rompida a até 2 m."
+        },
+        {
+          "level": 30,
+          "name": "Fortificação Terrestre",
+          "theme": "cria muralhas, trincheiras e plataformas resistentes.",
+          "features": [
+            "earth_wall",
+            "trench"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Ergue estrutura com HP que bloqueia passagem e ataques entre lados. Não pode nascer sobre criaturas. Pode ser rompida a até 2 m. A trincheira acrescenta 1 m de custo por metro, sem retirar ações."
+        },
+        {
+          "level": 60,
+          "name": "Transformação Geológica",
+          "theme": "modifica extensões do terreno, erguendo pilares e alterando rotas.",
+          "features": [
+            "earth_wall",
+            "platform",
+            "reshape"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Ergue estrutura com HP que bloqueia passagem e ataques entre lados. Não pode nascer sobre criaturas. Pode ser rompida a até 2 m. Aliados na plataforma recebem cobertura +1, dentro do teto total +2. Controle moldar POS reposiciona a estrutura para um ponto vazio, sem renovar HP ou prazo."
+        },
+        {
+          "level": 90,
+          "name": "Domínio Continental",
+          "theme": "transforma uma grande região em um campo de batalha moldado pelo usuário, com estruturas e obstáculos móveis.",
+          "features": [
+            "earth_wall",
+            "trench",
+            "reshape",
+            "double_wall"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Ergue estrutura com HP que bloqueia passagem e ataques entre lados. Não pode nascer sobre criaturas. Pode ser rompida a até 2 m. A trincheira acrescenta 1 m de custo por metro, sem retirar ações. Controle moldar POS reposiciona a estrutura para um ponto vazio, sem renovar HP ou prazo. Cria uma segunda muralha 3 m ao lado do centro; ambas têm HP próprio e terminam com a manifestação."
+        }
+      ]
+    },
+    {
+      "id": "AF005",
+      "element": "Gelo",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Congelamento",
+          "theme": "congela pequenas superfícies e reduz mobilidade.",
+          "features": [
+            "ice_floor"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Na entrada ou início do turno, resistência D evita Caído. Levantar usa as regras normais e não remove o piso."
+        },
+        {
+          "level": 30,
+          "name": "Cristalização Glacial",
+          "theme": "cria estruturas congeladas capazes de aprisionar parcialmente adversários.",
+          "features": [
+            "ice_cage"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25,
+          "rule": "Resistência D evita Contido por 1 turno, com nova resistência no fim; destruir a estrutura também liberta, sem retirar o turno inteiro."
+        },
+        {
+          "level": 60,
+          "name": "Inverno Absoluto",
+          "theme": "reduz progressivamente a temperatura de uma área, dificultando movimentos e enfraquecendo a mobilidade inimiga.",
+          "features": [
+            "cold_exposure",
+            "ice_floor"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Após dois inícios de turno dentro da região, resistência V evita Congelado por 1 turno; sair zera a exposição ao frio. Na entrada ou início do turno, resistência D evita Caído. Levantar usa as regras normais e não remove o piso."
+        },
+        {
+          "level": 90,
+          "name": "Reino da Geada Eterna",
+          "theme": "estabelece uma região glacial na qual o usuário pode criar e remodelar estruturas congeladas continuamente durante sua duração.",
+          "features": [
+            "cold_exposure",
+            "ice_floor",
+            "ice_sculpt"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Após dois inícios de turno dentro da região, resistência V evita Congelado por 1 turno; sair zera a exposição ao frio. Na entrada ou início do turno, resistência D evita Caído. Levantar usa as regras normais e não remove o piso. Controle moldar POS cria ou reposiciona uma única parede de gelo destrutível; conserva o prazo da região."
+        }
+      ]
+    },
+    {
+      "id": "AF006",
+      "element": "Raio",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Condução Elétrica",
+          "theme": "aplica descargas que interferem temporariamente nos movimentos.",
+          "features": [
+            "electric_interference"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Resistência V evita a inibição da aceleração por Av no próximo ataque; o alvo pode atacar normalmente."
+        },
+        {
+          "level": 30,
+          "name": "Circuito Elétrico",
+          "theme": "conecta superfícies e alvos condutores, permitindo que descargas percorram caminhos preparados.",
+          "features": [
+            "conductor_nodes"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Prepara três nós; cruzar ou iniciar turno neles permite resistência V para evitar descarga de potência, antes das demais proteções. Uma descarga por rede, alvo e turno."
+        },
+        {
+          "level": 60,
+          "name": "Domínio Eletromagnético",
+          "theme": "cria campos elétricos capazes de interferir em objetos metálicos e na concentração mágica.",
+          "features": [
+            "magnetic_field",
+            "electric_interference"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Portadores de arma metálica ou atributo metálico sofrem -2 no acerto dentro do campo. Cada ataque mágico pago consome até 25 mana adicionais, mantendo 1. Resistência V evita a inibição da aceleração por Av no próximo ataque; o alvo pode atacar normalmente."
+        },
+        {
+          "level": 90,
+          "name": "Rede do Deus do Trovão",
+          "theme": "estabelece uma rede elétrica sobre o campo, permitindo descargas coordenadas e detecção de movimento por alterações na condução.",
+          "features": [
+            "conductor_nodes",
+            "electric_sense",
+            "linked_discharge"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Prepara três nós; cruzar ou iniciar turno neles permite resistência V para evitar descarga de potência, antes das demais proteções. Uma descarga por rede, alvo e turno. Detecta criaturas em nós conectados quando o observador também está na rede, inclusive sem visão; não permite atravessar muralhas com ataques. Controle disparar N direciona uma descarga a inimigo na rede; resistência D evita magia básica + potência de dano bruto."
+        }
+      ]
+    },
+    {
+      "id": "AF007",
+      "element": "Plantas",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Germinação",
+          "theme": "faz brotar raízes e vegetação para criar obstáculos.",
+          "features": [
+            "plant_obstacles"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Vegetação destrutível acrescenta 1 m de custo por metro; romper a colônia remove o obstáculo."
+        },
+        {
+          "level": 30,
+          "name": "Crescimento Acelerado",
+          "theme": "produz cipós, espinhos e barreiras vegetais em sequência.",
+          "features": [
+            "plant_obstacles",
+            "regrowth"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Vegetação destrutível acrescenta 1 m de custo por metro; romper a colônia remove o obstáculo. No turno do autor, a estrutura vegetal recupera até 25 de HP, sem superar seu valor original."
+        },
+        {
+          "level": 60,
+          "name": "Floresta Animada",
+          "theme": "estabelece uma rede de plantas capazes de responder a comandos simultâneos.",
+          "features": [
+            "living_plants",
+            "plant_obstacles"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Permite capturar ou empurrar um inimigo na região por ação de controle, com resistência e sem ação autônoma das plantas. Vegetação destrutível acrescenta 1 m de custo por metro; romper a colônia remove o obstáculo."
+        },
+        {
+          "level": 90,
+          "name": "Grande Jardim Primordial",
+          "theme": "converte uma região em um ecossistema mágico controlado, com raízes, estruturas e zonas de aprisionamento.",
+          "features": [
+            "living_plants",
+            "plant_obstacles",
+            "root_capture"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Permite capturar ou empurrar um inimigo na região por ação de controle, com resistência e sem ação autônoma das plantas. Vegetação destrutível acrescenta 1 m de custo por metro; romper a colônia remove o obstáculo. Na entrada ou início do turno, resistência D evita Contido por 1 turno, com resistência ao final."
+        }
+      ]
+    },
+    {
+      "id": "AF008",
+      "element": "Névoa",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Véu Nebuloso",
+          "theme": "cria névoa que prejudica a visibilidade.",
+          "features": [
+            "mist_veil"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Ataques a mais de 2 m através da névoa sofrem -2 no acerto; a névoa leve não torna invisível nem inventa outra posição física."
+        },
+        {
+          "level": 30,
+          "name": "Névoa Ilusória",
+          "theme": "manipula densidade e silhuetas para confundir a percepção de posições.",
+          "features": [
+            "mist_decoy"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Após o autor mudar da posição inicial, recebe cobertura +2 contra a primeira tentativa recebida, dentro do teto total; a silhueta não altera sua posição real."
+        },
+        {
+          "level": 60,
+          "name": "Labirinto Nebuloso",
+          "theme": "estabelece corredores e regiões de visibilidade limitada, dificultando orientação e ataques à distância.",
+          "features": [
+            "mist_corridors",
+            "mist_veil"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Cria três trechos preparados de névoa que dificultam tiros à distância; cada trecho conserva coordenadas reais. Ataques a mais de 2 m através da névoa sofrem -2 no acerto; a névoa leve não torna invisível nem inventa outra posição física."
+        },
+        {
+          "level": 90,
+          "name": "Domínio da Névoa Infinita",
+          "theme": "cria uma extensa área de névoa controlada, onde o usuário pode reorganizar corredores visuais e ocultar deslocamentos.",
+          "features": [
+            "mist_corridors",
+            "mist_decoy",
+            "mist_shift"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Cria três trechos preparados de névoa que dificultam tiros à distância; cada trecho conserva coordenadas reais. Após o autor mudar da posição inicial, recebe cobertura +2 contra a primeira tentativa recebida, dentro do teto total; a silhueta não altera sua posição real. Permite atravessar trechos da rede nebulosa com movimento normal e ação de controle, sem oportunidade."
+        }
+      ]
+    },
+    {
+      "id": "AF009",
+      "element": "Areia",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Areia Movediça",
+          "theme": "torna pequenas regiões instáveis.",
+          "features": [
+            "sinking_sand"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Cada metro na região instável custa 1 m adicional; o alvo pode sair com seu movimento disponível."
+        },
+        {
+          "level": 30,
+          "name": "Tempestade de Areia",
+          "theme": "cria redemoinhos abrasivos e dificulta a visão.",
+          "features": [
+            "sand_abrasion",
+            "sinking_sand"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "A nuvem abrasiva impõe -2 ao acerto de ataques a mais de 2 m através dela; não aplica Cego automaticamente. Cada metro na região instável custa 1 m adicional; o alvo pode sair com seu movimento disponível."
+        },
+        {
+          "level": 60,
+          "name": "Mar de Dunas",
+          "theme": "transforma o terreno em massas móveis de areia, controlando rotas e aprisionamentos.",
+          "features": [
+            "dune_control",
+            "sinking_sand"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Controle empurrar reposiciona inimigos após resistência; moldar cria uma única parede arenosa destrutível. Cada metro na região instável custa 1 m adicional; o alvo pode sair com seu movimento disponível."
+        },
+        {
+          "level": 90,
+          "name": "Deserto Soberano",
+          "theme": "estabelece uma região desértica manipulável, com dunas móveis, tempestades e estruturas arenosas.",
+          "features": [
+            "dune_control",
+            "sand_abrasion",
+            "sand_wall"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Controle empurrar reposiciona inimigos após resistência; moldar cria uma única parede arenosa destrutível. A nuvem abrasiva impõe -2 ao acerto de ataques a mais de 2 m através dela; não aplica Cego automaticamente. Prepara uma parede arenosa destrutível ao lado da região, sem reduzir sua área; controle moldar mantém uma única parede secundária."
+        }
+      ]
+    },
+    {
+      "id": "AF010",
+      "element": "Cinzas",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Resíduo Vulcânico",
+          "theme": "espalha cinzas que dificultam a visão e a respiração narrativa.",
+          "features": [
+            "ash_trace"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Resíduos sobre o atacante impõem -1 ao acerto enquanto ele permanecer na área. Não causam asfixia ou morte por narrativa."
+        },
+        {
+          "level": 30,
+          "name": "Cinzas Incandescentes",
+          "theme": "converte resíduos em nuvens abrasivas e pontos de calor.",
+          "features": [
+            "hot_ash",
+            "ash_trace"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Ao cruzar cinzas quentes, resistência V evita perda de até 25 mana, mantendo 1; uma vez por alvo e turno. Resíduos sobre o atacante impõem -1 ao acerto enquanto ele permanecer na área. Não causam asfixia ou morte por narrativa."
+        },
+        {
+          "level": 60,
+          "name": "Tempestade de Cinzas",
+          "theme": "produz uma nuvem extensa que prejudica precisão e deslocamento.",
+          "features": [
+            "ash_storm",
+            "hot_ash"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Cinzas densas dificultam ataques distantes com -2 no acerto; a penalidade não soma com outras da mesma natureza. Ao cruzar cinzas quentes, resistência V evita perda de até 25 mana, mantendo 1; uma vez por alvo e turno."
+        },
+        {
+          "level": 90,
+          "name": "Cremação Cinzenta",
+          "theme": "controla uma vasta tempestade de cinzas quentes, criando áreas perigosas e reconstruindo nuvens dispersas.",
+          "features": [
+            "ash_storm",
+            "hot_ash",
+            "ash_reform"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Cinzas densas dificultam ataques distantes com -2 no acerto; a penalidade não soma com outras da mesma natureza. Ao cruzar cinzas quentes, resistência V evita perda de até 25 mana, mantendo 1; uma vez por alvo e turno. Controle reformar POS muda o centro e amplia o raio em 1 m, até 5 m, sem renovar prazo."
+        }
+      ]
+    },
+    {
+      "id": "AF011",
+      "element": "Fumaça",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Cortina de Fumaça",
+          "theme": "bloqueia linhas de visão.",
+          "features": [
+            "smoke_screen"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Fumaça opaca bloqueia percepção visual além de 2 m e impõe -2 ao acerto de tiros; sentidos alternativos continuam válidos."
+        },
+        {
+          "level": 30,
+          "name": "Corpo Fumegante",
+          "theme": "dispersa parcialmente o corpo para reduzir um impacto ou escapar de um cerco.",
+          "features": [
+            "smoke_body"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "move",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Permite movimento seguro até 6 m e reduz pela metade um único impacto residual; o corpo real acompanha a posição e não atravessa paredes."
+        },
+        {
+          "level": 60,
+          "name": "Domínio da Fumaça",
+          "theme": "controla nuvens densas e movimenta-se entre regiões de fumaça conectadas.",
+          "features": [
+            "smoke_routes",
+            "smoke_screen"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Cria três regiões conectadas; controle atravessar POS usa movimento normal entre regiões preparadas, sem oportunidade. Fumaça opaca bloqueia percepção visual além de 2 m e impõe -2 ao acerto de tiros; sentidos alternativos continuam válidos."
+        },
+        {
+          "level": 90,
+          "name": "Mundo da Fumaça",
+          "theme": "transforma uma extensa região em um ambiente de baixa visibilidade, com formas ilusórias e rotas de deslocamento ocultas.",
+          "features": [
+            "smoke_routes",
+            "smoke_screen",
+            "smoke_form"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Cria três regiões conectadas; controle atravessar POS usa movimento normal entre regiões preparadas, sem oportunidade. Fumaça opaca bloqueia percepção visual além de 2 m e impõe -2 ao acerto de tiros; sentidos alternativos continuam válidos. Aliados na fumaça recebem cobertura +1, respeitando teto total; a cortina mantém opacidade."
+        }
+      ]
+    },
+    {
+      "id": "AF012",
+      "element": "Neve",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Nevasca Leve",
+          "theme": "cobre superfícies e reduz a mobilidade.",
+          "features": [
+            "snow_accumulation"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "O acúmulo acrescenta 1, depois 2 e até 3 m de custo por metro conforme as rodadas; não congela o alvo."
+        },
+        {
+          "level": 30,
+          "name": "Manto Invernal",
+          "theme": "cria nevascas que prejudicam visão e movimentação.",
+          "features": [
+            "snow_accumulation",
+            "whiteout"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "O acúmulo acrescenta 1, depois 2 e até 3 m de custo por metro conforme as rodadas; não congela o alvo. A nevasca bloqueia percepção visual além de 2 m e penaliza ataques distantes; sensores alternativos podem localizar alvos."
+        },
+        {
+          "level": 60,
+          "name": "Avalanche Controlada",
+          "theme": "concentra grandes massas de neve para deslocar e bloquear inimigos.",
+          "features": [
+            "avalanche"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Ao ser atravessada ou no início do turno, a massa permite resistência D contra deslocamento de até 3 m e um teste separado contra Caído."
+        },
+        {
+          "level": 90,
+          "name": "Inverno Branco",
+          "theme": "estabelece uma tempestade permanente durante a ativação, alterando o terreno e as condições de deslocamento.",
+          "features": [
+            "snow_accumulation",
+            "whiteout",
+            "avalanche_control"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "O acúmulo acrescenta 1, depois 2 e até 3 m de custo por metro conforme as rodadas; não congela o alvo. A nevasca bloqueia percepção visual além de 2 m e penaliza ataques distantes; sensores alternativos podem localizar alvos. Controle avalanche N exige resistência F contra deslocamento de até 4 m e permite resistência D contra Caído."
+        }
+      ]
+    },
+    {
+      "id": "AF013",
+      "element": "Lama",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Solo Viscoso",
+          "theme": "dificulta movimentações em pequenas áreas.",
+          "features": [
+            "mud_drag"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Cada metro de lama custa 2 m adicionais; aliados também precisam considerar o terreno físico."
+        },
+        {
+          "level": 30,
+          "name": "Aprisionamento Lodoso",
+          "theme": "cria massas viscosas capazes de prender pernas e impedir deslocamentos.",
+          "features": [
+            "mud_grab"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25,
+          "rule": "Resistência F evita Agarrado por 1 turno, com resistência ao final; a estrutura ou a saída do controle não apaga outras fontes de agarramento."
+        },
+        {
+          "level": 60,
+          "name": "Pântano Vivo",
+          "theme": "transforma uma região em terreno lodoso manipulável.",
+          "features": [
+            "mud_drag",
+            "mud_control"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Cada metro de lama custa 2 m adicionais; aliados também precisam considerar o terreno físico. Controle capturar N tenta Agarrado com resistência F; empurrar permite deslocar massas e inimigos na área após resistência."
+        },
+        {
+          "level": 90,
+          "name": "Abismo de Lodo",
+          "theme": "estabelece um grande pântano mágico com regiões de aprisionamento e deslocamento de massas viscosas.",
+          "features": [
+            "mud_drag",
+            "mud_grab",
+            "mud_control"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Cada metro de lama custa 2 m adicionais; aliados também precisam considerar o terreno físico. Resistência F evita Agarrado por 1 turno, com resistência ao final; a estrutura ou a saída do controle não apaga outras fontes de agarramento. Controle capturar N tenta Agarrado com resistência F; empurrar permite deslocar massas e inimigos na área após resistência."
+        }
+      ]
+    },
+    {
+      "id": "AF014",
+      "element": "Pedra",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Fragmentação",
+          "theme": "manipula fragmentos e projéteis rochosos.",
+          "features": [
+            "stone_fragment"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Atinge no máximo um inimigo na ativação: resistência D evita dano físico bruto da magia básica + potência."
+        },
+        {
+          "level": 30,
+          "name": "Formações Rochosas",
+          "theme": "cria colunas, plataformas e barreiras de pedra.",
+          "features": [
+            "stone_cover"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Cria cobertura mineral destrutível; aliados a seu redor recebem cobertura +1, sem bloquear toda a passagem como uma muralha."
+        },
+        {
+          "level": 60,
+          "name": "Arsenal Mineral",
+          "theme": "controla simultaneamente diversas estruturas e projéteis rochosos.",
+          "features": [
+            "stone_orbit",
+            "stone_fragment"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Enquanto na formação, a próxima magia e as seguintes durante o prazo recebem +50 bruto; também permite disparo por controle, usando a ação. Atinge no máximo um inimigo na ativação: resistência D evita dano físico bruto da magia básica + potência."
+        },
+        {
+          "level": 90,
+          "name": "Fortaleza de Pedra Viva",
+          "theme": "ergue um complexo de estruturas rochosas móveis, controlando cobertura e trajetórias.",
+          "features": [
+            "stone_cover",
+            "stone_orbit",
+            "stone_shift"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Cria cobertura mineral destrutível; aliados a seu redor recebem cobertura +1, sem bloquear toda a passagem como uma muralha. Enquanto na formação, a próxima magia e as seguintes durante o prazo recebem +50 bruto; também permite disparo por controle, usando a ação. Controle moldar POS reposiciona a cobertura mineral, sem restaurar HP nem conceder ataque extra."
+        }
+      ]
+    },
+    {
+      "id": "AF015",
+      "element": "Rocha",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Corpo Rochoso",
+          "theme": "fortalece partes do corpo com uma camada mineral.",
+          "features": [
+            "rock_shell"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25,
+          "rule": "A camada acompanha o autor e reduz em 20% o dano físico residual; não protege outros personagens."
+        },
+        {
+          "level": 30,
+          "name": "Couraça Monolítica",
+          "theme": "cria uma armadura rochosa resistente a impactos.",
+          "features": [
+            "rock_shell",
+            "rock_anchor"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25,
+          "rule": "A camada acompanha o autor e reduz em 20% o dano físico residual; não protege outros personagens. Prepara resistência ao próximo deslocamento forçado; a âncora é consumida ao bloqueá-lo."
+        },
+        {
+          "level": 60,
+          "name": "Colosso Rochoso",
+          "theme": "manifesta grandes membros ou uma estrutura rochosa que acompanha o usuário.",
+          "features": [
+            "rock_colossus"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25,
+          "rule": "A estrutura acompanha o autor e reduz em 35% seu dano físico residual, substituindo a camada menor."
+        },
+        {
+          "level": 90,
+          "name": "Titã da Montanha",
+          "theme": "manifesta uma gigantesca estrutura rochosa de combate, capaz de proteger uma região e executar ataques pesados.",
+          "features": [
+            "rock_colossus",
+            "rock_shelter",
+            "heavy_blow"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 50,
+          "rule": "A estrutura acompanha o autor e reduz em 35% seu dano físico residual, substituindo a camada menor. Aliados na região do colosso reduzem em 20% o dano mágico residual. Ataques físicos normais do autor a até 2 m recebem +75 de dano bruto enquanto estiver no colosso; nenhum ataque adicional é criado."
+        }
+      ]
+    },
+    {
+      "id": "AF016",
+      "element": "Arenito",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Erosão",
+          "theme": "desgasta superfícies e proteções minerais.",
+          "features": [
+            "erosion"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25,
+          "rule": "Resistência V evita desgaste de até 75 de uma proteção temporária; equipamento e atributos permanentes não são alterados."
+        },
+        {
+          "level": 30,
+          "name": "Desgaste Acelerado",
+          "theme": "enfraquece progressivamente estruturas atingidas.",
+          "features": [
+            "erosion",
+            "brittle_structure"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Resistência V evita desgaste de até 75 de uma proteção temporária; equipamento e atributos permanentes não são alterados. Na ativação, erode estruturas na área; nos turnos seguintes do autor, desgasta mais 50 HP de cada estrutura ainda presente."
+        },
+        {
+          "level": 60,
+          "name": "Erosão Estrutural",
+          "theme": "identifica e explora pontos frágeis em barreiras e construções.",
+          "features": [
+            "structural_fault"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Resistência V evita desgaste de até 150 de proteção; estruturas na área sofrem erosão localizada."
+        },
+        {
+          "level": 90,
+          "name": "Desintegração Sedimentar",
+          "theme": "provoca erosão controlada em grandes estruturas e proteções materiais, respeitando resistências mágicas.",
+          "features": [
+            "structural_fault",
+            "material_erosion"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Resistência V evita desgaste de até 150 de proteção; estruturas na área sofrem erosão localizada. Além da erosão, uma guarda material de criatura pode ser removida após falha na resistência; não destrói inventários."
+        }
+      ]
+    },
+    {
+      "id": "AF017",
+      "element": "Árvore",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Raízes Protetoras",
+          "theme": "cria raízes e pequenos troncos defensivos.",
+          "features": [
+            "tree_root_guard"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25,
+          "rule": "Entrega escudo físico de 75 ao autor, com prazo de dois turnos próprios e sem acumular a mesma fonte."
+        },
+        {
+          "level": 30,
+          "name": "Árvore Guardiã",
+          "theme": "manifesta uma árvore que protege aliados próximos.",
+          "features": [
+            "guardian_tree"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Cria árvore destrutível que entrega escudo a aliados presentes no início do próprio turno; valor 50 + nível da manifestação, limitado a 100 por golpe."
+        },
+        {
+          "level": 60,
+          "name": "Rede Arbórea",
+          "theme": "conecta árvores mágicas para compartilhar proteção e movimentar raízes.",
+          "features": [
+            "guardian_tree",
+            "tree_network"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Cria árvore destrutível que entrega escudo a aliados presentes no início do próprio turno; valor 50 + nível da manifestação, limitado a 100 por golpe. Cria três árvores conectadas e permite travessia por controle; cada proteção tem sua própria posição."
+        },
+        {
+          "level": 90,
+          "name": "Grande Árvore Ancestral",
+          "theme": "manifesta uma árvore colossal que sustenta barreiras e protege uma ampla região.",
+          "features": [
+            "guardian_tree",
+            "tree_network",
+            "ancestral_canopy"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Cria árvore destrutível que entrega escudo a aliados presentes no início do próprio turno; valor 50 + nível da manifestação, limitado a 100 por golpe. Cria três árvores conectadas e permite travessia por controle; cada proteção tem sua própria posição. Aliados sob a copa reduzem em 25% dano mágico residual, sem somar duas copas naturais."
+        }
+      ]
+    },
+    {
+      "id": "AF018",
+      "element": "Espinheiros",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Espinhos Perfurantes",
+          "theme": "cria espinhos para ataque e contenção.",
+          "features": [
+            "thorn_shot"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25,
+          "rule": "Um inimigo resiste com D ao espinho físico; somente se perder HP e sobreviver, resistência V evita Sangrando por 1 turno, 15 de dano."
+        },
+        {
+          "level": 30,
+          "name": "Cerca Espinhosa",
+          "theme": "estabelece barreiras que ferem quem tenta atravessá-las.",
+          "features": [
+            "thorn_fence"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "A cerca tem HP e aplica Sangrando por 2 turnos somente ao atravessá-la, após resistência V; 25 por turno, sem somar fontes iguais."
+        },
+        {
+          "level": 60,
+          "name": "Labirinto de Espinhos",
+          "theme": "forma corredores e estruturas espinhosas móveis.",
+          "features": [
+            "thorn_fence",
+            "thorn_lanes"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "A cerca tem HP e aplica Sangrando por 2 turnos somente ao atravessá-la, após resistência V; 25 por turno, sem somar fontes iguais. A trama acrescenta 2 m de custo por metro para inimigos dentro dos corredores, além de manter a travessia perigosa."
+        },
+        {
+          "level": 90,
+          "name": "Catedral dos Espinhos",
+          "theme": "manifesta uma grande formação espinhosa capaz de dividir o campo e aprisionar regiões.",
+          "features": [
+            "thorn_fence",
+            "thorn_lanes",
+            "thorn_cage"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "A cerca tem HP e aplica Sangrando por 2 turnos somente ao atravessá-la, após resistência V; 25 por turno, sem somar fontes iguais. A trama acrescenta 2 m de custo por metro para inimigos dentro dos corredores, além de manter a travessia perigosa. Na entrada ou início do turno, resistência D evita Contido por 1 turno; a prisão pode ser rompida."
+        }
+      ]
+    },
+    {
+      "id": "AF019",
+      "element": "Trepadeiras",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Cipós de Captura",
+          "theme": "utiliza cipós para puxar e alcançar alvos.",
+          "features": [
+            "vine_pull"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25,
+          "rule": "Resistência D evita tração de até 3 m em direção ao autor, respeitando âncoras e paredes."
+        },
+        {
+          "level": 30,
+          "name": "Rede de Trepadeiras",
+          "theme": "conecta estruturas e cria caminhos suspensos.",
+          "features": [
+            "vine_bridge"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Aliados percorrem a ponte a meio custo e evitam gatilhos de chão durante travessia inteiramente preparada; não atravessa muralhas."
+        },
+        {
+          "level": 60,
+          "name": "Tecelagem Vegetal",
+          "theme": "manipula diversas trepadeiras simultaneamente para movimentação e contenção.",
+          "features": [
+            "vine_weave",
+            "vine_pull"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Permite puxar ou capturar por controle; atravessar a rede permite resistência D contra Agarrado por 1 turno. Resistência D evita tração de até 3 m em direção ao autor, respeitando âncoras e paredes."
+        },
+        {
+          "level": 90,
+          "name": "Domínio das Mil Trepadeiras",
+          "theme": "estabelece uma rede vegetal extensa que permite deslocamento, captura e proteção coordenados.",
+          "features": [
+            "vine_weave",
+            "vine_bridge",
+            "vine_rescue"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Permite puxar ou capturar por controle; atravessar a rede permite resistência D contra Agarrado por 1 turno. Aliados percorrem a ponte a meio custo e evitam gatilhos de chão durante travessia inteiramente preparada; não atravessa muralhas. Controle resgatar aN traz outro aliado conectado em até 4 m, sem gastar a ação dele e respeitando âncoras."
+        }
+      ]
+    },
+    {
+      "id": "AF020",
+      "element": "Flores de Cerejeira",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Pétalas Cortantes",
+          "theme": "manipula pequenas pétalas mágicas.",
+          "features": [
+            "petal_cut"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Divide pétalas entre até dois inimigos no raio; cada um resiste com D ao dano bruto de metade da magia básica + metade da potência."
+        },
+        {
+          "level": 30,
+          "name": "Dança das Pétalas",
+          "theme": "cria enxames de pétalas para ataque e ocultação.",
+          "features": [
+            "petal_swarm"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Entrar ou iniciar turno no enxame permite resistência D contra dano de potência, uma vez por alvo e turno da manifestação."
+        },
+        {
+          "level": 60,
+          "name": "Tempestade Floral",
+          "theme": "controla grandes quantidades de pétalas em trajetórias coordenadas.",
+          "features": [
+            "petal_swarm",
+            "petal_routes"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Entrar ou iniciar turno no enxame permite resistência D contra dano de potência, uma vez por alvo e turno da manifestação. Prepara três trajetórias de enxame e permite controle disparar N; resistência D evita a descarga dirigida."
+        },
+        {
+          "level": 90,
+          "name": "Primavera Eterna",
+          "theme": "estabelece uma região coberta por pétalas mágicas que podem ser reorganizadas em barreiras, correntes e ataques.",
+          "features": [
+            "petal_swarm",
+            "petal_routes",
+            "petal_barrier"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Entrar ou iniciar turno no enxame permite resistência D contra dano de potência, uma vez por alvo e turno da manifestação. Prepara três trajetórias de enxame e permite controle disparar N; resistência D evita a descarga dirigida. Aliados na região reduzem em 15% dano físico residual, sem escudo infinito ou ataques extras."
+        }
+      ]
+    },
+    {
+      "id": "AF021",
+      "element": "Fungos",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Esporos",
+          "theme": "produz nuvens de esporos que dificultam a percepção.",
+          "features": [
+            "spore_trace"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Movimento inimigo dentro dos esporos deixa um rastro detectável pelo autor a até 10 m, inclusive contra Invisível, enquanto o alvo permanecer na nuvem. Não remove a condição nem aplica veneno."
+        },
+        {
+          "level": 30,
+          "name": "Colônia Fúngica",
+          "theme": "espalha fungos por superfícies e cria obstáculos orgânicos.",
+          "features": [
+            "fungal_colony"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Colônias têm HP e acrescentam 1 m de custo por metro de terreno colonizado."
+        },
+        {
+          "level": 60,
+          "name": "Rede Micelial",
+          "theme": "conecta colônias para detectar vibrações e transportar mana entre pontos preparados.",
+          "features": [
+            "mycelial_sense",
+            "mana_link"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Detecta criaturas em colônias conectadas quando o observador também está na rede; mantém as posições reais e bloqueios físicos. Cria três pontos de rede; controle canalizar aN transfere até 75 da própria mana para outro aliado conectado, além do custo da ação de controle."
+        },
+        {
+          "level": 90,
+          "name": "Reino Micelial",
+          "theme": "estabelece uma rede fúngica extensa, permitindo controle ambiental e interferência tática em regiões colonizadas.",
+          "features": [
+            "mycelial_sense",
+            "mana_link",
+            "fungal_colony"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Detecta criaturas em colônias conectadas quando o observador também está na rede; mantém as posições reais e bloqueios físicos. Cria três pontos de rede; controle canalizar aN transfere até 75 da própria mana para outro aliado conectado, além do custo da ação de controle. Colônias têm HP e acrescentam 1 m de custo por metro de terreno colonizado."
+        }
+      ]
+    },
+    {
+      "id": "AF022",
+      "element": "Ar",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Compressão Aérea",
+          "theme": "concentra ar para gerar impulso e amortecimento.",
+          "features": [
+            "air_cushion"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 1,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "self",
+          "control_cost": 25,
+          "rule": "Amortece 15% do dano físico residual na área; não concede movimento seguro como Vento."
+        },
+        {
+          "level": 30,
+          "name": "Manipulação de Pressão",
+          "theme": "cria diferenças de pressão que deslocam objetos e adversários.",
+          "features": [
+            "pressure_push"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "enemy",
+          "control_cost": 25,
+          "rule": "Resistência F evita impulso de até 3 m; a compressão respeita obstáculos e âncoras."
+        },
+        {
+          "level": 60,
+          "name": "Correntes de Alta Pressão",
+          "theme": "utiliza compressão para criar barreiras e projéteis de ar.",
+          "features": [
+            "pressure_shell",
+            "pressure_shot"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "A região comprimida amortece 25% de dano físico residual. Na ativação, um projétil de pressão permite resistência D contra magia básica + potência de dano bruto."
+        },
+        {
+          "level": 90,
+          "name": "Domínio da Pressão Atmosférica",
+          "theme": "altera a pressão em regiões determinadas, influenciando deslocamentos e ataques físicos.",
+          "features": [
+            "pressure_shell",
+            "pressure_cells",
+            "pressure_control"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "A região comprimida amortece 25% de dano físico residual. Prepara três células que custam 1 m adicional por metro aos inimigos e permitem disparo dirigido por controle. Permite empurrar adversários na área através de controle, após resistência D."
+        }
+      ]
+    },
+    {
+      "id": "AF023",
+      "element": "Vórtice",
+      "stages": [
+        {
+          "level": 1,
+          "name": "Redemoinho",
+          "theme": "cria um pequeno vórtice que puxa objetos e inimigos.",
+          "features": [
+            "vortex_pull"
+          ],
+          "cost": 50,
+          "duration": 2,
+          "reach": 10,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Cria um centro de atração; na ativação, entrada ou início do turno, resistência D evita deslocamento de até 3 m em direção ao centro preparado."
+        },
+        {
+          "level": 30,
+          "name": "Turbilhão Concentrado",
+          "theme": "cria vórtices com maior capacidade de captura.",
+          "features": [
+            "vortex_hold"
+          ],
+          "cost": 100,
+          "duration": 2,
+          "reach": 12,
+          "radius": 2,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Resistência D evita atração para até 1 m do centro; afastar-se do centro custa 1 m adicional por metro, sem perder a ação."
+        },
+        {
+          "level": 60,
+          "name": "Vórtices Múltiplos",
+          "theme": "mantém vários redemoinhos conectados e redireciona objetos entre eles.",
+          "features": [
+            "vortex_links"
+          ],
+          "cost": 175,
+          "duration": 3,
+          "reach": 15,
+          "radius": 3,
+          "upkeep": 0,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 25,
+          "rule": "Prepara três vórtices; controle ligar N desloca um inimigo entre pontos após resistência D, respeitando âncoras e paredes. No estágio NV60, os nós periféricos também atraem inimigos em até 3 m na entrada ou início do turno, com resistência D."
+        },
+        {
+          "level": 90,
+          "name": "Olho da Tempestade",
+          "theme": "estabelece um gigantesco sistema de vórtices interligados para controlar posições e trajetórias.",
+          "features": [
+            "vortex_links",
+            "vortex_redirect"
+          ],
+          "cost": 300,
+          "duration": 3,
+          "reach": 18,
+          "radius": 4,
+          "upkeep": 50,
+          "economy": "action",
+          "target": "position",
+          "control_cost": 50,
+          "rule": "Prepara três vórtices; controle ligar N desloca um inimigo entre pontos após resistência D, respeitando âncoras e paredes. No estágio NV60, os nós periféricos também atraem inimigos em até 3 m na entrada ou início do turno, com resistência D. Amplia as escolhas de controle para empurrar e puxar dentro da rede, sem desviar ataques para aliados automaticamente."
+        }
+      ]
+    }
+  ],
+  "feature_rules": {
+    "ignite": "Na entrada ou início do turno, resistência D contra Queimando por 2 turnos; dano gradual 25/37/50/50 conforme estágio, sem somar com outra fonte de Queimando.",
+    "fire_lane": "A faixa incendiada acrescenta 1 m de custo por metro percorrido.",
+    "corrode": "Na exposição ao fogo, resistência V evita desgaste de até 50 de uma proteção temporária.",
+    "detonate": "/afinidade controlar detonar N consome um foco; inimigos no raio resistem com D ao dano bruto de metade da magia comum + potência e ao desgaste de 50 de proteção.",
+    "split_focus": "Cria três focos conectados; exposições dos focos compartilham o limite de uma resolução por alvo e turno.",
+    "steer": "/afinidade controlar mover-foco POS desloca o foco central até 4 m, sem renovar a duração.",
+    "current": "Resistência D evita empurrão de até 3 m; âncoras e obstáculos podem impedir o deslocamento.",
+    "hydraulic_break": "Resistência V evita desgaste de até 100 de proteção temporária antes da tentativa de deslocamento; não altera equipamento permanente.",
+    "tidal_ward": "Aliados na corrente gastam metade do orçamento por metro; recebem escudo mágico de 50 no início do próprio turno, sem acumular a mesma fonte.",
+    "current_control": "/afinidade controlar empurrar ou puxar N reposiciona inimigo na área em até 3 m após resistência D.",
+    "flood": "No início do turno inimigo dentro da inundação, resistência F evita deslocamento de 2 m para fora do centro.",
+    "gust_step": "Deslocamento seguro até 6 m usando movimento normal; respeita orçamento, impedimentos e estruturas.",
+    "wind_blades": "Uma descarga na ativação: inimigos no raio resistem com D ao dano bruto da magia básica + potência.",
+    "deflect": "Ataques físicos à distância contra aliados na área têm -2 no acerto, respeitando o teto de penalidades naturais.",
+    "updraft": "Aliados sustentados na área evitam os gatilhos de chão durante uma travessia inteiramente contida nela; também desvia ataques físicos à distância.",
+    "wind_control": "Permite empurrar ou puxar um inimigo dentro da área por ação de controle.",
+    "storm_routes": "Aliados percorrem a área a meio custo e podem atravessar a rede com controle; ataques físicos distantes sofrem desvio.",
+    "earth_wall": "Ergue estrutura com HP que bloqueia passagem e ataques entre lados. Não pode nascer sobre criaturas. Pode ser rompida a até 2 m.",
+    "trench": "A trincheira acrescenta 1 m de custo por metro, sem retirar ações.",
+    "platform": "Aliados na plataforma recebem cobertura +1, dentro do teto total +2.",
+    "reshape": "Controle moldar POS reposiciona a estrutura para um ponto vazio, sem renovar HP ou prazo.",
+    "double_wall": "Cria uma segunda muralha 3 m ao lado do centro; ambas têm HP próprio e terminam com a manifestação.",
+    "ice_floor": "Na entrada ou início do turno, resistência D evita Caído. Levantar usa as regras normais e não remove o piso.",
+    "ice_cage": "Resistência D evita Contido por 1 turno, com nova resistência no fim; destruir a estrutura também liberta, sem retirar o turno inteiro.",
+    "cold_exposure": "Após dois inícios de turno dentro da região, resistência V evita Congelado por 1 turno; sair zera a exposição ao frio.",
+    "ice_sculpt": "Controle moldar POS cria ou reposiciona uma única parede de gelo destrutível; conserva o prazo da região.",
+    "electric_interference": "Resistência V evita a inibição da aceleração por Av no próximo ataque; o alvo pode atacar normalmente.",
+    "conductor_nodes": "Prepara três nós; cruzar ou iniciar turno neles permite resistência V para evitar descarga de potência, antes das demais proteções. Uma descarga por rede, alvo e turno.",
+    "magnetic_field": "Portadores de arma metálica ou atributo metálico sofrem -2 no acerto dentro do campo. Cada ataque mágico pago consome até 25 mana adicionais, mantendo 1.",
+    "electric_sense": "Detecta criaturas em nós conectados quando o observador também está na rede, inclusive sem visão; não permite atravessar muralhas com ataques.",
+    "linked_discharge": "Controle disparar N direciona uma descarga a inimigo na rede; resistência D evita magia básica + potência de dano bruto.",
+    "plant_obstacles": "Vegetação destrutível acrescenta 1 m de custo por metro; romper a colônia remove o obstáculo.",
+    "regrowth": "No turno do autor, a estrutura vegetal recupera até 25 de HP, sem superar seu valor original.",
+    "living_plants": "Permite capturar ou empurrar um inimigo na região por ação de controle, com resistência e sem ação autônoma das plantas.",
+    "root_capture": "Na entrada ou início do turno, resistência D evita Contido por 1 turno, com resistência ao final.",
+    "mist_veil": "Ataques a mais de 2 m através da névoa sofrem -2 no acerto; a névoa leve não torna invisível nem inventa outra posição física.",
+    "mist_decoy": "Após o autor mudar da posição inicial, recebe cobertura +2 contra a primeira tentativa recebida, dentro do teto total; a silhueta não altera sua posição real.",
+    "mist_corridors": "Cria três trechos preparados de névoa que dificultam tiros à distância; cada trecho conserva coordenadas reais.",
+    "mist_shift": "Permite atravessar trechos da rede nebulosa com movimento normal e ação de controle, sem oportunidade.",
+    "sinking_sand": "Cada metro na região instável custa 1 m adicional; o alvo pode sair com seu movimento disponível.",
+    "sand_abrasion": "A nuvem abrasiva impõe -2 ao acerto de ataques a mais de 2 m através dela; não aplica Cego automaticamente.",
+    "dune_control": "Controle empurrar reposiciona inimigos após resistência; moldar cria uma única parede arenosa destrutível.",
+    "sand_wall": "Prepara uma parede arenosa destrutível ao lado da região, sem reduzir sua área; controle moldar mantém uma única parede secundária.",
+    "ash_trace": "Resíduos sobre o atacante impõem -1 ao acerto enquanto ele permanecer na área. Não causam asfixia ou morte por narrativa.",
+    "hot_ash": "Ao cruzar cinzas quentes, resistência V evita perda de até 25 mana, mantendo 1; uma vez por alvo e turno.",
+    "ash_storm": "Cinzas densas dificultam ataques distantes com -2 no acerto; a penalidade não soma com outras da mesma natureza.",
+    "ash_reform": "Controle reformar POS muda o centro e amplia o raio em 1 m, até 5 m, sem renovar prazo.",
+    "smoke_screen": "Fumaça opaca bloqueia percepção visual além de 2 m e impõe -2 ao acerto de tiros; sentidos alternativos continuam válidos.",
+    "smoke_body": "Permite movimento seguro até 6 m e reduz pela metade um único impacto residual; o corpo real acompanha a posição e não atravessa paredes.",
+    "smoke_routes": "Cria três regiões conectadas; controle atravessar POS usa movimento normal entre regiões preparadas, sem oportunidade.",
+    "smoke_form": "Aliados na fumaça recebem cobertura +1, respeitando teto total; a cortina mantém opacidade.",
+    "snow_accumulation": "O acúmulo acrescenta 1, depois 2 e até 3 m de custo por metro conforme as rodadas; não congela o alvo.",
+    "whiteout": "A nevasca bloqueia percepção visual além de 2 m e penaliza ataques distantes; sensores alternativos podem localizar alvos.",
+    "avalanche": "Ao ser atravessada ou no início do turno, a massa permite resistência D contra deslocamento de até 3 m e um teste separado contra Caído.",
+    "avalanche_control": "Controle avalanche N exige resistência F contra deslocamento de até 4 m e permite resistência D contra Caído.",
+    "mud_drag": "Cada metro de lama custa 2 m adicionais; aliados também precisam considerar o terreno físico.",
+    "mud_grab": "Resistência F evita Agarrado por 1 turno, com resistência ao final; a estrutura ou a saída do controle não apaga outras fontes de agarramento.",
+    "mud_control": "Controle capturar N tenta Agarrado com resistência F; empurrar permite deslocar massas e inimigos na área após resistência.",
+    "stone_fragment": "Atinge no máximo um inimigo na ativação: resistência D evita dano físico bruto da magia básica + potência.",
+    "stone_cover": "Cria cobertura mineral destrutível; aliados a seu redor recebem cobertura +1, sem bloquear toda a passagem como uma muralha.",
+    "stone_orbit": "Enquanto na formação, a próxima magia e as seguintes durante o prazo recebem +50 bruto; também permite disparo por controle, usando a ação.",
+    "stone_shift": "Controle moldar POS reposiciona a cobertura mineral, sem restaurar HP nem conceder ataque extra.",
+    "rock_shell": "A camada acompanha o autor e reduz em 20% o dano físico residual; não protege outros personagens.",
+    "rock_anchor": "Prepara resistência ao próximo deslocamento forçado; a âncora é consumida ao bloqueá-lo.",
+    "rock_colossus": "A estrutura acompanha o autor e reduz em 35% seu dano físico residual, substituindo a camada menor.",
+    "rock_shelter": "Aliados na região do colosso reduzem em 20% o dano mágico residual.",
+    "heavy_blow": "Ataques físicos normais do autor a até 2 m recebem +75 de dano bruto enquanto estiver no colosso; nenhum ataque adicional é criado.",
+    "erosion": "Resistência V evita desgaste de até 75 de uma proteção temporária; equipamento e atributos permanentes não são alterados.",
+    "brittle_structure": "Na ativação, erode estruturas na área; nos turnos seguintes do autor, desgasta mais 50 HP de cada estrutura ainda presente.",
+    "structural_fault": "Resistência V evita desgaste de até 150 de proteção; estruturas na área sofrem erosão localizada.",
+    "material_erosion": "Além da erosão, uma guarda material de criatura pode ser removida após falha na resistência; não destrói inventários.",
+    "tree_root_guard": "Entrega escudo físico de 75 ao autor, com prazo de dois turnos próprios e sem acumular a mesma fonte.",
+    "guardian_tree": "Cria árvore destrutível que entrega escudo a aliados presentes no início do próprio turno; valor 50 + nível da manifestação, limitado a 100 por golpe.",
+    "tree_network": "Cria três árvores conectadas e permite travessia por controle; cada proteção tem sua própria posição.",
+    "ancestral_canopy": "Aliados sob a copa reduzem em 25% dano mágico residual, sem somar duas copas naturais.",
+    "thorn_shot": "Um inimigo resiste com D ao espinho físico; somente se perder HP e sobreviver, resistência V evita Sangrando por 1 turno, 15 de dano.",
+    "thorn_fence": "A cerca tem HP e aplica Sangrando por 2 turnos somente ao atravessá-la, após resistência V; 25 por turno, sem somar fontes iguais.",
+    "thorn_lanes": "A trama acrescenta 2 m de custo por metro para inimigos dentro dos corredores, além de manter a travessia perigosa.",
+    "thorn_cage": "Na entrada ou início do turno, resistência D evita Contido por 1 turno; a prisão pode ser rompida.",
+    "vine_pull": "Resistência D evita tração de até 3 m em direção ao autor, respeitando âncoras e paredes.",
+    "vine_bridge": "Aliados percorrem a ponte a meio custo e evitam gatilhos de chão durante travessia inteiramente preparada; não atravessa muralhas.",
+    "vine_weave": "Permite puxar ou capturar por controle; atravessar a rede permite resistência D contra Agarrado por 1 turno.",
+    "vine_rescue": "Controle resgatar aN traz outro aliado conectado em até 4 m, sem gastar a ação dele e respeitando âncoras.",
+    "petal_cut": "Divide pétalas entre até dois inimigos no raio; cada um resiste com D ao dano bruto de metade da magia básica + metade da potência.",
+    "petal_swarm": "Entrar ou iniciar turno no enxame permite resistência D contra dano de potência, uma vez por alvo e turno da manifestação.",
+    "petal_routes": "Prepara três trajetórias de enxame e permite controle disparar N; resistência D evita a descarga dirigida.",
+    "petal_barrier": "Aliados na região reduzem em 15% dano físico residual, sem escudo infinito ou ataques extras.",
+    "spore_trace": "Movimento inimigo dentro dos esporos deixa um rastro detectável pelo autor a até 10 m, inclusive contra Invisível, enquanto o alvo permanecer na nuvem. Não remove a condição nem aplica veneno.",
+    "fungal_colony": "Colônias têm HP e acrescentam 1 m de custo por metro de terreno colonizado.",
+    "mycelial_sense": "Detecta criaturas em colônias conectadas quando o observador também está na rede; mantém as posições reais e bloqueios físicos.",
+    "mana_link": "Cria três pontos de rede; controle canalizar aN transfere até 75 da própria mana para outro aliado conectado, além do custo da ação de controle.",
+    "air_cushion": "Amortece 15% do dano físico residual na área; não concede movimento seguro como Vento.",
+    "pressure_push": "Resistência F evita impulso de até 3 m; a compressão respeita obstáculos e âncoras.",
+    "pressure_shell": "A região comprimida amortece 25% de dano físico residual.",
+    "pressure_shot": "Na ativação, um projétil de pressão permite resistência D contra magia básica + potência de dano bruto.",
+    "pressure_cells": "Prepara três células que custam 1 m adicional por metro aos inimigos e permitem disparo dirigido por controle.",
+    "pressure_control": "Permite empurrar adversários na área através de controle, após resistência D.",
+    "vortex_pull": "Cria um centro de atração; na ativação, entrada ou início do turno, resistência D evita deslocamento de até 3 m em direção ao centro preparado.",
+    "vortex_hold": "Resistência D evita atração para até 1 m do centro; afastar-se do centro custa 1 m adicional por metro, sem perder a ação.",
+    "vortex_links": "Prepara três vórtices; controle ligar N desloca um inimigo entre pontos após resistência D, respeitando âncoras e paredes. No estágio NV60, os nós periféricos também atraem inimigos em até 3 m na entrada ou início do turno, com resistência D.",
+    "vortex_redirect": "Amplia as escolhas de controle para empurrar e puxar dentro da rede, sem desviar ataques para aliados automaticamente."
+  },
+  "condition_sources": {
+    "ignite": [
+      "queimando"
+    ],
+    "ice_floor": [
+      "caido"
+    ],
+    "ice_cage": [
+      "contido"
+    ],
+    "cold_exposure": [
+      "congelado"
+    ],
+    "root_capture": [
+      "contido"
+    ],
+    "thorn_cage": [
+      "contido"
+    ],
+    "mud_grab": [
+      "agarrado"
+    ],
+    "mud_control": [
+      "agarrado"
+    ],
+    "vine_weave": [
+      "agarrado",
+      "contido"
+    ],
+    "living_plants": [
+      "contido"
+    ],
+    "avalanche": [
+      "caido"
+    ],
+    "avalanche_control": [
+      "caido"
+    ],
+    "thorn_fence": [
+      "sangrando"
+    ],
+    "thorn_shot": [
+      "sangrando"
+    ]
+  }
+}

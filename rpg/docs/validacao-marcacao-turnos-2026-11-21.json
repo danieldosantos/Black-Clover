@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-21",
+  "tests": [
+    {
+      "suite": "turn-notifications",
+      "passed": true
+    },
+    {
+      "suite": "rules",
+      "passed": true
+    },
+    {
+      "suite": "arena",
+      "passed": true
+    },
+    {
+      "suite": "dungeon-waves",
+      "passed": true
+    },
+    {
+      "suite": "choice-menus",
+      "passed": true
+    },
+    {
+      "suite": "battle-coherence",
+      "passed": true
+    },
+    {
+      "suite": "enemy-voice-memory",
+      "passed": true
+    },
+    {
+      "suite": "weekend-xp",
+      "passed": true
+    }
+  ],
+  "live": {
+    "engines_verified": 4,
+    "functions_compiled": 101,
+    "mention_payload": true,
+    "stale_notice_guard": true,
+    "announcement": [
+      {
+        "id": "1301",
+        "sent": 1,
+        "attempts": 1,
+        "last_error": null,
+        "correct_destination": true
+      }
+    ]
+  },
+  "documents": "Livro do Jogador atualizado; separação validada",
+  "backup": "/data/rpg-backups/flows-before-marcacao-turnos-1795304610390.json",
+  "real_gameplay_tests": false
+}

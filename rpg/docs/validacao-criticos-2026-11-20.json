@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-20",
+  "feature": "critical_version:1",
+  "configuration": "CRITICAL_HITS_ENABLED=true",
+  "suites_passed": 40,
+  "compiled_functions": 101,
+  "player_book": {
+    "pages": 160,
+    "divisions": 29,
+    "links": 487
+  },
+  "critical_multiplier": 1.5,
+  "fumble": "erro automático, custos normais, sem punição adicional",
+  "cases": [
+    "naturais 1/11/20 e custos",
+    "arma e dado de dano",
+    "reduções depois do aumento",
+    "esquiva e restauração de pendência",
+    "crítico aplicado uma vez",
+    "NPC e jogador",
+    "área com resultado individual",
+    "itens e espíritos",
+    "combinação única",
+    "oportunidade",
+    "Arena sem morte",
+    "fila de quests",
+    "masmorras 1/2/3",
+    "compatibilidade entre salas e configurações"
+  ],
+  "real_game_commands_in_tests": false,
+  "external_ai_calls_in_tests": false
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "arquivo": "01-seu-grimorio.mp4",
+    "titulo": "Seu grimório está esperando",
+    "cenas": [
+      {
+        "inicio": 0,
+        "fim": 6,
+        "titulo": "SEU GRIMÓRIO\nESTÁ ESPERANDO.",
+        "texto": "E a próxima história pode ser sua."
+      },
+      {
+        "inicio": 6,
+        "fim": 12,
+        "titulo": "CRIE SEU\nPERSONAGEM.",
+        "texto": "Escolha sua magia. Escreva sua história."
+      },
+      {
+        "inicio": 12,
+        "fim": 18,
+        "titulo": "DÊ FORMA\nAO SEU PODER.",
+        "texto": "Especialização, técnicas e evolução."
+      },
+      {
+        "inicio": 18,
+        "fim": 24,
+        "titulo": "ENTRE NA\nAVENTURA.",
+        "texto": "Quests e batalhas por turnos no WhatsApp."
+      },
+      {
+        "inicio": 24,
+        "fim": 30,
+        "titulo": "SUA HISTÓRIA\nCOMEÇA AQUI.",
+        "texto": "Comente GRIMÓRIO para pedir o convite."
+      }
+    ]
+  },
+  {
+    "arquivo": "02-masmorras.mp4",
+    "titulo": "Você chegaria ao tesouro?",
+    "cenas": [
+      {
+        "inicio": 0,
+        "fim": 6,
+        "titulo": "VOCÊ CHEGARIA\nAO TESOURO?",
+        "texto": "Uma masmorra. Três salas. Sua equipe."
+      },
+      {
+        "inicio": 6,
+        "fim": 12,
+        "titulo": "PRIMEIRA SALA:\nSOBREVIVA.",
+        "texto": "Encare a primeira onda de inimigos."
+      },
+      {
+        "inicio": 12,
+        "fim": 18,
+        "titulo": "SEGUNDA SALA:\nRESISTA.",
+        "texto": "HP e mana não voltam entre as salas."
+      },
+      {
+        "inicio": 18,
+        "fim": 24,
+        "titulo": "ÚLTIMA SALA:\nDERROTE O BOSS.",
+        "texto": "Vença todos os inimigos para revelar o tesouro."
+      },
+      {
+        "inicio": 24,
+        "fim": 30,
+        "titulo": "QUEM VAI\nCOM VOCÊ?",
+        "texto": "Comente MASMORRA para pedir o convite."
+      }
+    ]
+  },
+  {
+    "arquivo": "03-estilo-de-combate.mp4",
+    "titulo": "Qual é seu papel na batalha?",
+    "cenas": [
+      {
+        "inicio": 0,
+        "fim": 6,
+        "titulo": "QUAL É SEU PAPEL\nNA BATALHA?",
+        "texto": "Dano, defesa, controle, mobilidade ou recuperação?"
+      },
+      {
+        "inicio": 6,
+        "fim": 12,
+        "titulo": "NÃO BASTA\nTER MANA.",
+        "texto": "Alcance, posição e iniciativa mudam suas escolhas."
+      },
+      {
+        "inicio": 12,
+        "fim": 18,
+        "titulo": "PROTEJA. CONTROLE.\nREPOSICIONE.",
+        "texto": "Cada especialização tem funções próprias."
+      },
+      {
+        "inicio": 18,
+        "fim": 24,
+        "titulo": "CONSTRUA SEU\nREPERTÓRIO.",
+        "texto": "Escolha técnicas nos marcos de evolução."
+      },
+      {
+        "inicio": 24,
+        "fim": 30,
+        "titulo": "QUAL ESCOLA\nVOCÊ ESCOLHE?",
+        "texto": "Comente MAGIA para pedir o convite."
+      }
+    ]
+  },
+  {
+    "arquivo": "04-seu-esquadrao.mp4",
+    "titulo": "Seu próximo esquadrão",
+    "cenas": [
+      {
+        "inicio": 0,
+        "fim": 6,
+        "titulo": "TODA GRANDE HISTÓRIA\nTEM COMPANHEIROS.",
+        "texto": "Encontre os seus no Reino de Clover."
+      },
+      {
+        "inicio": 6,
+        "fim": 12,
+        "titulo": "CRIE VÍNCULOS.\nVIVA SUAS CENAS.",
+        "texto": "Sua história também acontece entre as batalhas."
+      },
+      {
+        "inicio": 12,
+        "fim": 18,
+        "titulo": "FORME UMA EQUIPE.\nENCARE UMA QUEST.",
+        "texto": "Combine funções e decida a próxima jogada."
+      },
+      {
+        "inicio": 18,
+        "fim": 24,
+        "titulo": "CONQUISTE SEU\nLUGAR NO REINO.",
+        "texto": "Treine, evolua e participe de um esquadrão."
+      },
+      {
+        "inicio": 24,
+        "fim": 30,
+        "titulo": "SEU PRÓXIMO GRUPO\nPODE ESTAR AQUI.",
+        "texto": "Comente ESQUADRÃO para pedir o convite."
+      }
+    ]
+  },
+  {
+    "arquivo": "05-convocacao.mp4",
+    "titulo": "Convocação para Clover",
+    "cenas": [
+      {
+        "inicio": 0,
+        "fim": 6,
+        "titulo": "FÃ DE\nBLACK CLOVER?",
+        "texto": "Que tal viver sua própria aventura?"
+      },
+      {
+        "inicio": 6,
+        "fim": 12,
+        "titulo": "UM RPG\nNO WHATSAPP.",
+        "texto": "Personagens, magias e decisões por comandos."
+      },
+      {
+        "inicio": 12,
+        "fim": 18,
+        "titulo": "QUESTS. MASMORRAS.\nDUELOS CONSENTIDOS.",
+        "texto": "Escolha seu próximo desafio."
+      },
+      {
+        "inicio": 18,
+        "fim": 24,
+        "titulo": "VOCÊ ESCOLHE\nCOMO EVOLUIR.",
+        "texto": "Treine atributos. Aprenda técnicas. Equipe itens."
+      },
+      {
+        "inicio": 24,
+        "fim": 30,
+        "titulo": "ACEITA A\nCONVOCAÇÃO?",
+        "texto": "Comente CLOVER para pedir o convite."
+      }
+    ]
+  }
+]

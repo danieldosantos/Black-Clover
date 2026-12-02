@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-21",
+  "feature": "falas-inimigos-v1",
+  "causes_found": [
+    "Instruções contraditórias exigiam npc_behavior vazio no modo compacto",
+    "Respostas verbais existiam somente para menção explícita a um alvo único em cenas; ataques não tinham gatilhos",
+    "Resposta rejeitada ou vazia caía em frase genérica única; cadeia de provedores podia prolongar espera"
+  ],
+  "tests": [
+    {
+      "suite": "enemy-reactions",
+      "passed": true
+    },
+    {
+      "suite": "enemy-dialogue",
+      "passed": true
+    },
+    {
+      "suite": "battle-coherence",
+      "passed": true
+    },
+    {
+      "suite": "story",
+      "passed": true
+    },
+    {
+      "suite": "turn-presentation",
+      "passed": true
+    },
+    {
+      "suite": "epic-criticals",
+      "passed": true
+    },
+    {
+      "suite": "surprise",
+      "passed": true
+    },
+    {
+      "suite": "devil-contracts",
+      "passed": true
+    },
+    {
+      "suite": "grimoire-bonuses",
+      "passed": true
+    },
+    {
+      "suite": "dungeons",
+      "passed": true
+    },
+    {
+      "suite": "choice-menus",
+      "passed": true
+    },
+    {
+      "suite": "rules",
+      "passed": true
+    },
+    {
+      "suite": "session-continuity",
+      "passed": true
+    },
+    {
+      "suite": "basic-attacks",
+      "passed": true
+    }
+  ],
+  "extra_validation": [
+    "Resposta contextual sem IA, parser e envio final",
+    "Uma tentativa curta por diálogo novo: 6000ms externo / 10000ms local",
+    "Menções com nomes curtos, IDs, alvo #1; desambiguação e proteção de mortos/ocultos",
+    "Nenhum gasto ou alteração em HP/mana/ação/mapa/iniciativa/RNG",
+    "Acertos, erros, bloqueio total e resolução após reação",
+    "Nenhuma fala atribuída a jogador da Arena; reações não verbais para criaturas sem linguagem",
+    "Cache reconstruído sem duplicar falas ou resultados; pensamentos privados não provocam resposta"
+  ],
+  "deployment": {
+    "narrative_enabled": true,
+    "changed_nodes": 12,
+    "engines_verified": 4,
+    "functions_compiled": 101,
+    "backup": "/data/rpg-backups/flows-before-falas-inimigos-1795282421491.json"
+  },
+  "player_book": {
+    "pages": 171,
+    "divisions": 29,
+    "links": 500,
+    "split_document_check": "passed"
+  },
+  "announcement": {
+    "key": "2026-11-21-falas-inimigos-v1",
+    "id": 1095,
+    "sent": 1,
+    "attempts": 1,
+    "correct_destination": true
+  },
+  "validation_policy": "Estados e respostas de provedores simulados, sem chamadas a provedores de IA ou comandos de jogo em personagens reais."
+}

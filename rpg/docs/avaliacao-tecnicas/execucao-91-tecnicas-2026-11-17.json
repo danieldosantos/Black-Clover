@@ -1,0 +1,3443 @@
+{
+  "summary": {
+    "date": "2026-11-17",
+    "total": 91,
+    "pve_passed": 91,
+    "pvp_passed": 91,
+    "mechanical_kinds": [
+      "basic",
+      "projectile",
+      "ward",
+      "strike",
+      "guard",
+      "root",
+      "push",
+      "dash",
+      "evasion",
+      "heal",
+      "area"
+    ],
+    "observed": {
+      "guard_before_ally_turn": true,
+      "guard_after_ally_turn": false,
+      "ward_after_ally_turn": false,
+      "dash": {
+        "position": 6,
+        "action_spent": true,
+        "normal_move_spent": false
+      },
+      "dash_then_normal_position": 18,
+      "attack_after_dash_blocked": true,
+      "root_at_2": {
+        "enemy_attack_attempts": 1,
+        "position": 2
+      },
+      "root_at_10": {
+        "enemy_attack_attempts": 0,
+        "position": 10
+      },
+      "push_then_enemy_turn": {
+        "pushed_to": 5,
+        "returned_to": 2,
+        "enemy_attack_attempts": 1
+      },
+      "heal_target_zero_mana": true,
+      "retreat_normal": {
+        "player_position": 8,
+        "enemy_position": 6,
+        "enemy_attack_attempts": 1
+      },
+      "retreat_with_dash": {
+        "player_position": 14,
+        "enemy_position": 6,
+        "enemy_attack_attempts": 0
+      },
+      "push_interrupts_boss_preparation": true,
+      "recovery_common_attack": {
+        "owns_G02": false,
+        "damage": 500,
+        "mana_spent": 100
+      },
+      "self_guard_vs_defend": [
+        {
+          "mode": "defender",
+          "mana_spent": 0,
+          "hp_lost": 500
+        },
+        {
+          "mode": "G13",
+          "mana_spent": 100,
+          "hp_lost": 500
+        }
+      ],
+      "defense_expected_hp": {
+        "assumptions": "Ataque +5 contra defesa 14; dano efetivo antes de defesa 1000; sem outros efeitos.",
+        "baseline": 600,
+        "evasion_plus1": 550,
+        "evasion_plus2": 500,
+        "defender": 300
+      }
+    },
+    "dominated_evasion": [
+      {
+        "id": "G71",
+        "by": [
+          "G17",
+          "G69"
+        ]
+      },
+      {
+        "id": "G73",
+        "by": [
+          "G17",
+          "G69",
+          "G71"
+        ]
+      },
+      {
+        "id": "G77",
+        "by": [
+          "G75"
+        ]
+      },
+      {
+        "id": "G79",
+        "by": [
+          "G75",
+          "G77"
+        ]
+      },
+      {
+        "id": "G81",
+        "by": [
+          "G75",
+          "G77",
+          "G79"
+        ]
+      },
+      {
+        "id": "G83",
+        "by": [
+          "G75",
+          "G77",
+          "G79",
+          "G81"
+        ]
+      }
+    ],
+    "notes": "Simulações controladas em memória. P=3, D=3, V=0, HP/mana elevados para isolar a execução. Acerto forçado e resistências forçadas a falhar; isto não estima vitória, sobrevivência ou equilíbrio de uma ficha real. Armadura de estresse V=3. Nenhum runtime ou personagem real foi alterado."
+  },
+  "rows": [
+    {
+      "id": "G01",
+      "level": 1,
+      "name": "Pulso",
+      "kind": "basic",
+      "mana": 25,
+      "reach": 20,
+      "cooldown": 0,
+      "specialization": "shared",
+      "choice_level": null,
+      "pve": {
+        "ok": true,
+        "mana_spent": 25,
+        "damage": 250,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 25
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 25,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G02",
+      "level": 1,
+      "name": "Rajada",
+      "kind": "projectile",
+      "mana": 100,
+      "reach": 20,
+      "cooldown": 0,
+      "specialization": "shared",
+      "choice_level": null,
+      "pve": {
+        "ok": true,
+        "mana_spent": 100,
+        "damage": 500,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 100
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 100,
+        "damage": 200,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G03",
+      "level": 1,
+      "name": "Escudo",
+      "kind": "ward",
+      "mana": 100,
+      "reach": 10,
+      "cooldown": 2,
+      "scale": 1,
+      "specialization": "shared",
+      "choice_level": null,
+      "pve": {
+        "ok": true,
+        "mana_spent": 100,
+        "damage": 0,
+        "healing": 0,
+        "ward": 400,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 100
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G12",
+      "name": "Impacto",
+      "kind": "strike",
+      "mana": 125,
+      "reach": 20,
+      "cooldown": 2,
+      "scale": 1.25,
+      "specialization": "destruicao",
+      "level": 1,
+      "choice_level": null,
+      "pve": {
+        "ok": true,
+        "mana_spent": 125,
+        "damage": 625,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 125
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 125,
+        "damage": 325,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G13",
+      "name": "Guarda Aliada",
+      "kind": "guard",
+      "mana": 100,
+      "reach": 10,
+      "cooldown": 3,
+      "scale": 1,
+      "specialization": "protecao",
+      "level": 1,
+      "choice_level": null,
+      "pve": {
+        "ok": true,
+        "mana_spent": 100,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": true,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 100
+      },
+      "dominated_by": [
+        "G47",
+        "G49",
+        "G51"
+      ]
+    },
+    {
+      "id": "G14",
+      "name": "Contenção",
+      "kind": "root",
+      "mana": 100,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 0.25,
+      "specialization": "controle",
+      "level": 1,
+      "choice_level": null,
+      "pve": {
+        "ok": true,
+        "mana_spent": 100,
+        "damage": 125,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 100
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 100,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "dominated_by": [
+        "G52"
+      ]
+    },
+    {
+      "id": "G15",
+      "name": "Repulsão",
+      "kind": "push",
+      "mana": 100,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 0.35,
+      "specialization": "controle",
+      "level": 1,
+      "choice_level": null,
+      "distance": 3,
+      "pve": {
+        "ok": true,
+        "mana_spent": 100,
+        "damage": 175,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 9,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 100
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 100,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 9,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": [
+        "G53"
+      ]
+    },
+    {
+      "id": "G16",
+      "name": "Passo Ágil",
+      "kind": "dash",
+      "mana": 50,
+      "reach": 6,
+      "cooldown": 2,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 1,
+      "choice_level": null,
+      "pve": {
+        "ok": true,
+        "mana_spent": 50,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 6,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 50
+      },
+      "dominated_by": [
+        "G68"
+      ]
+    },
+    {
+      "id": "G17",
+      "name": "Véu Evasivo",
+      "kind": "evasion",
+      "mana": 75,
+      "reach": 0,
+      "cooldown": 3,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 1,
+      "choice_level": null,
+      "bonus": 1,
+      "pve": {
+        "ok": true,
+        "mana_spent": 75,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 1,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 75
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G18",
+      "name": "Recomposição",
+      "kind": "heal",
+      "mana": 125,
+      "reach": 10,
+      "cooldown": 3,
+      "scale": 1,
+      "specialization": "recuperacao",
+      "level": 1,
+      "choice_level": null,
+      "pve": {
+        "ok": true,
+        "mana_spent": 125,
+        "damage": 0,
+        "healing": 250,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 125
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G19",
+      "name": "Amparo",
+      "kind": "ward",
+      "mana": 75,
+      "reach": 10,
+      "cooldown": 2,
+      "scale": 0.5,
+      "specialization": "recuperacao",
+      "level": 1,
+      "choice_level": null,
+      "pve": {
+        "ok": true,
+        "mana_spent": 75,
+        "damage": 0,
+        "healing": 0,
+        "ward": 200,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 75
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G20",
+      "name": "Lança 5",
+      "kind": "strike",
+      "mana": 150,
+      "reach": 20,
+      "cooldown": 2,
+      "scale": 1.35,
+      "specialization": "destruicao",
+      "level": 5,
+      "choice_level": 5,
+      "pve": {
+        "ok": true,
+        "mana_spent": 150,
+        "damage": 675,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 150
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 150,
+        "damage": 375,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G21",
+      "name": "Leque 5",
+      "kind": "area",
+      "mana": 150,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 0.6,
+      "specialization": "destruicao",
+      "level": 5,
+      "choice_level": 5,
+      "targets": 2,
+      "pve": {
+        "ok": true,
+        "mana_spent": 150,
+        "damage": 600,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 150,
+        "area_targets": 1
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 150,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G22",
+      "name": "Lança 10",
+      "kind": "strike",
+      "mana": 175,
+      "reach": 20,
+      "cooldown": 2,
+      "scale": 1.45,
+      "specialization": "destruicao",
+      "level": 10,
+      "choice_level": 10,
+      "pve": {
+        "ok": true,
+        "mana_spent": 175,
+        "damage": 725,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 175
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 175,
+        "damage": 425,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G23",
+      "name": "Leque 10",
+      "kind": "area",
+      "mana": 175,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 0.64,
+      "specialization": "destruicao",
+      "level": 10,
+      "choice_level": 10,
+      "targets": 2,
+      "pve": {
+        "ok": true,
+        "mana_spent": 175,
+        "damage": 640,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 175,
+        "area_targets": 1
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 175,
+        "damage": 40,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G24",
+      "name": "Lança 20",
+      "kind": "strike",
+      "mana": 200,
+      "reach": 20,
+      "cooldown": 2,
+      "scale": 1.55,
+      "specialization": "destruicao",
+      "level": 20,
+      "choice_level": 20,
+      "pve": {
+        "ok": true,
+        "mana_spent": 200,
+        "damage": 775,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 200
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 200,
+        "damage": 475,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G25",
+      "name": "Leque 20",
+      "kind": "area",
+      "mana": 200,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 0.68,
+      "specialization": "destruicao",
+      "level": 20,
+      "choice_level": 20,
+      "targets": 2,
+      "pve": {
+        "ok": true,
+        "mana_spent": 200,
+        "damage": 680,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 200,
+        "area_targets": 1
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 200,
+        "damage": 80,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G26",
+      "name": "Lança 35",
+      "kind": "strike",
+      "mana": 225,
+      "reach": 20,
+      "cooldown": 2,
+      "scale": 1.65,
+      "specialization": "destruicao",
+      "level": 35,
+      "choice_level": 35,
+      "pve": {
+        "ok": true,
+        "mana_spent": 225,
+        "damage": 825,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 225
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 225,
+        "damage": 525,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G27",
+      "name": "Leque 35",
+      "kind": "area",
+      "mana": 225,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 0.72,
+      "specialization": "destruicao",
+      "level": 35,
+      "choice_level": 35,
+      "targets": 2,
+      "pve": {
+        "ok": true,
+        "mana_spent": 225,
+        "damage": 720,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 225,
+        "area_targets": 1
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 225,
+        "damage": 120,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G28",
+      "name": "Lança 50",
+      "kind": "strike",
+      "mana": 250,
+      "reach": 20,
+      "cooldown": 2,
+      "scale": 1.75,
+      "specialization": "destruicao",
+      "level": 50,
+      "choice_level": 50,
+      "pve": {
+        "ok": true,
+        "mana_spent": 250,
+        "damage": 875,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 250
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 250,
+        "damage": 575,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G29",
+      "name": "Leque 50",
+      "kind": "area",
+      "mana": 250,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 0.76,
+      "specialization": "destruicao",
+      "level": 50,
+      "choice_level": 50,
+      "targets": 2,
+      "pve": {
+        "ok": true,
+        "mana_spent": 250,
+        "damage": 760,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 250,
+        "area_targets": 1
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 250,
+        "damage": 160,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G30",
+      "name": "Lança 65",
+      "kind": "strike",
+      "mana": 275,
+      "reach": 20,
+      "cooldown": 2,
+      "scale": 1.85,
+      "specialization": "destruicao",
+      "level": 65,
+      "choice_level": 65,
+      "pve": {
+        "ok": true,
+        "mana_spent": 275,
+        "damage": 925,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 275
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 275,
+        "damage": 625,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G31",
+      "name": "Leque 65",
+      "kind": "area",
+      "mana": 275,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 0.8,
+      "specialization": "destruicao",
+      "level": 65,
+      "choice_level": 65,
+      "targets": 2,
+      "pve": {
+        "ok": true,
+        "mana_spent": 275,
+        "damage": 800,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 275,
+        "area_targets": 1
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 275,
+        "damage": 200,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G32",
+      "name": "Lança 80",
+      "kind": "strike",
+      "mana": 300,
+      "reach": 20,
+      "cooldown": 2,
+      "scale": 1.95,
+      "specialization": "destruicao",
+      "level": 80,
+      "choice_level": 80,
+      "pve": {
+        "ok": true,
+        "mana_spent": 300,
+        "damage": 975,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 300
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 300,
+        "damage": 675,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G33",
+      "name": "Leque 80",
+      "kind": "area",
+      "mana": 300,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 0.84,
+      "specialization": "destruicao",
+      "level": 80,
+      "choice_level": 80,
+      "targets": 3,
+      "pve": {
+        "ok": true,
+        "mana_spent": 300,
+        "damage": 1260,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 300,
+        "area_targets": 1
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 300,
+        "damage": 360,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G34",
+      "name": "Lança 100",
+      "kind": "strike",
+      "mana": 325,
+      "reach": 20,
+      "cooldown": 2,
+      "scale": 2.05,
+      "specialization": "destruicao",
+      "level": 100,
+      "choice_level": 100,
+      "pve": {
+        "ok": true,
+        "mana_spent": 325,
+        "damage": 1025,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 325
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 325,
+        "damage": 725,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G35",
+      "name": "Leque 100",
+      "kind": "area",
+      "mana": 325,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 0.88,
+      "specialization": "destruicao",
+      "level": 100,
+      "choice_level": 100,
+      "targets": 3,
+      "pve": {
+        "ok": true,
+        "mana_spent": 325,
+        "damage": 1320,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 325,
+        "area_targets": 1
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 325,
+        "damage": 420,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G36",
+      "name": "Muralha 5",
+      "kind": "ward",
+      "mana": 125,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1.25,
+      "specialization": "protecao",
+      "level": 5,
+      "choice_level": 5,
+      "pve": {
+        "ok": true,
+        "mana_spent": 125,
+        "damage": 0,
+        "healing": 0,
+        "ward": 500,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 125
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G37",
+      "name": "Baluarte 5",
+      "kind": "guard",
+      "mana": 125,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1,
+      "specialization": "protecao",
+      "level": 5,
+      "choice_level": 5,
+      "pve": {
+        "ok": true,
+        "mana_spent": 125,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": true,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 125
+      },
+      "dominated_by": [
+        "G39",
+        "G41",
+        "G43",
+        "G45",
+        "G47",
+        "G49",
+        "G51"
+      ]
+    },
+    {
+      "id": "G38",
+      "name": "Muralha 10",
+      "kind": "ward",
+      "mana": 145,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1.4,
+      "specialization": "protecao",
+      "level": 10,
+      "choice_level": 10,
+      "pve": {
+        "ok": true,
+        "mana_spent": 145,
+        "damage": 0,
+        "healing": 0,
+        "ward": 560,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 145
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G39",
+      "name": "Baluarte 10",
+      "kind": "guard",
+      "mana": 120,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1,
+      "specialization": "protecao",
+      "level": 10,
+      "choice_level": 10,
+      "pve": {
+        "ok": true,
+        "mana_spent": 120,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": true,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 120
+      },
+      "dominated_by": [
+        "G41",
+        "G43",
+        "G45",
+        "G47",
+        "G49",
+        "G51"
+      ]
+    },
+    {
+      "id": "G40",
+      "name": "Muralha 20",
+      "kind": "ward",
+      "mana": 165,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1.55,
+      "specialization": "protecao",
+      "level": 20,
+      "choice_level": 20,
+      "pve": {
+        "ok": true,
+        "mana_spent": 165,
+        "damage": 0,
+        "healing": 0,
+        "ward": 620,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 165
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G41",
+      "name": "Baluarte 20",
+      "kind": "guard",
+      "mana": 115,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1,
+      "specialization": "protecao",
+      "level": 20,
+      "choice_level": 20,
+      "pve": {
+        "ok": true,
+        "mana_spent": 115,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": true,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 115
+      },
+      "dominated_by": [
+        "G43",
+        "G45",
+        "G47",
+        "G49",
+        "G51"
+      ]
+    },
+    {
+      "id": "G42",
+      "name": "Muralha 35",
+      "kind": "ward",
+      "mana": 185,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1.7,
+      "specialization": "protecao",
+      "level": 35,
+      "choice_level": 35,
+      "pve": {
+        "ok": true,
+        "mana_spent": 185,
+        "damage": 0,
+        "healing": 0,
+        "ward": 680,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 185
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G43",
+      "name": "Baluarte 35",
+      "kind": "guard",
+      "mana": 110,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1,
+      "specialization": "protecao",
+      "level": 35,
+      "choice_level": 35,
+      "pve": {
+        "ok": true,
+        "mana_spent": 110,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": true,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 110
+      },
+      "dominated_by": [
+        "G45",
+        "G47",
+        "G49",
+        "G51"
+      ]
+    },
+    {
+      "id": "G44",
+      "name": "Muralha 50",
+      "kind": "ward",
+      "mana": 205,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1.85,
+      "specialization": "protecao",
+      "level": 50,
+      "choice_level": 50,
+      "pve": {
+        "ok": true,
+        "mana_spent": 205,
+        "damage": 0,
+        "healing": 0,
+        "ward": 740,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 205
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G45",
+      "name": "Baluarte 50",
+      "kind": "guard",
+      "mana": 105,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 1,
+      "specialization": "protecao",
+      "level": 50,
+      "choice_level": 50,
+      "pve": {
+        "ok": true,
+        "mana_spent": 105,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": true,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 105
+      },
+      "dominated_by": [
+        "G47",
+        "G49",
+        "G51"
+      ]
+    },
+    {
+      "id": "G46",
+      "name": "Muralha 65",
+      "kind": "ward",
+      "mana": 225,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 2,
+      "specialization": "protecao",
+      "level": 65,
+      "choice_level": 65,
+      "pve": {
+        "ok": true,
+        "mana_spent": 225,
+        "damage": 0,
+        "healing": 0,
+        "ward": 800,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 225
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G47",
+      "name": "Baluarte 65",
+      "kind": "guard",
+      "mana": 100,
+      "reach": 20,
+      "cooldown": 2,
+      "scale": 1,
+      "specialization": "protecao",
+      "level": 65,
+      "choice_level": 65,
+      "pve": {
+        "ok": true,
+        "mana_spent": 100,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": true,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 100
+      },
+      "dominated_by": [
+        "G49",
+        "G51"
+      ]
+    },
+    {
+      "id": "G48",
+      "name": "Muralha 80",
+      "kind": "ward",
+      "mana": 245,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 2.15,
+      "specialization": "protecao",
+      "level": 80,
+      "choice_level": 80,
+      "pve": {
+        "ok": true,
+        "mana_spent": 245,
+        "damage": 0,
+        "healing": 0,
+        "ward": 860,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 245
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G49",
+      "name": "Baluarte 80",
+      "kind": "guard",
+      "mana": 95,
+      "reach": 20,
+      "cooldown": 2,
+      "scale": 1,
+      "specialization": "protecao",
+      "level": 80,
+      "choice_level": 80,
+      "pve": {
+        "ok": true,
+        "mana_spent": 95,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": true,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 95
+      },
+      "dominated_by": [
+        "G51"
+      ]
+    },
+    {
+      "id": "G50",
+      "name": "Muralha 100",
+      "kind": "ward",
+      "mana": 265,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 2.3,
+      "specialization": "protecao",
+      "level": 100,
+      "choice_level": 100,
+      "pve": {
+        "ok": true,
+        "mana_spent": 265,
+        "damage": 0,
+        "healing": 0,
+        "ward": 919,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 265
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G51",
+      "name": "Baluarte 100",
+      "kind": "guard",
+      "mana": 90,
+      "reach": 20,
+      "cooldown": 2,
+      "scale": 1,
+      "specialization": "protecao",
+      "level": 100,
+      "choice_level": 100,
+      "pve": {
+        "ok": true,
+        "mana_spent": 90,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": true,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 90
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G52",
+      "name": "Prisão 5",
+      "kind": "root",
+      "mana": 100,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 0.25,
+      "specialization": "controle",
+      "level": 5,
+      "choice_level": 5,
+      "pve": {
+        "ok": true,
+        "mana_spent": 100,
+        "damage": 125,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 100
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 100,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G53",
+      "name": "Onda Repulsora 5",
+      "kind": "push",
+      "mana": 100,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 0.35,
+      "specialization": "controle",
+      "level": 5,
+      "choice_level": 5,
+      "distance": 3,
+      "pve": {
+        "ok": true,
+        "mana_spent": 100,
+        "damage": 175,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 9,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 100
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 100,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 9,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G54",
+      "name": "Prisão 10",
+      "kind": "root",
+      "mana": 115,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 0.29,
+      "specialization": "controle",
+      "level": 10,
+      "choice_level": 10,
+      "pve": {
+        "ok": true,
+        "mana_spent": 115,
+        "damage": 145,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 115
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 115,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G55",
+      "name": "Onda Repulsora 10",
+      "kind": "push",
+      "mana": 115,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 0.4,
+      "specialization": "controle",
+      "level": 10,
+      "choice_level": 10,
+      "distance": 3,
+      "pve": {
+        "ok": true,
+        "mana_spent": 115,
+        "damage": 200,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 9,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 115
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 115,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 9,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G56",
+      "name": "Prisão 20",
+      "kind": "root",
+      "mana": 130,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 0.32,
+      "specialization": "controle",
+      "level": 20,
+      "choice_level": 20,
+      "pve": {
+        "ok": true,
+        "mana_spent": 130,
+        "damage": 160,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 130
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 130,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G57",
+      "name": "Onda Repulsora 20",
+      "kind": "push",
+      "mana": 130,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 0.45,
+      "specialization": "controle",
+      "level": 20,
+      "choice_level": 20,
+      "distance": 4,
+      "pve": {
+        "ok": true,
+        "mana_spent": 130,
+        "damage": 225,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 10,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 130
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 130,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 10,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G58",
+      "name": "Prisão 35",
+      "kind": "root",
+      "mana": 145,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 0.35,
+      "specialization": "controle",
+      "level": 35,
+      "choice_level": 35,
+      "pve": {
+        "ok": true,
+        "mana_spent": 145,
+        "damage": 175,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 145
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 145,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G59",
+      "name": "Onda Repulsora 35",
+      "kind": "push",
+      "mana": 145,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 0.5,
+      "specialization": "controle",
+      "level": 35,
+      "choice_level": 35,
+      "distance": 4,
+      "pve": {
+        "ok": true,
+        "mana_spent": 145,
+        "damage": 250,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 10,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 145
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 145,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 10,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G60",
+      "name": "Prisão 50",
+      "kind": "root",
+      "mana": 160,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 0.39,
+      "specialization": "controle",
+      "level": 50,
+      "choice_level": 50,
+      "pve": {
+        "ok": true,
+        "mana_spent": 160,
+        "damage": 195,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 160
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 160,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G61",
+      "name": "Onda Repulsora 50",
+      "kind": "push",
+      "mana": 160,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 0.55,
+      "specialization": "controle",
+      "level": 50,
+      "choice_level": 50,
+      "distance": 5,
+      "pve": {
+        "ok": true,
+        "mana_spent": 160,
+        "damage": 275,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 11,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 160
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 160,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 11,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G62",
+      "name": "Prisão 65",
+      "kind": "root",
+      "mana": 175,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 0.43,
+      "specialization": "controle",
+      "level": 65,
+      "choice_level": 65,
+      "pve": {
+        "ok": true,
+        "mana_spent": 175,
+        "damage": 215,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 175
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 175,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G63",
+      "name": "Onda Repulsora 65",
+      "kind": "push",
+      "mana": 175,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 0.6,
+      "specialization": "controle",
+      "level": 65,
+      "choice_level": 65,
+      "distance": 5,
+      "pve": {
+        "ok": true,
+        "mana_spent": 175,
+        "damage": 300,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 11,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 175
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 175,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 11,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G64",
+      "name": "Prisão 80",
+      "kind": "root",
+      "mana": 190,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 0.46,
+      "specialization": "controle",
+      "level": 80,
+      "choice_level": 80,
+      "pve": {
+        "ok": true,
+        "mana_spent": 190,
+        "damage": 230,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 190
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 190,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G65",
+      "name": "Onda Repulsora 80",
+      "kind": "push",
+      "mana": 190,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 0.65,
+      "specialization": "controle",
+      "level": 80,
+      "choice_level": 80,
+      "distance": 6,
+      "pve": {
+        "ok": true,
+        "mana_spent": 190,
+        "damage": 325,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 12,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 190
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 190,
+        "damage": 25,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 12,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G66",
+      "name": "Prisão 100",
+      "kind": "root",
+      "mana": 205,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 0.49,
+      "specialization": "controle",
+      "level": 100,
+      "choice_level": 100,
+      "pve": {
+        "ok": true,
+        "mana_spent": 205,
+        "damage": 245,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 205
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 205,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": true,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G67",
+      "name": "Onda Repulsora 100",
+      "kind": "push",
+      "mana": 205,
+      "reach": 20,
+      "cooldown": 3,
+      "scale": 0.7,
+      "specialization": "controle",
+      "level": 100,
+      "choice_level": 100,
+      "distance": 6,
+      "pve": {
+        "ok": true,
+        "mana_spent": 205,
+        "damage": 350,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 12,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 205
+      },
+      "armor3": {
+        "ok": true,
+        "mana_spent": 205,
+        "damage": 50,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 12,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G68",
+      "name": "Passo 5",
+      "kind": "dash",
+      "mana": 50,
+      "reach": 8,
+      "cooldown": 2,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 5,
+      "choice_level": 5,
+      "pve": {
+        "ok": true,
+        "mana_spent": 50,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 8,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 50
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G69",
+      "name": "Miragem 5",
+      "kind": "evasion",
+      "mana": 75,
+      "reach": 0,
+      "cooldown": 3,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 5,
+      "choice_level": 5,
+      "bonus": 1,
+      "pve": {
+        "ok": true,
+        "mana_spent": 75,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 1,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 75
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G70",
+      "name": "Passo 10",
+      "kind": "dash",
+      "mana": 55,
+      "reach": 10,
+      "cooldown": 2,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 10,
+      "choice_level": 10,
+      "pve": {
+        "ok": true,
+        "mana_spent": 55,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 10,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 55
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G71",
+      "name": "Miragem 10",
+      "kind": "evasion",
+      "mana": 80,
+      "reach": 0,
+      "cooldown": 3,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 10,
+      "choice_level": 10,
+      "bonus": 1,
+      "pve": {
+        "ok": true,
+        "mana_spent": 80,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 1,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 80
+      },
+      "dominated_by": [
+        "G17",
+        "G69"
+      ]
+    },
+    {
+      "id": "G72",
+      "name": "Passo 20",
+      "kind": "dash",
+      "mana": 60,
+      "reach": 12,
+      "cooldown": 2,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 20,
+      "choice_level": 20,
+      "pve": {
+        "ok": true,
+        "mana_spent": 60,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 12,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 60
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G73",
+      "name": "Miragem 20",
+      "kind": "evasion",
+      "mana": 85,
+      "reach": 0,
+      "cooldown": 3,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 20,
+      "choice_level": 20,
+      "bonus": 1,
+      "pve": {
+        "ok": true,
+        "mana_spent": 85,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 1,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 85
+      },
+      "dominated_by": [
+        "G17",
+        "G69",
+        "G71"
+      ]
+    },
+    {
+      "id": "G74",
+      "name": "Passo 35",
+      "kind": "dash",
+      "mana": 65,
+      "reach": 14,
+      "cooldown": 2,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 35,
+      "choice_level": 35,
+      "pve": {
+        "ok": true,
+        "mana_spent": 65,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 14,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 65
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G75",
+      "name": "Miragem 35",
+      "kind": "evasion",
+      "mana": 90,
+      "reach": 0,
+      "cooldown": 3,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 35,
+      "choice_level": 35,
+      "bonus": 2,
+      "pve": {
+        "ok": true,
+        "mana_spent": 90,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 2,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 90
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G76",
+      "name": "Passo 50",
+      "kind": "dash",
+      "mana": 70,
+      "reach": 16,
+      "cooldown": 2,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 50,
+      "choice_level": 50,
+      "pve": {
+        "ok": true,
+        "mana_spent": 70,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 16,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 70
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G77",
+      "name": "Miragem 50",
+      "kind": "evasion",
+      "mana": 95,
+      "reach": 0,
+      "cooldown": 3,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 50,
+      "choice_level": 50,
+      "bonus": 2,
+      "pve": {
+        "ok": true,
+        "mana_spent": 95,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 2,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 95
+      },
+      "dominated_by": [
+        "G75"
+      ]
+    },
+    {
+      "id": "G78",
+      "name": "Passo 65",
+      "kind": "dash",
+      "mana": 75,
+      "reach": 18,
+      "cooldown": 2,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 65,
+      "choice_level": 65,
+      "pve": {
+        "ok": true,
+        "mana_spent": 75,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 18,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 75
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G79",
+      "name": "Miragem 65",
+      "kind": "evasion",
+      "mana": 100,
+      "reach": 0,
+      "cooldown": 3,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 65,
+      "choice_level": 65,
+      "bonus": 2,
+      "pve": {
+        "ok": true,
+        "mana_spent": 100,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 2,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 100
+      },
+      "dominated_by": [
+        "G75",
+        "G77"
+      ]
+    },
+    {
+      "id": "G80",
+      "name": "Passo 80",
+      "kind": "dash",
+      "mana": 80,
+      "reach": 20,
+      "cooldown": 2,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 80,
+      "choice_level": 80,
+      "pve": {
+        "ok": true,
+        "mana_spent": 80,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 20,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 80
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G81",
+      "name": "Miragem 80",
+      "kind": "evasion",
+      "mana": 105,
+      "reach": 0,
+      "cooldown": 3,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 80,
+      "choice_level": 80,
+      "bonus": 2,
+      "pve": {
+        "ok": true,
+        "mana_spent": 105,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 2,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 105
+      },
+      "dominated_by": [
+        "G75",
+        "G77",
+        "G79"
+      ]
+    },
+    {
+      "id": "G82",
+      "name": "Passo 100",
+      "kind": "dash",
+      "mana": 85,
+      "reach": 20,
+      "cooldown": 2,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 100,
+      "choice_level": 100,
+      "pve": {
+        "ok": true,
+        "mana_spent": 85,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 20,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 85
+      },
+      "dominated_by": [
+        "G80"
+      ]
+    },
+    {
+      "id": "G83",
+      "name": "Miragem 100",
+      "kind": "evasion",
+      "mana": 110,
+      "reach": 0,
+      "cooldown": 3,
+      "scale": 1,
+      "specialization": "mobilidade",
+      "level": 100,
+      "choice_level": 100,
+      "bonus": 2,
+      "pve": {
+        "ok": true,
+        "mana_spent": 110,
+        "damage": 0,
+        "healing": 0,
+        "ward": 0,
+        "guard": false,
+        "evasion": 2,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 110
+      },
+      "dominated_by": [
+        "G75",
+        "G77",
+        "G79",
+        "G81"
+      ]
+    },
+    {
+      "id": "G84",
+      "name": "Restauração 5",
+      "kind": "heal",
+      "mana": 150,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1.1,
+      "specialization": "recuperacao",
+      "level": 5,
+      "choice_level": 5,
+      "pve": {
+        "ok": true,
+        "mana_spent": 150,
+        "damage": 0,
+        "healing": 275,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 150
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G85",
+      "name": "Resguardo 5",
+      "kind": "ward",
+      "mana": 100,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 0.75,
+      "specialization": "recuperacao",
+      "level": 5,
+      "choice_level": 5,
+      "pve": {
+        "ok": true,
+        "mana_spent": 100,
+        "damage": 0,
+        "healing": 0,
+        "ward": 300,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 100
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G86",
+      "name": "Restauração 10",
+      "kind": "heal",
+      "mana": 170,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1.25,
+      "specialization": "recuperacao",
+      "level": 10,
+      "choice_level": 10,
+      "pve": {
+        "ok": true,
+        "mana_spent": 170,
+        "damage": 0,
+        "healing": 312,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 170
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G87",
+      "name": "Resguardo 10",
+      "kind": "ward",
+      "mana": 110,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 0.83,
+      "specialization": "recuperacao",
+      "level": 10,
+      "choice_level": 10,
+      "pve": {
+        "ok": true,
+        "mana_spent": 110,
+        "damage": 0,
+        "healing": 0,
+        "ward": 332,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 110
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G88",
+      "name": "Restauração 20",
+      "kind": "heal",
+      "mana": 190,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1.4,
+      "specialization": "recuperacao",
+      "level": 20,
+      "choice_level": 20,
+      "pve": {
+        "ok": true,
+        "mana_spent": 190,
+        "damage": 0,
+        "healing": 350,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 190
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G89",
+      "name": "Resguardo 20",
+      "kind": "ward",
+      "mana": 120,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 0.91,
+      "specialization": "recuperacao",
+      "level": 20,
+      "choice_level": 20,
+      "pve": {
+        "ok": true,
+        "mana_spent": 120,
+        "damage": 0,
+        "healing": 0,
+        "ward": 364,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 120
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G90",
+      "name": "Restauração 35",
+      "kind": "heal",
+      "mana": 210,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1.55,
+      "specialization": "recuperacao",
+      "level": 35,
+      "choice_level": 35,
+      "pve": {
+        "ok": true,
+        "mana_spent": 210,
+        "damage": 0,
+        "healing": 387,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 210
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G91",
+      "name": "Resguardo 35",
+      "kind": "ward",
+      "mana": 130,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 0.99,
+      "specialization": "recuperacao",
+      "level": 35,
+      "choice_level": 35,
+      "pve": {
+        "ok": true,
+        "mana_spent": 130,
+        "damage": 0,
+        "healing": 0,
+        "ward": 396,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 130
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G92",
+      "name": "Restauração 50",
+      "kind": "heal",
+      "mana": 230,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1.7,
+      "specialization": "recuperacao",
+      "level": 50,
+      "choice_level": 50,
+      "pve": {
+        "ok": true,
+        "mana_spent": 230,
+        "damage": 0,
+        "healing": 425,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 230
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G93",
+      "name": "Resguardo 50",
+      "kind": "ward",
+      "mana": 140,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1.07,
+      "specialization": "recuperacao",
+      "level": 50,
+      "choice_level": 50,
+      "pve": {
+        "ok": true,
+        "mana_spent": 140,
+        "damage": 0,
+        "healing": 0,
+        "ward": 428,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 140
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G94",
+      "name": "Restauração 65",
+      "kind": "heal",
+      "mana": 250,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1.85,
+      "specialization": "recuperacao",
+      "level": 65,
+      "choice_level": 65,
+      "pve": {
+        "ok": true,
+        "mana_spent": 250,
+        "damage": 0,
+        "healing": 462,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 250
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G95",
+      "name": "Resguardo 65",
+      "kind": "ward",
+      "mana": 150,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1.15,
+      "specialization": "recuperacao",
+      "level": 65,
+      "choice_level": 65,
+      "pve": {
+        "ok": true,
+        "mana_spent": 150,
+        "damage": 0,
+        "healing": 0,
+        "ward": 459,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 150
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G96",
+      "name": "Restauração 80",
+      "kind": "heal",
+      "mana": 270,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 2,
+      "specialization": "recuperacao",
+      "level": 80,
+      "choice_level": 80,
+      "pve": {
+        "ok": true,
+        "mana_spent": 270,
+        "damage": 0,
+        "healing": 500,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 270
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G97",
+      "name": "Resguardo 80",
+      "kind": "ward",
+      "mana": 160,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1.23,
+      "specialization": "recuperacao",
+      "level": 80,
+      "choice_level": 80,
+      "pve": {
+        "ok": true,
+        "mana_spent": 160,
+        "damage": 0,
+        "healing": 0,
+        "ward": 492,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 160
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G98",
+      "name": "Restauração 100",
+      "kind": "heal",
+      "mana": 290,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 2.15,
+      "specialization": "recuperacao",
+      "level": 100,
+      "choice_level": 100,
+      "pve": {
+        "ok": true,
+        "mana_spent": 290,
+        "damage": 0,
+        "healing": 537,
+        "ward": 0,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 290
+      },
+      "dominated_by": []
+    },
+    {
+      "id": "G99",
+      "name": "Resguardo 100",
+      "kind": "ward",
+      "mana": 170,
+      "reach": 15,
+      "cooldown": 3,
+      "scale": 1.31,
+      "specialization": "recuperacao",
+      "level": 100,
+      "choice_level": 100,
+      "pve": {
+        "ok": true,
+        "mana_spent": 170,
+        "damage": 0,
+        "healing": 0,
+        "ward": 524,
+        "guard": false,
+        "evasion": 0,
+        "displacement": 0,
+        "enemy_position": 6,
+        "root": false,
+        "normal_movement_spent": false
+      },
+      "pvp": {
+        "ok": true,
+        "mana_spent": 170
+      },
+      "dominated_by": []
+    }
+  ]
+}
