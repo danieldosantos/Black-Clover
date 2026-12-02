@@ -1,0 +1,55 @@
+# Configuração local e credenciais
+.env
+.env.*
+!.env.example
+!.env.*.example
+.aws/
+.credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+*.private.yaml
+*.private.yml
+*.private.json
+*_cred.json
+
+# Ferramentas e dependências locais
+/.agents/
+/.codex/
+/.vscode/
+node_modules/
+.npm/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+coverage/
+*.log
+
+# Bancos, backups e exportações da instalação
+*.sqlite
+*.sqlite3*
+*.db
+*.db-wal
+*.db-shm
+*.dump
+*.sql.gz
+*.bak
+*.backup
+backups/
+rpg-backups/
+/workerflow.json
+/rpg/nodered/flows.json
+/rpg/nodered/black-clover-local.json
+/rpg/nodered/.config.*
+/rpg/docs/validacao-analise-autorizada-*.md
+/rpg/docs/grupos/validacao-links-offtopic-*.json
+/rpg/docs/grupos/validacao-descricoes-*.json
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+*.swp
