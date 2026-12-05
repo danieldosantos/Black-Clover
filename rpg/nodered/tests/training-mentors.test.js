@@ -11,3 +11,25 @@ const restarted=createRules(D,()=>new Date(time),()=>.99);assert(restarted.handl
 const explicit=createRules(D,()=>new Date(time),()=>.99),e=fixture(explicit);r=explicit.handle(e,'u','s','/treinar-com BC_JULIUS I | '+description,cfg);assert(r.valid,r.reply);assert.equal(r.state.chars.u.attribute_training.mentor_id,'BC_JULIUS');assert.equal(r.state.chars.u.attribute_training.mentor_selection,'explicit');assert(r.reply.includes('Julius Novachrono'));assert(!r.reply.includes('Valtos'));
 const unavailable=fixture(explicit);for(const n of Object.values(unavailable.official_npcs.npcs))n.status='restrito';r=explicit.handle(unavailable,'u','s','/treinar I '+description,cfg);assert(!r.valid);assert(!r.state.chars.u.attribute_training);assert(!r.state.chars.u.training?.[explicit.day()]);
 console.log('Mentores: sorteio compatível para F/D/V/P/I/M, disponibilidade atual, confirmação/exercício, persistência, consultas/repetição sem novo sorteio, 1h e XP únicos, mentor explícito e ausência sem cobrança OK.');
+{
+ const rules=createRules(D,()=>new Date(time),()=>.5);
+ const mentors=D.OFFICIAL_NPCS.entries.filter(mentor=>mentor.attributes.length);
+ const speeches=new Set();
+ for(const mentor of mentors){
+  const attribute=mentor.attributes[0];
+  const training={id:'TR-1',mentor_id:mentor.id,mentor_name:mentor.name,attribute,ends_at:Date.parse('2026-11-15T13:00:00Z')};
+  const before={chars:{u:{attribute_training:{...training,status:'active'}}}};
+  const character={name:'Aprendiz',stats:{[attribute]:1},xp:{[attribute]:1}};
+  const after={chars:{u:{...character,attribute_training:{...training,status:'completed',xp_awarded:1}}}};
+  const [notice]=rules.timedTraining.notifications(before,after,cfg);
+  const speech=notice.body.match(/“([^”]+)”/)?.[1];
+  assert(speech,mentor.id);
+  assert(!speeches.has(speech),mentor.id);
+  speeches.add(speech);
+  assert(notice.body.includes('+1 XP de treino'));
+  assert.equal(rules.timedTraining.notifications(after,after,cfg).length,0);
+  after.chars.u.attribute_training.status='interrupted';
+  assert(!rules.timedTraining.notifications(before,after,cfg)[0].body.includes(speech));
+ }
+ console.log('Falas de encerramento distintas e recibos verificados para '+speeches.size+' mentores.');
+}

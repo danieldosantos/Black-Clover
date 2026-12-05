@@ -90,7 +90,7 @@ Ranking: estrelas primeiro; desempates por fama, méritos e nome. As estrelas n�
 /historico
 ```
 
-`/esquadrao` sem argumento consulta vínculo e méritos pessoais. Aprovação ocorre no grupo de fichas e exige administrador. Os jogadores formam a equipe com `/entrar` no grupo de aventuras; somente o administrador inicia o contrato. Nome de personagem ambíguo impede aprovação, evitando vincular a ficha errada.
+`/esquadrao` sem argumento consulta vínculo e méritos pessoais. Aprovação ocorre no grupo de fichas e exige administrador. Em Aventuras, use `/selecionar ID` para criar sua expedição e `/entrar E001` (com o código exibido) para reunir a equipe. Quem selecionou a missão pode usar `/iniciar` quando sua expedição for a primeira da fila, o canal estiver livre e a formação atender aos requisitos. Na formação tradicional, os jogadores entram com `/entrar`; somente o administrador inicia o contrato. Nome de personagem ambíguo impede aprovação, evitando vincular a ficha errada.
 
 ## Banco de dados
 

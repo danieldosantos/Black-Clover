@@ -14,6 +14,10 @@ Use case: stylized-concept. Create a finished square 1024x1024 WhatsApp group pr
 Use case: stylized-concept. Create a finished square 1024x1024 WhatsApp group profile illustration for a Portuguese Black Clover fantasy RPG campaign, group Clover - Punição e Banimentos. A dark fantasy anime painted heraldic insignia of magical royal justice: a single imposing black-metal shield bearing a gold four-leaf clover and a balanced golden justice scale, with restrained deep crimson magical light behind it. Antique gold trim and a dark charcoal background. Authoritative, dignified, richly textured anime fantasy illustration, not violent. Strong bold clean central silhouette readable at tiny avatar size, elegant gold detailing. Keep the complete important shield and scales within the central 70% of the square, safe for circular WhatsApp cropping, corners filled by dark atmosphere. Complement an emerald/gold magic-grimoire avatar by using the same dark antique-gold visual family with deep crimson accents here. No people, no blood, no skulls, no lettering, no words, no typography, no watermark. Single standalone avatar illustration, no mockup, no multiple panels.
 
 
+## Banco do Reino
+
+- [Clover - Banco](clover-banco-v1.png) — cofre real com trevo dourado e moedas, aplicado ao grupo.
+
 ## Coleção dos 11 canais
 
 Gerada com a ferramenta integrada `image_gen`. Nove imagens novas completam as duas anteriores. Os prompts completos estão em [collection-manifest.json](collection-manifest.json); os dois prompts anteriores constam acima.

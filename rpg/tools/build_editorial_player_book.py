@@ -257,8 +257,14 @@ def build(output=None):
      append_parts(story,parts);story.append(Spacer(1,10))
    elif chunk.strip():append_parts(story,blocks(chunk))
  story.extend([NextPageTemplate('cover'),PageBreak(),Cover(back=True)])
- doc.multiBuild(story,maxPasses=8);candidate.replace(out)
- subprocess.run(['pdftotext','-layout',str(out),str(ROOT/'rpg/docs/livro-jogador-editorial-consulta.txt')],check=True)
+ doc.multiBuild(story,maxPasses=8)
+ extracted=subprocess.run(['pdftotext','-layout','-enc','UTF-8',str(candidate),'-'],check=True,capture_output=True)
+ if extracted.stderr:
+  raise RuntimeError(extracted.stderr.decode('utf-8',errors='replace'))
+ if 'Sua magia. Seu esquadrão. Sua história.' not in extracted.stdout.decode('utf-8'):
+  raise RuntimeError('O texto extraído do PDF perdeu caracteres acentuados.')
+ candidate.replace(out)
+ (ROOT/'rpg/docs/livro-jogador-editorial-consulta.txt').write_bytes(extracted.stdout)
  print('Edição editorial criada:',out)
 
 if __name__=='__main__':build()

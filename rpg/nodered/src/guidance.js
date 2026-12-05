@@ -60,7 +60,7 @@ function createGuidance(D){
  if(!c.squad&&c.squad_request)return 'Sua solicitação de esquadrão já está registrada. Aguarde aprovação administrativa; não precisa enviar outro pedido.\n'+step('SHEETS','/esquadrao',cfg);
  if(!c.squad)return 'Próximo passo: solicite um esquadrão e aguarde aprovação.\n'+step('SHEETS','/esquadroes\n/esquadrao identificador\n/esquadrao',cfg);
  if(c.hp<=c.max_hp*.35||c.mana<=0)return 'Antes de participar, recupere seus recursos quando estiver disponível.\n'+step('SHEETS','/descansar\n/perfil',cfg);
- return 'Sua preparação inicial está encaminhada. Consulte os requisitos da missão e confirme sua participação:\n'+step('ADVENTURE','/quests\n/quest Q01\n/entrar',cfg)+'\nO administrador inicia com /iniciar-quest ID. Depois use /status, espere sua vez, escolha uma ação e envie /fim sozinho.\nMasmorras: /start somente durante inscrição em portal aberto.\n'+destination('DUNGEON',cfg);}
+ return 'Sua preparação inicial está encaminhada. Consulte os requisitos da missão e confirme sua participação:\n'+step('ADVENTURE','/quests\n/quest Q01\n/entrar',cfg)+'\nUse /selecionar ID para propor uma missão e /iniciar quando sua expedição for a primeira da fila. Depois use /status, espere sua vez, escolha uma ação e envie /fim sozinho.\nMasmorras: /start somente durante inscrição em portal aberto.\n'+destination('DUNGEON',cfg);}
  function pre(s,u,g,text,cfg){const k=channel(g,cfg),cmd=text.trim().split(/\s/)[0].toLowerCase();if(!k)return null;
  if(['ADVENTURE','DUNGEON','ARENA','AWAKENING'].includes(k)&&text.trim().toLowerCase()==='fim')return 'Para encerrar seu turno, envie /fim sozinho, com a barra. Nenhum turno foi encerrado por esta mensagem.';
  if(cmd==='/quets')return 'Para listar missões, use /quests em Aventuras. Para consultar, /quest Q01.\n'+destination('ADVENTURE',cfg);
@@ -70,10 +70,10 @@ function createGuidance(D){
  const allowed=routes[cmd];if(allowed&&!allowed.includes(k))return 'Este comando não é usado neste grupo. Envie-o em:\n'+allowed.filter(x=>cfg[x+'_GROUP_JID']).map(x=>step(x,text,cfg)).join('\nou\n');return null;}
  function decorate(result,u,g,text,cfg){if(!result.reply||!text.startsWith('/'))return result;const cmd=text.trim().split(/\s/)[0].toLowerCase();
  if(result.valid&&['/criar','/historia','/especializar','/batizar','/esquadrao'].includes(cmd)){result.reply+='\n\n'+next(result.state,u,cfg);result.administrative=true;}
- else if(result.valid&&cmd==='/entrar'&&!(result.state.quest_expeditions?.entries||[]).some(x=>x.status==='waiting'&&x.members.includes(u))){result.reply+='\n\nVocê está na formação; o encontro ainda não começou. Aguarde o administrador iniciar a missão com /iniciar-quest ID, por exemplo /iniciar-quest Q01. Depois consulte /status e aguarde sua vez.';result.administrative=true;}
+ else if(result.valid&&cmd==='/entrar'&&!(result.state.quest_expeditions?.entries||[]).some(x=>x.status==='waiting'&&x.members.includes(u))){result.reply+='\n\nVocê está na formação; o encontro ainda não começou. Para iniciar sua própria missão, use /selecionar ID e depois /iniciar quando sua expedição for a primeira da fila. Depois consulte /status e aguarde sua vez.';result.administrative=true;}
  else if(result.valid&&cmd==='/quest'&&result.reply.includes('Estado: FINALIZADA')){result.reply+='\n\nEsta edição terminou. Consulte a nova edição indicada no registro; não use o ID antigo para reiniciar.';result.administrative=true;}
  else if(result.valid&&cmd==='/quests'&&text.trim().toLowerCase()==='/quests historico'){result.administrative=true;}
- else if(result.valid&&['/quest','/quests'].includes(cmd)){result.reply+='\n\nPara participar, use /entrar neste grupo. O administrador inicia a missão com a formação confirmada. /start neste grupo mostra ajuda; inscrição com /start é em Masmorras.';result.administrative=true;}
+ else if(result.valid&&['/quest','/quests'].includes(cmd)){result.reply+='\n\nPara iniciar sua própria expedição, use /selecionar NÚMERO ou ID e depois /iniciar quando ela for a primeira da fila. Outros jogadores podem usar /entrar CÓDIGO. /iniciar-missao-npc é o despacho administrativo da formação tradicional.';result.administrative=true;}
  else if(!result.valid){result.reply+='\nUse /ajuda para os comandos deste grupo ou /passos para sua próxima etapa.';result.administrative=true;}return result;}
  return {pre,decorate,next,help};
 }

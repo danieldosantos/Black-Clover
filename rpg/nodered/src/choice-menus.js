@@ -52,6 +52,7 @@ function createChoiceMenus(R,D,clock=()=>new Date()){
     q('Consultar estado completo','/status');return {title,note,out};
    }
    if(!c){if(k==='SHEETS')out.push(route('Criar personagem','create-name'));else note='Crie a ficha em Fichas e Esquadrões. /canais mostra os destinos.';q('Ver os canais','/canais');return {title,note,out};}
+   if(cfg.DEVIL_CONTRACTS_ENABLED==='true'&&k==='ADVENTURE')out.push(route('📖 Estudos Proibidos','forbidden-studies'));
    if(cfg.DEVIL_CONTRACTS_ENABLED==='true'&&['SHEETS','GRIMOIRE','ADVENTURE'].includes(k))out.push(route('Contratos e relíquias demoníacas','devils'));
    if(R.timedTraining.busy(c)){note='Treino em andamento; outras atividades estão bloqueadas.';if(k==='SHEETS')q('Acompanhar treino','/treino');q('Consultar ficha','/perfil');return {title,note,out};}
    if(k==='SHEETS'){q('Consultar ficha','/ficha');out.push(route('Escolher esquadrão','squads'),route('Treinar atributo','training'),route('Equipar item','equipment'));if(!c.history)out.push(route('Registrar história','history'));add('Descansar','/descansar','Restaura HP e mana; usa 1 dos 4 descansos diários. Restantes hoje: '+Math.max(0,4-(c.rest_usage?.day===R.day()?c.rest_usage.count:0))+'. Renova à meia-noite de São Paulo.');q('Acompanhar treino','/treino');out.push(route('Profissão e trabalhos','professions'));q('Próxima etapa','/passos');}
@@ -85,6 +86,37 @@ function createChoiceMenus(R,D,clock=()=>new Date()){
   if(d.kind==='specializations'){title='Especialização permanente';for(const spec of D.MAGIC_SPECIALIZATIONS)add(spec.name,'/especializar '+spec.id,spec.description+' Escolha permanente.');}
   if(d.kind==='learn'){title='Escolher técnica para aprender';for(const t of R.specializations.options(c).filter(t=>t.level<=c.level&&!c.magic_choices?.[t.choice_level]))add(`${t.name} — NV${t.choice_level}`,'/aprender '+t.id,`${t.role||t.kind}; ${R.grimoires.technique(e,u,c,t).mana} mana. Ocupa permanentemente a escolha deste marco.`);}
   if(d.kind==='name-technique'){title='Escolha a técnica que deseja nomear';for(const t of R.specializations.known(c))out.push(route((c.technique_names?.[t.id]||t.name)+' ('+t.id+')','technique-name',{id:t.id}));}
+  if(d.kind==='forbidden-studies'){
+   title='📖 Estudos Proibidos';
+   const progress=R.devils.studies(s,u);
+   const pending=R.questSelection.pending(s);
+   const index=pending.findIndex(x=>x.members.includes(u));
+   const expedition=pending[index];
+   note='1. O02 · Rastro dos Saqueadores — '+(progress.investigation?'concluída':'pendente')+
+    '\n2. O03 · Caravana Perdida — '+(progress.escort?'concluída':progress.investigation?'pendente':'liberada nesta trilha após a investigação')+'.';
+   if(progress.ready)note+='\nEstudos concluídos. Consulte /estudo-proibido para ver os requisitos do ritual.';
+   else{
+    const next=progress.investigation?'O03':'O02';
+    const studyExpedition=expedition&&((expedition.quest.template_id||expedition.quest.id)===next);
+    if(studyExpedition){
+     const command='/iniciar '+expedition.id;
+     const blocked=probe(s,u,g,command,cfg);
+     note+='\n'+expedition.id+' confirmada · '+(index+1)+'ª na fila.';
+     note+='\nPara iniciar, envie '+command+' quando estiver em primeiro lugar e o canal estiver livre.';
+     if(blocked.valid)add('Iniciar '+expedition.id,command,'Começa a missão de estudo com a formação confirmada.');
+     else note+='\nAinda não pode iniciar: '+blocked.reason;
+    }else{
+     const command='/selecionar '+next;
+     const check=probe(s,u,g,command,cfg);
+     note+='\nPara começar, envie '+command+'. Depois, use /iniciar CÓDIGO quando for a primeira expedição da fila e o canal estiver livre.';
+     if(expedition)note+='\nVocê já está em '+expedition.id+'. Use /sair se quiser deixar essa formação.';
+     else if(check.valid)add('Selecionar '+next,command,'Confirma sua participação. O início é uma etapa separada.');
+     else note+='\nAinda não pode selecionar: '+check.reason;
+    }
+   }
+   q('Ver meu progresso e requisitos do ritual','/estudo-proibido');
+   q('Consultar a fila de expedições','/fila');
+  }
   if(d.kind==='quests'){title='Quests disponíveis para sua ficha';for(const base of Object.values(D.QUESTS)){const q=R.questBoard.current(s,base.id);if(!R.questSelection.reasons(s,q,u,cfg).length)add(q.title+' — NV'+q.min_level,'/selecionar '+q.id,`${q.objective}\nConfirma sua participação na expedição; não inicia o combate. Requer ${q.min_party}–8 jogadores.`);}}
   if(d.kind==='expeditions'){title='Entrar em uma expedição';for(const x of R.questSelection.pending(s))add(x.id+' — '+x.quest.title,'/entrar '+x.id,'Confirma sua participação nesse grupo.');}
   if(d.kind==='buy'||d.kind==='sell'){title=d.kind==='buy'?'Comprar uma unidade':'Vender uma unidade';for(const i of D.ITEMS.filter(i=>i.source==='shop'))add(i.name+' — '+(d.kind==='buy'?i.price:i.sale)+' ouros','/'+(d.kind==='buy'?'comprar':'vender')+' '+i.id+' 1',`${d.kind==='buy'?'Compra':'Venda'} de 1 unidade; ${d.kind==='buy'?'custo':'recebe'} ${d.kind==='buy'?i.price:i.sale} ouros. Requisito de uso NV${i.level}.`);}

@@ -10,7 +10,7 @@ Com o bestiário habilitado, a criatura recebe o perfil e os ajustes do planejad
 
 ## Seu turno
 
-Você dispõe de **uma ação principal** e **uma movimentação**. Pode mover antes ou depois da ação. Não existe ação bônus nesta versão. Usar `/fim` encerra seu turno e abre mão do que não usou; o mestre não presume uma ação para você. Atacar não encerra automaticamente o turno, pois você ainda pode se mover.
+Você dispõe de **uma ação principal** e **uma movimentação**. Pode mover antes ou depois da ação. Não existe ação bônus nesta versão. Usar `/fim` encerra seu turno e abre mão do que não usou; o mestre não presume uma ação para você. Atacar não encerra automaticamente o turno, pois você ainda pode se mover. O turno individual tem até **3 minutos**. Se o prazo acabar, o jogo passa a vez automaticamente e preserva as ações já registradas. Consultas como `/status` não renovam o prazo.
 
 | Comando | Efeito |
 |---|---|
@@ -48,7 +48,7 @@ Defesa por velocidade: contra ataque acelerado, o atributo da reação precisa s
 
 Ordem do dano: máximo de zero entre dano bruto menos Vigor (100 × V) menos barreira, e depois metade se o personagem estiver defendendo, arredondada para baixo. Não existe dano negativo ou cura por excesso de defesa. Uma barreira que gaste a última mana pode impedir o golpe, mas deixa o personagem inconsciente. Ao aceitar um ataque, a reação não é gasta; isso não concede uma segunda reação caso já tenha usado uma antes.
 
-Não há prazo automático de resposta. Uma reação pendente permanece salva e bloqueia os próximos turnos até o alvo responder. O administrador ainda pode cancelar o encontro com `/encerrar`, sem recompensas; não pode escolher uma reação pelo jogador. Reiniciar o serviço não aplica dano silenciosamente nem restaura a reação.
+Uma reação pendente tem **3 minutos** para ser escolhida. Ao vencer o prazo, o jogo resolve o ataque como `/reagir aceitar`, sem gastar recursos de esquiva ou barreira, e avisa o grupo. Uma sessão pausada suspende o relógio. O administrador pode cancelar o encontro com `/encerrar`, sem recompensas.
 
 ## Av e descanso
 

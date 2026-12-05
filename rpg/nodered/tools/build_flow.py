@@ -142,6 +142,37 @@ def build():
     assert filter_code != SNIPPETS['filter'] and 'menuRequest,retries' in filter_code
     function('filter', 'Autenticar · grupos · remetente · comandos e botões', 520, 130,
              hash_code + '\n' + MODERATION_CODE + '\n' + BUTTON_MENUS_CODE + '\n' + filter_code, [['read'], ['response-gate']])
+    inject('webhook-recovery-clock', 'Conferir lacunas do webhook', 220, 420, [['webhook-recovery-request']], repeat='5')
+    function('webhook-recovery-request', 'Consultar mensagens recentes da instância', 540, 420, SNIPPETS['configuration'] + r'''
+if(!cfg.EVOLUTION_URL||!cfg.EVOLUTION_INSTANCE||!cfg.EVOLUTION_API_KEY)return null;
+const now=Date.now();
+msg.method='POST';
+msg.url=cfg.EVOLUTION_URL.replace(/\/$/,'')+'/chat/findMessages/'+encodeURIComponent(cfg.EVOLUTION_INSTANCE);
+msg.headers={'Content-Type':'application/json',apikey:cfg.EVOLUTION_API_KEY};
+msg.requestTimeout=3500;
+msg.payload={offset:100,where:{messageTimestamp:{gte:new Date(now-29000).toISOString(),lte:new Date(now-5000).toISOString()}}};
+return msg;
+''', [['webhook-recovery-http']])
+    http('webhook-recovery-http', 'Evolution · consultar janela recente', 860, 420, [['webhook-recovery-check']])
+    function('webhook-recovery-check', 'Procurar comandos ausentes da caixa de entrada', 1210, 420,
+             hash_code+'\n'+BUTTON_MENUS_CODE+'\n'+(SRC/'webhook-recovery.js').read_text()+'''
+const records=msg.payload?.messages?.records;
+if(msg.statusCode!==200||!Array.isArray(records))return null;
+msg.recovered=recoveryCandidates(records,msg._rpgCfg,Date.now());
+if(!msg.recovered.length)return null;
+msg.query='SELECT candidate FROM unnest($1::text[]) AS candidate WHERE NOT EXISTS (SELECT 1 FROM inbox WHERE id=candidate)';
+msg.params=[msg.recovered.map(event=>event.id)];
+delete msg.headers;
+delete msg.url;
+delete msg.payload;
+return msg;
+''', [['webhook-recovery-pg']])
+    pg('webhook-recovery-pg', 'PostgreSQL · verificar eventos duplicados', 1540, 420, [['webhook-recovery-forward']])
+    function('webhook-recovery-forward', 'Encaminhar somente comandos ainda ausentes', 1890, 420, '''
+const missing=new Set((msg.payload||[]).map(row=>row.candidate));
+const events=msg.recovered.filter(event=>missing.has(event.id)).map(({data,event,instance})=>({rpgInternal:true,payload:{data,event,instance}}));
+return events.length?[events]:null;
+''', [['filter']])
     function('read', 'Consultar ficha, encontro e histórico', 820, 130, SNIPPETS['configuration'] + '\n' + SNIPPETS['read'], [['read-pg']])
     pg('read-pg', 'PostgreSQL · ler estado e dedup', 1100, 130, [['route']])
     function('route', 'Rotear função do agente', 1350, 130, SNIPPETS['route'], [['rules-fichas'], ['rules-mestre'], ['rules-quests'], ['rules-carreira'], ['response-gate']])
@@ -230,7 +261,7 @@ def build():
     function('awakening-tick', 'Preparar fila de missões pessoais', 620, 2680, SNIPPETS['configuration'] + "\nif(msg._rpgCfg.SEND_ENABLED!=='true')return null;msg.query='SELECT rpg_awakening_tick($1::jsonb)';msg.params=[JSON.stringify(Object.fromEntries(['AWAKENING_GROUP_JID','SHEETS_GROUP_JID','ADVENTURE_GROUP_JID','DUNGEON_GROUP_JID'].map(k=>[k,msg._rpgCfg[k]])))];return msg;", [['awakening-tick-pg']])
     pg('awakening-tick-pg', 'PostgreSQL · gerar oportunidades 30/60/90', 1030, 2680, [[]])
     add('agents-title', 'comment', '2 · Agentes de IA visíveis → Gemini / Groq → Evolution', 620, 630, info='A IA apresenta o registro, sem alterar regras ou recursos. Dados já foram confirmados antes desta etapa. Entrega com fila, lease, limite de tentativas e ordem por grupo.')
-    inject('poll', 'Entregar fila · a cada 3 s', 220, 750, [['claim']], repeat='3')
+    inject('poll', 'Entregar fila · a cada 1 s', 220, 750, [['claim']], repeat='1')
     function('claim', 'Retirar próximo envio da fila', 530, 750, SNIPPETS['configuration'] + '\n' + SNIPPETS['claim'], [['claim-pg']])
     pg('claim-pg', 'PostgreSQL · reservar saída', 820, 750, [['story-context-start']])
     delivery_code = SNIPPETS['delivery'].replace(
@@ -308,6 +339,9 @@ def build():
     inject('dungeon-clock', 'Masmorras · verificar relógio a cada 10 s', 270, 2090, [['dungeon-tick']], repeat='10', once=True)
     function('dungeon-tick', 'Agenda de São Paulo · evento persistente', 680, 2090,
              SNIPPETS['configuration']+"\nif(msg._rpgCfg.DUNGEON_ENABLED!=='true'||msg._rpgCfg.SEND_ENABLED!=='true'||!msg._rpgCfg.DUNGEON_GROUP_JID.endsWith('@g.us'))return null;msg.rpg={id:'dungeon-clock:'+Math.floor(Date.now()/10000),uid:'__clock__',jid:msg._rpgCfg.DUNGEON_GROUP_JID,text:'/_dungeon_tick',agent:'mestre',system:'dungeon',retries:0};return msg;", [['read']])
+    inject('turn-clock', 'Turnos · verificar prazo a cada 5 s', 270, 2160, [['turn-tick']], repeat='5', once=True)
+    function('turn-tick', 'Encerrar turnos vencidos', 680, 2160,
+             SNIPPETS['configuration']+"\nmsg.rpg={id:'turn-clock:'+Math.floor(Date.now()/5000),uid:'__clock__',jid:msg._rpgCfg.ADVENTURE_GROUP_JID||'',text:'/_turn_clock',agent:'mestre',system:'turn-clock',retries:0};return msg;", [['read']])
     add('medical-title', 'comment', '5 · Enfermaria e óbitos · alta em 24/48h · avisos persistidos', 650, 2240)
     inject('medical-clock', 'Enfermaria · verificar altas a cada 30 s', 270, 2330, [['medical-tick']], repeat='30', once=True)
     function('medical-tick', 'Altas pelo relógio · independente das masmorras', 680, 2330,

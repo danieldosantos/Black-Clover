@@ -10,7 +10,7 @@ ESCOLHER E FORMAR GRUPO
 /fila — encontro atual e expedições aguardando
 /quests proxima · /quests historico
 Um encontro por vez; outros grupos aguardam na fila.
-Admin: /iniciar começa a primeira expedição elegível.
+Quem usou /selecionar pode usar /iniciar quando sua expedição estiver no início da fila e o canal estiver livre. Admin também pode iniciar.
 Líder: /cancelar-expedicao ID. /sair deixa a formação.
 
 NO ENCONTRO
@@ -43,3 +43,5 @@ Líder: maior patente consciente; empate por entrada; substituído se sair ou ca
 GRIMÓRIOS: 4 folhas — técnicas -10% mana; /sorte usar|manter (1/atividade). 5 — potência +10%; /transgressao preparar|cancelar (+50%, 10% HP, 1/atividade). 
 PACTOS: caçadas Q23–Q26; /demonios · /reliquias · /pacto. /ritual-amarracao DV01: solo após preparo; /menu. /usar-demonio D01 ALVO · /uniao-demonica.
 CONDIÇÕES: /condicoes; opções no /menu.
+
+ESTUDOS PROIBIDOS: /menu → Estudos Proibidos mostra o progresso e os comandos de início. Investigue em O02 e depois conclua o resgate de O03. Selecione a missão e use /iniciar CÓDIGO quando sua expedição estiver na frente da fila e o canal estiver livre.

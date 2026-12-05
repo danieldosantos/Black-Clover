@@ -6,7 +6,7 @@ function menu(f,u='u',g='a'){return f.s.choice_menus?.[g+'\n'+u];}
 function choose(f,label,u='u',g='a'){let m=menu(f,u,g),i=m.entries.findIndex(x=>x.label.includes(label));while(i<0&&m.entries.some(x=>x.route.kind==='page'&&x.label==='Mais opções')){const n=m.entries.findIndex(x=>x.label==='Mais opções')+1;assert(send(f,String(n),u,g).valid);m=menu(f,u,g);i=m.entries.findIndex(x=>x.label.includes(label));}assert(i>=0,label+' in '+JSON.stringify(m));return send(f,String(i+1),u,g);}
 {const f=fixture(true),before=JSON.stringify(f.s.chars),draws=f.draws;let r=send(f,'/menu');assert(r.valid);assert(r.reply.includes('Escolhas de Trevor'));assert(!r.reply.includes('1 — Atacar fisicamente'));assert(r.reply.includes('aproxime-se'));assert.equal(JSON.stringify(f.s.chars),before);assert.equal(f.draws,draws);r=choose(f,'Magias e técnicas');assert(r.valid);assert(r.reply.includes('Pulso'));choose(f,'Pulso');assert(menu(f).entries.length);const target=menu(f).entries[0].label;choose(f,target);assert.equal(menu(f).descriptor.kind,'confirm');assert.equal(f.s.chars.u.mana,950);assert.equal(f.draws,draws);r=choose(f,'Confirmar');assert(r.valid,r.reply);assert.equal(f.s.chars.u.mana,925);assert(f.s.encounter.turn_action);assert(f.draws>draws);const hp=f.s.encounter.enemies[0].hp;r=send(f,'1','v');assert(!r.valid);assert.equal(f.s.encounter.enemies[0].hp,hp);}
 {const f=fixture(true);send(f,'/menu');choose(f,'Defender');const old=menu(f).id;f.s.encounter.round++;const r=send(f,'/escolher '+old+' 1');assert(r.reply.includes('situação mudou'));assert(!f.s.encounter.turn_action);}
-{const f=fixture(true);send(f,'/menu');choose(f,'Defender');f.advance();const r=send(f,'1');assert(r.reply.includes('expirou'));assert(!f.s.encounter.turn_action);}
+{const f=fixture(true);send(f,'/menu');choose(f,'Defender');delete f.s.turn_deadlines;f.advance();const r=send(f,'1');assert(r.reply.includes('expirou'));assert(!f.s.encounter.turn_action);}
 {const f=fixture(true);send(f,'/menu');choose(f,'Defender');const r=send(f,'/escolher M999999 1');assert(r.reply.includes('código'));assert(!f.s.encounter.turn_action);send(f,'0');assert.equal(menu(f).descriptor.kind,'root');send(f,'cancelar');assert(!menu(f));}
 {const f=fixture(true);f.s.encounter.positions['e:1']=2;send(f,'/menu');choose(f,'Mover pelo mapa');let m=menu(f),i=m.entries.findIndex(x=>x.route.command?.startsWith('/mover -'));assert(i>=0);send(f,String(i+1));assert(menu(f).note.includes('oportunidade'));assert.equal(f.s.encounter.positions['p:u'],0);}
 {const f=fixture(true),e=f.s.encounter;e.pending={enemy:1,target:'u',speed:0,boosted:false};e.av['p:u'].D.left=0;e.av['p:u'].I.left=0;send(f,'/menu');assert(menu(f).entries.some(x=>x.label.includes('Aceitar')));assert(!menu(f).entries.some(x=>x.label.includes('Esquivar')||x.label.includes('barreira')));}
@@ -25,3 +25,25 @@ function choose(f,label,u='u',g='a'){let m=menu(f,u,g),i=m.entries.findIndex(x=>
 // Habilidades que recebem posição nunca são apresentadas como se atacassem um inimigo.
 {const f=fixture(true),c=f.s.chars.u,e=f.s.encounter,wind=D.SPIRITS.entities.find(x=>x.style==='wind');c.level=25;c.mana=c.max_mana=5000;c.spirit={id:wind.id,level:2};c.element=wind.element;e.magic_family_catalog=f.R.families.snapshot([c]);send(f,'/menu');choose(f,'Outras habilidades');let entries=menu(f).entries;while(entries.some(x=>x.label==='Mais opções')){const i=entries.findIndex(x=>x.label==='Mais opções');send(f,String(i+1));entries=entries.concat(menu(f).entries.filter(x=>x.label!=='Página anterior'&&x.label!=='Mais opções'));if(!menu(f).entries.some(x=>x.label==='Mais opções'))break;entries=menu(f).entries;}const text=JSON.stringify(f.s.choice_menus);assert(!text.includes('Espírito E01 → '+e.enemies[0].name));}
 console.log('OK menus pessoais: 8 canais, custos/confirmar, RNG isolado, alcance, mana, reação, expiração, código, proprietário, movimento, compras, criação, treino e menus automáticos.');
+{
+ cfg.DEVIL_CONTRACTS_ENABLED='true';
+ const f=fixture();
+ f.s.chars.v.squad='touros-negros';
+ f.s.chars.v.specialization='destruicao';
+ assert(send(f,'/selecionar Q01','v').valid);
+ send(f,'/menu');choose(f,'Estudos Proibidos');
+ assert.match(menu(f).note,/\/selecionar O02/);
+ assert(!menu(f).entries.some(e=>e.route.command==='/selecionar O03'));
+ choose(f,'Selecionar O02');choose(f,'Confirmar');
+ send(f,'/menu');choose(f,'Estudos Proibidos');
+ assert.match(menu(f).note,/E002 confirmada · 2ª na fila/);
+ assert(!menu(f).entries.some(e=>e.route.command==='/iniciar E002'));
+ assert(send(f,'/sair','v').valid);
+ send(f,'/menu');choose(f,'Estudos Proibidos');
+ assert(menu(f).entries.some(e=>e.route.command==='/iniciar E002'));
+ choose(f,'Iniciar E002');const started=choose(f,'Confirmar');
+ assert(started.valid,started.reply);
+ assert.equal(f.s.encounter.expedition_id,'E002');
+ delete cfg.DEVIL_CONTRACTS_ENABLED;
+ console.log('Estudos Proibidos: seleção, posição na fila, confirmação e início pelo menu OK.');
+}
