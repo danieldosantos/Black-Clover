@@ -58,7 +58,7 @@ function createChoiceMenus(R,D,clock=()=>new Date()){
    if(k==='SHEETS'){q('Consultar ficha','/ficha');out.push(route('Escolher esquadrão','squads'),route('Treinar atributo','training'),route('Equipar item','equipment'));if(!c.history)out.push(route('Registrar história','history'));add('Descansar','/descansar','Restaura HP e mana; usa 1 dos 4 descansos diários. Restantes hoje: '+Math.max(0,4-(c.rest_usage?.day===R.day()?c.rest_usage.count:0))+'. Renova à meia-noite de São Paulo.');q('Acompanhar treino','/treino');out.push(route('Profissão e trabalhos','professions'));q('Próxima etapa','/passos');}
    if(k==='GRIMOIRE'){q('Consultar grimório','/grimorio');if(!c.specialization)out.push(route('Escolher especialização','specializations'));else out.push(route('Aprender técnica','learn'));out.push(route('Nomear técnica','name-technique'));q('Conhecer meu atributo mágico','/magia');q('Controle de mana e Ki','/controle');}
    if(k==='ADVENTURE'){out.push(route('Escolher uma quest','quests'),route('Entrar numa expedição','expeditions'));q('Ver fila de grupos','/fila');q('Consultar eventos','/eventos');q('Avaliar formação','/risco');add('Entrar na formação tradicional','/entrar','Confirma sua participação na formação.');add('Sair da minha formação','/sair','Deixa sua expedição ou formação.');if(String(cfg.ADMIN_JIDS||'').split(',').includes(u))add('Iniciar próxima expedição','/iniciar','Somente administrador; valida os participantes e a ordem da fila.');}
-   if(k==='DUNGEON'){q('Consultar portal e expedição','/masmorra');add('Entrar no portal aberto','/start','Confirma sua inscrição durante a janela do portal.');q('Consultar risco','/risco');}
+   if(k==='DUNGEON'){q('Consultar portal e expedição','/masmorra');if(s.dungeons?.portal?.demonic)add('Aceitar o risco e entrar no portal demoníaco','/start aceitar','Cair a 0 HP causa perda permanente da ficha.');else add('Entrar no portal aberto','/start','Confirma sua inscrição durante a janela do portal.');q('Consultar risco','/risco');}
    if(k==='SHOP'){out.push(route('Comprar na loja','buy'),route('Vender à loja','sell'),route('Profissão e trabalhos','professions'));q('Consultar inventário','/inventario');out.push(route('Trocas entre jogadores','trades'));q('Consultar materiais','/materiais');q('Consultar arsenal','/arsenal');}
    if(k==='CHURCH'){q('Consultar minhas relações','/relacao');q('Consultar casamento','/casamento');out.push(route('Pedir casamento','marriage-people'));for(const [requestId,r] of Object.entries(s.marriage_requests||{}))if(r.to===u&&r.expires>now()){add('Aceitar pedido '+requestId,'/aceitar-casamento '+requestId,'Confirma casamento e cobrança ao solicitante.');add('Recusar pedido '+requestId,'/recusar-casamento '+requestId);}}
    if(k==='ARENA'){out.push(route('Desafiar jogador','duel-people'));q('Consultar duelos','/duelos');q('Meu perfil na Arena','/arena-perfil');q('Ranking','/rank-arena');for(const r of Object.values(s.arena?.requests||{}).filter(r=>r.status==='pending'))if(r.to===u){add('Aceitar duelo de '+(s.chars[r.from]?.name||'jogador'),'/aceitar-duelo '+r.id,'Inicia duelo não letal; recursos reais e risco de internação.');add('Recusar duelo','/recusar-duelo '+r.id);}else if(r.from===u)add('Cancelar meu desafio','/cancelar-duelo '+r.id);}
@@ -106,11 +106,12 @@ function createChoiceMenus(R,D,clock=()=>new Date()){
      if(blocked.valid)add('Iniciar '+expedition.id,command,'Começa a missão de estudo com a formação confirmada.');
      else note+='\nAinda não pode iniciar: '+blocked.reason;
     }else{
-     const command='/selecionar '+next;
+     const current=R.questBoard.current(s,next);
+     const command='/selecionar '+current.id;
      const check=probe(s,u,g,command,cfg);
      note+='\nPara começar, envie '+command+'. Depois, use /iniciar CÓDIGO quando for a primeira expedição da fila e o canal estiver livre.';
      if(expedition)note+='\nVocê já está em '+expedition.id+'. Use /sair se quiser deixar essa formação.';
-     else if(check.valid)add('Selecionar '+next,command,'Confirma sua participação. O início é uma etapa separada.');
+     else if(check.valid)add('Selecionar '+current.id,command,'Confirma sua participação. O início é uma etapa separada.');
      else note+='\nAinda não pode selecionar: '+check.reason;
     }
    }

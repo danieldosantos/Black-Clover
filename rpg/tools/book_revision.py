@@ -67,7 +67,7 @@ Envie cada comando em uma mensagem no grupo indicado:
 /esquadrao touros-negros
 ```
 
-Criação e pedido de esquadrão ficam em Fichas; especialização e grimório também podem ser consultados no grupo próprio. Aguarde a aprovação do ingresso. Depois, use /entrar em Aventuras e aguarde o administrador iniciar a missão. /passos e /canais ajudam a encontrar o próximo comando.
+Criação e pedido de esquadrão ficam em Fichas; especialização e grimório também podem ser consultados no grupo próprio. Aguarde a aprovação do ingresso. Depois, use /selecionar ID em Aventuras e /iniciar quando sua expedição chegar ao início da fila. /passos e /canais ajudam a encontrar o próximo comando.
 
 ## Convenções
 P significa Poder. Treinamento é o bônus derivado do nível. Distâncias são em metros; horários seguem São Paulo. Exemplos de nomes e alvos devem ser adaptados à sua ficha. Envie um comando por mensagem. Personagens de referência não ocupam cargos dos jogadores.

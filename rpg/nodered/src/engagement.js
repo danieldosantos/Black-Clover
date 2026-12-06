@@ -27,8 +27,8 @@ function createEngagement(R){
    const base=isPlayer?R.items.damage(a,'physical',R.physical(a)):a.damage;
    const raw=Math.floor((base+R.families.extra(roll))*(roll.specialization_scale||1)*zettenScale)+weapon;
    if(weapon)lines.push(R.items.weaponText(roll));
-   if(target.startsWith('p:'))lines.push(R.applyDamage(e,p,{...(isPlayer?{actor:source.slice(2)}:{enemy:a.id}),target:target.slice(2),raw,kind:'físico',speed:a.stats.D,boosted:false,intent:roll.intent,roll}));
-   else{const before=c.hp,remaining=Math.max(0,R.criticalRaw(roll,raw)-(c.stats.V||0)*100);c.hp=Math.max(0,c.hp-R.conditions.absorb(e,target,R.bestiary.mitigate(c,R.tactics.mitigate(e,p,target,remaining,'physical')),'physical'));roll.damage=before-c.hp;if(!c.hp){c.condition=roll.intent==='letal'?'ferido gravemente':'incapacitado';c.defeat_intent=roll.intent;}lines.push(`${c.name} perde ${roll.damage} HP.`,R.conditions.after(e,roll,a,c,p));}
+   if(target.startsWith('p:'))lines.push(R.applyDamage(e,p,{...(isPlayer?{actor:source.slice(2)}:{enemy:a.id}),target:target.slice(2),raw,kind:'físico',speed:R.items.stat(a,'D'),boosted:false,intent:roll.intent,roll}));
+   else{const before=c.hp,remaining=Math.max(0,R.criticalRaw(roll,raw)-(R.items.stat(c,'V')||0)*100);c.hp=Math.max(0,c.hp-R.conditions.absorb(e,target,R.bestiary.mitigate(c,R.tactics.mitigate(e,p,target,remaining,'physical')),'physical'));roll.damage=before-c.hp;if(!c.hp){c.condition=roll.intent==='letal'?'ferido gravemente':'incapacitado';c.defeat_intent=roll.intent;}lines.push(`${c.name} perde ${roll.damage} HP.`,R.conditions.after(e,roll,a,c,p));}
   }
   R.saveRoll(e,roll);
   if(e.performance&&isPlayer){if(roll.success)e.performance[source.slice(2)].hits++;e.performance[source.slice(2)].damage_dealt+=roll.damage||0;e.performance[target.slice(2)].damage_taken+=roll.damage||0;}

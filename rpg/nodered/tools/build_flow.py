@@ -75,7 +75,7 @@ MODERATION_CODE = (SRC / 'moderation.js').read_text().split("if(typeof module")[
 PUNISHMENTS_CODE = (SRC / 'punishments.js').read_text().split("if(typeof module")[0]
 CONTINUITY_CODE = (SRC / 'session-continuity.js').read_text().split("if(typeof module")[0]
 STORY_CODE = (SRC / 'story.js').read_text().split("if(typeof module")[0]
-DUNGEON_CODE = (SRC / 'dungeons.js').read_text().split("if(typeof module")[0]
+DUNGEON_CODE = '\n'.join((SRC / f).read_text().split("if(typeof module")[0] for f in ['demonic-dungeons.js','dungeons.js'])
 CODE = (SRC / 'rules.js').read_text().split("if(typeof module !== 'undefined')")[0]
 SNIPPETS = json.loads((SRC / 'nodes.json').read_text())
 PREFIX = 'bc-full-'
@@ -90,7 +90,7 @@ def build():
     assert all(e.get('combat_profile') in CATALOG['MAGIC_FAMILY_PROFILES'] for e in CATALOG['MAGIC_CATALOG']), 'Atributo sem perfil de afinidade'
     defaults = dict(OFFTOPIC_GROUP_JID='',MODERATION_ENABLED='false',PUNISHMENT_GROUP_JID='', AWAKENING_GROUP_JID='', ARENA_ENABLED='true', ARENA_GROUP_JID='', ARENA_GROUP_LINK='', PAYROLL_ENABLED='true', DATABASE_URL='', WEBHOOK_SECRET='', RULESET_APPROVED='true', SEND_ENABLED='false',
                     EVOLUTION_URL='http://evolution_api:8080', EVOLUTION_INSTANCE='', EVOLUTION_API_KEY='',
-                    BANK_GROUP_JID='', CHURCH_GROUP_JID='', SHOP_GROUP_JID='', SHEETS_GROUP_JID='', INFIRMARY_GROUP_JID='', NARRATIVE_ENABLED='false', DUNGEON_EXPLORATION_ENABLED='false', REDIS_URL='', MEDICAL_ENABLED='false', DUNGEON_GROUP_JID='', DUNGEON_HOURS='10,14,16,20', DUNGEON_ENABLED='false', GRIMOIRE_GROUP_JID='', ADVENTURE_GROUP_JID='', ADMIN_JIDS='',
+                    BANK_GROUP_JID='', CHURCH_GROUP_JID='', SHOP_GROUP_JID='', SHEETS_GROUP_JID='', INFIRMARY_GROUP_JID='', NARRATIVE_ENABLED='false', DUNGEON_EXPLORATION_ENABLED='false', REDIS_URL='', MEDICAL_ENABLED='false', DUNGEON_GROUP_JID='', DUNGEON_HOURS='10,14,16,20', DEMONIC_PORTALS_ENABLED='true', DUNGEON_ENABLED='false', GRIMOIRE_GROUP_JID='', ADVENTURE_GROUP_JID='', ADMIN_JIDS='',
                     GEMINI_API_KEY='', GEMINI_MODEL='', GROQ_API_KEY='', GROQ_MODEL='',
                     OLLAMA_ENABLED='true', OLLAMA_URL='http://172.18.0.1:11435', OLLAMA_MODEL='deepseek-r1:1.5b', MISTRAL_API_KEY='', MISTRAL_MODEL='', LLM_ORDER='gemini,groq,mistral', FESTIVALS_ENABLED='true', TIMED_TRAINING_ENABLED='true', COMPACT_TURNS='true', GUIDANCE_ENABLED='true', GROUP_LINKS_JSON='{}', MAGIC_SPECIALIZATIONS_ENABLED='true', BESTIARY_ENABLED='true', DEVIL_CONTRACTS_ENABLED='true', GRIMOIRE_BONUSES_ENABLED='true', SURPRISE_ENABLED='true', CRITICAL_HITS_ENABLED='true', COMBAT_VERSION='2', UPSTREAM_WEBHOOK_HEADERS_JSON='{}',
                     WEEKLY_ANNOUNCEMENTS_ENABLED='true', ANNOUNCEMENT_GROUP_JID='')
@@ -173,7 +173,7 @@ const missing=new Set((msg.payload||[]).map(row=>row.candidate));
 const events=msg.recovered.filter(event=>missing.has(event.id)).map(({data,event,instance})=>({rpgInternal:true,payload:{data,event,instance}}));
 return events.length?[events]:null;
 ''', [['filter']])
-    function('read', 'Consultar ficha, encontro e histórico', 820, 130, SNIPPETS['configuration'] + '\n' + SNIPPETS['read'], [['read-pg']])
+    function('read', 'Consultar ficha, encontro e histórico', 820, 130, SNIPPETS['configuration'] + "\nmsg._rpgCfg.DEMONIC_PORTALS_ENABLED=String(env.get('DEMONIC_PORTALS_ENABLED')??'');\n" + SNIPPETS['read'], [['read-pg']])
     pg('read-pg', 'PostgreSQL · ler estado e dedup', 1100, 130, [['route']])
     function('route', 'Rotear função do agente', 1350, 130, SNIPPETS['route'], [['rules-fichas'], ['rules-mestre'], ['rules-quests'], ['rules-carreira'], ['response-gate']])
     common = hash_code + '\n' + MODERATION_CODE + '\n' + PUNISHMENTS_CODE + '\n' + 'const CATALOG=' + json.dumps(CATALOG, ensure_ascii=False, separators=(',', ':')) + ';\n' + HOLIDAY_REWARDS_CODE + '\n' + MEDICAL_CODE + '\n' + DUNGEON_CODE + '\n' + CONTINUITY_CODE + '\n' + STORY_CODE + '\n' + DELETION_CODE + '\n' + PAYROLL_CODE + '\n' + PROFESSIONS_CODE + '\n' + ITEMS_CODE + '\n' + SPIRITS_CODE + '\n' + RELATIONSHIPS_CODE + '\n' + TRADING_CODE + '\n' + CREATURE_TACTICS_CODE + '\n' + BESTIARY_CODE + '\n' + SPECIALIZATIONS_CODE + '\n' + SPECIALIZATION_TACTICS_CODE + '\n' + GUIDANCE_CODE + '\n' + TECHNIQUE_CONDITION_SOURCES_CODE + '\n' + BATTLE_CONDITIONS_CODE + '\n' + TURN_NOTIFICATIONS_CODE + '\n' + ENEMY_VOICES_CODE + '\n' + DEVIL_CONTRACTS_CODE + '\n' + GRIMOIRE_BONUSES_CODE + '\n' + SURPRISE_CODE + '\n' + ENGAGEMENT_CODE + '\n' + COMBAT_NARRATION_CODE + '\n' + PRESENTATION_CODE + '\n' + PROFILE_CODE + '\n' + TRAINING_CODE + '\n' + FESTIVAL_CODE + '\n' + ARENA_CODE + '\n' + OBJECTIVES_CODE + '\n' + OFFICIAL_NPC_CODE + '\n' + KI_CONTROL_CODE + '\n' + NPC_CODE + '\n' + AWAKENINGS_CODE + '\n' + MANA_CONTROL_CODE + '\n' + FAMILIES_CODE + '\n' + COMBINATIONS_CODE + '\n' + QUEST_BOARD_CODE + '\n' + QUEST_SELECTION_CODE + '\n' + BUTTON_MENUS_CODE + '\n' + CHOICE_MENUS_CODE + '\n' + CODE + '\nconst RPG=createRules(CATALOG);\n'

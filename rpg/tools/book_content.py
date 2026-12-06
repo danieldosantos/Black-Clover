@@ -28,7 +28,7 @@ Comandos aparecem junto da regra que executam. No fim, há um guia dos nove grup
 2. Registre sua história e escolha a especialização; depois consulte e batize as três técnicas iniciais.
 3. Solicite ingresso em um esquadrão e aguarde aprovação.
 4. Prepare equipamentos fora de encontros, se possuir algum.
-5. No grupo de aventuras, use `/entrar` e aguarde o administrador iniciar a missão.
+5. No grupo de aventuras, use `/selecionar ID` e depois `/iniciar` quando sua expedição chegar ao início da fila.
 6. Consulte `/status`, respeite sua vez, declare a ação e encerre com `/fim`.
 
 ## Onde consultar e como continuar
@@ -236,7 +236,7 @@ No **Mercado do Reino**:
 A compra debita o total do seu ouro e transfere esse valor ao tesouro do Reino. A recompra paga ao jogador com recursos do tesouro; se necessário, a diferença é emitida e registrada no painel econômico. Quantidade de 1 a 99, limitada a 99 unidades compráveis do mesmo item no inventário. É permitido comprar antes do nível exigido, mas não usar ou equipar antes dele. A loja recompra somente seus próprios itens por metade do preço, arredondada para baixo.
 
 ## Equipar é uma decisão de preparação
-No grupo de fichas, use `/equipar I02`, `/desequipar arma` e `/equipamentos`. Você dispõe de uma arma/foco, uma proteção corporal, dois acessórios e uma ferramenta. Use `acessorio1` ou `acessorio2` para escolher o espaço.
+No grupo de fichas, use `/equipar I02`, `/desequipar arma` e `/equipamentos`. Você dispõe de uma arma/foco, uma proteção corporal, dois acessórios, uma ferramenta e uma joia. Use `acessorio1` ou `acessorio2` para escolher o espaço.
 
 Compras, vendas e trocas são bloqueadas enquanto você participa de encontro ou está inscrito em um portal. Itens equipados precisam ser retirados antes da venda, mesmo quando há cópias. Guardar um objeto na bolsa não concede seu bônus.
 
@@ -341,7 +341,7 @@ Você dispõe de uma reação por rodada, compartilhada entre esquiva e barreira
 
 Use `/reagir esquiva` (também aceita `/reagir esquivar`), `/reagir barreira` ou `/reagir aceitar`. Esquivar só evita dano se o novo resultado errar a defesa. Aceitar não gasta a reação. Se já a usou, isso não cria outra.
 
-A reação exige velocidade suficiente: contra ataque acelerado, seu atributo de reação precisa igualar ou superar o atributo anunciado. Sem aceleração, admite até um nível inferior. Sem reação possível, o dano é aplicado automaticamente. Não existe prazo automático para responder.
+A reação exige velocidade suficiente: contra ataque acelerado, seu atributo de reação precisa igualar ou superar o atributo anunciado. Sem aceleração, admite até um nível inferior. Sem reação possível, o dano é aplicado automaticamente. Você tem 3 minutos para responder. Ao fim do prazo, a reação segue como /reagir aceitar, sem defesa.
 
 ## Av e descanso
 Av D é compartilhado por ataques físicos acelerados e esquivas. Av I, por magia acelerada e barreiras. Ataque acelerado não aumenta dano: ao acertar, impede o alvo de usar Av no próximo ataque dele.
@@ -359,7 +359,7 @@ Inimigos também podem esquivar ou criar barreiras com reservas finitas. Gastos,
 ''')
     add('Aventuras e masmorras','Reúna a formação e escolha onde arriscar sua vida.',r'''
 ## Formando um grupo
-No grupo **Aventuras e Quests**, use `/quests`, consulte `/quest 1` e escolha `/selecionar 1`. Isso cria sua expedição e confirma você. Os demais participantes usam `/entrar E001`, substituindo E001 pelo código recebido. `/fila` mostra o encontro ativo e os próximos grupos. Antes do início, `/sair` deixa sua expedição; o próximo integrante assume se o líder sair. O administrador inicia um encontro livre ou contrato. Há um encontro ativo nesse grupo; a masmorra possui seu próprio encontro, mas o mesmo jogador não pode participar de ambos ao mesmo tempo.
+No grupo **Aventuras e Quests**, use `/quests`, consulte `/quest 1` e escolha `/selecionar 1`. Isso cria sua expedição e confirma você. Os demais participantes usam `/entrar E001`, substituindo E001 pelo código recebido. `/fila` mostra o encontro ativo e os próximos grupos. Antes do início, `/sair` deixa sua expedição; o próximo integrante assume se o líder sair. Quem propôs a expedição pode usar `/iniciar CÓDIGO` quando ela estiver em primeiro lugar, o canal estiver livre e os requisitos forem atendidos. Contratos despachados por um NPC usam a formação separada de `/entrar tradicional`, com início administrativo. Há um encontro ativo nesse grupo; a masmorra possui seu próprio encontro, mas o mesmo jogador não pode participar de ambos ao mesmo tempo.
 
 Encontros aceitam de um a oito jogadores, conforme os requisitos. O desafio considera fichas reais; HP, dano e inimigos são fixados ao iniciar. A dificuldade é uma estimativa, não uma garantia de vitória ou duração.
 
@@ -369,7 +369,7 @@ Encontros aceitam de um a oito jogadores, conforme os requisitos. O desafio cons
 Cada edição concluída ou parcialmente concluída é encerrada e uma nova edição variada aparece com outro ID. Edições originais mantêm a recompensa prevista; renovações não repetem estrelas e não têm cota diária por jogador ou esquadrão. Cada edição paga uma vez e libera uma nova edição. Diárias não concedem estrelas.
 
 ## Sua expedição na fila
-Jogadores livres podem organizar a próxima expedição enquanto outro grupo está em missão. Cada jogador participa de uma única expedição na fila e só confirma a si mesmo. O administrador usa `/iniciar` quando o canal estiver livre para começar o primeiro grupo. Todos os requisitos são conferidos novamente; a fila não reserva HP, mana ou recursos. Não há início automático nem passagem automática à frente de um grupo com pendências.
+Jogadores livres podem organizar a próxima expedição enquanto outro grupo está em missão. Cada jogador participa de uma única expedição na fila e só confirma a si mesmo. Quem propôs a primeira expedição ou um administrador pode usar `/iniciar` quando o canal estiver livre. Todos os requisitos são conferidos novamente; a fila não reserva HP, mana ou recursos. Não há início automático nem passagem automática à frente de um grupo com pendências.
 
 Líder ou administrador pode cancelar com `/cancelar-expedicao E001`. Uma edição finalizada não é trocada por outra silenciosamente: consulte a nova oferta e forme uma nova expedição. A formação tradicional por `/entrar` e `/iniciar-quest ID` continua disponível sem fila. Reiniciar o serviço não apaga a ordem dos grupos.
 
@@ -619,7 +619,7 @@ Entre jogadores: `/trocar Yuna | I02 1 | ouro 100`, `/aceitar-troca ID`, `/recus
 Itens por ouro recolhem 10%; presentes ou ofertas só de ouro recolhem 5%. A taxa é descontada do valor enviado e arredondada para cima. Só itens, sem ouro, são isentos. `/ajuda` mostra os comandos desse grupo. Não é o local para equipar, criar ficha ou iniciar encontro. Veja os exemplos líquidos no capítulo 4.
 
 ## Aventuras e Quests
-Formação e combate comum. `/entrar`, `/sair`, `/quest Q01`, `/status`, `/usar G02 1`, `/usar-item P01`, `/mover 4`, `/fim` e respostas de reação. O administrador inicia ou encerra a missão. `/cena descrição` registra interpretação sem alterar posição ou recursos; `/ataques` e `/regras` consultam instruções. `/memoria termo` consulta o histórico público e `/rumor texto` registra uma informação não confirmada na sessão ativa.
+Formação e combate comum. `/entrar`, `/sair`, `/quest Q01`, `/status`, `/usar G02 1`, `/usar-item P01`, `/mover 4`, `/fim` e respostas de reação. Quem propôs a expedição pode iniciá-la com `/iniciar` quando ela chegar ao começo da fila e o canal estiver livre. `/cena descrição` registra interpretação sem alterar posição ou recursos; `/ataques` e `/regras` consultam instruções. `/memoria termo` consulta o histórico público e `/rumor texto` registra uma informação não confirmada na sessão ativa.
 
 ## Portões da Masmorra
 Portais e inscrição com `/start`. Novas masmorras têm três salas: onda, segunda onda e onda com boss. Use `/masmorra` para consultar e `/avancar` após limpar uma sala intermediária. No combate, use os comandos usuais de turno.

@@ -5,8 +5,8 @@
 
 LIVRO DO JOGADOR
     Sua magia. Seu esquadrão. Sua história.
-        EDIÇÃO EDITORIAL ILUSTRADA • 28/11/2026
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 28/11/2026
+        EDIÇÃO EDITORIAL ILUSTRADA • 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
 
 
 
@@ -39,13 +39,13 @@ edição foram produzidas para Clover.
   correto.
 
 
-Edição 28/11/2026 • Campanha pelo WhatsApp
+Edição 06/12/2026 • Campanha pelo WhatsApp
 
 
 
 
                                                                                                          LIVRO DO JOGADOR     1
-CLOVER • LIVRO DO JOGADOR                                                                                                                   EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                                                   EDIÇÃO 06/12/2026
 
 
 
@@ -102,139 +102,146 @@ Capítulo 05 — Espíritos e mentoria                                          
 
 
 2      LIVRO DO JOGADOR
-CLOVER • LIVRO DO JOGADOR                                                                                                                 EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                                                EDIÇÃO 06/12/2026
 
 
 
 Sumário
-   Compatibilidade . . . . . . . . . . . . . . . . . . . . . . . . . . . 31      Capítulo 13 — Arena de Duelos                                            55
-   Como resolver . . . . . . . . . . . . . . . . . . . . . . . . . . . . 41        Desafios e turnos . . . . . . . . . . . . . . . . . . . . . . . . . . . 55
-   Catálogo das condições . . . . . . . . . . . . . . . . . . . . . . . . 41
-   Fontes das técnicas . . . . . . . . . . . . . . . . . . . . . . . . . . 42    Capítulo 14 — Ferimentos e consequências                                 56
-   Várias fontes sem duplicar penalidades . . . . . . . . . . . . . . . . 47       HP zero e mana zero . . . . . . . . . . . . . . . . . . . . . . . . . 56
-   Monstros e afinidades . . . . . . . . . . . . . . . . . . . . . . . . . 47      Quando ocorre morte . . . . . . . . . . . . . . . . . . . . . . . . . 56
-   Consultas e tratamentos . . . . . . . . . . . . . . . . . . . . . . . . 47      Internação de 24 ou 48 horas . . . . . . . . . . . . . . . . . . . . . 56
-   Quests e missões . . . . . . . . . . . . . . . . . . . . . . . . . . . 47       Enquanto estiver internado . . . . . . . . . . . . . . . . . . . . . . 56
-   Descansar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 48      Descanso fora de encontro . . . . . . . . . . . . . . . . . . . . . . 56
-   Intenção, comandos e narração . . . . . . . . . . . . . . . . . . . . 48        A morte do personagem . . . . . . . . . . . . . . . . . . . . . . . 56
-   Ação bônus: poções . . . . . . . . . . . . . . . . . . . . . . . . . . 48
-   Depois do dano: efeitos automáticos . . . . . . . . . . . . . . . . . 48      Capítulo 15 — Treinamento, evolução e carreira                           57
-                                                                                   Experiência e nível . . . . . . . . . . . . . . . . . . . . . . . . . . 57
-Capítulo 10 — Continuidade das sessões                                    49       Marcos de poder . . . . . . . . . . . . . . . . . . . . . . . . . . . 57
-   Consultar e retomar . . . . . . . . . . . . . . . . . . . . . . . . . . 49      Treinamento: onde fazer e para que serve . . . . . . . . . . . . . . 58
-   Acordo entre participantes . . . . . . . . . . . . . . . . . . . . . . 49       Patente não é nível . . . . . . . . . . . . . . . . . . . . . . . . . . 60
-   Ausência e pausa . . . . . . . . . . . . . . . . . . . . . . . . . . . 49       Capitão, vice e Rei Mago . . . . . . . . . . . . . . . . . . . . . . . 60
-                                                                                   Estágios e reconhecimento arcano . . . . . . . . . . . . . . . . . . 61
-Capítulo 11 — Aventuras e masmorras                                       50       O Selo Arcano . . . . . . . . . . . . . . . . . . . . . . . . . . . . 61
-   Formando um grupo . . . . . . . . . . . . . . . . . . . . . . . . . 50
-   Contratos e operações . . . . . . . . . . . . . . . . . . . . . . . . . 50    Capítulo 16 — Despertares pessoais                                       62
-   Sua expedição na fila . . . . . . . . . . . . . . . . . . . . . . . . . 50      O que os agentes analisam . . . . . . . . . . . . . . . . . . . . . . 62
-   Natal em Dobro — anual . . . . . . . . . . . . . . . . . . . . . . . 51         Quando a missão fica disponível . . . . . . . . . . . . . . . . . . . 62
-   Virada dos Portais — anual . . . . . . . . . . . . . . . . . . . . . . 51       Como jogar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 62
-   Portais mágicos . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51      Recompensas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 62
-   Confirmar é entrar . . . . . . . . . . . . . . . . . . . . . . . . . . 51       Exemplo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 63
-   Três salas de combate . . . . . . . . . . . . . . . . . . . . . . . . . 51
-   Vitória, tesouro e saída . . . . . . . . . . . . . . . . . . . . . . . . 51   Capítulo 17 — Esquadrões e reconhecimento                                64
-   Exemplo de avanço . . . . . . . . . . . . . . . . . . . . . . . . . . 52        Os nove esquadrões . . . . . . . . . . . . . . . . . . . . . . . . . . 64
-   Quando a sessão é interrompida . . . . . . . . . . . . . . . . . . . 52         Missões de equipes mistas . . . . . . . . . . . . . . . . . . . . . . 64
-   Memória e linguagem natural . . . . . . . . . . . . . . . . . . . . . 52        Exemplo de representação . . . . . . . . . . . . . . . . . . . . . . 64
-   Exemplo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52        Ranking e boletim . . . . . . . . . . . . . . . . . . . . . . . . . . 64
-   Variações controladas . . . . . . . . . . . . . . . . . . . . . . . . . 52      MVP da semana . . . . . . . . . . . . . . . . . . . . . . . . . . . 64
-   Recompensas e limites . . . . . . . . . . . . . . . . . . . . . . . . 52
-
-                                                                                 Capítulo 18 — Relações e casamento                                       65
-Capítulo 12 — Missões de objetivos                                        53       Relações e casamento . . . . . . . . . . . . . . . . . . . . . . . . . 65
-   Começar e jogar . . . . . . . . . . . . . . . . . . . . . . . . . . . 53        Alianças e celebração . . . . . . . . . . . . . . . . . . . . . . . . . 65
-   O01 — Abrigo de Hage . . . . . . . . . . . . . . . . . . . . . . . 53
-   O02 — Rastro dos Saqueadores . . . . . . . . . . . . . . . . . . . 53         Capítulo 19 — Ouro, comércio e equipamentos                              66
-   O03 — Caravana Perdida . . . . . . . . . . . . . . . . . . . . . . 53           Um saldo, uma moeda . . . . . . . . . . . . . . . . . . . . . . . . 66
-   Recompensas e reconhecimento . . . . . . . . . . . . . . . . . . . 54           Salário diário . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 66
-                                                                                   Comprar e vender . . . . . . . . . . . . . . . . . . . . . . . . . . . 66
+   Compatibilidade . . . . . . . . . . . . . . . . . . . . . . . . . . . 31        Recompensas e reconhecimento . . . . . . . . . . . . . . . . . . . 55
+   Como resolver . . . . . . . . . . . . . . . . . . . . . . . . . . . . 41
+   Catálogo das condições . . . . . . . . . . . . . . . . . . . . . . . . 41     Capítulo 13 — Arena de Duelos                                           56
+   Fontes das técnicas . . . . . . . . . . . . . . . . . . . . . . . . . . 42      Desafios e turnos . . . . . . . . . . . . . . . . . . . . . . . . . . . 56
+   Várias fontes sem duplicar penalidades . . . . . . . . . . . . . . . . 47
+   Monstros e afinidades . . . . . . . . . . . . . . . . . . . . . . . . . 47    Capítulo 14 — Ferimentos e consequências                                57
+   Consultas e tratamentos . . . . . . . . . . . . . . . . . . . . . . . . 47      HP zero e mana zero . . . . . . . . . . . . . . . . . . . . . . . . . 57
+   Quests e missões . . . . . . . . . . . . . . . . . . . . . . . . . . . 47       Quando ocorre morte . . . . . . . . . . . . . . . . . . . . . . . . . 57
+   Descansar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 48      Internação de 24 ou 48 horas . . . . . . . . . . . . . . . . . . . . . 57
+   Intenção, comandos e narração . . . . . . . . . . . . . . . . . . . . 48        Enquanto estiver internado . . . . . . . . . . . . . . . . . . . . . . 57
+   Ação bônus: poções . . . . . . . . . . . . . . . . . . . . . . . . . . 48       Descanso fora de encontro . . . . . . . . . . . . . . . . . . . . . . 57
+   Depois do dano: efeitos automáticos . . . . . . . . . . . . . . . . . 48        A morte do personagem . . . . . . . . . . . . . . . . . . . . . . . 57
 
 
+Capítulo 10 — Continuidade das sessões                                    49     Capítulo 15 — Treinamento, evolução e carreira                          58
+   Consultar e retomar . . . . . . . . . . . . . . . . . . . . . . . . . . 49      Experiência e nível . . . . . . . . . . . . . . . . . . . . . . . . . . 58
+   Acordo entre participantes . . . . . . . . . . . . . . . . . . . . . . 49       Marcos de poder . . . . . . . . . . . . . . . . . . . . . . . . . . . 58
+   Ausência e pausa . . . . . . . . . . . . . . . . . . . . . . . . . . . 49       Treinamento: onde fazer e para que serve . . . . . . . . . . . . . . 59
+                                                                                   Patente não é nível . . . . . . . . . . . . . . . . . . . . . . . . . . 61
+Capítulo 11 — Aventuras e masmorras                                       50       Capitão, vice e Rei Mago . . . . . . . . . . . . . . . . . . . . . . . 61
+   Formando um grupo . . . . . . . . . . . . . . . . . . . . . . . . . 50          Estágios e reconhecimento arcano . . . . . . . . . . . . . . . . . . 62
+   Contratos e operações . . . . . . . . . . . . . . . . . . . . . . . . . 50      O Selo Arcano . . . . . . . . . . . . . . . . . . . . . . . . . . . . 62
+   Sua expedição na fila . . . . . . . . . . . . . . . . . . . . . . . . . 50
+   Natal em Dobro — anual . . . . . . . . . . . . . . . . . . . . . . . 51       Capítulo 16 — Despertares pessoais                                      63
+   Virada dos Portais — anual . . . . . . . . . . . . . . . . . . . . . . 51       O que os agentes analisam . . . . . . . . . . . . . . . . . . . . . . 63
+   Portais mágicos . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51      Quando a missão fica disponível . . . . . . . . . . . . . . . . . . . 63
+   Confirmar é entrar . . . . . . . . . . . . . . . . . . . . . . . . . . 51       Como jogar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 63
+   Três salas de combate . . . . . . . . . . . . . . . . . . . . . . . . . 51      Recompensas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 63
+   Vitória, tesouro e saída . . . . . . . . . . . . . . . . . . . . . . . . 51     Exemplo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 64
+   Exemplo de avanço . . . . . . . . . . . . . . . . . . . . . . . . . . 52
+   Quando a sessão é interrompida . . . . . . . . . . . . . . . . . . . 52       Capítulo 17 — Esquadrões e reconhecimento                               65
+   Memória e linguagem natural . . . . . . . . . . . . . . . . . . . . . 52        Os nove esquadrões . . . . . . . . . . . . . . . . . . . . . . . . . . 65
+   Exemplo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52        Missões de equipes mistas . . . . . . . . . . . . . . . . . . . . . . 65
+   Variações controladas . . . . . . . . . . . . . . . . . . . . . . . . . 52      Exemplo de representação . . . . . . . . . . . . . . . . . . . . . . 65
+   Recompensas e limites . . . . . . . . . . . . . . . . . . . . . . . . 52        Ranking e boletim . . . . . . . . . . . . . . . . . . . . . . . . . . 65
+   Estudos Proibidos . . . . . . . . . . . . . . . . . . . . . . . . . . . 52      MVP da semana . . . . . . . . . . . . . . . . . . . . . . . . . . . 65
+   Masmorra Demoníaca . . . . . . . . . . . . . . . . . . . . . . . . 53
 
-                                                                                                                                  LIVRO DO JOGADOR          3
-CLOVER • LIVRO DO JOGADOR                                                                                                                   EDIÇÃO 28/11/2026
+                                                                                 Capítulo 18 — Relações e casamento                                      66
+Capítulo 12 — Missões de objetivos                                        54       Relações e casamento . . . . . . . . . . . . . . . . . . . . . . . . . 66
+   Começar e jogar . . . . . . . . . . . . . . . . . . . . . . . . . . . 54        Alianças e celebração . . . . . . . . . . . . . . . . . . . . . . . . . 66
+   O01 — Abrigo de Hage . . . . . . . . . . . . . . . . . . . . . . . 54
+   O02 — Rastro dos Saqueadores . . . . . . . . . . . . . . . . . . . 54         Capítulo 19 — Ouro, comércio e equipamentos                             67
+   O03 — Caravana Perdida . . . . . . . . . . . . . . . . . . . . . . 54           Um saldo, uma moeda . . . . . . . . . . . . . . . . . . . . . . . . 67
+
+
+
+
+                                                                                                                                  LIVRO DO JOGADOR         3
+CLOVER • LIVRO DO JOGADOR                                                                                                                  EDIÇÃO 06/12/2026
 
 
 
 Sumário
-    Equipar é uma decisão de preparação . . . . . . . . . . . . . . . . 66           Comandos adicionados ao combate . . . . . . . . . . . . . . . . . . 81
-    Tetos de equipamento . . . . . . . . . . . . . . . . . . . . . . . . 66
-    Ativações e consumíveis . . . . . . . . . . . . . . . . . . . . . . . 66       Apêndice A — Catálogo dos 104 atributos mágicos                          82
-    Exemplo de compra e preparação . . . . . . . . . . . . . . . . . . 67            Natureza . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 82
-    Onde consultar o catálogo . . . . . . . . . . . . . . . . . . . . . . 67         Materiais . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 89
-    Trocas entre jogadores . . . . . . . . . . . . . . . . . . . . . . . . 67        Corpo e criaturas . . . . . . . . . . . . . . . . . . . . . . . . . . . 93
-                                                                                     Objetos e expressão . . . . . . . . . . . . . . . . . . . . . . . . . . 97
-Capítulo 20 — Profissões, coleta e fabricação                               68       Especiais . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 101
-    Escolher e acompanhar . . . . . . . . . . . . . . . . . . . . . . . . 68         Anime adicional . . . . . . . . . . . . . . . . . . . . . . . . . . . 109
-    Nível e experiência . . . . . . . . . . . . . . . . . . . . . . . . . . 68       Referências de progressão . . . . . . . . . . . . . . . . . . . . . . 110
-    Trabalhos com tempo . . . . . . . . . . . . . . . . . . . . . . . . . 68
-    Comércio entre jogadores . . . . . . . . . . . . . . . . . . . . . . 68        Apêndice B — Catálogo das técnicas                                      117
-    Matérias-primas como prêmios e tesouros . . . . . . . . . . . . . . 69           Técnicas especializadas atuais . . . . . . . . . . . . . . . . . . . . 117
-    Produtos e uso . . . . . . . . . . . . . . . . . . . . . . . . . . . . 69        IDs legados . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 151
-    Trabalhos e receitas . . . . . . . . . . . . . . . . . . . . . . . . . . 69
-                                                                                   Apêndice C — Catálogo de itens mágicos                                  154
-Capítulo 21 — Festivais do Reino                                            76       Disponibilidade . . . . . . . . . . . . . . . . . . . . . . . . . . . 154
-    Datas e eventos . . . . . . . . . . . . . . . . . . . . . . . . . . . . 76       Como usar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 154
-    Avisos no Boletim do Reino . . . . . . . . . . . . . . . . . . . . . 76          Bônus e dano . . . . . . . . . . . . . . . . . . . . . . . . . . . . 154
-    Atividades dos treze eventos . . . . . . . . . . . . . . . . . . . . . 76        Catálogo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 155
-    Como participar . . . . . . . . . . . . . . . . . . . . . . . . . . . 77         Comandos no encontro . . . . . . . . . . . . . . . . . . . . . . . 155
-    Recompensas e Tesouro . . . . . . . . . . . . . . . . . . . . . . . 77           Compatibilidade . . . . . . . . . . . . . . . . . . . . . . . . . . . 155
-                                                                                     Referência dos dados . . . . . . . . . . . . . . . . . . . . . . . . 155
-Capítulo 22 — NPCs, diálogo e mentores                                      78       Preços do Mercado do Reino . . . . . . . . . . . . . . . . . . . . 156
-    Conversar e criar vínculos . . . . . . . . . . . . . . . . . . . . . . 78        Fichas dos equipamentos . . . . . . . . . . . . . . . . . . . . . . 157
-    Continuidade já funcional . . . . . . . . . . . . . . . . . . . . . . 78         Chances de tesouro extra . . . . . . . . . . . . . . . . . . . . . . 163
-    Elenco oficial e mentores . . . . . . . . . . . . . . . . . . . . . . . 78       A faca paralisadora . . . . . . . . . . . . . . . . . . . . . . . . . 164
-                                                                                     Referências reservadas . . . . . . . . . . . . . . . . . . . . . . . 164
-Capítulo 23 — Guia dos canais da campanha                                   79
-    Onde jogar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 79      Apêndice D — Bestiário dos encontros                                    165
-    Encontrar o próximo passo . . . . . . . . . . . . . . . . . . . . . . 79         Bestiário dos encontros . . . . . . . . . . . . . . . . . . . . . . . 165
-    Regras de convivência . . . . . . . . . . . . . . . . . . . . . . . . 79         Fichas completas das criaturas . . . . . . . . . . . . . . . . . . . 167
-                                                                                     Arquétipos e respostas táticas . . . . . . . . . . . . . . . . . . . . 196
-Capítulo 24 — Referência rápida                                             80
-    No seu turno . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80      Apêndice E — Elenco oficial e serviços                                  197
-    Para acertar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80      Touro Negro . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 197
-    Para reagir . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80       Amanhecer Dourado . . . . . . . . . . . . . . . . . . . . . . . . 198
-    Para preservar recursos . . . . . . . . . . . . . . . . . . . . . . . . 80       Águia Prateada . . . . . . . . . . . . . . . . . . . . . . . . . . . 199
-    Para alcançar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80       Leões Carmesins . . . . . . . . . . . . . . . . . . . . . . . . . . 199
-    Para explorar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80       Rosa Azul . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 200
-    Para saber se é fatal . . . . . . . . . . . . . . . . . . . . . . . . . . 80     Louva-a-Deus . . . . . . . . . . . . . . . . . . . . . . . . . . . . 200
-    Glossário . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80       Cervo Ciano . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 200
+    Salário diário . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 67     Para alcançar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 82
+    Comprar e vender . . . . . . . . . . . . . . . . . . . . . . . . . . . 67       Para explorar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 82
+    Equipar é uma decisão de preparação . . . . . . . . . . . . . . . . 67          Para saber se é fatal . . . . . . . . . . . . . . . . . . . . . . . . . . 82
+    Tetos de equipamento . . . . . . . . . . . . . . . . . . . . . . . . 67         Glossário . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 82
+    Ativações e consumíveis . . . . . . . . . . . . . . . . . . . . . . . 67        Comandos adicionados ao combate . . . . . . . . . . . . . . . . . . 83
+    Exemplo de compra e preparação . . . . . . . . . . . . . . . . . . 68
+    Onde consultar o catálogo . . . . . . . . . . . . . . . . . . . . . . 68      Apêndice A — Catálogo dos 104 atributos mágicos                           84
+    Trocas entre jogadores . . . . . . . . . . . . . . . . . . . . . . . . 68       Natureza . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 84
+    Banco do Reino . . . . . . . . . . . . . . . . . . . . . . . . . . . . 68       Materiais . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 91
+    Joias do baú final . . . . . . . . . . . . . . . . . . . . . . . . . . . 68     Corpo e criaturas . . . . . . . . . . . . . . . . . . . . . . . . . . . 95
+                                                                                    Objetos e expressão . . . . . . . . . . . . . . . . . . . . . . . . . . 99
+Capítulo 20 — Profissões, coleta e fabricação                              70       Especiais . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 103
+    Escolher e acompanhar . . . . . . . . . . . . . . . . . . . . . . . . 70        Anime adicional . . . . . . . . . . . . . . . . . . . . . . . . . . . 111
+    Nível e experiência . . . . . . . . . . . . . . . . . . . . . . . . . . 70      Referências de progressão . . . . . . . . . . . . . . . . . . . . . . 112
+    Trabalhos com tempo . . . . . . . . . . . . . . . . . . . . . . . . . 70
+    Comércio entre jogadores . . . . . . . . . . . . . . . . . . . . . . 70       Apêndice B — Catálogo das técnicas                                      119
+    Matérias-primas como prêmios e tesouros . . . . . . . . . . . . . . 71          Técnicas especializadas atuais . . . . . . . . . . . . . . . . . . . . 119
+    Produtos e uso . . . . . . . . . . . . . . . . . . . . . . . . . . . . 71       IDs legados . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 153
+    Trabalhos e receitas . . . . . . . . . . . . . . . . . . . . . . . . . . 71
+
+                                                                                  Apêndice C — Catálogo de itens mágicos                                  156
+Capítulo 21 — Festivais do Reino                                           78       Disponibilidade . . . . . . . . . . . . . . . . . . . . . . . . . . . 156
+    Datas e eventos . . . . . . . . . . . . . . . . . . . . . . . . . . . . 78      Como usar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 156
+    Avisos no Boletim do Reino . . . . . . . . . . . . . . . . . . . . . 78         Bônus e dano . . . . . . . . . . . . . . . . . . . . . . . . . . . . 156
+    Atividades dos treze eventos . . . . . . . . . . . . . . . . . . . . . 78       Catálogo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 157
+    Como participar . . . . . . . . . . . . . . . . . . . . . . . . . . . 79        Comandos no encontro . . . . . . . . . . . . . . . . . . . . . . . 157
+    Recompensas e Tesouro . . . . . . . . . . . . . . . . . . . . . . . 79          Compatibilidade . . . . . . . . . . . . . . . . . . . . . . . . . . . 157
+                                                                                    Referência dos dados . . . . . . . . . . . . . . . . . . . . . . . . 157
+Capítulo 22 — NPCs, diálogo e mentores                                     80       Preços do Mercado do Reino . . . . . . . . . . . . . . . . . . . . 158
+    Conversar e criar vínculos . . . . . . . . . . . . . . . . . . . . . . 80       Fichas dos equipamentos . . . . . . . . . . . . . . . . . . . . . . 159
+    Continuidade já funcional . . . . . . . . . . . . . . . . . . . . . . 80        Chances de tesouro extra . . . . . . . . . . . . . . . . . . . . . . 167
+    Elenco oficial e mentores . . . . . . . . . . . . . . . . . . . . . . . 80      A faca paralisadora . . . . . . . . . . . . . . . . . . . . . . . . . 168
+                                                                                    Referências reservadas . . . . . . . . . . . . . . . . . . . . . . . 168
+Capítulo 23 — Guia dos canais da campanha                                  81
+    Onde jogar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 81     Apêndice D — Bestiário dos encontros                                    169
+    Encontrar o próximo passo . . . . . . . . . . . . . . . . . . . . . . 81        Bestiário dos encontros . . . . . . . . . . . . . . . . . . . . . . . 169
+    Regras de convivência . . . . . . . . . . . . . . . . . . . . . . . . 81        Fichas completas das criaturas . . . . . . . . . . . . . . . . . . . 171
+                                                                                    Arquétipos e respostas táticas . . . . . . . . . . . . . . . . . . . . 200
+Capítulo 24 — Referência rápida                                            82
+    No seu turno . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 82     Apêndice E — Elenco oficial e serviços                                  201
+    Para acertar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 82     Touro Negro . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 201
+    Para reagir . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 82      Amanhecer Dourado . . . . . . . . . . . . . . . . . . . . . . . . 202
+    Para preservar recursos . . . . . . . . . . . . . . . . . . . . . . . . 82      Águia Prateada . . . . . . . . . . . . . . . . . . . . . . . . . . . 203
 
 
 
 
 4      LIVRO DO JOGADOR
-CLOVER • LIVRO DO JOGADOR                                                              EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                              EDIÇÃO 06/12/2026
 
 
 
 Sumário
-   Pavão Coral . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 200
-   Orca Púrpura . . . . . . . . . . . . . . . . . . . . . . . . . . . . 201
-   Clover — comando central . . . . . . . . . . . . . . . . . . . . . 201
-   Clover — Parlamento Mágico . . . . . . . . . . . . . . . . . . . . 201
-   Clover — Coroa . . . . . . . . . . . . . . . . . . . . . . . . . . . 201
-   Hage — igreja . . . . . . . . . . . . . . . . . . . . . . . . . . . . 202
-   Clover — civis . . . . . . . . . . . . . . . . . . . . . . . . . . . 202
-   Clover — igreja . . . . . . . . . . . . . . . . . . . . . . . . . . . 202
-   Aliados — exilados de Diamond . . . . . . . . . . . . . . . . . . 202
-   Heart . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 202
-   Heart — espíritos . . . . . . . . . . . . . . . . . . . . . . . . . . 203
-   Espíritos — Vento . . . . . . . . . . . . . . . . . . . . . . . . . . 203
-   Espíritos — Fogo . . . . . . . . . . . . . . . . . . . . . . . . . . 203
-   Aliados — vínculo com Asta . . . . . . . . . . . . . . . . . . . . 203
-   Floresta das Bruxas . . . . . . . . . . . . . . . . . . . . . . . . . 203
-   Templo Subaquático . . . . . . . . . . . . . . . . . . . . . . . . . 203
-   Diamond . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 204
-   Diamond — aliados . . . . . . . . . . . . . . . . . . . . . . . . . 204
-   Elfos — aliados . . . . . . . . . . . . . . . . . . . . . . . . . . . 204
-   Elfos — memória histórica . . . . . . . . . . . . . . . . . . . . . 205
-   Clover — memória histórica . . . . . . . . . . . . . . . . . . . . 205
-   Clover — colaboradores supervisionados . . . . . . . . . . . . . . 205
-   Spade — Tríade Negra . . . . . . . . . . . . . . . . . . . . . . . 205
-   Demônios — memória histórica . . . . . . . . . . . . . . . . . . 205
+   Leões Carmesins . . . . . . . . . . . . . . . . . . . . . . . . . . 203
+   Rosa Azul . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 204
+   Louva-a-Deus . . . . . . . . . . . . . . . . . . . . . . . . . . . . 204
+   Cervo Ciano . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 204
+   Pavão Coral . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 204
+   Orca Púrpura . . . . . . . . . . . . . . . . . . . . . . . . . . . . 205
+   Clover — comando central . . . . . . . . . . . . . . . . . . . . . 205
+   Clover — Parlamento Mágico . . . . . . . . . . . . . . . . . . . . 205
+   Clover — Coroa . . . . . . . . . . . . . . . . . . . . . . . . . . . 205
+   Hage — igreja . . . . . . . . . . . . . . . . . . . . . . . . . . . . 206
+   Clover — civis . . . . . . . . . . . . . . . . . . . . . . . . . . . 206
+   Clover — igreja . . . . . . . . . . . . . . . . . . . . . . . . . . . 206
+   Aliados — exilados de Diamond . . . . . . . . . . . . . . . . . . 206
+   Heart . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 206
+   Heart — espíritos . . . . . . . . . . . . . . . . . . . . . . . . . . 207
+   Espíritos — Vento . . . . . . . . . . . . . . . . . . . . . . . . . . 207
+   Espíritos — Fogo . . . . . . . . . . . . . . . . . . . . . . . . . . 207
+   Aliados — vínculo com Asta . . . . . . . . . . . . . . . . . . . . 207
+   Floresta das Bruxas . . . . . . . . . . . . . . . . . . . . . . . . . 207
+   Templo Subaquático . . . . . . . . . . . . . . . . . . . . . . . . . 207
+   Diamond . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 208
+   Diamond — aliados . . . . . . . . . . . . . . . . . . . . . . . . . 208
+   Elfos — aliados . . . . . . . . . . . . . . . . . . . . . . . . . . . 208
+   Elfos — memória histórica . . . . . . . . . . . . . . . . . . . . . 209
+   Clover — memória histórica . . . . . . . . . . . . . . . . . . . . 209
+   Clover — colaboradores supervisionados . . . . . . . . . . . . . . 209
+   Spade — Tríade Negra . . . . . . . . . . . . . . . . . . . . . . . 209
+   Demônios — memória histórica . . . . . . . . . . . . . . . . . . 209
 
 
 
@@ -280,10 +287,10 @@ O que você encontra hoje
 Personagem                     Criação, grimório, cinco
                                                                   especialização e grimório também podem ser consultados no
                                especializações, treino, níveis,   grupo próprio. Aguarde a aprovação do ingresso. Depois, use
-                               patentes e cargos.                 /entrar em Aventuras e aguarde o administrador iniciar a
+                               patentes e cargos.                 /selecionar ID em Aventuras e /iniciar quando sua expedição
 Magias                         104 atributos: 90 jogáveis e 14
-                                                                  missão. /passos e /canais ajudam a encontrar o próximo
-                               referências; 104 afinidades        comando.
+                                                                  chegar ao início da fila. /passos e /canais ajudam a encontrar o
+                               referências; 104 afinidades        próximo comando.
                                individuais voluntárias;
                                condições pertencem às
                                técnicas.
@@ -387,7 +394,7 @@ número.
 
 
                                                                                                       CRIAÇÃO DO PERSONAGEM         7
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -532,7 +539,7 @@ Após criar a ficha, em Fichas ou Páginas do Grimório:
 
 
                                                                                              GRIMÓRIO E ESPECIALIZAÇÕES   9
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
 
 
 
@@ -602,7 +609,7 @@ valem para um número de tentativas, inclusive quando há erro.    Cada marco es
 
 
 10    GRIMÓRIO E ESPECIALIZAÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                      EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                      EDIÇÃO 06/12/2026
 
 
 
@@ -690,7 +697,7 @@ até terminar. A tabela abaixo identifica os IDs anteriores; não    G39        
 
 
                                                                                 GRIMÓRIO E ESPECIALIZAÇÕES   11
-CLOVER • LIVRO DO JOGADOR                                                                               EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                               EDIÇÃO 06/12/2026
 
 
 
@@ -815,7 +822,7 @@ divergência, vale o catálogo.
 
 
                                                                  AFINIDADES INDIVIDUAIS   13
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
 
 
 
@@ -896,7 +903,7 @@ treinamento de um Cavaleiro Mágico.
 
 
 14    AFINIDADES INDIVIDUAIS
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -981,7 +988,7 @@ registradas. Não há uma segunda condição com nome                 perdas e s
 
 
                                                                                                       AFINIDADES INDIVIDUAIS   15
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -1063,7 +1070,7 @@ gera tesouros ou concede imunidade a áreas. Ao acabar, a           sem XP; /afi
 
 
 16    AFINIDADES INDIVIDUAIS
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -1150,7 +1157,7 @@ teleporte.                                                        com confirmaç
 
 
                                                                                                        AFINIDADES INDIVIDUAIS   17
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -1245,7 +1252,7 @@ regras salvas; estas evoluções valem para encontros novos.
 
 
 18    AFINIDADES INDIVIDUAIS
-CLOVER • LIVRO DO JOGADOR                                                 EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                 EDIÇÃO 06/12/2026
 
 
 
@@ -1340,7 +1347,7 @@ concede XP extra de atributo.                                        /usar-espir
 
 
 20    ESPÍRITOS E MENTORIA
-CLOVER • LIVRO DO JOGADOR                                               EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                               EDIÇÃO 06/12/2026
 
 
 
@@ -1448,7 +1455,7 @@ encontro. O domínio acompanha o personagem, cobrindo até          Cada discipl
 
 
 22    CONTROLE DE MANA, KI E ZETTEN
-CLOVER • LIVRO DO JOGADOR                                                         EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -1504,7 +1511,7 @@ aprendidas nem mudam as especializações.
 
 
 24   MAGIAS COMBINADAS
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -1577,7 +1584,7 @@ executor verifica o acerto, e o inimigo pode usar sua reação
 
 
                                                                                                           MAGIAS COMBINADAS       25
-CLOVER • LIVRO DO JOGADOR                                           EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                           EDIÇÃO 06/12/2026
 
 
 
@@ -1750,7 +1757,7 @@ internados não agem. Mana zero não incapacita nem causa         Atacar não en
 
 
 28   COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -1826,14 +1833,13 @@ seu atributo de reação precisa igualar ou superar o atributo
                                                                   consultar opções ou montar uma seleção não gasta HP, mana,
 anunciado. Sem aceleração, admite até um nível inferior. Sem
                                                                   itens, ouro ou sorteios do jogo.
-reação possível, o dano é aplicado automaticamente. Não
-existe prazo automático para responder.
-
-
+reação possível, o dano é aplicado automaticamente. Você tem
+3 minutos para responder. Ao fim do prazo, a reação segue
+como /reagir aceitar, sem defesa.
 
 
                                                                                                  COMBATE E ECONOMIA DE AÇÕES    29
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -1912,7 +1918,7 @@ Nos canais de jogo                                                 deslocamento.
 
 
 30    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -1984,7 +1990,7 @@ HP que o alvo possui.                                            assume quem ent
 
 
                                                                                                COMBATE E ECONOMIA DE AÇÕES    31
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -2037,99 +2043,101 @@ aviso da observação, cada jogador compara sua própria
 percepção passiva a esses resultados. Quem não detectar
                                                                   avanço de sala. Na fila, pode cancelar sua expedição; o
 nenhum inimigo fica surpreendido; detectar ao menos um
-                                                                  administrador também mantém essa permissão. O início
+                                                                  administrador também mantém essa permissão. Quem propôs
 basta para estar atento. Uma entrada frontal não garante
-                                                                  administrativo das quests e a abertura de portais continuam
+                                                                  a expedição pode iniciá-la com /iniciar quando ela estiver na
 perceber uma emboscada. É possível haver indivíduos
-                                                                  restritos aos comandos de administrador. Cada jogador
+                                                                  frente da fila e o canal estiver livre. O despacho tradicional de
 surpreendidos dos dois lados.
-                                                                  controla suas próprias ações e reações.
-Primeiro turno e reações                                          Exemplo: Ana entra primeiro como Cavaleira Júnior e lidera.
-A iniciativa continua usando as regras normais do projeto.        Bia entra com a mesma patente e Ana continua. Carlos entra
-Não existe ataque gratuito antes dela. Cada surpreendido          como Cavaleiro Sênior e assume. Se Carlos cair, Ana
-perde a ação e o movimento de seu primeiro turno e não pode       reassume enquanto ele estiver incapacitado. A liderança atual
-usar esquiva, barreira ou ataque de oportunidade até esse turno   aparece na formação, na fila, na inscrição e no status da
-terminar. Depois disso, suas reações voltam a seguir os custos    atividade.
-e limites normais, inclusive ainda na primeira rodada.            As vantagens abaixo são adaptações da campanha. As chances
-Condições, durações e manutenção continuam avançando;             do sorteio permanecem: três folhas 97,99%, quatro folhas 2%
-surpresa e Selo Arcano presentes na mesma vez são                 e cinco folhas 0,01%. Personagens existentes preservam seu
+                                                                  NPC e a abertura manual de portais são administrativos. Cada
+Primeiro turno e reações                                          jogador controla suas próprias ações e reações.
+A iniciativa continua usando as regras normais do projeto.        Exemplo: Ana entra primeiro como Cavaleira Júnior e lidera.
+Não existe ataque gratuito antes dela. Cada surpreendido          Bia entra com a mesma patente e Ana continua. Carlos entra
+perde a ação e o movimento de seu primeiro turno e não pode       como Cavaleiro Sênior e assume. Se Carlos cair, Ana
+usar esquiva, barreira ou ataque de oportunidade até esse turno   reassume enquanto ele estiver incapacitado. A liderança atual
+terminar. Depois disso, suas reações voltam a seguir os custos    aparece na formação, na fila, na inscrição e no status da
+e limites normais, inclusive ainda na primeira rodada.            atividade.
+Condições, durações e manutenção continuam avançando;             As vantagens abaixo são adaptações da campanha. As chances
+surpresa e Selo Arcano presentes na mesma vez são                 do sorteio permanecem: três folhas 97,99%, quatro folhas 2%
 consumidos juntos, sem criar dois turnos perdidos.
 
 
 32    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
 
-resultado e recebem as vantagens nos novos combates. Uma           Preparar não gasta ação, HP ou mana. /transgressao
-atividade já iniciada mantém suas regras. As folhas de cada        cancelar desfaz a preparação. O pagamento ocorre somente
-participante e seus limites são registrados no encontro.           na execução válida da técnica; alvo inválido, recarga ou
-                                                                   recurso insuficiente não gastam o uso. Errar depois de
-Quatro folhas: eficiência e sorte                                  executar consome os custos normais e o sacrifício. Técnicas
-Eficiência excepcional: técnicas usadas com /usar ID ALVO          somente de movimento, controle ou redução percentual não
-custam 10% menos mana, arredondando o custo final para             recebem potência nem consomem a preparação.
-cima. Uma técnica de 125 mana custa 113; uma de 200 custa          Exemplo: uma técnica com base 400 passa a 440 normalmente
-180. Custos zero continuam zero. O desconto não vale para          ou 600 com Transgressão. Depois são aplicados os demais
-ataques comuns pelo /acao, barreiras de reação, Ki, controle       bônus, críticos, defesas e proteções. Não há soma de +10% e
-de mana, afinidades, espíritos ou itens. Repasses e restituições   +50%. Quantidade de alvos, cargas, alcance, deslocamento,
-de mana respeitam o custo efetivamente pago e não criam            duração, resistências e limites de recuperação continuam
-mana líquida por causa do desconto.                                iguais. Reduções percentuais e bônus de acerto/defesa não são
-Sorte do Escolhido: uma vez por atividade, depois de um            multiplicados.
-ataque próprio errar, o sistema oferece uma decisão pelo
-/menu:                                                             Uso na atividade
-                                                                   As vantagens funcionam em novos combates de aventuras,
-• /sorte usar: consome a sorte e gera uma nova rolagem, cujo
-                                                                   quests, atividades de festival e Arena, além das masmorras.
-resultado é obrigatório, mesmo se for pior.
-                                                                   Missões sem combate continuam usando suas ações de
-• /sorte manter: confirma o erro original e preserva a sorte       objetivo. Os menus oferecem as ativações disponíveis;
-para outra tentativa.                                              /grimorio e /magia explicam as vantagens.
-
-A resolução interrompida e seus custos são confirmados juntos      Uma masmorra inteira conta como uma atividade: avançar
-após a escolha. Não é um novo ataque: não gasta outra ação         de sala não devolve Sorte ou Transgressão. Restaurar recursos,
-nem cobra a mesma mana, Av ou recarga duas vezes. Outros           consultar o menu ou reiniciar a conexão também não renova
-comandos de ação ficam bloqueados enquanto a decisão               seus usos. O grimório de três folhas mantém as regras comuns.
-estiver pendente; consultas continuam disponíveis. Na Arena,
-se a decisão surgiu ao resolver a esquiva do adversário, os        Estudos proibidos e acesso aos pactos
-custos da declaração anterior já paga permanecem; somente a        Qualquer personagem pode consultar /estudo-proibido em
-resolução aguardava confirmação.                                   Fichas, Grimório ou Aventuras, inclusive com três ou quatro
-Se a esquiva tiver causado o erro, os dois dados são refeitos e    folhas. A trilha acompanha evidências de seu histórico real:
-continua valendo o menor. Se o erro original ocorreu antes de      1. Concluir e ser elegível em uma missão de investigação,
-uma possível reação, o novo acerto ainda permite as reações        como O02.
-normais do alvo. Críticos e falhas críticas consideram o
-resultado final. Ataques de área preservam as demais rolagens      2. Depois, concluir e ser elegível em uma missão de
-e repetem somente o ataque escolhido; o custo da técnica           resgate/escolta, como O03.
-continua único.                                                    3. Com as evidências, relíquia e nível, preparar e disputar o
-Se as condições mudarem durante a decisão, a nova rolagem          ritual de amarração conforme a seção de contratos
-fica indisponível; /sorte manter tenta resolver a mesma ação       demoníacos.
-com os dados originais e as validações atuais. A espera, a         Missões canceladas, derrotas e participação sem elegibilidade
-reconexão e a repetição de comandos não concedem sorte             não cumprem as etapas. Os estudos não dão pacto
-extra.                                                             automaticamente: o contrato exige a relíquia, o preparo, a
-                                                                   vitória no ritual e o aceite dos termos. A quinta folha não
-Cinco folhas: potência e Transgressão                              substitui essas etapas nem concede Antimagia.
-Potência proibida: +10% na base do dano mágico, cura de            Grimórios de três, quatro e cinco folhas podem buscar
-HP e escudos com valor de HP das técnicas do grimório.             contratos. Folhas raras conservam suas vantagens próprias e
-Também vale para os valores de restauração gradual e resposta
+e cinco folhas 0,01%. Personagens existentes preservam seu         Preparar não gasta ação, HP ou mana. /transgressao
+resultado e recebem as vantagens nos novos combates. Uma           cancelar desfaz a preparação. O pagamento ocorre somente
+atividade já iniciada mantém suas regras. As folhas de cada        na execução válida da técnica; alvo inválido, recarga ou
+participante e seus limites são registrados no encontro.           recurso insuficiente não gastam o uso. Errar depois de
+                                                                   executar consome os custos normais e o sacrifício. Técnicas
+Quatro folhas: eficiência e sorte                                  somente de movimento, controle ou redução percentual não
+Eficiência excepcional: técnicas usadas com /usar ID ALVO          recebem potência nem consomem a preparação.
+custam 10% menos mana, arredondando o custo final para             Exemplo: uma técnica com base 400 passa a 440 normalmente
+cima. Uma técnica de 125 mana custa 113; uma de 200 custa          ou 600 com Transgressão. Depois são aplicados os demais
+180. Custos zero continuam zero. O desconto não vale para          bônus, críticos, defesas e proteções. Não há soma de +10% e
+ataques comuns pelo /acao, barreiras de reação, Ki, controle       +50%. Quantidade de alvos, cargas, alcance, deslocamento,
+de mana, afinidades, espíritos ou itens. Repasses e restituições   duração, resistências e limites de recuperação continuam
+de mana respeitam o custo efetivamente pago e não criam            iguais. Reduções percentuais e bônus de acerto/defesa não são
+mana líquida por causa do desconto.                                multiplicados.
+Sorte do Escolhido: uma vez por atividade, depois de um
+ataque próprio errar, o sistema oferece uma decisão pelo           Uso na atividade
+/menu:                                                             As vantagens funcionam em novos combates de aventuras,
+• /sorte usar: consome a sorte e gera uma nova rolagem, cujo       quests, atividades de festival e Arena, além das masmorras.
+resultado é obrigatório, mesmo se for pior.                        Missões sem combate continuam usando suas ações de
+                                                                   objetivo. Os menus oferecem as ativações disponíveis;
+• /sorte manter: confirma o erro original e preserva a sorte       /grimorio e /magia explicam as vantagens.
+para outra tentativa.
+                                                                   Uma masmorra inteira conta como uma atividade: avançar
+A resolução interrompida e seus custos são confirmados juntos      de sala não devolve Sorte ou Transgressão. Restaurar recursos,
+após a escolha. Não é um novo ataque: não gasta outra ação         consultar o menu ou reiniciar a conexão também não renova
+nem cobra a mesma mana, Av ou recarga duas vezes. Outros           seus usos. O grimório de três folhas mantém as regras comuns.
+comandos de ação ficam bloqueados enquanto a decisão
+estiver pendente; consultas continuam disponíveis. Na Arena,       Estudos proibidos e acesso aos pactos
+se a decisão surgiu ao resolver a esquiva do adversário, os        Qualquer personagem pode consultar /estudo-proibido em
+custos da declaração anterior já paga permanecem; somente a        Fichas, Grimório ou Aventuras, inclusive com três ou quatro
+resolução aguardava confirmação.                                   folhas. A trilha acompanha evidências de seu histórico real:
+Se a esquiva tiver causado o erro, os dois dados são refeitos e    1. Concluir e ser elegível em uma missão de investigação,
+continua valendo o menor. Se o erro original ocorreu antes de      como O02.
+uma possível reação, o novo acerto ainda permite as reações
+normais do alvo. Críticos e falhas críticas consideram o           2. Depois, concluir e ser elegível em uma missão de
+resultado final. Ataques de área preservam as demais rolagens      resgate/escolta, como O03.
+e repetem somente o ataque escolhido; o custo da técnica           3. Com as evidências, relíquia e nível, preparar e disputar o
+continua único.                                                    ritual de amarração conforme a seção de contratos
+Se as condições mudarem durante a decisão, a nova rolagem          demoníacos.
+fica indisponível; /sorte manter tenta resolver a mesma ação       Missões canceladas, derrotas e participação sem elegibilidade
+com os dados originais e as validações atuais. A espera, a         não cumprem as etapas. Os estudos não dão pacto
+reconexão e a repetição de comandos não concedem sorte             automaticamente: o contrato exige a relíquia, o preparo, a
+extra.                                                             vitória no ritual e o aceite dos termos. A quinta folha não
+                                                                   substitui essas etapas nem concede Antimagia.
+Cinco folhas: potência e Transgressão
+                                                                   Grimórios de três, quatro e cinco folhas podem buscar
+Potência proibida: +10% na base do dano mágico, cura de            contratos. Folhas raras conservam suas vantagens próprias e
+HP e escudos com valor de HP das técnicas do grimório.
                                                                    não concedem entidade ou Antimagia automaticamente. As
-vital. Não aumenta atributos, máximo de HP/mana, dano de           regras numéricas, entidades e caçadas desta seção são
-arma, venenos/propriedades independentes, restituição de
+Também vale para os valores de restauração gradual e resposta
+                                                                   regras numéricas, entidades e caçadas desta seção são
+vital. Não aumenta atributos, máximo de HP/mana, dano de
                                                                    adaptações da campanha, não valores oficiais da obra.
-mana ou bônus percentuais.
-                                                                   A referência narrativa é o ritual de amarração, que usa uma
-Transgressão: durante o próprio turno, com ação principal          ligação com a entidade, como uma relíquia, para invocá-la e
-livre, use /transgressao preparar. A próxima técnica apta          confrontá-la. Contratar e alojar um demônio em um grimório
-recebe +50% de base no lugar dos +10%, pagando sua mana            de cinco folhas são situações diferentes. Referências: ritual no
-normal e sacrificando 10% do HP máximo, arredondado para           capítulo 266, ritual e relíquia no capítulo 286 e escalões dos
-cima. É necessário ter mais HP que o sacrifício: não pode          demônios. A apresentação destes escalões pode antecipar
-levar a zero. Um uso por atividade. O custo não é ataque           informações do mangá posteriores ao anime de 170 episódios.
+arma, venenos/propriedades independentes, restituição de
+mana ou bônus percentuais.                                         A referência narrativa é o ritual de amarração, que usa uma
+                                                                   ligação com a entidade, como uma relíquia, para invocá-la e
+Transgressão: durante o próprio turno, com ação principal          confrontá-la. Contratar e alojar um demônio em um grimório
+livre, use /transgressao preparar. A próxima técnica apta
+                                                                   de cinco folhas são situações diferentes. Referências: ritual no
+recebe +50% de base no lugar dos +10%, pagando sua mana            capítulo 266, ritual e relíquia no capítulo 286 e escalões dos
+normal e sacrificando 10% do HP máximo, arredondado para           demônios. A apresentação destes escalões pode antecipar
+cima. É necessário ter mais HP que o sacrifício: não pode
+                                                                   informações do mangá posteriores ao anime de 170 episódios.
+levar a zero. Um uso por atividade. O custo não é ataque
 inimigo e não aciona retaliação, barreira ou recuperação por
 sofrer dano.
 
 
-
                                                                                                  COMBATE E ECONOMIA DE AÇÕES    33
-CLOVER • LIVRO DO JOGADOR                                       EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                       EDIÇÃO 06/12/2026
 
 
 
@@ -2147,7 +2155,7 @@ demoníaca.
 
 
 34    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 06/12/2026
 
 
 
@@ -2227,7 +2235,7 @@ substituem nenhuma etapa.
 
 
                                                                                                      COMBATE E ECONOMIA DE AÇÕES    35
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -2296,7 +2304,7 @@ do poder da entidade.
 
 
 36    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
 
 
 
@@ -2363,7 +2371,7 @@ declarado que errou. Entidade original da campanha.              que acrescenta 
 
 
                                                                                               COMBATE E ECONOMIA DE AÇÕES    37
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -2424,7 +2432,7 @@ declarado que errou. Entidade original da campanha.              dano/escudo das
 
 
 38    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -2485,7 +2493,7 @@ declarado que errou. Entidade original da campanha.              folhas, nem Tra
 
 
                                                                                               COMBATE E ECONOMIA DE AÇÕES     39
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -2563,7 +2571,7 @@ preparação não respondem por uma identificação adivinhada.       registra h
 
 
 40    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                             EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                             EDIÇÃO 06/12/2026
 
 
 
@@ -2645,7 +2653,7 @@ adaptações da campanha.                                                       
 
 
                                                                                     COMBATE E ECONOMIA DE AÇÕES        41
-CLOVER • LIVRO DO JOGADOR                                        EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                        EDIÇÃO 06/12/2026
 
 
 
@@ -2716,7 +2724,7 @@ consequência básica independentemente da fonte. O catálogo
 
 
 42    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                 EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                 EDIÇÃO 06/12/2026
 
 
 
@@ -2803,7 +2811,7 @@ consequência básica independentemente da fonte. O catálogo
 
 
                                                                          COMBATE E ECONOMIA DE AÇÕES    43
-CLOVER • LIVRO DO JOGADOR                                                               EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                               EDIÇÃO 06/12/2026
 
 
 
@@ -2890,7 +2898,7 @@ consequência básica independentemente da fonte. O catálogo
 
 
 44    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                              EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                              EDIÇÃO 06/12/2026
 
 
 
@@ -2978,7 +2986,7 @@ consequência básica independentemente da fonte. O catálogo
 
 
                                                                       COMBATE E ECONOMIA DE AÇÕES      45
-CLOVER • LIVRO DO JOGADOR                                                            EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                            EDIÇÃO 06/12/2026
 
 
 
@@ -3066,7 +3074,7 @@ consequência básica independentemente da fonte. O catálogo
 
 
 46    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -3142,7 +3150,7 @@ continuar.
 
 
                                                                                                COMBATE E ECONOMIA DE AÇÕES     47
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -3235,10 +3243,12 @@ ID. Ninguém pode aceitar por outro jogador. Silêncio não é
 aceite.
 
 Ausência e pausa
-Ausência não executa ações, não aceita dano e não gasta
-recursos automaticamente. O turno e a reação pendente
-permanecem. Consulte o resumo ao voltar; não repita ataques
-para tentar recuperar uma resposta que demorou.
+Em combate e em objetivos por turno, o prazo é de 3 minutos.
+O turno avança ao fim do prazo, inclusive se você já agiu e
+esqueceu /fim. Consultar /status não reinicia o prazo. Uma
+reação pendente expira em 3 minutos e segue como /reagir
+aceitar, sem defesa. Uma pausa suspende a contagem.
+Consulte o resumo ao voltar.
 
 
 
@@ -3262,10 +3272,13 @@ Formação, portais, exploração, combate e recompensas.
                                                          substituindo E001 pelo código recebido. /fila mostra o
                                                          encontro ativo e os próximos grupos. Antes do início, /sair
                                                          deixa sua expedição; o próximo integrante assume se o líder
-                                                         sair. O administrador inicia um encontro livre ou contrato. Há
-                                                         um encontro ativo nesse grupo; a masmorra possui seu próprio
-                                                         encontro, mas o mesmo jogador não pode participar de ambos
-                                                         ao mesmo tempo.
+                                                         sair. Quem propôs a expedição pode usar /iniciar CÓDIGO
+                                                         quando ela estiver em primeiro lugar, o canal estiver livre e os
+                                                         requisitos forem atendidos. Contratos despachados por um
+                                                         NPC usam a formação separada de /entrar tradicional, com
+                                                         início administrativo. Há um encontro ativo nesse grupo; a
+                                                         masmorra possui seu próprio encontro, mas o mesmo jogador
+                                                         não pode participar de ambos ao mesmo tempo.
                                                          Encontros aceitam de um a oito jogadores, conforme os
                                                          requisitos. O desafio considera fichas reais; HP, dano e
                                                          inimigos são fixados ao iniciar. A dificuldade é uma
@@ -3293,18 +3306,16 @@ Formação, portais, exploração, combate e recompensas.
                                                          Sua expedição na fila
                                                          Jogadores livres podem organizar a próxima expedição
                                                          enquanto outro grupo está em missão. Cada jogador participa
-                                                         de uma única expedição na fila e só confirma a si mesmo. O
-                                                         administrador usa /iniciar quando o canal estiver livre para
-                                                         começar o primeiro grupo. Todos os requisitos são conferidos
-                                                         novamente; a fila não reserva HP, mana ou recursos. Não há
-                                                         início automático nem passagem automática à frente de um
-                                                         grupo com pendências.
-
-
+                                                         de uma única expedição na fila e só confirma a si mesmo.
+                                                         Quem propôs a primeira expedição ou um administrador pode
+                                                         usar /iniciar quando o canal estiver livre. Todos os requisitos
+                                                         são conferidos novamente; a fila não reserva HP, mana ou
+                                                         recursos. Não há início automático nem passagem automática
+                                                         à frente de um grupo com pendências.
 
 
 50   AVENTURAS E MASMORRAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -3380,7 +3391,7 @@ desistência dessa inscrição.                                      novo retroa
 
 
                                                                                                         AVENTURAS E MASMORRAS    51
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 28/11/2026
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
 
 
 
@@ -3431,21 +3442,71 @@ objetivos, com resultados recentes e estados explícitos.        edição seguin
                                                                 repeti-la.
 • /quests diarias: edições atuais dos 21 modelos de operação
 diária.
+                                                                Estudos Proibidos
 • /quests historico: execuções recentes e seus resultados;
+                                                                Em Aventuras e Quests, abra /menu e escolha Estudos
 não confundir o ID público da edição com o ID da execução
+                                                                Proibidos para consultar seu progresso e a fila. Envie
 usado nas provas administrativas.
-• /quest ID: definição, requisitos, recompensa e estado
-daquela edição. Uma edição finalizada indica o próximo ID.
-
-Exemplo
-1. O grupo conclui Q01 — Patrulha de Hage.
+                                                                /selecionar O02 para escolher a edição disponível de Rastro
+• /quest ID: definição, requisitos, recompensa e estado         dos Saqueadores. Use /iniciar CÓDIGO quando a expedição
+daquela edição. Uma edição finalizada indica o próximo ID.      for a primeira da fila e o canal estiver livre.
+                                                                Reúna as três pistas e feche o acordo para concluir a
+Exemplo                                                         investigação. Sucesso parcial pode premiar a missão, mas
+1. O grupo conclui Q01 — Patrulha de Hage.                      deixa o estudo pendente. Se precisar refazer, /selecionar O02
+                                                                procura a edição renovada. Depois de concluir a investigação,
 2. A resposta informa que Q01 foi finalizada e apresenta
+                                                                use /selecionar O03 para Caravana Perdida. Resgate as
 Q01-N000002.
-3. O mural mostra a nova situação, por exemplo uma patrulha
+                                                                testemunhas e complete a escolta. /estudo-proibido mostra o
+3. O mural mostra a nova situação, por exemplo uma patrulha     progresso e os requisitos do ritual.
 contra saqueadores em outra rota.
 
 
 52    AVENTURAS E MASMORRAS
+CLOVER • LIVRO DO JOGADOR                                                      EDIÇÃO 06/12/2026
+
+
+
+
+Masmorra Demoníaca
+Nos Portões da Masmorra, o portal demoníaco tem 10% de
+chance por tentativa automática às 10h, 14h, 16h e 20h de São
+Paulo, quando o canal está livre. A chance do portal normal
+continua a mesma. A inscrição dura cinco minutos após a
+entrega do aviso. Para aceitar o risco, cada jogador envia /start
+aceitar.
+A dificuldade fica oculta. A expedição tem três salas, com
+chefe na última, e pode encontrar demônios de escalão
+inferior a supremo. Cair a 0 HP causa a perda permanente da
+ficha, mesmo que o grupo vença. A conta pode criar outro
+personagem de nível 1 com /criar em Fichas e Esquadrões.
+A ficha perdida é arquivada e o personagem vira um
+receptáculo. Em futuras masmorras demoníacas, um
+receptáculo pode aparecer na sala final ao lado do chefe. Ele
+pode usar técnicas do antigo grimório e poderes do demônio
+que o possuiu. Sua fala combina traços da ficha original e da
+entidade.
+A vitória final concede 4 a 6 vezes o XP e os ouros da base,
+além de tesouros como equipamentos e consumíveis. Há uma
+rolagem de relíquia para a expedição. Quando cai, ela é
+vinculada a um sobrevivente elegível sorteado.
+ Resultado                      Chance
+
+ Relíquia inferior              35%
+
+ Relíquia intermediária         20%
+
+ Relíquia superior              10%
+
+ Relíquia suprema               5%
+
+ Sem relíquia                   30%
+
+
+
+
+                                                                    AVENTURAS E MASMORRAS    53
 CAPÍTULO 12
 
 
@@ -3513,8 +3574,8 @@ opcional: sucesso completo com integridade mínima de 70.
 
 
 
-                                                                                                       MISSÕES DE OBJETIVOS   53
-CLOVER • LIVRO DO JOGADOR                                                                               EDIÇÃO 28/11/2026
+54    MISSÕES DE OBJETIVOS
+CLOVER • LIVRO DO JOGADOR                                                                                EDIÇÃO 06/12/2026
 
 
 
@@ -3547,7 +3608,7 @@ redistribuir cotas de esquadrões sem representante elegível.
 
 
 
-54    MISSÕES DE OBJETIVOS
+                                                                                                MISSÕES DE OBJETIVOS   55
 CAPÍTULO 13
 
 
@@ -3616,7 +3677,7 @@ oferta anterior. A taxa não é prêmio do vencedor.
 
 
 
-                                                                                                         ARENA DE DUELOS   55
+56    ARENA DE DUELOS
 CAPÍTULO 14
 
 
@@ -3671,7 +3732,7 @@ no próximo comando elegível.
 
 
 
-56    FERIMENTOS E CONSEQUÊNCIAS
+                                                                                              FERIMENTOS E CONSEQUÊNCIAS   57
 CAPÍTULO 15
 
 
@@ -3704,27 +3765,27 @@ soma cada ganho ao máximo anterior.
 
 
 
-                                                                 TREINAMENTO, EVOLUÇÃO E CARREIRA   57
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+58    TREINAMENTO, EVOLUÇÃO E CARREIRA
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
 
- NV                Dano ganho                         Dano acumulado                             Mana ganha
+ NV               Dano ganho                          Dano acumulado                             Mana ganha
 
- 5                 +100                               +100                                       +150
+ 5                +100                                +100                                       +150
 
- 15                +200                               +300                                       +250
+ 15               +200                                +300                                       +250
 
- 25                +300                               +600                                       +350
+ 25               +300                                +600                                       +350
 
- 45                +400                               +1000                                      +450
+ 45               +400                                +1000                                      +450
 
- 75                +500                               +1500                                      +550
+ 75               +500                                +1500                                      +550
 
- 85                +650                               +2150                                      +750
+ 85               +650                                +2150                                      +750
 
- 100               +0                                 +2150                                      +100
+ 100              +0                                  +2150                                      +100
 
 
 
@@ -3787,9 +3848,8 @@ Um dos especialistas disponíveis em Inteligência, como Julius      O máximo �
 Novachrono ou Nozel Silva, confirma e apresenta um                 custo e conserva o excedente. Cada sessão concluída soma só 1
                                                                    XP. Iniciar o comando ainda não concede o ponto. Treinar não
 
-
-58      TREINAMENTO, EVOLUÇÃO E CARREIRA
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+                                                                                            TREINAMENTO, EVOLUÇÃO E CARREIRA   59
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -3818,39 +3878,39 @@ personagem, continua precisando do XP de missão indicado
 em /perfil.
                                                                   O sistema usa os novos valores automaticamente; não existe
 Qual atributo devo treinar?                                       um comando para ativar o atributo treinado. Por exemplo,
- Letra         Atributo         Onde o valor é usado
+ Letra         Atributo          Onde o valor é usado
                                                                   com os demais dados iguais, P de 1 para 2 acrescenta +1 ao
                                                                   bônus de ataque mágico, +100 ao dano bruto do projétil
- F             Força            Bônus de acerto e dano dos        comum e +50 ao básico mágico. Técnicas próprias usam seus
-                                ataques físicos.
+ F             Força             Bônus de acerto e dano dos       comum e +50 ao básico mágico. Técnicas próprias usam seus
+                                 ataques físicos.
                                                                   multiplicadores e limites normais.
- D             Destreza         Defesa física, iniciativa,
-                                movimento e recursos ligados
+ D             Destreza          Defesa física, iniciativa,
+                                 movimento e recursos ligados
                                                                   Ganhar 1 XP de treino sem completar a faixa ainda não muda
-                                à esquiva.                        esses valores. Treino também não ignora a defesa do inimigo,
+                                 à esquiva.                       esses valores. Treino também não ignora a defesa do inimigo,
                                                                   a recarga, o custo de mana ou a regra de uma ação principal
- V             Vigor            Redução de dano recebido e
+ V             Vigor             Redução de dano recebido e
                                                                   por turno.
-                                resistências que usam Vigor.
-                                Não aumenta HP máximo
-                                diretamente.                      Outros exemplos de comando
- P             Poder mágico     Bônus de acerto e dano
+                                 resistências que usam Vigor.
+                                 Não aumenta HP máximo
+                                 diretamente.                     Outros exemplos de comando
+ P             Poder mágico      Bônus de acerto e dano
                                                                   Envie apenas o treino que escolheu, respeitando o total de dois
-                                mágico; também entra nas          por dia. Os exemplos abaixo não são uma sequência para
-                                fórmulas de certas proteções,     executar inteira no mesmo dia.
-                                curas e controles aprendidos.
-                                Não libera essas técnicas           COMANDOS
-                                sozinho.
+                                 mágico; também entra nas         por dia. Os exemplos abaixo não são uma sequência para
+                                 fórmulas de certas proteções,    executar inteira no mesmo dia.
+                                 curas e controles aprendidos.
+                                 Não libera essas técnicas          COMANDOS
+                                 sozinho.
                                                                     /treinar F Pratico golpes controlados contra um alvo
- I             Inteligência     Defesa mágica, investigação         resistente, ajustando a postura e a força aplicada em
-                                na exploração e recursos            cada movimento.
-                                ligados à barreira. Também é
-                                requisito do despertar arcano.
+ I             Inteligência      Defesa mágica, investigação        resistente, ajustando a postura e a força aplicada em
+                                 na exploração e recursos           cada movimento.
+                                 ligados à barreira. Também é
+                                 requisito do despertar arcano.
                                                                     COMANDOS
- M             Mana             Reserva de mana: cada ponto
-                                de M acrescenta 100 à mana          /treinar I Estudo padrões de circulação de mana e
-                                máxima e atual. Não aumenta         pratico a leitura dos sinais mágicos para reconhecer
-                                o dano diretamente.                 ameaças com cuidado.
+ M             Mana              Reserva de mana: cada ponto
+                                 de M acrescenta 100 à mana         /treinar I Estudo padrões de circulação de mana e
+                                 máxima e atual. Não aumenta        pratico a leitura dos sinais mágicos para reconhecer
+                                 o dano diretamente.                ameaças com cuidado.
 
 
 Para um mago ofensivo, P pode ser uma escolha útil; I
@@ -3872,90 +3932,90 @@ encontro com um personagem em treino na formação.
 
 
 
-                                                                                           TREINAMENTO, EVOLUÇÃO E CARREIRA    59
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+60    TREINAMENTO, EVOLUÇÃO E CARREIRA
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
 
-Não confunda XP de treino com XP de missão. Uma ficha               Patente        NV mínimo      Méritos
+Não confunda XP de treino com XP de missão. Uma ficha              Patente        NV mínimo      Méritos
 pode ter XP de missão 1/3 para o próximo nível e, ao mesmo
-                                                                    Intermediári   21             75
-tempo, Poder 1 com treino 4/5 para o próximo ponto de               o — 5ª
-Poder.                                                              classe
+                                                                   Intermediári   21             75
+tempo, Poder 1 com treino 4/5 para o próximo ponto de              o — 5ª
+Poder.                                                             classe
 
-Quando não posso treinar?                                           Intermediári   25             100
-                                                                    o — 4ª
-Treinos são bloqueados durante participação em encontro             classe
+Quando não posso treinar?                                          Intermediári   25             100
+                                                                   o — 4ª
+Treinos são bloqueados durante participação em encontro            classe
 ativo e depois da inscrição em uma masmorra, inclusive
-                                                                    Intermediári   29             130
-enquanto o portal ainda reúne jogadores. Estar morto ou             o — 3ª
-internado também impede o uso, conforme o bloqueio clínico.         classe
+                                                                   Intermediári   29             130
+enquanto o portal ainda reúne jogadores. Estar morto ou            o — 3ª
+internado também impede o uso, conforme o bloqueio clínico.        classe
 Enviar treino em outro grupo, ultrapassar o limite diário, usar
-                                                                    Intermediári   33             160
-descrição curta ou escolher atributo já em 5 não concede XP.        o — 2ª
-                                                                    classe
+                                                                   Intermediári   33             160
+descrição curta ou escolher atributo já em 5 não concede XP.       o — 2ª
+                                                                   classe
 Quatro usos diferentes da palavra treino
-                                                                    Intermediári   37             200
- Nome          Comando ou        O que faz                          o — 1ª
-               origem                                               classe
- Treino de     /treinar          Uma hora ocupado; +1 XP ao         Sênior — 5ª    41             250
- atributo      LETRA             concluir; dois inícios diários.    classe
+                                                                   Intermediári   37             200
+ Nome          Comando ou       O que faz                          o — 1ª
+               origem                                              classe
+ Treino de     /treinar         Uma hora ocupado; +1 XP ao         Sênior — 5ª    41             250
+ atributo      LETRA            concluir; dois inícios diários.    classe
                descrição, em
-               Fichas                                               Sênior — 4ª    47             310
-                                                                    classe
- Bônus de      Automático,       Bônus derivado do nível: +2
- treinamento   sem comando       nos níveis 1–20, +3 em 21–40,      Sênior — 3ª    53             380
- por nível                       +4 em 41–60, +5 em 61–80 e         classe
-                                 +6 em 81–100. Entra nos
-                                 testes previstos.                  Sênior — 2ª    59             460
-                                                                    classe
- Treino        /treino-arcan     Após descoberta validada,
- arcano        o descrição,      registra um dos três dias          Sênior — 1ª    65             550
-               em Fichas         distintos necessários à saga       classe
-                                 arcana. Não concede XP de
-                                 atributo.                          Grande         71             700
-                                                                    Cavaleiro
- Treino        /treino-espir     Exige contrato; soma até +1        Mágico
- espiritual    itual             de sintonia por dia, sujeito aos
-               descrição, em     limites de sintonia. Não
-               Fichas            concede XP de atributo.
-                                                                    A missão usada como prova precisa ter nível mínimo de pelo
-                                                                    menos a metade inteira do nível exigido para a patente, com
-São contadores diferentes. Fazer /treinar P não conta como          mínimo 1. Cada prova exige vitória elegível, sem fuga, e não
-um dia de treino arcano, não desenvolve o contrato espiritual e     pode ter sido usada em outra promoção. Consulte os IDs
-não aumenta o bônus automático de treinamento. Os treinos           recentes em /carreira.
-especiais conservam seus próprios requisitos e validações;          Operações de nível mínimo 10 exigem Júnior 5ª; 30,
-consulte as seções de Arcano e Espíritos.                           Intermediário 5ª; 50, Sênior 5ª; 75, Grande Cavaleiro.
-                                                                    Cumprir o nível sozinho não ignora a patente.
+               Fichas                                              Sênior — 4ª    47             310
+                                                                   classe
+ Bônus de      Automático,      Bônus derivado do nível: +2
+ treinamento   sem comando      nos níveis 1–20, +3 em 21–40,      Sênior — 3ª    53             380
+ por nível                      +4 em 41–60, +5 em 61–80 e         classe
+                                +6 em 81–100. Entra nos
+                                testes previstos.                  Sênior — 2ª    59             460
+                                                                   classe
+ Treino        /treino-arcan    Após descoberta validada,
+ arcano        o descrição,     registra um dos três dias          Sênior — 1ª    65             550
+               em Fichas        distintos necessários à saga       classe
+                                arcana. Não concede XP de
+                                atributo.                          Grande         71             700
+                                                                   Cavaleiro
+ Treino        /treino-espir    Exige contrato; soma até +1        Mágico
+ espiritual    itual            de sintonia por dia, sujeito aos
+               descrição, em    limites de sintonia. Não
+               Fichas           concede XP de atributo.
+                                                                   A missão usada como prova precisa ter nível mínimo de pelo
+                                                                   menos a metade inteira do nível exigido para a patente, com
+São contadores diferentes. Fazer /treinar P não conta como         mínimo 1. Cada prova exige vitória elegível, sem fuga, e não
+um dia de treino arcano, não desenvolve o contrato espiritual e    pode ter sido usada em outra promoção. Consulte os IDs
+não aumenta o bônus automático de treinamento. Os treinos          recentes em /carreira.
+especiais conservam seus próprios requisitos e validações;         Operações de nível mínimo 10 exigem Júnior 5ª; 30,
+consulte as seções de Arcano e Espíritos.                          Intermediário 5ª; 50, Sênior 5ª; 75, Grande Cavaleiro.
+                                                                   Cumprir o nível sozinho não ignora a patente.
 Patente não é nível
 A promoção exige nível, méritos pessoais acumulados,
-                                                                    Capitão, vice e Rei Mago
-esquadrão aprovado e prova de missão validada pelo                  Vice exige NV65, Sênior 1ª, 550 méritos e prova de missão
-administrador. Méritos não são gastos. Você avança uma              NV40+. Capitão exige NV71, Grande Cavaleiro, 700 méritos
-classe por vez usando /promover, após a validação.                  e prova NV40+. Ambos dependem de nomeação e vaga no
-                                                                    próprio esquadrão.
- Patente       NV mínimo         Méritos
-                                                                    Rei Mago exige NV100, Grande Cavaleiro, 1.500 méritos, ser
- Aprendiz      1                 0
-                                                                    capitão, saga de sucessão, três vitórias em missões NV41+,
- Júnior — 5ª   2                 2                                  prova NV90+ e vaga no cargo único. A sucessão tem etapa
- classe                                                             narrativa validada a partir de NV91, com 1.000 méritos e
- Júnior — 4ª   6                 10                                 prova NV90+.
+                                                                   Capitão, vice e Rei Mago
+esquadrão aprovado e prova de missão validada pelo                 Vice exige NV65, Sênior 1ª, 550 méritos e prova de missão
+administrador. Méritos não são gastos. Você avança uma             NV40+. Capitão exige NV71, Grande Cavaleiro, 700 méritos
+classe por vez usando /promover, após a validação.                 e prova NV40+. Ambos dependem de nomeação e vaga no
+                                                                   próprio esquadrão.
+ Patente       NV mínimo        Méritos
+                                                                   Rei Mago exige NV100, Grande Cavaleiro, 1.500 méritos, ser
+ Aprendiz      1                0
+                                                                   capitão, saga de sucessão, três vitórias em missões NV41+,
+ Júnior — 5ª   2                2                                  prova NV90+ e vaga no cargo único. A sucessão tem etapa
+ classe                                                            narrativa validada a partir de NV91, com 1.000 méritos e
+ Júnior — 4ª   6                10                                 prova NV90+.
  classe
-                                                                    Os cargos permitem registrar ordens de esquadrão ou de reino
- Júnior — 3ª   10                20                                 e alteram o salário. Não concedem dano, itens livres ou
- classe                                                             administração do sistema. Uma nomeação superior libera o
- Júnior — 2ª   14                35                                 posto anterior. Não há transferência, demissão ou
- classe                                                             rebaixamento automático de cargos.
- Júnior — 1ª   18                50
+                                                                   Os cargos permitem registrar ordens de esquadrão ou de reino
+ Júnior — 3ª   10               20                                 e alteram o salário. Não concedem dano, itens livres ou
+ classe                                                            administração do sistema. Uma nomeação superior libera o
+ Júnior — 2ª   14               35                                 posto anterior. Não há transferência, demissão ou
+ classe                                                            rebaixamento automático de cargos.
+ Júnior — 1ª   18               50
  classe
 
 
 
 
-60    TREINAMENTO, EVOLUÇÃO E CARREIRA
-CLOVER • LIVRO DO JOGADOR                                                              EDIÇÃO 28/11/2026
+                                                                                           TREINAMENTO, EVOLUÇÃO E CARREIRA   61
+CLOVER • LIVRO DO JOGADOR                                         EDIÇÃO 06/12/2026
 
 
 
@@ -3965,25 +4025,25 @@ O estágio inicial é 9; avaliações podem levá-lo até 0. Cada
 etapa exige nível, soma de atributos e vitória apropriada,
 validada pelo administrador. Uma vitória só vale uma vez
 nessa trilha.
- Estágio       NV mínimo        Soma dos atributos
+ Estágio       NV mínimo         Soma dos atributos
 
- 8             10               3
+ 8             10                3
 
- 7             20               5
+ 7             20                5
 
- 6             30               7
+ 6             30                7
 
- 5             40               10
+ 5             40                10
 
- 4             50               13
+ 4             50                13
 
- 3             60               16
+ 3             60                16
 
- 2             70               20
+ 2             70                20
 
- 1             85               25
+ 1             85                25
 
- 0             100              30
+ 0             100               30
 
 
 Arcano é independente do estágio numérico. O caminho
@@ -4010,7 +4070,7 @@ narrativa.
 
 
 
-                                                                  TREINAMENTO, EVOLUÇÃO E CARREIRA   61
+62    TREINAMENTO, EVOLUÇÃO E CARREIRA
 CAPÍTULO 16
 
 
@@ -4070,8 +4130,8 @@ sua vez, os requisitos de vitória e os comandos disponíveis.
 
 
 
-62    DESPERTARES PESSOAIS
-CLOVER • LIVRO DO JOGADOR                                                                  EDIÇÃO 28/11/2026
+                                                                                                    DESPERTARES PESSOAIS   63
+CLOVER • LIVRO DO JOGADOR                                                                EDIÇÃO 06/12/2026
 
 
 
@@ -4120,7 +4180,7 @@ fundamentarão a etapa seguinte.
 
 
 
-                                                                                  DESPERTARES PESSOAIS   63
+64    DESPERTARES PESSOAIS
 CAPÍTULO 17
 
 
@@ -4186,8 +4246,7 @@ Uma missão prevê 30 de fama e 6 méritos coletivos. O Touro
 Negro recebe 20 e 4; a Rosa, 10 e 2. Se houver uma estrela,
 cada esquadrão elegível recebe a sua.
 
-
-64    ESQUADRÕES E RECONHECIMENTO
+                                                                                              ESQUADRÕES E RECONHECIMENTO     65
 CAPÍTULO 18
 
 
@@ -4238,7 +4297,7 @@ devem ser refeitos.
 
 
 
-                                                                 RELAÇÕES E CASAMENTO   65
+66    RELAÇÕES E CASAMENTO
 CAPÍTULO 19
 
 
@@ -4263,8 +4322,8 @@ Intermediário, +25%; Sênior, +50%; Grande Cavaleiro,
 não recebe a recompensa individual.
                                                                   No grupo de fichas, use /equipar I02, /desequipar arma e
                                                                   /equipamentos. Você dispõe de uma arma/foco, uma proteção
-Salário diário                                                    corporal, dois acessórios e uma ferramenta. Use acessorio1
-Personagens vivos com esquadrão aprovado recebem às 12h           ou acessorio2 para escolher o espaço.
+Salário diário                                                    corporal, dois acessórios, uma ferramenta e uma joia. Use
+Personagens vivos com esquadrão aprovado recebem às 12h           acessorio1 ou acessorio2 para escolher o espaço.
 de São Paulo. Vale o maior valor aplicável entre patente e        Compras, vendas e trocas são bloqueadas enquanto você
 cargo oficial; os valores não somam.                              participa de encontro ou está inscrito em um portal. Itens
  Hierarquia                    Ouros por dia                      equipados precisam ser retirados antes da venda, mesmo
@@ -4314,8 +4373,8 @@ No Mercado do Reino:
 
 
 
-66    OURO, COMÉRCIO E EQUIPAMENTOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+                                                                                              OURO, COMÉRCIO E EQUIPAMENTOS     67
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -4338,22 +4397,24 @@ compra uma Varinha Mágica por 50 e uma Poção de Mana              tributadas 
 por 75. O saldo fica em zero; ambos os objetos entram no          Economia conserva o extrato e o histórico de itens
 inventário.                                                       transferidos.
 No grupo de fichas, equipa a varinha como arma/foco. Seu
-ataque mágico passa de d20+3 para d20+4 no nível 1. O dano
+ataque mágico passa de d20+3 para d20+4 no nível 1. O dano        Banco do Reino
 da Rajada permanece 300: a varinha melhora acerto, não
-Poder ou dano.
-Depois de entrar no encontro, não pode vender ou trocar a
-varinha. Se usar a poção por /usar-item, gasta sua ação para
-recuperar até 100 mana, limitada ao máximo. Ainda precisa
-estar consciente, e não poderá repetir a categoria pelo
+Poder ou dano.                                                    No grupo Banco, use /depositar VALOR para guardar ouro da
+                                                                  carteira e /sacar VALOR para devolvê-lo à carteira.
+Depois de entrar no encontro, não pode vender ou trocar a         /saldo-banco mostra o saldo e /extrato-banco mostra as
+varinha. Se usar a poção por /usar-item, gasta sua ação para      movimentações. O rendimento é de 1% por período completo
+recuperar até 100 mana, limitada ao máximo. Ainda precisa         de 24 horas da base remunerada, em moedas inteiras e
+estar consciente, e não poderá repetir a categoria pelo           condicionado à reserva do Tesouro.
 comando /usar-item nesse encontro. A alternativa /acao-bonus
-mantém seu próprio limite por turno e exige estoque.
-Se decidir revender a varinha mais tarde, precisa esperar o
-encontro terminar e desequipá-la. Recebe 25 ouros, não os 50
-pagos na compra. Comprar e vender não cria dinheiro
-adicional.
+mantém seu próprio limite por turno e exige estoque.              Joias do baú final
+Se decidir revender a varinha mais tarde, precisa esperar o       A vitória final em uma masmorra dá a cada jogador elegível
+encontro terminar e desequipá-la. Recebe 25 ouros, não os 50      uma rolagem individual de joia. Em Fichas e Esquadrões, use
+pagos na compra. Comprar e vender não cria dinheiro               /equipar ID e /desequipar joia. Há um espaço de joia, e seus
+adicional.                                                        bônus aparecem separados dos atributos treinados em /ficha.
 
-Onde consultar o catálogo
-Os preços e fichas de todos os itens disponíveis estão na seção
+Onde consultar o catálogo                                         Uma incomum dá +1 em um atributo. Uma rara dá +2 em um
+                                                                  ou +1 em cada um de dois. Uma lendária dá +3 em um ou +1
+Os preços e fichas de todos os itens disponíveis estão na seção   em cada um de três.
 Esquadrões, festivais e reconhecimento. O catálogo distingue
 loja, exclusivos de masmorra e referências reservadas.
 Grimórios, armas de antimagia e artefatos sem regras não são
@@ -4379,7 +4440,24 @@ enfermaria, encontros ou inscrições. Itens equipados não
 
 
 
-                                                                                             OURO, COMÉRCIO E EQUIPAMENTOS    67
+68    OURO, COMÉRCIO E EQUIPAMENTOS
+CLOVER • LIVRO DO JOGADOR                                                   EDIÇÃO 06/12/2026
+
+
+
+
+ Masmorra                   Incomum   Rara   Lendária            Sem joia
+
+ NV1                        25%       0%     0%                  75%
+
+ NV2                        30%       8%     0%                  62%
+
+ NV3                        30%       15%    3%                  52%
+
+
+
+
+                                                        OURO, COMÉRCIO E EQUIPAMENTOS     69
 CAPÍTULO 20
 
 
@@ -4452,8 +4530,8 @@ permanente para aquela profissão. O ramo dá +20% de XP nas
 atividades correspondentes; em coleta também acrescenta uma
 
 
-68      PROFISSÕES, COLETA E FABRICAÇÃO
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+70      PROFISSÕES, COLETA E FABRICAÇÃO
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -4530,8 +4608,8 @@ passar de sala ou ao derrubar somente o boss: é necessário
 concluir toda a onda final. Sem entrega em derrota, fuga ou
 
 
-                                                                                            PROFISSÕES, COLETA E FABRICAÇÃO   69
-CLOVER • LIVRO DO JOGADOR                                                   EDIÇÃO 28/11/2026
+                                                                                            PROFISSÕES, COLETA E FABRICAÇÃO   71
+CLOVER • LIVRO DO JOGADOR                                                   EDIÇÃO 06/12/2026
 
 
 
@@ -4575,8 +4653,8 @@ Herbalista
 
 
 
-70     PROFISSÕES, COLETA E FABRICAÇÃO
-CLOVER • LIVRO DO JOGADOR                                                      EDIÇÃO 28/11/2026
+72     PROFISSÕES, COLETA E FABRICAÇÃO
+CLOVER • LIVRO DO JOGADOR                                                      EDIÇÃO 06/12/2026
 
 
 
@@ -4621,8 +4699,8 @@ Minerador
 
 
 
-                                                           PROFISSÕES, COLETA E FABRICAÇÃO      71
-CLOVER • LIVRO DO JOGADOR                                                      EDIÇÃO 28/11/2026
+                                                           PROFISSÕES, COLETA E FABRICAÇÃO      73
+CLOVER • LIVRO DO JOGADOR                                                      EDIÇÃO 06/12/2026
 
 
 
@@ -4706,8 +4784,8 @@ Alquimista
 
 
 
-72     PROFISSÕES, COLETA E FABRICAÇÃO
-CLOVER • LIVRO DO JOGADOR                                                  EDIÇÃO 28/11/2026
+74     PROFISSÕES, COLETA E FABRICAÇÃO
+CLOVER • LIVRO DO JOGADOR                                                  EDIÇÃO 06/12/2026
 
 
 
@@ -4767,8 +4845,8 @@ Alquimista
 
 
 
-                                                     PROFISSÕES, COLETA E FABRICAÇÃO     73
-CLOVER • LIVRO DO JOGADOR                                                  EDIÇÃO 28/11/2026
+                                                     PROFISSÕES, COLETA E FABRICAÇÃO     75
+CLOVER • LIVRO DO JOGADOR                                                  EDIÇÃO 06/12/2026
 
 
 
@@ -4846,8 +4924,8 @@ Ferreiro
 
 
 
-74     PROFISSÕES, COLETA E FABRICAÇÃO
-CLOVER • LIVRO DO JOGADOR                                               EDIÇÃO 28/11/2026
+76     PROFISSÕES, COLETA E FABRICAÇÃO
+CLOVER • LIVRO DO JOGADOR                                               EDIÇÃO 06/12/2026
 
 
 
@@ -4904,7 +4982,7 @@ Ferreiro
 
 
 
-                                                   PROFISSÕES, COLETA E FABRICAÇÃO    75
+                                                   PROFISSÕES, COLETA E FABRICAÇÃO    77
 CAPÍTULO 21
 
 
@@ -4984,8 +5062,8 @@ de abertura, encerramento de inscrições e resultados. Consulte     Noite dos  
 
 
 
-76    FESTIVAIS DO REINO
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+78    FESTIVAIS DO REINO
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -5057,7 +5135,7 @@ faixa: 1 corresponde a NV1–20; 2, NV21–40; 3, NV41–60; 4,
 NV61–80; 5, NV81–100. Todos precisam de esquadrão
 
 
-                                                                                                          FESTIVAIS DO REINO   77
+                                                                                                          FESTIVAIS DO REINO   79
 CAPÍTULO 22
 
 
@@ -5126,7 +5204,7 @@ A confiança vai de −5 a +5:
 
 
 
-78    NPCS, DIÁLOGO E MENTORES
+80    NPCS, DIÁLOGO E MENTORES
 CAPÍTULO 23
 
 
@@ -5172,6 +5250,10 @@ Envie um comando por mensagem.                                          baniment
                                 compras, vendas, trocas e
                                 presentes.
 
+ Banco do Reino                 /depositar VALOR, /sacar
+                                VALOR, /saldo-banco,
+                                /extrato-banco.
+
  Igreja de Clover               Relações, pedidos e aceite de
                                 casamento.
 
@@ -5197,7 +5279,7 @@ do canal.
 
 
 
-                                                                                                   GUIA DOS CANAIS DA CAMPANHA   79
+                                                                                                   GUIA DOS CANAIS DA CAMPANHA   81
 CAPÍTULO 24
 
 
@@ -5259,8 +5341,8 @@ avanços.
 
 
 
-80    REFERÊNCIA RÁPIDA
-CLOVER • LIVRO DO JOGADOR                                             EDIÇÃO 28/11/2026
+82    REFERÊNCIA RÁPIDA
+CLOVER • LIVRO DO JOGADOR                                             EDIÇÃO 06/12/2026
 
 
 
@@ -5302,7 +5384,7 @@ Comandos adicionados ao combate
 
 
 
-                                                                REFERÊNCIA RÁPIDA   81
+                                                                REFERÊNCIA RÁPIDA   83
 APÊNDICE A
 
 
@@ -5365,8 +5447,8 @@ exposições dos focos compartilham o limite de uma resolução     turnos segui
 
 
 
-82    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+84    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -5439,8 +5521,8 @@ alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos
 turnos seguintes.
 
 
-                                                                                          CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    83
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+                                                                                          CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    85
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -5514,8 +5596,8 @@ ao final.
                                                                   seguintes.
 
 
-84    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+86    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -5587,8 +5669,8 @@ escolha o estágio desbloqueado.                                  separado contr
                                                                  seguintes.
 
 
-                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    85
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    87
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -5670,8 +5752,8 @@ recebem cobertura +1, sem bloquear toda a passagem como
 uma muralha.
 
 
-86    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+88    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -5750,8 +5832,8 @@ mana nos turnos seguintes.                                        turnos seguint
 
 
 
-                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    87
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 28/11/2026
+                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    89
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
 
 
 
@@ -5820,8 +5902,8 @@ Consulta: /magia Flores de Cerejeira e /afinidade.                contra magia b
 
 
 
-88    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+90    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -5891,8 +5973,8 @@ turno (15), sem acumular com outra fonte.                         por expediçã
 
 
 
-                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    89
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    91
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -5953,8 +6035,8 @@ até 75 por operação, usando ação e mana; limite de três
 operações por domínio. Tudo desaparece ao terminar.
 
 
-90    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+92    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -6021,8 +6103,8 @@ de 20% e resistência V.                                           m e sem pared
 
 
 
-                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    91
-CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 28/11/2026
+                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    93
+CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 06/12/2026
 
 
 
@@ -6086,8 +6168,8 @@ por expedição; escolha o estágio desbloqueado.                 Cada controle 
                                                                Consulta: /magia Gel e /afinidade.
 
 
-92    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+94    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -6155,8 +6237,8 @@ pressurizar N (até 2 m, resistência F). Não há ataque
 autônomo.
 
 
-                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    93
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 28/11/2026
+                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    95
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
 
 
 
@@ -6229,8 +6311,8 @@ por expedição; escolha o estágio desbloqueado.
                                                                 por expedição; escolha o estágio desbloqueado.
 
 
-94    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 28/11/2026
+96    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
 
 
 
@@ -6318,8 +6400,8 @@ Consulta: /magia Olhos e /afinidade.                             mana nos turnos
 
 
 
-                                                                                       CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    95
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+                                                                                       CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    97
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -6392,8 +6474,8 @@ Reserva 100 permite proteção física de 25%, máximo 50;
 rajada N tenta empurrão de 2 m com resistência F. Mergulhar
 
 
-96    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 28/11/2026
+98    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
 
 
 
@@ -6462,8 +6544,8 @@ por expedição; escolha o estágio desbloqueado.
                                                                 aparar pode desgastar até 75 de proteção em uma ação
 
 
-                                                                                      CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    97
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+                                                                                      CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    99
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -6537,8 +6619,8 @@ sólidas e contenção impedem a travessia.                          10 m; raio 
 
 
 
-98    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+100 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -6630,8 +6712,8 @@ Consulta: /magia Som e /afinidade.                                seguir POS usa
                                                                   uma rota conhecida, sem teleporte.
 
 
-                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    99
-CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 28/11/2026
+                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   101
+CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 06/12/2026
 
 
 
@@ -6702,8 +6784,8 @@ seguintes.                                                      Cunhas de Gelo �
                                                                 por expedição; escolha o estágio desbloqueado.
 
 
-100 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+102 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -6790,8 +6872,8 @@ Feixe inicial: resistência D contra magia básica reduzida;
 ilumina a posição atingida sem apagar Invisível. Feixes
 
 
-                                                                                         CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   101
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+                                                                                         CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   103
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -6862,8 +6944,8 @@ Portais preparados conectam pontos visíveis do mesmo              principal; al
 encontro. Passagens usam ação, carga e movimento normal,          mana nos turnos seguintes.
 
 
-102 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+104 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -6933,8 +7015,8 @@ usa uma estrela íntegra como origem e consome 25 de seu HP       por -1. Não i
 para um feixe com resistência D. Não concede leitura de
 
 
-                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   103
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   105
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -6999,8 +7081,8 @@ Consulta: /magia Memória e /afinidade.
 
 
 
-104 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 28/11/2026
+106 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
 
 
 
@@ -7073,8 +7155,8 @@ Massa estrutural total de 100/150/200/250 HP é dividida entre   nunca cresce po
 1/2/3/4 construções próprias. Material pedra oferece            Consulta: /magia Recombinação e /afinidade.
 
 
-                                                                                      CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   105
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 28/11/2026
+                                                                                      CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   107
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
 
 
 
@@ -7145,8 +7227,8 @@ adicional exige nova resistência P.                             alcance 15 m; r
                                                                 impacto contra aliado próximo consome HP do setor, até
 
 
-106 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+108 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -7213,8 +7295,8 @@ Consulta: /magia Balança e /afinidade.                            alcance 12 m;
 
 
 
-                                                                                         CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   107
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+                                                                                         CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   109
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -7295,8 +7377,8 @@ expedição; o vestígio gera um eco destrutível de 75 HP. Não
 ressuscita personagens ou gera loot/XP novamente. Até três
 
 
-108 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 28/11/2026
+110 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
 
 
 
@@ -7370,8 +7452,8 @@ alcance ou renovar HP.                                           Quatro conjunto
                                                                  adicionais do terreno na região preparada. Laco permite
 
 
-                                                                                       CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   109
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 28/11/2026
+                                                                                       CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   111
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
 
 
 
@@ -7458,8 +7540,8 @@ Consulta: /magia Catalisador e /afinidade.                         estágio desb
 
 
 
-110 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 28/11/2026
+112 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
 
 
 
@@ -7525,8 +7607,8 @@ resistência V.                                                   turnos seguint
 
 
 
-                                                                                       CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   111
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 28/11/2026
+                                                                                       CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   113
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
 
 
 
@@ -7592,8 +7674,8 @@ carga, ação e custo normal de controle. arrastar N permite D
 
 
 
-112 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 28/11/2026
+114 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
 
 
 
@@ -7679,8 +7761,8 @@ mana nos turnos seguintes.
 
 
 
-                                                                                      CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   113
-CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 28/11/2026
+                                                                                      CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   115
+CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 06/12/2026
 
 
 
@@ -7755,8 +7837,8 @@ técnicas. Não cria mana infinita ou torna impossível apagar    estágio desbl
 
 
 
-114 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+116 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -7824,8 +7906,8 @@ contra reposicionamento de até 3 m; aliados podem ser             50 mana nos t
 resgatados em até 3 m com ação e carga, sem atravessar
 
 
-                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   115
-CLOVER • LIVRO DO JOGADOR                                      EDIÇÃO 28/11/2026
+                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   117
+CLOVER • LIVRO DO JOGADOR                                      EDIÇÃO 06/12/2026
 
 
 
@@ -7841,7 +7923,7 @@ Consulta: /magia Vento Verdadeiros e /afinidade.
 
 
 
-116 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
+118 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
 APÊNDICE B
 
 
@@ -7890,8 +7972,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                   CATÁLOGO DAS TÉCNICAS    117
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+                                                                                                   CATÁLOGO DAS TÉCNICAS    119
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -7963,8 +8045,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-118 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+120 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -8035,8 +8117,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                       CATÁLOGO DAS TÉCNICAS   119
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+                                                                                                       CATÁLOGO DAS TÉCNICAS   121
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -8103,8 +8185,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-120 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+122 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -8176,8 +8258,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                       CATÁLOGO DAS TÉCNICAS   121
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+                                                                                                       CATÁLOGO DAS TÉCNICAS   123
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -8245,8 +8327,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-122 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+124 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -8287,8 +8369,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                       CATÁLOGO DAS TÉCNICAS   123
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+                                                                                                       CATÁLOGO DAS TÉCNICAS   125
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -8329,8 +8411,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-124 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+126 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -8400,8 +8482,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                       CATÁLOGO DAS TÉCNICAS     125
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+                                                                                                       CATÁLOGO DAS TÉCNICAS     127
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -8472,8 +8554,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-126 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+128 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -8544,8 +8626,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                    CATÁLOGO DAS TÉCNICAS       127
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+                                                                                                    CATÁLOGO DAS TÉCNICAS       129
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -8614,8 +8696,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-128 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+130 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -8655,8 +8737,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                     CATÁLOGO DAS TÉCNICAS       129
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+                                                                                                     CATÁLOGO DAS TÉCNICAS       131
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -8696,8 +8778,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-130 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+132 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -8740,8 +8822,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                       CATÁLOGO DAS TÉCNICAS     131
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+                                                                                                       CATÁLOGO DAS TÉCNICAS     133
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -8780,8 +8862,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-132 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+134 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -8852,8 +8934,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                       CATÁLOGO DAS TÉCNICAS      133
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+                                                                                                       CATÁLOGO DAS TÉCNICAS      135
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -8897,8 +8979,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-134 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+136 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -8968,8 +9050,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                     CATÁLOGO DAS TÉCNICAS      135
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+                                                                                                     CATÁLOGO DAS TÉCNICAS      137
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -9040,8 +9122,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-136 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+138 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -9088,8 +9170,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                       CATÁLOGO DAS TÉCNICAS   137
-CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 28/11/2026
+                                                                                                       CATÁLOGO DAS TÉCNICAS   139
+CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 06/12/2026
 
 
 
@@ -9131,8 +9213,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-138 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+140 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -9204,8 +9286,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                      CATÁLOGO DAS TÉCNICAS    139
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+                                                                                                      CATÁLOGO DAS TÉCNICAS    141
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -9275,8 +9357,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-140 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+142 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -9316,8 +9398,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                      CATÁLOGO DAS TÉCNICAS    141
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 28/11/2026
+                                                                                                      CATÁLOGO DAS TÉCNICAS    143
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
 
 
 
@@ -9356,8 +9438,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-142 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+144 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -9396,8 +9478,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                     CATÁLOGO DAS TÉCNICAS   143
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+                                                                                                     CATÁLOGO DAS TÉCNICAS   145
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -9441,8 +9523,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-144 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+146 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -9483,8 +9565,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                       CATÁLOGO DAS TÉCNICAS   145
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+                                                                                                       CATÁLOGO DAS TÉCNICAS   147
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -9555,8 +9637,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-146 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+148 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -9597,8 +9679,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                       CATÁLOGO DAS TÉCNICAS   147
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+                                                                                                       CATÁLOGO DAS TÉCNICAS   149
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -9638,8 +9720,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-148 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+150 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -9678,8 +9760,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                      CATÁLOGO DAS TÉCNICAS   149
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+                                                                                                      CATÁLOGO DAS TÉCNICAS   151
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -9720,8 +9802,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-150 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+152 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -9798,8 +9880,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                                                                                      CATÁLOGO DAS TÉCNICAS   151
-CLOVER • LIVRO DO JOGADOR                                                 EDIÇÃO 28/11/2026
+                                                                                                      CATÁLOGO DAS TÉCNICAS   153
+CLOVER • LIVRO DO JOGADOR                                                 EDIÇÃO 06/12/2026
 
 
 
@@ -9889,8 +9971,8 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-152 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                EDIÇÃO 28/11/2026
+154 CATÁLOGO DAS TÉCNICAS
+CLOVER • LIVRO DO JOGADOR                                EDIÇÃO 06/12/2026
 
 
 
@@ -9910,7 +9992,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 
-                                              CATÁLOGO DAS TÉCNICAS   153
+                                              CATÁLOGO DAS TÉCNICAS   155
 APÊNDICE C
 
 
@@ -9973,8 +10055,8 @@ pelo organizador.
 
 
 
-154 CATÁLOGO DE ITENS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 28/11/2026
+156 CATÁLOGO DE ITENS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
 
 
 
@@ -10054,8 +10136,8 @@ a Arena é sempre não letal.                                     campanha.
 
 
 
-                                                                                                CATÁLOGO DE ITENS MÁGICOS   155
-CLOVER • LIVRO DO JOGADOR                                               EDIÇÃO 28/11/2026
+                                                                                                CATÁLOGO DE ITENS MÁGICOS   157
+CLOVER • LIVRO DO JOGADOR                                               EDIÇÃO 06/12/2026
 
 
 
@@ -10140,81 +10222,238 @@ Preços do Mercado do Reino
 
 
 
-156 CATÁLOGO DE ITENS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 28/11/2026
+158 CATÁLOGO DE ITENS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                             EDIÇÃO 06/12/2026
 
 
 
 
 Valores em ouro. A descrição e o nível mínimo estão nas
-fichas seguintes. Equipamentos não concedem poderes            I10 — Ferramenta de Mana Skin
-somente por seu nome.                                          EXCLUSIVO DE MASMORRA
-                                                               NV10 • raro • proteção
+fichas seguintes. Equipamentos não concedem poderes       J08 — Pingente Rúnico de Vento
+somente por seu nome.                                     EXCLUSIVO DE MASMORRA
+                                                          NV1 • raro • joia
 
-Fichas dos equipamentos                                        +1 defesa mágica; não concede habilidade nova nem treino
-                                                               gratuito.
-  I01 — Vassoura Mágica
-  LOJA • 75 ouros
-  NV1 • comum • ferramenta                                     I11 — Faca Paralisadora
-                                                               LOJA • 1200 ouros
-  Observação aérea baixa em exploração: +1 no próximo          NV10 • raro • arma/foco
-  /explorar da sala, por até 3 minutos. Não habilita voo em
-  combate nem ignora portas.                                   Ação: ataque físico a até 2 m. Ao acertar, resistência de Vigor
-                                                               pode impedir o movimento do próximo turno do alvo;
-  Ativação: 25 mana. /usar-item I01                            preserva ação/reação. Uma tentativa por encontro.
-                                                               Ativação: 50 mana. /usar-item I11 ALVO
-  I02 — Varinha Mágica
-  LOJA • 50 ouros
-  NV1 • comum • arma/foco                                      I12 — Crazy Cyclone
-                                                               EXCLUSIVO DE MASMORRA
-  +1 acerto mágico enquanto equipada.                          NV10 • raro • ferramenta
+Fichas dos equipamentos                                   Concede +2 D enquanto equipada. Obtida somente no baú
+                                                          final da masmorra.
+  J01 — Bracelete de Garra
+  EXCLUSIVO DE MASMORRA
+  NV1 • incomum • joia                                    J09 — Pingente Rúnico de Rocha
+                                                          EXCLUSIVO DE MASMORRA
+  Concede +1 F enquanto equipada. Obtida somente no baú   NV1 • raro • joia
+  final da masmorra.
+                                                          Concede +2 V enquanto equipada. Obtida somente no baú
+                                                          final da masmorra.
+  J02 — Bracelete de Vento
+  EXCLUSIVO DE MASMORRA
+  NV1 • incomum • joia                                    J10 — Pingente Rúnico de Brasa
+                                                          EXCLUSIVO DE MASMORRA
+  Concede +1 D enquanto equipada. Obtida somente no baú   NV1 • raro • joia
+  final da masmorra.
+                                                          Concede +2 P enquanto equipada. Obtida somente no baú
+                                                          final da masmorra.
+  J03 — Bracelete de Rocha
+  EXCLUSIVO DE MASMORRA
+  NV1 • incomum • joia                                    J11 — Pingente Rúnico de Vigia
+                                                          EXCLUSIVO DE MASMORRA
+  Concede +1 V enquanto equipada. Obtida somente no baú   NV1 • raro • joia
+  final da masmorra.
+                                                          Concede +2 I enquanto equipada. Obtida somente no baú
+                                                          final da masmorra.
+  J04 — Bracelete de Brasa
+  EXCLUSIVO DE MASMORRA
+  NV1 • incomum • joia                                    J12 — Pingente Rúnico de Fonte
+                                                          EXCLUSIVO DE MASMORRA
+  Concede +1 P enquanto equipada. Obtida somente no baú   NV1 • raro • joia
+  final da masmorra.
+                                                          Concede +2 M enquanto equipada. Obtida somente no baú
+                                                          final da masmorra.
+  J05 — Bracelete de Vigia
+  EXCLUSIVO DE MASMORRA
+  NV1 • incomum • joia                                    J13 — Anel do Sentinela
+                                                          EXCLUSIVO DE MASMORRA
+  Concede +1 I enquanto equipada. Obtida somente no baú   NV1 • raro • joia
+  final da masmorra.
+                                                          Concede +1 V, +1 I enquanto equipada. Obtida somente no
+                                                          baú final da masmorra.
+  J06 — Bracelete de Fonte
+  EXCLUSIVO DE MASMORRA
+  NV1 • incomum • joia                                    J14 — Anel do Duelista
+                                                          EXCLUSIVO DE MASMORRA
+  Concede +1 M enquanto equipada. Obtida somente no baú   NV1 • raro • joia
+  final da masmorra.
+                                                          Concede +1 F, +1 D enquanto equipada. Obtida somente no
+                                                          baú final da masmorra.
+  J07 — Pingente Rúnico de Garra
+  EXCLUSIVO DE MASMORRA
+  NV1 • raro • joia                                       J15 — Anel do Conjurador
+                                                          EXCLUSIVO DE MASMORRA
+  Concede +2 F enquanto equipada. Obtida somente no baú   NV1 • raro • joia
+  final da masmorra.
+                                                          Concede +1 P, +1 M enquanto equipada. Obtida somente no
+                                                          baú final da masmorra.
 
-                                                               +2 no próximo /explorar da sala por até 3 minutos.
+
+
+
+                                                                                       CATÁLOGO DE ITENS MÁGICOS    159
+CLOVER • LIVRO DO JOGADOR                                                                               EDIÇÃO 06/12/2026
+
+
+
+
+  J16 — Anel do Vigia Arcano                                J24 — Joia Primordial de Fonte
+  EXCLUSIVO DE MASMORRA                                     EXCLUSIVO DE MASMORRA
+  NV1 • raro • joia                                         NV1 • lendario • joia
+
+  Concede +1 I, +1 M enquanto equipada. Obtida somente no   Concede +3 M enquanto equipada. Obtida somente no baú
+  baú final da masmorra.                                    final da masmorra.
+
+
+
+  J17 — Anel do Labareda                                    J25 — Joia da Fênix
+  EXCLUSIVO DE MASMORRA                                     EXCLUSIVO DE MASMORRA
+  NV1 • raro • joia                                         NV1 • lendario • joia
+
+  Concede +1 P, +1 I enquanto equipada. Obtida somente no   Concede +1 P, +1 I, +1 M enquanto equipada. Obtida
+  baú final da masmorra.                                    somente no baú final da masmorra.
+
+
+
+  J18 — Anel do Corredor                                    J26 — Joia da Bastião
+  EXCLUSIVO DE MASMORRA                                     EXCLUSIVO DE MASMORRA
+  NV1 • raro • joia                                         NV1 • lendario • joia
+
+  Concede +1 D, +1 V enquanto equipada. Obtida somente no   Concede +1 F, +1 D, +1 V enquanto equipada. Obtida
+  baú final da masmorra.                                    somente no baú final da masmorra.
+
+
+
+  J19 — Joia Primordial de Garra                            J27 — Joia da Aurora
+  EXCLUSIVO DE MASMORRA                                     EXCLUSIVO DE MASMORRA
+  NV1 • lendario • joia                                     NV1 • lendario • joia
+
+  Concede +3 F enquanto equipada. Obtida somente no baú     Concede +1 V, +1 I, +1 M enquanto equipada. Obtida
+  final da masmorra.                                        somente no baú final da masmorra.
+
+
+
+  J20 — Joia Primordial de Vento                            J28 — Joia da Tempestade
+  EXCLUSIVO DE MASMORRA                                     EXCLUSIVO DE MASMORRA
+  NV1 • lendario • joia                                     NV1 • lendario • joia
+
+  Concede +3 D enquanto equipada. Obtida somente no baú     Concede +1 D, +1 P, +1 M enquanto equipada. Obtida
+  final da masmorra.                                        somente no baú final da masmorra.
+
+
+
+  J21 — Joia Primordial de Rocha                            J29 — Joia da Legião
+  EXCLUSIVO DE MASMORRA                                     EXCLUSIVO DE MASMORRA
+  NV1 • lendario • joia                                     NV1 • lendario • joia
+
+  Concede +3 V enquanto equipada. Obtida somente no baú     Concede +1 F, +1 V, +1 P enquanto equipada. Obtida
+  final da masmorra.                                        somente no baú final da masmorra.
+
+
+
+  J22 — Joia Primordial de Brasa                            J30 — Joia da Eclipse
+  EXCLUSIVO DE MASMORRA                                     EXCLUSIVO DE MASMORRA
+  NV1 • lendario • joia                                     NV1 • lendario • joia
+
+  Concede +3 P enquanto equipada. Obtida somente no baú     Concede +1 D, +1 F, +1 I enquanto equipada. Obtida
+  final da masmorra.                                        somente no baú final da masmorra.
+
+
+
+  J23 — Joia Primordial de Vigia
+  EXCLUSIVO DE MASMORRA
+  NV1 • lendario • joia
+
+  Concede +3 I enquanto equipada. Obtida somente no baú
+  final da masmorra.
+
+
+
+
+160 CATÁLOGO DE ITENS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
+
+
+
+
+  I01 — Vassoura Mágica                                        I11 — Faca Paralisadora
+  LOJA • 75 ouros                                              LOJA • 1200 ouros
+  NV1 • comum • ferramenta                                     NV10 • raro • arma/foco
+
+  Observação aérea baixa em exploração: +1 no próximo          Ação: ataque físico a até 2 m. Ao acertar, resistência de Vigor
+  /explorar da sala, por até 3 minutos. Não habilita voo em    pode impedir o movimento do próximo turno do alvo;
+  combate nem ignora portas.                                   preserva ação/reação. Uma tentativa por encontro.
+  Ativação: 25 mana. /usar-item I01                            Ativação: 50 mana. /usar-item I11 ALVO
+
+
+
+  I02 — Varinha Mágica                                         I12 — Crazy Cyclone
+  LOJA • 50 ouros                                              EXCLUSIVO DE MASMORRA
+  NV1 • comum • arma/foco                                      NV10 • raro • ferramenta
+
+  +1 acerto mágico enquanto equipada.                          +2 no próximo /explorar da sala por até 3 minutos.
                                                                Observação aérea baixa; sem voo de combate.
+                                                               Ativação: 50 mana. /usar-item I12
   I03 — Ferramenta Mágica de Comunicação
-  LOJA • 350 ouros                                             Ativação: 50 mana. /usar-item I12
+  LOJA • 350 ouros
   NV1 • incomum • ferramenta
-
-  Coordenação da formação: +1 no próximo /explorar da sala
-  por até 3 minutos. Registra um sinal público; não envia      I13 — Anel Amplificador de Magia
-  mensagens privadas ou a outros grupos.                       LOJA • 1500 ouros
-                                                               NV10 • raro • acessório
-  Ativação: 10 mana. /usar-item I03
+                                                               I13 — Anel Amplificador de Magia
+  Coordenação da formação: +1 no próximo /explorar da sala     LOJA • 1500 ouros
+  por até 3 minutos. Registra um sinal público; não envia      NV10 • raro • acessório
+  mensagens privadas ou a outros grupos.
                                                                +25 dano mágico bruto por alvo acertado, depois de
-                                                               multiplicadores e antes das reduções.
-  I04 — Óculos Detectores de Mana
-  LOJA • 400 ouros
-  NV5 • incomum • acessório                                    I14 — Colar Amplificador de Magia
-                                                               LOJA • 2000 ouros
-  +1 no próximo /explorar da sala por até 3 minutos. Detecta   NV10 • raro • acessório
-  traços locais, sem revelar fichas ou salas futuras.
-                                                               +100 mana máxima. Equipar não recupera mana; retirar
-  Ativação: 25 mana. /usar-item I04                            limita a mana atual ao novo máximo.
-
-
-  I06 — Ferramenta Geradora de Barreiras                       I15 — Bracelete de Ocultação de Mana
-  LOJA • 1500 ouros                                            EXCLUSIVO DE MASMORRA
-  NV10 • raro • ferramenta                                     NV20 • epico • acessório
-
-  Ação: absorve 150 do próximo golpe acertado antes do         +1 defesa mágica; ativar durante exploração dá +1 no
-  próximo turno. Uma vez por encontro; não acumula proteção.   próximo /explorar da sala, até 3 minutos.
-  Ativação: 100 mana. /usar-item I06                           Ativação: 50 mana. /usar-item I15
-
-
-  I08 — Spew-Smoke                                             I16 — Manto do Desaparecimento
-  LOJA • 250 ouros                                             EXCLUSIVO DE MASMORRA
-  NV1 • incomum • consumível                                   NV35 • epico • proteção
-
-  Ação: +1 defesa física/mágica até o próximo turno,           Ocultação na exploração: +2 no próximo /explorar da sala, até
-  respeitando o teto total de equipamentos de +2. Consome      3 minutos. Não oculta sons; termina ao trocar de sala ou
-  uma unidade; uma vez por encontro.                           iniciar combate. Sem invisibilidade em combate.
-  Ativação: 0 mana. /usar-item I08                             Ativação: 100 mana. /usar-item I16
+  Ativação: 10 mana. /usar-item I03                            multiplicadores e antes das reduções.
 
 
 
+  I04 — Óculos Detectores de Mana                              I14 — Colar Amplificador de Magia
+  LOJA • 400 ouros                                             LOJA • 2000 ouros
+  NV5 • incomum • acessório                                    NV10 • raro • acessório
 
-                                                                                               CATÁLOGO DE ITENS MÁGICOS   157
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+  +1 no próximo /explorar da sala por até 3 minutos. Detecta   +100 mana máxima. Equipar não recupera mana; retirar
+  traços locais, sem revelar fichas ou salas futuras.          limita a mana atual ao novo máximo.
+  Ativação: 25 mana. /usar-item I04
+
+                                                               I15 — Bracelete de Ocultação de Mana
+                                                               EXCLUSIVO DE MASMORRA
+  I06 — Ferramenta Geradora de Barreiras                       NV20 • epico • acessório
+  LOJA • 1500 ouros
+  NV10 • raro • ferramenta                                     +1 defesa mágica; ativar durante exploração dá +1 no
+                                                               próximo /explorar da sala, até 3 minutos.
+  Ação: absorve 150 do próximo golpe acertado antes do
+  próximo turno. Uma vez por encontro; não acumula proteção.   Ativação: 50 mana. /usar-item I15
+  Ativação: 100 mana. /usar-item I06
+
+                                                               I16 — Manto do Desaparecimento
+                                                               EXCLUSIVO DE MASMORRA
+  I08 — Spew-Smoke                                             NV35 • epico • proteção
+  LOJA • 250 ouros
+  NV1 • incomum • consumível                                   Ocultação na exploração: +2 no próximo /explorar da sala, até
+                                                               3 minutos. Não oculta sons; termina ao trocar de sala ou
+  Ação: +1 defesa física/mágica até o próximo turno,
+                                                               iniciar combate. Sem invisibilidade em combate.
+  respeitando o teto total de equipamentos de +2. Consome
+  uma unidade; uma vez por encontro.                           Ativação: 100 mana. /usar-item I16
+  Ativação: 0 mana. /usar-item I08
+
+
+
+  I10 — Ferramenta de Mana Skin
+  EXCLUSIVO DE MASMORRA
+  NV10 • raro • proteção
+
+  +1 defesa mágica; não concede habilidade nova nem treino
+  gratuito.
+
+
+
+
+                                                                                               CATÁLOGO DE ITENS MÁGICOS   161
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -10290,8 +10529,8 @@ Fichas dos equipamentos                                        +1 defesa mágica
 
 
 
-158 CATÁLOGO DE ITENS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 28/11/2026
+162 CATÁLOGO DE ITENS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
 
 
 
@@ -10362,8 +10601,8 @@ Fichas dos equipamentos                                        +1 defesa mágica
 
 
 
-                                                                                               CATÁLOGO DE ITENS MÁGICOS   159
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 28/11/2026
+                                                                                               CATÁLOGO DE ITENS MÁGICOS   163
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
 
 
 
@@ -10434,8 +10673,8 @@ Fichas dos equipamentos                                        +1 defesa mágica
 
 
 
-160 CATÁLOGO DE ITENS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                   EDIÇÃO 28/11/2026
+164 CATÁLOGO DE ITENS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                   EDIÇÃO 06/12/2026
 
 
 
@@ -10505,8 +10744,8 @@ Fichas dos equipamentos                                        +1 defesa mágica
 
 
 
-                                                                                            CATÁLOGO DE ITENS MÁGICOS   161
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 28/11/2026
+                                                                                            CATÁLOGO DE ITENS MÁGICOS   165
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
 
 
 
@@ -10580,8 +10819,8 @@ Fichas dos equipamentos                                        +1 defesa mágica
 
 
 
-162 CATÁLOGO DE ITENS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 28/11/2026
+166 CATÁLOGO DE ITENS MÁGICOS
+CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 06/12/2026
 
 
 
@@ -10662,8 +10901,8 @@ Fichas dos equipamentos                                        +1 defesa mágica
 
 
 
-                                                                                                    CATÁLOGO DE ITENS MÁGICOS      163
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+                                                                                                    CATÁLOGO DE ITENS MÁGICOS      167
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -10721,7 +10960,7 @@ sorteios.
 sorteios.
 
 
-164 CATÁLOGO DE ITENS MÁGICOS
+168 CATÁLOGO DE ITENS MÁGICOS
 APÊNDICE D
 
 
@@ -10782,8 +11021,8 @@ Encontros antigos preservam suas fichas anteriores.
 
 
 
-                                                                  BESTIÁRIO DOS ENCONTROS   165
-CLOVER • LIVRO DO JOGADOR                                                          EDIÇÃO 28/11/2026
+                                                                  BESTIÁRIO DOS ENCONTROS   169
+CLOVER • LIVRO DO JOGADOR                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -10873,8 +11112,8 @@ Encontros antigos preservam suas fichas anteriores.
 
 
 
-166 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                                 EDIÇÃO 28/11/2026
+170 BESTIÁRIO DOS ENCONTROS
+CLOVER • LIVRO DO JOGADOR                                                                                                 EDIÇÃO 06/12/2026
 
 
 
@@ -10961,8 +11200,8 @@ considera HP atual do grupo, chances de acerto do oponente e        Nível / tre
 Vigor do grupo. Mana mágica é 60% da mediana da mana
 
 
-                                                                                                           BESTIÁRIO DOS ENCONTROS    167
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+                                                                                                           BESTIÁRIO DOS ENCONTROS    171
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -11044,8 +11283,8 @@ oponentes desta espécie.
 
 
 
-168 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 28/11/2026
+172 BESTIÁRIO DOS ENCONTROS
+CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 06/12/2026
 
 
 
@@ -11116,8 +11355,8 @@ e ação por alcance e dano esperado.                            esquiva quando 
                                                                mana suficientes.
 
 
-                                                                                                         BESTIÁRIO DOS ENCONTROS   169
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+                                                                                                         BESTIÁRIO DOS ENCONTROS   173
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -11203,8 +11442,8 @@ cite seu nome completo ou alvo N para dirigir-lhe a fala. A
 resposta é narrativa, sem ação ou recompensa automática.
 
 
-170 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                            EDIÇÃO 28/11/2026
+174 BESTIÁRIO DOS ENCONTROS
+CLOVER • LIVRO DO JOGADOR                                                                                            EDIÇÃO 06/12/2026
 
 
 
@@ -11278,8 +11517,8 @@ quatro personagens NV21, todos P I M, atributos iniciais sem    treinos extras, 
                                                                 oponentes desta espécie.
 
 
-                                                                                                        BESTIÁRIO DOS ENCONTROS   171
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+                                                                                                        BESTIÁRIO DOS ENCONTROS   175
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -11363,8 +11602,8 @@ oponentes desta espécie.
 
 
 
-172 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 28/11/2026
+176 BESTIÁRIO DOS ENCONTROS
+CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 06/12/2026
 
 
 
@@ -11444,8 +11683,8 @@ oponentes desta espécie.                                       Nível / treinam
 
 
 
-                                                                                                       BESTIÁRIO DOS ENCONTROS   173
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+                                                                                                       BESTIÁRIO DOS ENCONTROS   177
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -11518,8 +11757,8 @@ Habilidade: Ataque comum mágico: uma ação, alcance 20 m,         concedem out
 custo 100 mana; usa o dano base e a jogada de ataque da ficha.
 
 
-174 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 28/11/2026
+178 BESTIÁRIO DOS ENCONTROS
+CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 06/12/2026
 
 
 
@@ -11588,8 +11827,8 @@ B18 — Sentinela arcana                                         treinos extras,
 construto • Conjurador • incomum                               oponentes desta espécie.
 
 
-                                                                                                       BESTIÁRIO DOS ENCONTROS   175
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+                                                                                                       BESTIÁRIO DOS ENCONTROS   179
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -11668,8 +11907,8 @@ oponentes desta espécie.                                         /M
 
 
 
-176 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 28/11/2026
+180 BESTIÁRIO DOS ENCONTROS
+CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 06/12/2026
 
 
 
@@ -11739,8 +11978,8 @@ Lançar ou preparar magia exige reserva acima de 100; o
 
 
 
-                                                                                                       BESTIÁRIO DOS ENCONTROS   177
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+                                                                                                       BESTIÁRIO DOS ENCONTROS   181
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -11811,8 +12050,8 @@ golpe pesado, permitindo reposicionamento. Escolhe alvo e        dano esperado.
 ação por alcance e dano esperado.
 
 
-178 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                               EDIÇÃO 28/11/2026
+182 BESTIÁRIO DOS ENCONTROS
+CLOVER • LIVRO DO JOGADOR                                                                                               EDIÇÃO 06/12/2026
 
 
 
@@ -11897,8 +12136,8 @@ mana suficientes.
                                                                  as recompensas da atividade.
 
 
-                                                                                                           BESTIÁRIO DOS ENCONTROS   179
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+                                                                                                           BESTIÁRIO DOS ENCONTROS   183
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -11972,8 +12211,8 @@ Limites: Uma ação por turno. HP, dano e atributos são
 calculados para a formação e congelados no encontro. Perfil
 
 
-180 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 28/11/2026
+184 BESTIÁRIO DOS ENCONTROS
+CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 06/12/2026
 
 
 
@@ -12048,8 +12287,8 @@ Conceito adicional pendente (não executado): Ataque de
 lâmina: 150% de dano com preparação; recarga em 4 rodadas.
 
 
-                                                                                                       BESTIÁRIO DOS ENCONTROS   181
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+                                                                                                       BESTIÁRIO DOS ENCONTROS   185
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -12126,8 +12365,8 @@ quatro personagens NV30, todos P I M, atributos iniciais sem
 
 
 
-182 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                            EDIÇÃO 28/11/2026
+186 BESTIÁRIO DOS ENCONTROS
+CLOVER • LIVRO DO JOGADOR                                                                                            EDIÇÃO 06/12/2026
 
 
 
@@ -12202,8 +12441,8 @@ oponentes desta espécie.
 
 
 
-                                                                                                        BESTIÁRIO DOS ENCONTROS   183
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+                                                                                                        BESTIÁRIO DOS ENCONTROS   187
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -12299,8 +12538,8 @@ oponentes desta espécie.
 
 
 
-184 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 28/11/2026
+188 BESTIÁRIO DOS ENCONTROS
+CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 06/12/2026
 
 
 
@@ -12372,8 +12611,8 @@ oponentes desta espécie.                                       oponentes desta 
 
 
 
-                                                                                                       BESTIÁRIO DOS ENCONTROS   185
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+                                                                                                       BESTIÁRIO DOS ENCONTROS   189
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -12449,8 +12688,8 @@ oponentes desta espécie.                                       Nível / treinam
 
 
 
-186 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                            EDIÇÃO 28/11/2026
+190 BESTIÁRIO DOS ENCONTROS
+CLOVER • LIVRO DO JOGADOR                                                                                            EDIÇÃO 06/12/2026
 
 
 
@@ -12527,8 +12766,8 @@ alcance e dano esperado.                                        Reações: usa a
                                                                 mana suficientes.
 
 
-                                                                                                        BESTIÁRIO DOS ENCONTROS   187
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+                                                                                                        BESTIÁRIO DOS ENCONTROS   191
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -12601,8 +12840,8 @@ da atividade.                                                    Consulta: /cria
 
 
 
-188 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 28/11/2026
+192 BESTIÁRIO DOS ENCONTROS
+CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 06/12/2026
 
 
 
@@ -12695,8 +12934,8 @@ Consulta: /criatura B48. Adaptação mecânica da campanha.
                                                                resposta é narrativa, sem ação ou recompensa automática.
 
 
-                                                                                                       BESTIÁRIO DOS ENCONTROS   189
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+                                                                                                       BESTIÁRIO DOS ENCONTROS   193
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -12784,8 +13023,8 @@ Consulta: /criatura B50. Adaptação mecânica da campanha.
 
 
 
-190 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 28/11/2026
+194 BESTIÁRIO DOS ENCONTROS
+CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 06/12/2026
 
 
 
@@ -12860,8 +13099,8 @@ quatro personagens NV20, todos P I M, atributos iniciais sem     Nível / treina
 
 
 
-                                                                                                         BESTIÁRIO DOS ENCONTROS   191
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 28/11/2026
+                                                                                                         BESTIÁRIO DOS ENCONTROS   195
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
 
 
 
@@ -12941,8 +13180,8 @@ oponentes desta espécie.                                       oponentes desta 
 
 
 
-192 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 28/11/2026
+196 BESTIÁRIO DOS ENCONTROS
+CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 06/12/2026
 
 
 
@@ -13039,8 +13278,8 @@ oponentes desta espécie.
 
 
 
-                                                                                                         BESTIÁRIO DOS ENCONTROS   193
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 28/11/2026
+                                                                                                         BESTIÁRIO DOS ENCONTROS   197
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
 
 
 
@@ -13122,8 +13361,8 @@ oponentes desta espécie.
 
 
 
-194 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 28/11/2026
+198 BESTIÁRIO DOS ENCONTROS
+CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 06/12/2026
 
 
 
@@ -13207,8 +13446,8 @@ oponentes desta espécie.
 
 
 
-                                                                                                       BESTIÁRIO DOS ENCONTROS   195
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 28/11/2026
+                                                                                                       BESTIÁRIO DOS ENCONTROS   199
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
 
 
 
@@ -13278,7 +13517,7 @@ contenha ou sele o perseguidor.
 
 
 
-196 BESTIÁRIO DOS ENCONTROS
+200 BESTIÁRIO DOS ENCONTROS
 APÊNDICE E
 
 
@@ -13345,8 +13584,8 @@ Local: Sede do Touro Negro.
 Cursos: P, M, protecao, pele. Missão: O01.
 
 
-                                                                                                  ELENCO OFICIAL E SERVIÇOS   197
-CLOVER • LIVRO DO JOGADOR                                                                                  EDIÇÃO 28/11/2026
+                                                                                                  ELENCO OFICIAL E SERVIÇOS   201
+CLOVER • LIVRO DO JOGADOR                                                                                  EDIÇÃO 06/12/2026
 
 
 
@@ -13412,8 +13651,8 @@ campanha; cargo de referência não ocupa cargo de jogador.   Funções, disponi
 
 
 
-198 ELENCO OFICIAL E SERVIÇOS
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 28/11/2026
+202 ELENCO OFICIAL E SERVIÇOS
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
 
 
 
@@ -13483,8 +13722,8 @@ Nozel Silva — BC_NOZEL                                         de fogo.
 Cargo de referência: Capitão. Disponibilidade: disponivel.     Local: Sede dos Leões Carmesins.
 
 
-                                                                                                ELENCO OFICIAL E SERVIÇOS   199
-CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 28/11/2026
+                                                                                                ELENCO OFICIAL E SERVIÇOS   203
+CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 06/12/2026
 
 
 
@@ -13554,8 +13793,8 @@ Funções, disponibilidade e serviços são adaptações da          campanha; c
 campanha; cargo de referência não ocupa cargo de jogador.
 
 
-200 ELENCO OFICIAL E SERVIÇOS
-CLOVER • LIVRO DO JOGADOR                                                                                            EDIÇÃO 28/11/2026
+204 ELENCO OFICIAL E SERVIÇOS
+CLOVER • LIVRO DO JOGADOR                                                                                            EDIÇÃO 06/12/2026
 
 
 
@@ -13633,8 +13872,8 @@ campanha; cargo de referência não ocupa cargo de jogador.           Local: Clo
 
 
 
-                                                                                                      ELENCO OFICIAL E SERVIÇOS   201
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 28/11/2026
+                                                                                                      ELENCO OFICIAL E SERVIÇOS   205
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
 
 
 
@@ -13700,8 +13939,8 @@ Local: Aliados — exilados de Diamond.                             Local: Heart
 Cursos: F, D, mobilidade. Missão: Q01.                            Cursos: P, V, destruicao, pele. Missão: Q01.
 
 
-202 ELENCO OFICIAL E SERVIÇOS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 28/11/2026
+206 ELENCO OFICIAL E SERVIÇOS
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
 
 
 
@@ -13774,8 +14013,8 @@ Local: Espíritos — Vento.
 Cursos: espirito. Missão: Nenhuma missão registrada.
 
 
-                                                                                                    ELENCO OFICIAL E SERVIÇOS   203
-CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 28/11/2026
+                                                                                                    ELENCO OFICIAL E SERVIÇOS   207
+CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 06/12/2026
 
 
 
@@ -13849,8 +14088,8 @@ campanha; cargo de referência não ocupa cargo de jogador.
                                                                        campanha; cargo de referência não ocupa cargo de jogador.
 
 
-204 ELENCO OFICIAL E SERVIÇOS
-CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 28/11/2026
+208 ELENCO OFICIAL E SERVIÇOS
+CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 06/12/2026
 
 
 
@@ -13928,7 +14167,7 @@ Função na campanha: Rotas de transporte e extração.
 
 
 
-                                                                                               ELENCO OFICIAL E SERVIÇOS   205
+                                                                                               ELENCO OFICIAL E SERVIÇOS   209
                           CLOVER    •   RPG
 
 

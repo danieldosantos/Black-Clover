@@ -47,3 +47,21 @@ console.log('OK menus pessoais: 8 canais, custos/confirmar, RNG isolado, alcance
  delete cfg.DEVIL_CONTRACTS_ENABLED;
  console.log('Estudos Proibidos: seleção, posição na fila, confirmação e início pelo menu OK.');
 }
+{
+ cfg.DEVIL_CONTRACTS_ENABLED='true';
+ cfg.NARRATIVE_ENABLED='true';
+ const f=fixture();
+ const old=f.R.questBoard.current(f.s,'O02');
+ f.s.quest_runs.old={id:'old',quest_id:old.id,rewards:old,members:['u'],eligible_members:['u'],status:'partial',awarded:true,created_at:'2026-11-20T20:00:00Z'};
+ assert.equal(f.R.devils.studies(f.s,'u').investigation,null);
+ send(f,'/menu');choose(f,'Estudos Proibidos');
+ assert.match(menu(f).note,/\/selecionar O02-N000002/);
+ const status=choose(f,'Ver meu progresso');
+ assert(status.factual);
+ assert(!status.story_event);
+ assert(send(f,'/selecionar O02').valid);
+ assert.equal(f.s.quest_expeditions.entries[0].quest.id,'O02-N000002');
+ delete cfg.DEVIL_CONTRACTS_ENABLED;
+ delete cfg.NARRATIVE_ENABLED;
+ console.log('Nova edição de investigação após resultado parcial e consulta factual OK.');
+}

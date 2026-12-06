@@ -108,3 +108,7 @@ Novos encontros têm engajamento automático a 2 m. Sair andando pode provocar u
 ## Críticos
 
 Nos novos combates habilitados, 20 natural aumenta o dano bruto em 50% antes das reduções; 1 natural erra mantendo os custos normais, sem punição adicional. Na esquiva vale o menor dado. [Regra completa, exemplos e compatibilidade](acertos-criticos.md).
+
+## Descrição da cena
+
+Ao entrar numa missão ou mudar de sala, o grupo recebe uma descrição do ambiente. O mapa e os registros de cobertura, alcance e posições continuam definindo o que pode mudar a ação. Resultados de ataques e testes aparecem junto da cena. Acertos e falhas críticas são narrados quando o resultado fica confirmado; uma reação pendente mantém o impacto em aberto.

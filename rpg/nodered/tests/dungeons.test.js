@@ -23,3 +23,18 @@ test('inclusão respeita o limite de oito e entra na sala seguinte',()=>{const f
 let failed=0;for(const [name,fn]of tests){try{fn();console.log('OK',name);}catch(e){failed++;console.error('FAIL',name,e.stack);}}if(failed)process.exitCode=1;else console.log(`${tests.length} testes de masmorras passaram.`);
 
 testSchedule();function testSchedule(){const f=fixture();f.cfg.DUNGEON_HOURS="10,14,16,20";for(const hour of [13,17,19,23]){f.time(`2026-11-09T${hour}:00:00Z`);f.dice(.9);f.tick();}assert.equal(Object.keys(f.s.dungeons.attempts).length,4);const old=JSON.stringify(f.s.dungeons.attempts);f.tick("restart");assert.equal(JSON.stringify(f.s.dungeons.attempts),old);console.log("OK agenda: quatro tentativas 10h/14h/16h/20h SP, sem repetição no reinício.");}
+for(const [value,expected] of [[.4499,'normal'],[.45,'demoníaco'],[.5499,'demoníaco'],[.55,'nenhum']]){
+ const f=fixture();
+ f.cfg.DEMONIC_PORTALS_ENABLED='true';
+ f.time('2026-11-09T13:00:00Z');
+ f.dice(value,.5);
+ const reply=f.tick('agenda-demon').reply;
+ const p=f.s.dungeons.portal;
+ assert.equal(p?(p.demonic?'demoníaco':'normal'):'nenhum',expected);
+ if(p?.demonic){
+  assert(reply.includes('/start aceitar')&&reply.includes('perder a ficha permanentemente'));
+  f.s=JSON.parse(JSON.stringify(f.s));
+  assert.equal(f.tick('agenda-repetida').reply,'');
+ }
+}
+console.log('Agenda demoníaca: chance independente de 10 pontos percentuais, fronteiras e reinício validados.');

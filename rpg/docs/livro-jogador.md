@@ -1,6 +1,6 @@
 # Black Clover RPG — Livro do Jogador
 
-Edição de 28/11/2026. Regras e orientações para jogadores.
+Edição de 06/12/2026. Regras e orientações para jogadores.
 
 # Capítulo 01 — Comece por aqui
 
@@ -42,7 +42,7 @@ Envie cada comando em uma mensagem no grupo indicado:
 /esquadrao touros-negros
 ```
 
-Criação e pedido de esquadrão ficam em Fichas; especialização e grimório também podem ser consultados no grupo próprio. Aguarde a aprovação do ingresso. Depois, use /entrar em Aventuras e aguarde o administrador iniciar a missão. /passos e /canais ajudam a encontrar o próximo comando.
+Criação e pedido de esquadrão ficam em Fichas; especialização e grimório também podem ser consultados no grupo próprio. Aguarde a aprovação do ingresso. Depois, use /selecionar ID em Aventuras e /iniciar quando sua expedição chegar ao início da fila. /passos e /canais ajudam a encontrar o próximo comando.
 
 ## Convenções
 P significa Poder. Treinamento é o bônus derivado do nível. Distâncias são em metros; horários seguem São Paulo. Exemplos de nomes e alvos devem ser adaptados à sua ficha. Envie um comando por mensagem. Personagens de referência não ocupam cargos dos jogadores.
@@ -767,7 +767,7 @@ Você dispõe de uma reação por rodada, compartilhada entre esquiva e barreira
 
 Use `/reagir esquiva` (também aceita `/reagir esquivar`), `/reagir barreira` ou `/reagir aceitar`. Esquivar só evita dano se o novo resultado errar a defesa. Aceitar não gasta a reação. Se já a usou, isso não cria outra.
 
-A reação exige velocidade suficiente: contra ataque acelerado, seu atributo de reação precisa igualar ou superar o atributo anunciado. Sem aceleração, admite até um nível inferior. Sem reação possível, o dano é aplicado automaticamente. Não existe prazo automático para responder.
+A reação exige velocidade suficiente: contra ataque acelerado, seu atributo de reação precisa igualar ou superar o atributo anunciado. Sem aceleração, admite até um nível inferior. Sem reação possível, o dano é aplicado automaticamente. Você tem 3 minutos para responder. Ao fim do prazo, a reação segue como /reagir aceitar, sem defesa.
 
 ## Av e descanso
 Av D é compartilhado por ataques físicos acelerados e esquivas. Av I, por magia acelerada e barreiras. Ataque acelerado não aumenta dano: ao acertar, impede o alvo de usar Av no próximo ataque dele.
@@ -935,7 +935,7 @@ A mesma regra vale na fila de quests, na formação tradicional, na inscrição 
 
 Se o líder ficar incapacitado, internado, morrer ou deixar a expedição, assume o participante consciente de maior patente ainda presente. Quando volta a estar apto, o personagem pode reassumir pela mesma regra de patente e ordem de entrada. Sem participantes aptos não existe líder disponível.
 
-O líder confirma decisões coletivas, como a abordagem e o avanço de sala. Na fila, pode cancelar sua expedição; o administrador também mantém essa permissão. O início administrativo das quests e a abertura de portais continuam restritos aos comandos de administrador. Cada jogador controla suas próprias ações e reações.
+O líder confirma decisões coletivas, como a abordagem e o avanço de sala. Na fila, pode cancelar sua expedição; o administrador também mantém essa permissão. Quem propôs a expedição pode iniciá-la com /iniciar quando ela estiver na frente da fila e o canal estiver livre. O despacho tradicional de NPC e a abertura manual de portais são administrativos. Cada jogador controla suas próprias ações e reações.
 
 Exemplo: Ana entra primeiro como Cavaleira Júnior e lidera. Bia entra com a mesma patente e Ana continua. Carlos entra como Cavaleiro Sênior e assume. Se Carlos cair, Ana reassume enquanto ele estiver incapacitado. A liderança atual aparece na formação, na fila, na inscrição e no status da atividade.
 
@@ -1588,14 +1588,14 @@ Retomar, combinar ausências e aguardar reações.
 O grupo pode receber uma proposta de ritmo síncrono ou assíncrono, lembretes ou pausa por ausência e modo de resposta. Leia as condições antes de decidir. Cada participante aceita com /sessao aceitar ID ou recusa com /sessao recusar ID. Ninguém pode aceitar por outro jogador. Silêncio não é aceite.
 
 ## Ausência e pausa
-Ausência não executa ações, não aceita dano e não gasta recursos automaticamente. O turno e a reação pendente permanecem. Consulte o resumo ao voltar; não repita ataques para tentar recuperar uma resposta que demorou.
+Em combate e em objetivos por turno, o prazo é de 3 minutos. O turno avança ao fim do prazo, inclusive se você já agiu e esqueceu /fim. Consultar /status não reinicia o prazo. Uma reação pendente expira em 3 minutos e segue como /reagir aceitar, sem defesa. Uma pausa suspende a contagem. Consulte o resumo ao voltar.
 
 # Capítulo 11 — Aventuras e masmorras
 
 Formação, portais, exploração, combate e recompensas.
 
 ## Formando um grupo
-No grupo **Aventuras e Quests**, use `/quests`, consulte `/quest 1` e escolha `/selecionar 1`. Isso cria sua expedição e confirma você. Os demais participantes usam `/entrar E001`, substituindo E001 pelo código recebido. `/fila` mostra o encontro ativo e os próximos grupos. Antes do início, `/sair` deixa sua expedição; o próximo integrante assume se o líder sair. O administrador inicia um encontro livre ou contrato. Há um encontro ativo nesse grupo; a masmorra possui seu próprio encontro, mas o mesmo jogador não pode participar de ambos ao mesmo tempo.
+No grupo **Aventuras e Quests**, use `/quests`, consulte `/quest 1` e escolha `/selecionar 1`. Isso cria sua expedição e confirma você. Os demais participantes usam `/entrar E001`, substituindo E001 pelo código recebido. `/fila` mostra o encontro ativo e os próximos grupos. Antes do início, `/sair` deixa sua expedição; o próximo integrante assume se o líder sair. Quem propôs a expedição pode usar `/iniciar CÓDIGO` quando ela estiver em primeiro lugar, o canal estiver livre e os requisitos forem atendidos. Contratos despachados por um NPC usam a formação separada de `/entrar tradicional`, com início administrativo. Há um encontro ativo nesse grupo; a masmorra possui seu próprio encontro, mas o mesmo jogador não pode participar de ambos ao mesmo tempo.
 
 Encontros aceitam de um a oito jogadores, conforme os requisitos. O desafio considera fichas reais; HP, dano e inimigos são fixados ao iniciar. A dificuldade é uma estimativa, não uma garantia de vitória ou duração.
 
@@ -1605,7 +1605,7 @@ Encontros aceitam de um a oito jogadores, conforme os requisitos. O desafio cons
 Cada edição concluída ou parcialmente concluída é encerrada e uma nova edição variada aparece com outro ID. Edições originais mantêm a recompensa prevista; renovações não repetem estrelas e não têm cota diária por jogador ou esquadrão. Cada edição paga uma vez e libera uma nova edição. Diárias não concedem estrelas.
 
 ## Sua expedição na fila
-Jogadores livres podem organizar a próxima expedição enquanto outro grupo está em missão. Cada jogador participa de uma única expedição na fila e só confirma a si mesmo. O administrador usa `/iniciar` quando o canal estiver livre para começar o primeiro grupo. Todos os requisitos são conferidos novamente; a fila não reserva HP, mana ou recursos. Não há início automático nem passagem automática à frente de um grupo com pendências.
+Jogadores livres podem organizar a próxima expedição enquanto outro grupo está em missão. Cada jogador participa de uma única expedição na fila e só confirma a si mesmo. Quem propôs a primeira expedição ou um administrador pode usar `/iniciar` quando o canal estiver livre. Todos os requisitos são conferidos novamente; a fila não reserva HP, mana ou recursos. Não há início automático nem passagem automática à frente de um grupo com pendências.
 
 ## Natal em Dobro — anual
 De **24 de dezembro às 00h até 25 de dezembro às 18h**, horário de São Paulo, a partir de 2026, os ganhos de XP de missão e treino, fama, méritos pessoais/coletivos e moedas de recompensa/salário são duplicados. O bônus é automático e não exige inscrição. Consulte `/evento natal` em Fichas ou Aventuras; `/eventos` inclui o calendário.
@@ -1711,6 +1711,28 @@ A edição original mantém os valores previstos. As renovações preservam requ
 Renovações e contratos chamados de diários não têm cota diária por jogador ou esquadrão. É possível concluir sucessivas edições do mesmo modelo no mesmo dia, respeitando requisitos e disponibilidade do canal. Cada edição é encerrada e premiada uma vez; a próxima usa outro ID. O descanso é limitado a quatro recuperações por jogador/dia, com renovação à meia-noite de São Paulo.
 
 A renovação não retira retrospectivamente as recompensas únicas das edições originais. A campanha passa a encerrar publicamente cada edição; outros esquadrões participam da edição seguinte, sem recuperar as estrelas da original por repeti-la.
+
+## Estudos Proibidos
+Em Aventuras e Quests, abra /menu e escolha Estudos Proibidos para consultar seu progresso e a fila. Envie /selecionar O02 para escolher a edição disponível de Rastro dos Saqueadores. Use /iniciar CÓDIGO quando a expedição for a primeira da fila e o canal estiver livre.
+
+Reúna as três pistas e feche o acordo para concluir a investigação. Sucesso parcial pode premiar a missão, mas deixa o estudo pendente. Se precisar refazer, /selecionar O02 procura a edição renovada. Depois de concluir a investigação, use /selecionar O03 para Caravana Perdida. Resgate as testemunhas e complete a escolta. /estudo-proibido mostra o progresso e os requisitos do ritual.
+
+## Masmorra Demoníaca
+Nos Portões da Masmorra, o portal demoníaco tem 10% de chance por tentativa automática às 10h, 14h, 16h e 20h de São Paulo, quando o canal está livre. A chance do portal normal continua a mesma. A inscrição dura cinco minutos após a entrega do aviso. Para aceitar o risco, cada jogador envia /start aceitar.
+
+A dificuldade fica oculta. A expedição tem três salas, com chefe na última, e pode encontrar demônios de escalão inferior a supremo. Cair a 0 HP causa a perda permanente da ficha, mesmo que o grupo vença. A conta pode criar outro personagem de nível 1 com /criar em Fichas e Esquadrões.
+
+A ficha perdida é arquivada e o personagem vira um receptáculo. Em futuras masmorras demoníacas, um receptáculo pode aparecer na sala final ao lado do chefe. Ele pode usar técnicas do antigo grimório e poderes do demônio que o possuiu. Sua fala combina traços da ficha original e da entidade.
+
+A vitória final concede 4 a 6 vezes o XP e os ouros da base, além de tesouros como equipamentos e consumíveis. Há uma rolagem de relíquia para a expedição. Quando cai, ela é vinculada a um sobrevivente elegível sorteado.
+
+| Resultado | Chance |
+|---|---:|
+| Relíquia inferior | 35% |
+| Relíquia intermediária | 20% |
+| Relíquia superior | 10% |
+| Relíquia suprema | 5% |
+| Sem relíquia | 30% |
 
 # Capítulo 12 — Missões de objetivos
 
@@ -2205,7 +2227,7 @@ No **Mercado do Reino**:
 A compra debita o total do seu ouro e transfere esse valor ao tesouro do Reino. A recompra paga ao jogador com recursos do tesouro; se necessário, a diferença é emitida e registrada no extrato do Reino. Quantidade de 1 a 99, limitada a 99 unidades compráveis do mesmo item no inventário. É permitido comprar antes do nível exigido, mas não usar ou equipar antes dele. A loja recompra somente seus próprios itens por metade do preço, arredondada para baixo.
 
 ## Equipar é uma decisão de preparação
-No grupo de fichas, use `/equipar I02`, `/desequipar arma` e `/equipamentos`. Você dispõe de uma arma/foco, uma proteção corporal, dois acessórios e uma ferramenta. Use `acessorio1` ou `acessorio2` para escolher o espaço.
+No grupo de fichas, use `/equipar I02`, `/desequipar arma` e `/equipamentos`. Você dispõe de uma arma/foco, uma proteção corporal, dois acessórios, uma ferramenta e uma joia. Use `acessorio1` ou `acessorio2` para escolher o espaço.
 
 Compras, vendas e trocas são bloqueadas enquanto você participa de encontro ou está inscrito em um portal. Itens equipados precisam ser retirados antes da venda, mesmo quando há cópias. Guardar um objeto na bolsa não concede seu bônus.
 
@@ -2248,6 +2270,20 @@ A proposta mostra o ouro bruto, a taxa e o valor líquido antes da confirmação
 Presentes imediatos, sem contrapartida: `/presentear Yuna | I02 1` e `/enviar-ouro Yuna | 100`. Confira o nome antes de enviar. Ambos devem estar vivos, disponíveis e fora da enfermaria, encontros ou inscrições. Itens equipados não podem ser enviados. Somente itens cadastrados de loja ou masmorra; não se negociam técnicas, espíritos ou grimórios.
 
 Limites: cinco propostas enviadas por jogador, doze termos por oferta, 99 unidades por item após a transferência e até um milhão de ouros por lado. Trocas que envolvem itens e ouro recolhem 10% do ouro de cada lado ao tesouro. Presentes de ouro recolhem 5%; ofertas apenas de ouro também usam 5%, inclusive em /presentear. A taxa é descontada do valor enviado e arredondada para cima por lado, sem aumentar o débito do remetente. Trocas sem ouro não pagam imposto. Exemplo: 100 ouros em troca de item entregam 90 ao recebedor e 10 ao Reino; presente de 100 entrega 95 e 5. Enviar apenas 1 ouro recolhe 1 de imposto e entrega zero ao destinatário, devido ao arredondamento. Operações concluídas antes da regra não são tributadas retroativamente. Não há emissão de ouro. A aba Economia conserva o extrato e o histórico de itens transferidos.
+
+## Banco do Reino
+No grupo Banco, use /depositar VALOR para guardar ouro da carteira e /sacar VALOR para devolvê-lo à carteira. /saldo-banco mostra o saldo e /extrato-banco mostra as movimentações. O rendimento é de 1% por período completo de 24 horas da base remunerada, em moedas inteiras e condicionado à reserva do Tesouro.
+
+## Joias do baú final
+A vitória final em uma masmorra dá a cada jogador elegível uma rolagem individual de joia. Em Fichas e Esquadrões, use /equipar ID e /desequipar joia. Há um espaço de joia, e seus bônus aparecem separados dos atributos treinados em /ficha.
+
+Uma incomum dá +1 em um atributo. Uma rara dá +2 em um ou +1 em cada um de dois. Uma lendária dá +3 em um ou +1 em cada um de três.
+
+| Masmorra | Incomum | Rara | Lendária | Sem joia |
+|---|---:|---:|---:|---:|
+| NV1 | 25% | 0% | 0% | 75% |
+| NV2 | 30% | 8% | 0% | 62% |
+| NV3 | 30% | 15% | 3% | 52% |
 
 # Capítulo 20 — Profissões, coleta e fabricação
 
@@ -2556,6 +2592,7 @@ Use o WhatsApp da própria ficha. O personagem e seus recursos são compartilhad
 | Arena de Duelos | Desafios consentidos, /arena, /rank-arena, turnos e reações. |
 | Clover - Despertar | /despertar, /despertar missao e /iniciar-despertar quando liberado. |
 | Mercado do Reino | /loja, /arsenal, /item ID, compras, vendas, trocas e presentes. |
+| Banco do Reino | /depositar VALOR, /sacar VALOR, /saldo-banco, /extrato-banco. |
 | Igreja de Clover | Relações, pedidos e aceite de casamento. |
 | Boletim do Reino | Receber avisos e resultados; não processa comandos de jogadores. |
 | Enfermaria | Receber avisos de internação e alta; não processa comandos. |
@@ -6700,6 +6737,126 @@ Os dados nominais se baseiam na tabela de armas das [Basic Rules de D&D 5e (2014
 Valores em ouro. A descrição e o nível mínimo estão nas fichas seguintes. Equipamentos não concedem poderes somente por seu nome.
 
 ## Fichas dos equipamentos
+### J01 — Bracelete de Garra
+
+Concede +1 F enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J02 — Bracelete de Vento
+
+Concede +1 D enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J03 — Bracelete de Rocha
+
+Concede +1 V enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J04 — Bracelete de Brasa
+
+Concede +1 P enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J05 — Bracelete de Vigia
+
+Concede +1 I enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J06 — Bracelete de Fonte
+
+Concede +1 M enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J07 — Pingente Rúnico de Garra
+
+Concede +2 F enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J08 — Pingente Rúnico de Vento
+
+Concede +2 D enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J09 — Pingente Rúnico de Rocha
+
+Concede +2 V enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J10 — Pingente Rúnico de Brasa
+
+Concede +2 P enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J11 — Pingente Rúnico de Vigia
+
+Concede +2 I enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J12 — Pingente Rúnico de Fonte
+
+Concede +2 M enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J13 — Anel do Sentinela
+
+Concede +1 V, +1 I enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J14 — Anel do Duelista
+
+Concede +1 F, +1 D enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J15 — Anel do Conjurador
+
+Concede +1 P, +1 M enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J16 — Anel do Vigia Arcano
+
+Concede +1 I, +1 M enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J17 — Anel do Labareda
+
+Concede +1 P, +1 I enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J18 — Anel do Corredor
+
+Concede +1 D, +1 V enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J19 — Joia Primordial de Garra
+
+Concede +3 F enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J20 — Joia Primordial de Vento
+
+Concede +3 D enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J21 — Joia Primordial de Rocha
+
+Concede +3 V enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J22 — Joia Primordial de Brasa
+
+Concede +3 P enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J23 — Joia Primordial de Vigia
+
+Concede +3 I enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J24 — Joia Primordial de Fonte
+
+Concede +3 M enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J25 — Joia da Fênix
+
+Concede +1 P, +1 I, +1 M enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J26 — Joia da Bastião
+
+Concede +1 F, +1 D, +1 V enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J27 — Joia da Aurora
+
+Concede +1 V, +1 I, +1 M enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J28 — Joia da Tempestade
+
+Concede +1 D, +1 P, +1 M enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J29 — Joia da Legião
+
+Concede +1 F, +1 V, +1 P enquanto equipada. Obtida somente no baú final da masmorra.
+
+### J30 — Joia da Eclipse
+
+Concede +1 D, +1 F, +1 I enquanto equipada. Obtida somente no baú final da masmorra.
+
 ### I01 — Vassoura Mágica
 
 Observação aérea baixa em exploração: +1 no próximo /explorar da sala, por até 3 minutos. Não habilita voo em combate nem ignora portas.

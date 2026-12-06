@@ -18,3 +18,20 @@ for(const reaction of ['aceitar','esquiva']){const s=fixture();delete s.encounte
 // Arena has no model narration: its public body still receives the epic description.
 {const s=fixture();s.encounter=null;s.chars.v=R.create('Outro','Fogo',['F','D','P']);s.chars.u.coins=s.chars.v.coins=25;R.ensure(s);R.arena.command(s,'u','ar','/desafiar Outro',cfg);R.arena.command(s,'v','ar','/aceitar-duelo DU-000001',cfg);const e=s.arena.encounter,u=R.current(e).slice(2),v=e.members.find(v=>v!==u);e.positions['p:'+u]=4;e.positions['p:'+v]=6;for(const r of Object.values(e.av['p:'+v]))r.left=0;const result=R.handle(s,u,'ar','/acao atacar 1',cfg);assert(result.valid,result.reply);assert.equal(result.epic_criticals,1);assert(result.reply.startsWith('⚡'));assert.notEqual(result.state.chars[v].medical?.status,'dead');}
 console.log('OK narração épica: jogador, inimigo, física/magia/arma, reação pendente e esquiva, absorção total, vitória, controle, consulta sem repetição, RNG/estado preservados e Arena.');
+{
+ const s=fixture();
+ die=0;
+ const failure=R.handle(s,'u','a','/acao atacar 1',cfg);
+ die=.99;
+ assert.match(failure.reply,/FALHA CRÍTICA[\s\S]*passa sem atingir/);
+ assert(!R.handle(failure.state,'u','a','/status',cfg).reply.includes('FALHA CRÍTICA —'));
+}
+{
+ const s=fixture();s.encounter.setting='Bosque de Kikka';s.encounter.approach={policy:{cover:true}};s.encounter.phase='approach';
+ const initial=R.combatNarration.decorate({chars:s.chars},{state:s,reply:'Registro',valid:true},'a',cfg);
+ assert.match(initial.reply,/Ambiente[\s\S]*copas[\s\S]*cobertura registrada/);
+ const next=copy(s);next.encounter.dungeon_run='D1';next.encounter.dungeon_room=2;
+ const old=copy(next);old.encounter.dungeon_room=1;
+ const transition=R.combatNarration.decorate({dungeons:{encounter:old.encounter}},{state:{chars:s.chars,dungeons:{encounter:next.encounter}},reply:'Registro',valid:true},'d',cfg);
+ assert.match(transition.reply,/Ambiente[\s\S]*câmara mais funda/);
+}

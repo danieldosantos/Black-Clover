@@ -42,3 +42,21 @@ Líder: maior patente consciente; empate por entrada; substituído se sair ou ca
 GRIMÓRIOS: 4 folhas — técnicas -10% mana; /sorte usar|manter (1/atividade). 5 — potência +10%; /transgressao preparar|cancelar (+50%, 10% HP, 1/atividade). /grimorio: regras.
 PACTOS: /pacto · /demonios; /usar-demonio D01 ALVO · /uniao-demonica nos novos combates. Relíquias/ritual: /estudo-proibido em Grimório.
 CONDIÇÕES: /condicoes; opções no /menu.
+
+## Joias do baú final
+
+Cada participante elegível tem uma rolagem de joia na vitória final, além do tesouro normal. O baú pode dar uma joia por personagem.
+
+| Masmorra | Incomum | Rara | Lendária | Sem joia |
+|---|---:|---:|---:|---:|
+| NV1 | 25% | 0% | 0% | 75% |
+| NV2 | 30% | 8% | 0% | 62% |
+| NV3 | 30% | 15% | 3% | 52% |
+
+Em Fichas e Esquadrões, use `/equipar ID` para colocar uma joia e `/desequipar joia` para retirá-la. Só uma joia concede bônus por vez. As incomuns dão +1 em um atributo; as raras dão +2 em um ou +1 em dois; as lendárias dão +3 em um ou +1 em três. Os bônus aparecem separados dos atributos treinados em `/ficha`.
+
+## Masmorra Demoníaca
+
+O portal demoníaco tem 10% de chance por tentativa automática (10h, 14h, 16h e 20h, horário de São Paulo), em uma faixa própria que preserva a chance normal. O administrador também pode abrir com `/criar-masmorra demoniaca`. Cada jogador precisa aceitar pessoalmente com `/start aceitar`. A dificuldade fica oculta na inscrição. Cair a 0 HP causa perda permanente da ficha: o personagem se torna um receptáculo inimigo e a conta pode criar outra ficha com `/criar` em Fichas e Esquadrões.
+
+A vitória final concede de 4 a 6 vezes o XP e os ouros da base da masmorra, além de tesouros e uma rolagem de relíquia por expedição. As chances são 35% inferior, 20% intermediária, 10% superior, 5% suprema e 30% sem relíquia. Quando uma cai, é vinculada a um sobrevivente elegível sorteado.

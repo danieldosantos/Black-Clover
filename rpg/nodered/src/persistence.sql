@@ -47,6 +47,13 @@ INSERT INTO state VALUES(1,'{"chars":{},"lobby":[],"encounter":null}') ON CONFLI
 CREATE OR REPLACE FUNCTION rpg_flow_project(p_state JSONB,p_rank_names JSONB) RETURNS VOID LANGUAGE plpgsql AS $body$
 DECLARE v_key TEXT; v_char JSONB; v_r JSONB; v_run JSONB; v_share JSONB; v_awards JSONB; v_squad JSONB; v_item TEXT; v_count JSONB; v_rank INTEGER;
 BEGIN
+ -- A conta pode ganhar uma nova ficha; retire apenas as projeções da encarnação perdida.
+ DELETE FROM inventory i WHERE (p_state->'demonic_retirements') ? i.player_jid AND NOT ((p_state->'chars') ? i.player_jid);
+ DELETE FROM squad_members m WHERE (p_state->'demonic_retirements') ? m.player_jid AND NOT ((p_state->'chars') ? m.player_jid);
+ DELETE FROM character_careers c WHERE (p_state->'demonic_retirements') ? c.player_jid AND NOT ((p_state->'chars') ? c.player_jid);
+ DELETE FROM characters c WHERE (p_state->'demonic_retirements') ? c.player_jid AND NOT ((p_state->'chars') ? c.player_jid);
+ UPDATE character_events c SET player_jid='vessel:'||(p_state->'demonic_retirements'->c.player_jid->>'id')
+ WHERE (p_state->'demonic_retirements') ? c.player_jid AND NOT ((p_state->'chars') ? c.player_jid);
  DELETE FROM command_offices;
  FOR v_key,v_char IN SELECT * FROM jsonb_each(COALESCE(p_state->'offices','{}')) LOOP
   INSERT INTO command_offices VALUES(v_key,v_char#>>'{}');

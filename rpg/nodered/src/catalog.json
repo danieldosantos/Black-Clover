@@ -4636,7 +4636,596 @@
       "rei-mago": 300
     }
   },
+  "DUNGEON_JEWEL_CHANCES": [[25, 0, 0], [30, 8, 0], [30, 15, 3]],
   "ITEMS": [
+    {
+      "id": "J01",
+      "name": "Bracelete de Garra",
+      "source": "dungeon",
+      "rarity": "incomum",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "F": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 F enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J02",
+      "name": "Bracelete de Vento",
+      "source": "dungeon",
+      "rarity": "incomum",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "D": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 D enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J03",
+      "name": "Bracelete de Rocha",
+      "source": "dungeon",
+      "rarity": "incomum",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "V": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 V enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J04",
+      "name": "Bracelete de Brasa",
+      "source": "dungeon",
+      "rarity": "incomum",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "P": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 P enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J05",
+      "name": "Bracelete de Vigia",
+      "source": "dungeon",
+      "rarity": "incomum",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "I": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 I enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J06",
+      "name": "Bracelete de Fonte",
+      "source": "dungeon",
+      "rarity": "incomum",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "M": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 M enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J07",
+      "name": "Pingente Rúnico de Garra",
+      "source": "dungeon",
+      "rarity": "raro",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "F": 2
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +2 F enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J08",
+      "name": "Pingente Rúnico de Vento",
+      "source": "dungeon",
+      "rarity": "raro",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "D": 2
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +2 D enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J09",
+      "name": "Pingente Rúnico de Rocha",
+      "source": "dungeon",
+      "rarity": "raro",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "V": 2
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +2 V enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J10",
+      "name": "Pingente Rúnico de Brasa",
+      "source": "dungeon",
+      "rarity": "raro",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "P": 2
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +2 P enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J11",
+      "name": "Pingente Rúnico de Vigia",
+      "source": "dungeon",
+      "rarity": "raro",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "I": 2
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +2 I enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J12",
+      "name": "Pingente Rúnico de Fonte",
+      "source": "dungeon",
+      "rarity": "raro",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "M": 2
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +2 M enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J13",
+      "name": "Anel do Sentinela",
+      "source": "dungeon",
+      "rarity": "raro",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "V": 1,
+        "I": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 V, +1 I enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J14",
+      "name": "Anel do Duelista",
+      "source": "dungeon",
+      "rarity": "raro",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "F": 1,
+        "D": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 F, +1 D enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J15",
+      "name": "Anel do Conjurador",
+      "source": "dungeon",
+      "rarity": "raro",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "P": 1,
+        "M": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 P, +1 M enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J16",
+      "name": "Anel do Vigia Arcano",
+      "source": "dungeon",
+      "rarity": "raro",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "I": 1,
+        "M": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 I, +1 M enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J17",
+      "name": "Anel do Labareda",
+      "source": "dungeon",
+      "rarity": "raro",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "P": 1,
+        "I": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 P, +1 I enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J18",
+      "name": "Anel do Corredor",
+      "source": "dungeon",
+      "rarity": "raro",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "D": 1,
+        "V": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 D, +1 V enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J19",
+      "name": "Joia Primordial de Garra",
+      "source": "dungeon",
+      "rarity": "lendario",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "F": 3
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +3 F enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J20",
+      "name": "Joia Primordial de Vento",
+      "source": "dungeon",
+      "rarity": "lendario",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "D": 3
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +3 D enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J21",
+      "name": "Joia Primordial de Rocha",
+      "source": "dungeon",
+      "rarity": "lendario",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "V": 3
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +3 V enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J22",
+      "name": "Joia Primordial de Brasa",
+      "source": "dungeon",
+      "rarity": "lendario",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "P": 3
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +3 P enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J23",
+      "name": "Joia Primordial de Vigia",
+      "source": "dungeon",
+      "rarity": "lendario",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "I": 3
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +3 I enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J24",
+      "name": "Joia Primordial de Fonte",
+      "source": "dungeon",
+      "rarity": "lendario",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "M": 3
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +3 M enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J25",
+      "name": "Joia da Fênix",
+      "source": "dungeon",
+      "rarity": "lendario",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "P": 1,
+        "I": 1,
+        "M": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 P, +1 I, +1 M enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J26",
+      "name": "Joia da Bastião",
+      "source": "dungeon",
+      "rarity": "lendario",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "F": 1,
+        "D": 1,
+        "V": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 F, +1 D, +1 V enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J27",
+      "name": "Joia da Aurora",
+      "source": "dungeon",
+      "rarity": "lendario",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "V": 1,
+        "I": 1,
+        "M": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 V, +1 I, +1 M enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J28",
+      "name": "Joia da Tempestade",
+      "source": "dungeon",
+      "rarity": "lendario",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "D": 1,
+        "P": 1,
+        "M": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 D, +1 P, +1 M enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J29",
+      "name": "Joia da Legião",
+      "source": "dungeon",
+      "rarity": "lendario",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "F": 1,
+        "V": 1,
+        "P": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 F, +1 V, +1 P enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "J30",
+      "name": "Joia da Eclipse",
+      "source": "dungeon",
+      "rarity": "lendario",
+      "slot": "jewel",
+      "level": 1,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "attributes": {
+        "D": 1,
+        "F": 1,
+        "I": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "Concede +1 D, +1 F, +1 I enquanto equipada. Obtida somente no baú final da masmorra.",
+      "adaptation": true,
+      "origin": "original"
+    },
     {
       "id": "I01",
       "name": "Vassoura Mágica",

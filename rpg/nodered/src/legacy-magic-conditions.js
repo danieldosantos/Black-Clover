@@ -14,7 +14,7 @@ function createLegacyMagicConditions(R,random=Math.random,D={}){
   ((e.magic_condition_ready ||= {}))[key]=e.round+3;
   const friendly=['protecao','purificacao','ressonancia'].includes(type);
   const die=1+Math.floor(random()*20),attribute=['movimento_reduzido','empurrao'].includes(type)?'D':'V';
-  const bonus=(target.stats[attribute]||0)+R.training(target),dc=10+(actor.stats.P||0)+R.training(actor);
+  const bonus=(R.items.stat(target,attribute)||0)+R.training(target),dc=10+(R.items.stat(actor,'P')||0)+R.training(actor);
   const saved=!friendly&&(die===20||(die!==1&&die+bonus>=dc));
   roll.condition_save={type,die,bonus,dc,saved};
   if(saved)return `\n${target.name} resiste a ${type}: ${die}+${bonus} contra ${dc}.`;
