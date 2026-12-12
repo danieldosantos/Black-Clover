@@ -6,13 +6,16 @@ function safeCombatNarration(ctx,dialogue=''){
   if(dialogue.startsWith(text+header))dialogue=dialogue.slice((text+header).length);
   const s=String(dialogue||'').trim(),n=s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   // Diálogo pode expressar atitude, mas não publicar regras, estado ou ações novas.
-  const blocked=/[\d<>/\n]|\b(hp|mana|vida|rodada|turno|escudo|barreira|protecao|cura|curou|dano|acert|errou|pendente|reacao|moveu|avancou|recuou|morreu|morto|derrotado|paralis|teleport|congel|queim|chamas|fogo|gelo|recompensa|ouro|moeda|merito|fama|nivel|venceu|desist|rendeu|guerreira|guerreiro|critico|critica|quebr|desarm)\w*/i.test(n);
+  const blocked=/[\d<>/\n]|\b(hp|mana|vida|rodada|turno|protecao|cura|curou|acert|errou|pendente|reacao|moveu|avancou|recuou|morreu|morto|derrotado|paralis|teleport|congel|queim|recompensa|ouro|moeda|merito|fama|nivel|venceu|desist|rendeu|guerreira|guerreiro|critico|critica|quebr|desarm)\w*/i.test(n);
+  const confirmed=[f.narration,...(f.dialogue_references||[])].join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const unconfirmed=(n.match(/\b(?:escudo|barreira|dano|chamas|fogo|gelo)s?\b/g)||[]).some(term=>!new RegExp('\\b'+term.replace(/s$/,'')+'s?\\b').test(confirmed));
+  const outcome=/\b(absorv|bloque|ergu|criou|ativ|levant|dissip|romp|destru|feri|retir|perdeu|caus|ating|incendi|congel|recebeu|rend|recu|avanc|desvi|esquiv)\w*\b/i.test(n);
   const names=(ctx.party||[]).flatMap(p=>String(p.name).split(/\s+/)).filter(x=>x.length>=4);
   const near=(a,b)=>{a=a.toLowerCase();b=b.toLowerCase();if(Math.abs(a.length-b.length)>2)return false;let prev=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const row=[i];for(let j=1;j<=b.length;j++)row[j]=Math.min(row[j-1]+1,prev[j]+1,prev[j-1]+Number(a[i-1]!==b[j-1]));prev=row;}return prev[b.length]<=2;};
   const nameDrift=(s.match(/[\p{L}]+/gu)||[]).some(word=>names.some(name=>word.toLowerCase()!==name.toLowerCase()&&near(word,name)));
   const repeated=(ctx.enemy_dialogue.recent_quotes||[]).some(q=>String(q).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()===n.replace(/[^a-z0-9]+/g,' ').trim());
-  const topicWords={named_attack:/nome|golpe|tecnic|fenix|desafi|intimid|discurso|ceder/,holding_back:/leve|poup|segur|cortesi|conten/,threat:/ameac|promess|ousad|desafi|susten|amedront|impression/,mockery:/insult|piad|deboch|provoc|humor|intimid|ridicul|chamar/,insult:/insult|fraco|covard|chamar|provoc|opini|desafi/},relevant=!topicWords[ctx.enemy_dialogue.topic]||topicWords[ctx.enemy_dialogue.topic].test(n);
-  const accepted=s&&s.length<=350&&!blocked&&!nameDrift&&!repeated&&relevant,speech=accepted?s:ctx.enemy_dialogue.fallback_quote||'Estou atento ao que você diz.';
+  const topicWords={range:/distancia|alcance|perto|longe|passo|mira/,surrender:/ajoelh|clemencia|joelhos|mandou|proposta|ped[iu]/,named_attack:/nome|golpe|tecnic|fenix|desafi|intimid|discurso|ceder/,holding_back:/leve|poup|segur|cortesi|conten/,threat:/ameac|promess|ousad|desafi|susten|amedront|impression/,mockery:/insult|piad|deboch|provoc|humor|intimid|ridicul|chamar/,insult:/insult|fraco|covard|chamar|provoc|opini|desafi/},relevant=!topicWords[ctx.enemy_dialogue.topic]||topicWords[ctx.enemy_dialogue.topic].test(n);
+  const accepted=s&&s.length<=350&&!blocked&&!unconfirmed&&!outcome&&!nameDrift&&!repeated&&relevant,speech=accepted?s:ctx.enemy_dialogue.fallback_quote||'Estou atento ao que você diz.';
   text+=(!accepted&&ctx.enemy_dialogue.fallback_mode==='nonverbal'?'\n\n*'+ctx.enemy_dialogue.enemy_name+'*\n':header)+speech;
  }
  for(const r of (ctx.enemy_reactions||[]).slice(0,2)){if(!r.quote||r.enemy_id===ctx.enemy_dialogue?.enemy_id)continue;const header=r.mode==='speech'?'\n\n*'+r.enemy_name+' → '+r.player_name+'*\n':'\n\n*'+r.enemy_name+'*\n';text+=header+r.quote;}
@@ -96,7 +99,11 @@ function createCombatNarration(R){
    if(cmd==='/acao'&&/^\/acao\s+desengajar(?:\s|$)/i.test(text)&&e.disengaged?.token==='p:'+u)lines.push(`${chars[u].name} desengaja; a retirada está protegida nesta vez.`);
    if(!lines.length)lines.push('A ação confirmada foi registrada. O quadro abaixo informa o estado atual.');
   }
-  return {version:1,battle_conditions:R.battleConditions.status(e,chars),devil_contracts:e.devil_contracts_version===1?e.members.map(v=>({name:chars[v]?.name,devil_id:e.devil_state?.pacts?.[v]?.id||null,union:!!e.devil_state?.unions?.[v]})):[],surprise:R.surprise.publicView(e),engagement_version:e.engagement_version||null,engagement:R.engagement.status(e,chars),round,phase:e.phase,outcome:e.outcome||null,intention_only:intention,party,effects,zones:copy((e.specialization_zones||[]).filter(z=>z.until>=round)),pending:e.pending?{target:chars[e.pending.target]?.name,options:reactionOptions(e,chars[e.pending.target],e.pending.target)}:null,enemies:e.enemies.map(n=>({id:n.id,name:n.name,hp:n.hp,position:e.positions?.['e:'+n.id],prepared:!!(n.prepared||n.tactical_preparation),condition:n.condition||null})),narration:lines.slice(0,3).join(' ')};
+  const addressed=intention&&R.enemyVoices.match(e,u,text);
+  const dialogue_references=addressed?(e.attack_log||[]).filter(r=>r.id!==e.pending?.roll?.id&&Number.isFinite(r.damage)&&
+   [r.actor_token,r.target_token].includes('p:'+u)&&[r.actor_token,r.target_token].includes('e:'+addressed.id))
+   .slice(-2).map(r=>describeRoll(r,e,chars)):[];
+  return {version:1,dialogue_references,battle_conditions:R.battleConditions.status(e,chars),devil_contracts:e.devil_contracts_version===1?e.members.map(v=>({name:chars[v]?.name,devil_id:e.devil_state?.pacts?.[v]?.id||null,union:!!e.devil_state?.unions?.[v]})):[],surprise:R.surprise.publicView(e),engagement_version:e.engagement_version||null,engagement:R.engagement.status(e,chars),round,phase:e.phase,outcome:e.outcome||null,intention_only:intention,party,effects,zones:copy((e.specialization_zones||[]).filter(z=>z.until>=round)),pending:e.pending?{target:chars[e.pending.target]?.name,options:reactionOptions(e,chars[e.pending.target],e.pending.target)}:null,enemies:e.enemies.map(n=>({id:n.id,name:n.name,hp:n.hp,position:e.positions?.['e:'+n.id],prepared:!!(n.prepared||n.tactical_preparation),condition:n.condition||null})),narration:lines.slice(0,3).join(' ')};
  }
  function epicCriticals(previous,e,chars){
   if(!e?.attack_log)return [];

@@ -33,3 +33,41 @@ console.log('Mentores: sorteio compatível para F/D/V/P/I/M, disponibilidade atu
  }
  console.log('Falas de encerramento distintas e recibos verificados para '+speeches.size+' mentores.');
 }
+
+{
+ const rules=createRules(D,()=>new Date(time),()=>.5),state=fixture(rules);
+ const history=[
+  {session:'outra',kind:'player_intent',input:'/cena "Essa fala é de outra missão."'},
+  {session:'batalha',kind:'mechanical',input:'/usar G02 1',body:'Aprendiz usa Lança de Fogo (G02): 100 mana; ação principal consumida.\nACERTO CRÍTICO\nSaqueador: 227 dano.'},
+  {session:'batalha',kind:'player_intent',input:'/cena alvo 1 "Espere até eu lançar a próxima magia."'},
+  {session:'batalha',kind:'mechanical',input:'/abordagem frontal',body:'Abordagem frontal confirmada.'}
+ ];
+ const result=rules.handle(state,'u','s','/treinar-com BC_JULIUS I | '+description,{...cfg,MENTOR_MEMORY:history});
+ assert(result.valid,result.reply);
+ assert.match(result.reply,/Lança de Fogo .*227 de dano em um acerto crítico/);
+ assert.match(result.reply,/Espere até eu lançar a próxima magia/);
+ assert.match(result.reply,/Marque a posição do alvo quando lançou a técnica/);
+ assert.doesNotMatch(result.reply,/escolheu a abordagem frontal/);
+ assert.doesNotMatch(result.reply,/outra missão/);
+ const training=result.state.chars.u.attribute_training;
+ assert.equal(training.ends_at-training.started_at,3600000);
+ assert.equal(training.exercise_id,'I-batalha');
+ assert.equal(rules.timedTraining.dialogueEvent(result,state,'u','s','/treinar-com BC_JULIUS I | '+description,{...cfg,NARRATIVE_ENABLED:'true'}),null);
+ time=training.ends_at;
+ const finished=rules.handleMedicalSystem(JSON.parse(JSON.stringify(result.state)),cfg);
+ assert(finished.notifications[0].body.includes(training.mentor_closing));
+ const again=rules.handle(finished.state,'u','s','/treinar-com BC_JULIUS I | '+description,{...cfg,MENTOR_MEMORY:history});
+ assert(again.valid,again.reply);
+ const next=again.state.chars.u.attribute_training;
+ assert.notEqual(next.exercise_plan,training.exercise_plan);
+ assert.notEqual(next.mentor_closing,training.mentor_closing);
+ const other=fixture(rules);other.chars.u.name='Outro Aprendiz';
+ const different=rules.handle(other,'u','s','/treinar-com BC_JULIUS I | '+description,cfg);
+ assert(different.valid,different.reply);
+ assert.notEqual(different.state.chars.u.attribute_training.mentor_opening,training.mentor_opening);
+ assert.notEqual(different.state.chars.u.attribute_training.mentor_closing,training.mentor_closing);
+ assert.equal(finished.state.chars.u.xp.I,1);
+ const empty=rules.handle(fixture(rules),'u','s','/treinar-com BC_JULIUS I | '+description,{...cfg,MENTOR_MEMORY:[history[0]]});
+ assert(empty.valid,empty.reply);
+ assert.equal(empty.state.chars.u.attribute_training.battle_memory,undefined);
+}

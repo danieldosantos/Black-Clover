@@ -23,3 +23,15 @@ function event(s,old,cmd,kind='mechanical',history=[]){return R.enemyVoices.comp
 // Exhausted direct dialogue must reach the configured agent instead of the factual fast path.
 {const s=fixture();let voices;for(let i=0;i<12;i++)voices=event(s,copy(s.encounter),'/cena alvo 1 "oi"','player_intent');const context={combat_facts:{version:1,narration:'Registro confirmado.'},enemy_dialogue:voices.dialogue};assert.equal(context.enemy_dialogue.fallback_mode,'nonverbal');const msg={payload:[{jid:'a',agent:'quests',story_context:context}],_rpgCfg:{ADVENTURE_GROUP_JID:'a',EVOLUTION_INSTANCE:'test',EVOLUTION_API_KEY:'test'}};const route=new Function('msg','safeCombatNarration',require('../src/nodes.json').delivery)(msg,safeCombatNarration);assert.equal(route[2],msg);assert(!msg.rpgDelivery.storyPlan);}
 console.log('OK memória de falas: sequência real sem repetição, provocação específica, continuidade contextual, reconexão, IA repetida rejeitada, histórico isolado e silêncio sem alterar combate/RNG.');
+
+{
+ const s=fixture();
+ const d=event(s,copy(s.encounter),'/cena alvo 1 "quero ver escapar do meu golpe a essa distância"','player_intent').dialogue;
+ assert.equal(d.topic,'range');
+ assert.match(d.fallback_quote,/distância|perto/);
+ const ctx={combat_facts:{version:1,narration:'Registro confirmado.',dialogue_references:['Hero acerta com magia de Fogo.']},enemy_dialogue:d};
+ const line='Seu fogo me preocupa menos de longe.';
+ assert(safeCombatNarration(ctx,line).includes(line));
+ assert(!safeCombatNarration({...ctx,combat_facts:{...ctx.combat_facts,dialogue_references:[]}},line).includes(line));
+ assert(!safeCombatNarration(ctx,'De longe, meu fogo destruiu sua arma.').includes('destruiu sua arma'));
+}
