@@ -398,6 +398,15 @@ return (typeof compactTurnRecord==='function'?compactTurnRecord:require('./turn-
   // O canal de despertar usa uma sessão própria, com o mesmo motor de objetivos.
   function handle(state,u,group,text,cfg,history=[],meta={}){
     const bankVerb=text.trim().split(/\s/)[0].toLowerCase();
+    if(bankVerb==='/alinhamento'){
+      const sheet=state.chars?.[u];
+      const valid=group===cfg.SHEETS_GROUP_JID&&!!sheet&&text.trim().toLowerCase()==='/alinhamento';
+      const explain=typeof explainAlignment==='function'?explainAlignment:require('./alignment').explainAlignment;
+      const reply=valid?sheet.name+' — Alinhamento\n'+explain(cfg.ALIGNMENT_HISTORY):
+        group!==cfg.SHEETS_GROUP_JID?'Use /alinhamento em Fichas e Esquadrões.':
+        !sheet?'Crie sua ficha antes de consultar seu alinhamento.':'Use /alinhamento sem argumentos. A tendência vem do histórico de jogo.';
+      return {state:copy(state),reply,valid,factual:true,changes:[],notifications:[]};
+    }
     const mega=typeof megaTick==='function'?{megaCommands,megaTick,megaCommand}:require('./mega');
     if(cfg.BANK_GROUP_JID&&group===cfg.BANK_GROUP_JID||[...mega.megaCommands,'/depositar','/sacar','/saldo-banco','/extrato-banco'].includes(bankVerb)){
       const after=copy(state);
