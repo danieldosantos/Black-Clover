@@ -5,8 +5,8 @@
 
 LIVRO DO JOGADOR
     Sua magia. Seu esquadrão. Sua história.
-        EDIÇÃO EDITORIAL ILUSTRADA • 06/12/2026
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
+        EDIÇÃO EDITORIAL ILUSTRADA • 13/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 13/12/2026
 
 
 
@@ -39,13 +39,13 @@ edição foram produzidas para Clover.
   correto.
 
 
-Edição 06/12/2026 • Campanha pelo WhatsApp
+Edição 13/12/2026 • Campanha pelo WhatsApp
 
 
 
 
                                                                                                          LIVRO DO JOGADOR     1
-CLOVER • LIVRO DO JOGADOR                                                                                                                   EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                                                   EDIÇÃO 13/12/2026
 
 
 
@@ -102,7 +102,7 @@ Capítulo 05 — Espíritos e mentoria                                          
 
 
 2      LIVRO DO JOGADOR
-CLOVER • LIVRO DO JOGADOR                                                                                                                EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                                                EDIÇÃO 13/12/2026
 
 
 
@@ -156,7 +156,7 @@ Capítulo 12 — Missões de objetivos                                        54
 
 
                                                                                                                                   LIVRO DO JOGADOR         3
-CLOVER • LIVRO DO JOGADOR                                                                                                                  EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                                                  EDIÇÃO 13/12/2026
 
 
 
@@ -209,7 +209,7 @@ Capítulo 24 — Referência rápida                                            
 
 
 4      LIVRO DO JOGADOR
-CLOVER • LIVRO DO JOGADOR                                                              EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                              EDIÇÃO 13/12/2026
 
 
 
@@ -394,7 +394,7 @@ número.
 
 
                                                                                                       CRIAÇÃO DO PERSONAGEM         7
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -539,7 +539,7 @@ Após criar a ficha, em Fichas ou Páginas do Grimório:
 
 
                                                                                              GRIMÓRIO E ESPECIALIZAÇÕES   9
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 13/12/2026
 
 
 
@@ -609,7 +609,7 @@ valem para um número de tentativas, inclusive quando há erro.    Cada marco es
 
 
 10    GRIMÓRIO E ESPECIALIZAÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                      EDIÇÃO 13/12/2026
 
 
 
@@ -697,7 +697,7 @@ até terminar. A tabela abaixo identifica os IDs anteriores; não    G39        
 
 
                                                                                 GRIMÓRIO E ESPECIALIZAÇÕES   11
-CLOVER • LIVRO DO JOGADOR                                                                               EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                               EDIÇÃO 13/12/2026
 
 
 
@@ -822,7 +822,7 @@ divergência, vale o catálogo.
 
 
                                                                  AFINIDADES INDIVIDUAIS   13
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 13/12/2026
 
 
 
@@ -903,7 +903,7 @@ treinamento de um Cavaleiro Mágico.
 
 
 14    AFINIDADES INDIVIDUAIS
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -988,7 +988,7 @@ registradas. Não há uma segunda condição com nome                 perdas e s
 
 
                                                                                                       AFINIDADES INDIVIDUAIS   15
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -1070,7 +1070,7 @@ gera tesouros ou concede imunidade a áreas. Ao acabar, a           sem XP; /afi
 
 
 16    AFINIDADES INDIVIDUAIS
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -1157,7 +1157,7 @@ teleporte.                                                        com confirmaç
 
 
                                                                                                        AFINIDADES INDIVIDUAIS   17
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -1252,7 +1252,7 @@ regras salvas; estas evoluções valem para encontros novos.
 
 
 18    AFINIDADES INDIVIDUAIS
-CLOVER • LIVRO DO JOGADOR                                                 EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                 EDIÇÃO 13/12/2026
 
 
 
@@ -1347,7 +1347,7 @@ concede XP extra de atributo.                                        /usar-espir
 
 
 20    ESPÍRITOS E MENTORIA
-CLOVER • LIVRO DO JOGADOR                                               EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                               EDIÇÃO 13/12/2026
 
 
 
@@ -1455,7 +1455,7 @@ encontro. O domínio acompanha o personagem, cobrindo até          Cada discipl
 
 
 22    CONTROLE DE MANA, KI E ZETTEN
-CLOVER • LIVRO DO JOGADOR                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -1511,7 +1511,7 @@ aprendidas nem mudam as especializações.
 
 
 24   MAGIAS COMBINADAS
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -1584,7 +1584,7 @@ executor verifica o acerto, e o inimigo pode usar sua reação
 
 
                                                                                                           MAGIAS COMBINADAS       25
-CLOVER • LIVRO DO JOGADOR                                           EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                           EDIÇÃO 13/12/2026
 
 
 
@@ -1757,7 +1757,7 @@ internados não agem. Mana zero não incapacita nem causa         Atacar não en
 
 
 28   COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -1839,7 +1839,7 @@ como /reagir aceitar, sem defesa.
 
 
                                                                                                  COMBATE E ECONOMIA DE AÇÕES    29
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -1918,7 +1918,7 @@ Nos canais de jogo                                                 deslocamento.
 
 
 30    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -1990,7 +1990,7 @@ HP que o alvo possui.                                            assume quem ent
 
 
                                                                                                COMBATE E ECONOMIA DE AÇÕES    31
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -2063,7 +2063,7 @@ consumidos juntos, sem criar dois turnos perdidos.
 
 
 32    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -2137,7 +2137,7 @@ sofrer dano.
 
 
                                                                                                  COMBATE E ECONOMIA DE AÇÕES    33
-CLOVER • LIVRO DO JOGADOR                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                       EDIÇÃO 13/12/2026
 
 
 
@@ -2155,7 +2155,7 @@ demoníaca.
 
 
 34    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 13/12/2026
 
 
 
@@ -2235,7 +2235,7 @@ substituem nenhuma etapa.
 
 
                                                                                                      COMBATE E ECONOMIA DE AÇÕES    35
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -2304,7 +2304,7 @@ do poder da entidade.
 
 
 36    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 13/12/2026
 
 
 
@@ -2371,7 +2371,7 @@ declarado que errou. Entidade original da campanha.              que acrescenta 
 
 
                                                                                               COMBATE E ECONOMIA DE AÇÕES    37
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -2432,7 +2432,7 @@ declarado que errou. Entidade original da campanha.              dano/escudo das
 
 
 38    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -2493,7 +2493,7 @@ declarado que errou. Entidade original da campanha.              folhas, nem Tra
 
 
                                                                                               COMBATE E ECONOMIA DE AÇÕES     39
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -2571,7 +2571,7 @@ preparação não respondem por uma identificação adivinhada.       registra h
 
 
 40    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                             EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                             EDIÇÃO 13/12/2026
 
 
 
@@ -2653,7 +2653,7 @@ adaptações da campanha.                                                       
 
 
                                                                                     COMBATE E ECONOMIA DE AÇÕES        41
-CLOVER • LIVRO DO JOGADOR                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                        EDIÇÃO 13/12/2026
 
 
 
@@ -2724,7 +2724,7 @@ consequência básica independentemente da fonte. O catálogo
 
 
 42    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                 EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                 EDIÇÃO 13/12/2026
 
 
 
@@ -2811,7 +2811,7 @@ consequência básica independentemente da fonte. O catálogo
 
 
                                                                          COMBATE E ECONOMIA DE AÇÕES    43
-CLOVER • LIVRO DO JOGADOR                                                               EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                               EDIÇÃO 13/12/2026
 
 
 
@@ -2898,7 +2898,7 @@ consequência básica independentemente da fonte. O catálogo
 
 
 44    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                              EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                              EDIÇÃO 13/12/2026
 
 
 
@@ -2986,7 +2986,7 @@ consequência básica independentemente da fonte. O catálogo
 
 
                                                                       COMBATE E ECONOMIA DE AÇÕES      45
-CLOVER • LIVRO DO JOGADOR                                                            EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                            EDIÇÃO 13/12/2026
 
 
 
@@ -3074,7 +3074,7 @@ consequência básica independentemente da fonte. O catálogo
 
 
 46    COMBATE E ECONOMIA DE AÇÕES
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -3150,7 +3150,7 @@ continuar.
 
 
                                                                                                COMBATE E ECONOMIA DE AÇÕES     47
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -3315,7 +3315,7 @@ Formação, portais, exploração, combate e recompensas.
 
 
 50   AVENTURAS E MASMORRAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -3356,118 +3356,123 @@ tentativa.
                                                                   Não é possível pular uma sala. HP, mana, itens consumidos,
 2 e 3 passa de 20% / 35% / 60% para 40% / 70% / 100%.
                                                                   condições e recargas continuam, sem recuperação automática.
-Os horários continuam 10h, 14h, 16h e 20h. Um portal ou           Na nova sala, o grupo é posicionado na entrada e a iniciativa é
-combate ativo não é substituído. Nível 3 continua exigindo        organizada. O tesouro só é revelado e distribuído depois de
-NV71 e patente Grande Cavaleiro. O equipamento extra é            derrotar todos os inimigos da última sala, incluindo o boss.
-sorteado ao formar a expedição e só é entregue na vitória aos     Masmorras já iniciadas na versão anterior mantêm as regras
-participantes elegíveis; suas raridades permanecem iguais.        antigas.
-Reiniciar ou consultar não refaz o sorteio. Saques já definidos
-continuam válidos após o evento terminar. Consulte /evento        Vitória, tesouro e saída
-ano-novo em Fichas ou Aventuras.
-                                                                  A recompensa só é entregue na vitória. O XP considera o nível
-Portais mágicos                                                   médio da formação: no nível 1, o maior valor entre 3 e a média
-                                                                  × 0,5; no nível 2, entre 8 e a média; no nível 3, entre 30 e a
-Há quatro tentativas automáticas por dia, às 10h, 14h, 16h e      média × 2. Arredonde o resultado para cima. Além do
-20h de São Paulo. Cada uma tem 45% de chance de abrir um          pagamento normal do combate, há um bônus fixo:
-portal. Quando abre, os níveis são sorteados em 89% / 10% /
-                                                                   Masmorra        Ouro extra      Méritos pessoais
-1%, para níveis 1, 2 e 3.
-                                                                   1               50              3
-Essas chances são condicionais: não significam 89% de chance
-diária de encontrar uma masmorra. Um portal ou combate já          2               150             8
-ativo não é substituído por outra tentativa.
-                                                                   3               500             25
+Os horários continuam 10h, 14h, 16h e 20h. Um portal ou           Entre salas, participantes conscientes podem usar /usar-item
+combate ativo não é substituído. Nível 3 continua exigindo        ID para poções e tratamentos de condições. /acao-bonus ID
+NV71 e patente Grande Cavaleiro. O equipamento extra é            também funciona para poções. Cada uso consome uma
+sorteado ao formar a expedição e só é entregue na vitória aos     unidade e não gasta um turno. Na nova sala, o grupo é
+participantes elegíveis; suas raridades permanecem iguais.        posicionado na entrada e a iniciativa é organizada. O tesouro
+Reiniciar ou consultar não refaz o sorteio. Saques já definidos   só é revelado e distribuído depois de derrotar todos os
+continuam válidos após o evento terminar. Consulte /evento        inimigos da última sala, incluindo o boss. Masmorras já
+ano-novo em Fichas ou Aventuras.                                  iniciadas na versão anterior mantêm as regras antigas.
 
-Confirmar é entrar                                                O total de fama de referência é 20 / 60 / 180, dividido pelas
-No grupo Portões da Masmorra, após o anúncio:                     representações; não há estrelas por essas masmorras. O tesouro
+Portais mágicos                                                   Vitória, tesouro e saída
+Há quatro tentativas automáticas por dia, às 10h, 14h, 16h e      A recompensa só é entregue na vitória. O XP considera o nível
+20h de São Paulo. Cada uma tem 45% de chance de abrir um          médio da formação: no nível 1, o maior valor entre 3 e a média
+portal. Quando abre, os níveis são sorteados em 89% / 10% /       × 0,5; no nível 2, entre 8 e a média; no nível 3, entre 30 e a
+1%, para níveis 1, 2 e 3.                                         média × 2. Arredonde o resultado para cima. Além do
+Essas chances são condicionais: não significam 89% de chance      pagamento normal do combate, há um bônus fixo:
+diária de encontrar uma masmorra. Um portal ou combate já          Masmorra        Ouro extra      Méritos pessoais
+ativo não é substituído por outra tentativa.
+                                                                   1               50              3
+
+Confirmar é entrar                                                 2               150             8
+
+No grupo Portões da Masmorra, após o anúncio:                      3               500             25
+
+
+  COMANDOS                                                        O total de fama de referência é 20 / 60 / 180, dividido pelas
+  /start                                                          representações; não há estrelas por essas masmorras. O tesouro
                                                                   habitual é preservado. Cada jogador elegível ainda tem chance
-  COMANDOS                                                        de um equipamento extra: 20% / 35% / 60% por nível. Veja o
-  /start                                                          catálogo na seção Esquadrões, festivais e reconhecimento.
-                                                                  Quem fugiu ou morreu não recebe a recompensa individual.
-Você já está confirmado, sem segundo aceite. Há oito vagas e      Um internado que permaneceu ainda pode receber se o grupo
-cinco minutos de inscrição contados após a entrega do             vencer. O sorteio extra é salvo no início, sem nova rolagem
-anúncio. Repetir não ocupa nova vaga. Não existe comando de       por consulta ou reinício. Masmorras antigas não ganham saque
-desistência dessa inscrição.                                      novo retroativamente.
+Você já está confirmado, sem segundo aceite. Há oito vagas e      de um equipamento extra: 20% / 35% / 60% por nível. Veja o
+cinco minutos de inscrição contados após a entrega do             catálogo na seção Esquadrões, festivais e reconhecimento.
+anúncio. Repetir não ocupa nova vaga. Não existe comando de       Quem fugiu ou morreu não recebe a recompensa individual.
+desistência dessa inscrição.                                      Um internado que permaneceu ainda pode receber se o grupo
 
 
                                                                                                         AVENTURAS E MASMORRAS    51
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 13/12/2026
 
 
 
 
-Exemplo de avanço                                               4. Ao concluir, essa edição fica finalizada e aparece
-                                                                Q01-N000003, respeitando os limites diários.
-Ana e seu grupo derrotam toda a primeira onda. A passagem
-libera, mas ninguém recebe recompensa ainda. Ana, primeira      Variações controladas
-participante consciente da formação, envia /avancar.
+vencer. O sorteio extra é salvo no início, sem nova rolagem     2. A resposta informa que Q01 foi finalizada e apresenta
+por consulta ou reinício. Masmorras antigas não ganham saque    Q01-N000002.
+novo retroativamente.                                           3. O mural mostra a nova situação, por exemplo uma patrulha
+                                                                contra saqueadores em outra rota.
+Exemplo de avanço
+                                                                4. Ao concluir, essa edição fica finalizada e aparece
+Ana e seu grupo derrotam toda a primeira onda. A passagem       Q01-N000003, respeitando os limites diários.
+libera, mas ninguém recebe recompensa ainda. Ana, primeira
+participante consciente da formação, envia /avancar.            Variações controladas
+O grupo entra na segunda sala com o HP e a mana que
                                                                 O sistema varia local, situação, ameaça, pessoas envolvidas,
-O grupo entra na segunda sala com o HP e a mana que             título e objetivo narrativo. As investigações recebem pistas
-restaram. Depois de vencer essa onda, avança novamente. Na      próprias da edição, mantendo os comandos arquivo, ponte e
-última sala, derrotar apenas o boss não basta se ainda houver   armazem na ordem correta. Proteção e resgate/escolta mantêm
-outro inimigo vivo. Ao limpar a sala inteira, o tesouro é       condições executáveis já aprovadas, em outros contextos. Os
-anunciado e distribuído uma única vez aos participantes         inimigos são planejados pelo bestiário e pelas fichas,
-elegíveis.                                                      conforme as regras atuais.
-
-Quando a sessão é interrompida                                  São variações curadas e determinísticas, sem chamada
-                                                                adicional de IA. Consultar a mesma oferta não sorteia outra
-Um reinício não refaz a formação, estende o prazo ou renova o   missão. O catálogo de situações é finito e pode voltar a
-tesouro. Uma inscrição já vencida é processada na retomada.     aparecer depois de outras variações; o sistema não promete
-Tentativas automáticas com mais de quinze minutos de atraso     infinitas mecânicas inéditas.
-são marcadas como perdidas, sem abrir portais antigos em
-sequência.                                                      A definição da missão iniciada fica congelada no registro da
-                                                                execução. Missões em andamento não são substituídas por
-O administrador pode abrir um portal manual, preservando os     uma oferta nova. Um fracasso ou cancelamento reabre a
-requisitos e a janela de cinco minutos. Ele não entra           mesma edição, sem conceder recompensas nem avançar a
-automaticamente: também deve confirmar se quiser participar.    sequência. O sucesso parcial encerra a edição, preservando sua
-                                                                classificação e recompensa parcial.
-Memória e linguagem natural
-Use /memoria ou /memoria ponte para consultar registros         Recompensas e limites
-públicos do próprio grupo. /rumor registra uma informação       A edição original mantém os valores previstos. As renovações
-não confirmada durante sessão ativa. Fatos públicos de          preservam requisitos de nível/patente, dificuldade, XP, fama,
-ambientação são registrados pelo administrador.                 méritos e condições da modalidade, mas não repetem
-Uma mensagem como “lanço uma rajada no inimigo 1” pode          estrelas. Ouro, itens e bônus opcionais seguem as regras
-gerar uma proposta de comando, sem gasto imediato. Use          existentes, sem prêmio extra pela renovação.
-/confirmar ID em até dois minutos ou /cancelar. A proposta      Renovações e contratos chamados de diários não têm cota
-deixa de valer se o turno ou a cena mudar. Padrões não          diária por jogador ou esquadrão. É possível concluir
-reconhecidos ficam como intenção narrativa, sem efeito          sucessivas edições do mesmo modelo no mesmo dia,
-numérico automático.                                            respeitando requisitos e disponibilidade do canal. Cada edição
-O mural é compartilhado pela campanha. Quando uma edição        é encerrada e premiada uma vez; a próxima usa outro ID. O
-termina com sucesso completo ou parcial, ela fica               descanso é limitado a quatro recuperações por jogador/dia,
-FINALIZADA e uma nova edição é oferecida com outro ID.          com renovação à meia-noite de São Paulo.
-A edição antiga não é apagada nem reapresentada como se         A renovação não retira retrospectivamente as recompensas
-nunca tivesse sido concluída.                                   únicas das edições originais. A campanha passa a encerrar
-• /quests: edições atuais dos 22 modelos de combate e três de   publicamente cada edição; outros esquadrões participam da
-objetivos, com resultados recentes e estados explícitos.        edição seguinte, sem recuperar as estrelas da original por
-                                                                repeti-la.
-• /quests diarias: edições atuais dos 21 modelos de operação
+restaram. Depois de vencer essa onda, avança novamente. Na
+                                                                título e objetivo narrativo. As investigações recebem pistas
+última sala, derrotar apenas o boss não basta se ainda houver
+                                                                próprias da edição, mantendo os comandos arquivo, ponte e
+outro inimigo vivo. Ao limpar a sala inteira, o tesouro é
+                                                                armazem na ordem correta. Proteção e resgate/escolta mantêm
+anunciado e distribuído uma única vez aos participantes
+                                                                condições executáveis já aprovadas, em outros contextos. Os
+elegíveis.
+                                                                inimigos são planejados pelo bestiário e pelas fichas,
+                                                                conforme as regras atuais.
+Quando a sessão é interrompida
+                                                                São variações curadas e determinísticas, sem chamada
+Um reinício não refaz a formação, estende o prazo ou renova o   adicional de IA. Consultar a mesma oferta não sorteia outra
+tesouro. Uma inscrição já vencida é processada na retomada.     missão. O catálogo de situações é finito e pode voltar a
+Tentativas automáticas com mais de quinze minutos de atraso     aparecer depois de outras variações; o sistema não promete
+são marcadas como perdidas, sem abrir portais antigos em        infinitas mecânicas inéditas.
+sequência.
+                                                                A definição da missão iniciada fica congelada no registro da
+O administrador pode abrir um portal manual, preservando os     execução. Missões em andamento não são substituídas por
+requisitos e a janela de cinco minutos. Ele não entra           uma oferta nova. Um fracasso ou cancelamento reabre a
+automaticamente: também deve confirmar se quiser participar.    mesma edição, sem conceder recompensas nem avançar a
+                                                                sequência. O sucesso parcial encerra a edição, preservando sua
+Memória e linguagem natural                                     classificação e recompensa parcial.
+Use /memoria ou /memoria ponte para consultar registros
+públicos do próprio grupo. /rumor registra uma informação       Recompensas e limites
+não confirmada durante sessão ativa. Fatos públicos de          A edição original mantém os valores previstos. As renovações
+ambientação são registrados pelo administrador.                 preservam requisitos de nível/patente, dificuldade, XP, fama,
+Uma mensagem como “lanço uma rajada no inimigo 1” pode          méritos e condições da modalidade, mas não repetem
+gerar uma proposta de comando, sem gasto imediato. Use          estrelas. Ouro, itens e bônus opcionais seguem as regras
+/confirmar ID em até dois minutos ou /cancelar. A proposta      existentes, sem prêmio extra pela renovação.
+deixa de valer se o turno ou a cena mudar. Padrões não          Renovações e contratos chamados de diários não têm cota
+reconhecidos ficam como intenção narrativa, sem efeito          diária por jogador ou esquadrão. É possível concluir
+numérico automático.                                            sucessivas edições do mesmo modelo no mesmo dia,
+O mural é compartilhado pela campanha. Quando uma edição        respeitando requisitos e disponibilidade do canal. Cada edição
+termina com sucesso completo ou parcial, ela fica               é encerrada e premiada uma vez; a próxima usa outro ID. O
+FINALIZADA e uma nova edição é oferecida com outro ID.          descanso é limitado a quatro recuperações por jogador/dia,
+A edição antiga não é apagada nem reapresentada como se         com renovação à meia-noite de São Paulo.
+nunca tivesse sido concluída.                                   A renovação não retira retrospectivamente as recompensas
+• /quests: edições atuais dos 22 modelos de combate e três de   únicas das edições originais. A campanha passa a encerrar
+objetivos, com resultados recentes e estados explícitos.        publicamente cada edição; outros esquadrões participam da
+                                                                edição seguinte, sem recuperar as estrelas da original por
+• /quests diarias: edições atuais dos 21 modelos de operação    repeti-la.
 diária.
-                                                                Estudos Proibidos
-• /quests historico: execuções recentes e seus resultados;
-                                                                Em Aventuras e Quests, abra /menu e escolha Estudos
+• /quests historico: execuções recentes e seus resultados;      Estudos Proibidos
 não confundir o ID público da edição com o ID da execução
-                                                                Proibidos para consultar seu progresso e a fila. Envie
+                                                                Em Aventuras e Quests, abra /menu e escolha Estudos
 usado nas provas administrativas.
-                                                                /selecionar O02 para escolher a edição disponível de Rastro
-• /quest ID: definição, requisitos, recompensa e estado         dos Saqueadores. Use /iniciar CÓDIGO quando a expedição
-daquela edição. Uma edição finalizada indica o próximo ID.      for a primeira da fila e o canal estiver livre.
-                                                                Reúna as três pistas e feche o acordo para concluir a
-Exemplo                                                         investigação. Sucesso parcial pode premiar a missão, mas
-1. O grupo conclui Q01 — Patrulha de Hage.                      deixa o estudo pendente. Se precisar refazer, /selecionar O02
-                                                                procura a edição renovada. Depois de concluir a investigação,
-2. A resposta informa que Q01 foi finalizada e apresenta
-                                                                use /selecionar O03 para Caravana Perdida. Resgate as
-Q01-N000002.
-                                                                testemunhas e complete a escolta. /estudo-proibido mostra o
-3. O mural mostra a nova situação, por exemplo uma patrulha     progresso e os requisitos do ritual.
-contra saqueadores em outra rota.
+                                                                Proibidos para consultar seu progresso e a fila. Envie
+• /quest ID: definição, requisitos, recompensa e estado         /selecionar O02 para escolher a edição disponível de Rastro
+daquela edição. Uma edição finalizada indica o próximo ID.      dos Saqueadores. Use /iniciar CÓDIGO quando a expedição
+                                                                for a primeira da fila e o canal estiver livre.
+Exemplo                                                         Reúna as três pistas e feche o acordo para concluir a
+1. O grupo conclui Q01 — Patrulha de Hage.                      investigação. Sucesso parcial pode premiar a missão, mas
+                                                                deixa o estudo pendente. Se precisar refazer, /selecionar O02
 
 
 52    AVENTURAS E MASMORRAS
-CLOVER • LIVRO DO JOGADOR                                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                      EDIÇÃO 13/12/2026
 
 
 
+
+procura a edição renovada. Depois de concluir a investigação,
+use /selecionar O03 para Caravana Perdida. Resgate as
+testemunhas e complete a escolta. /estudo-proibido mostra o
+progresso e os requisitos do ritual.
 
 Masmorra Demoníaca
 Nos Portões da Masmorra, o portal demoníaco tem 10% de
@@ -3478,11 +3483,11 @@ entrega do aviso. Para aceitar o risco, cada jogador envia /start
 aceitar.
 A dificuldade fica oculta. A expedição tem três salas, com
 chefe na última, e pode encontrar demônios de escalão
-inferior a supremo. Cair a 0 HP causa a perda permanente da
-ficha, mesmo que o grupo vença. A conta pode criar outro
-personagem de nível 1 com /criar em Fichas e Esquadrões.
-A ficha perdida é arquivada e o personagem vira um
-receptáculo. Em futuras masmorras demoníacas, um
+inferior a supremo. Cair a 0 HP encaminha o personagem à
+Enfermaria, mesmo que o grupo vença. A ficha continua
+vinculada ao jogador.
+Ao cair, o personagem deixa uma cópia demoníaca como
+receptáculo inimigo. Em futuras masmorras demoníacas, um
 receptáculo pode aparecer na sala final ao lado do chefe. Ele
 pode usar técnicas do antigo grimório e poderes do demônio
 que o possuiu. Sua fala combina traços da ficha original e da
@@ -3575,7 +3580,7 @@ opcional: sucesso completo com integridade mínima de 70.
 
 
 54    MISSÕES DE OBJETIVOS
-CLOVER • LIVRO DO JOGADOR                                                                                EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                EDIÇÃO 13/12/2026
 
 
 
@@ -3766,7 +3771,7 @@ soma cada ganho ao máximo anterior.
 
 
 58    TREINAMENTO, EVOLUÇÃO E CARREIRA
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -3849,7 +3854,7 @@ Novachrono ou Nozel Silva, confirma e apresenta um                 custo e conse
                                                                    XP. Iniciar o comando ainda não concede o ponto. Treinar não
 
                                                                                             TREINAMENTO, EVOLUÇÃO E CARREIRA   59
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -3933,7 +3938,7 @@ encontro com um personagem em treino na formação.
 
 
 60    TREINAMENTO, EVOLUÇÃO E CARREIRA
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -4015,7 +4020,7 @@ classe por vez usando /promover, após a validação.                 e prova NV
 
 
                                                                                            TREINAMENTO, EVOLUÇÃO E CARREIRA   61
-CLOVER • LIVRO DO JOGADOR                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                         EDIÇÃO 13/12/2026
 
 
 
@@ -4131,7 +4136,7 @@ sua vez, os requisitos de vitória e os comandos disponíveis.
 
 
                                                                                                     DESPERTARES PESSOAIS   63
-CLOVER • LIVRO DO JOGADOR                                                                EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                EDIÇÃO 13/12/2026
 
 
 
@@ -4374,7 +4379,7 @@ No Mercado do Reino:
 
 
                                                                                               OURO, COMÉRCIO E EQUIPAMENTOS     67
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -4441,7 +4446,7 @@ enfermaria, encontros ou inscrições. Itens equipados não
 
 
 68    OURO, COMÉRCIO E EQUIPAMENTOS
-CLOVER • LIVRO DO JOGADOR                                                   EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                   EDIÇÃO 13/12/2026
 
 
 
@@ -4531,7 +4536,7 @@ atividades correspondentes; em coleta também acrescenta uma
 
 
 70      PROFISSÕES, COLETA E FABRICAÇÃO
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -4609,7 +4614,7 @@ concluir toda a onda final. Sem entrega em derrota, fuga ou
 
 
                                                                                             PROFISSÕES, COLETA E FABRICAÇÃO   71
-CLOVER • LIVRO DO JOGADOR                                                   EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                   EDIÇÃO 13/12/2026
 
 
 
@@ -4654,7 +4659,7 @@ Herbalista
 
 
 72     PROFISSÕES, COLETA E FABRICAÇÃO
-CLOVER • LIVRO DO JOGADOR                                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                      EDIÇÃO 13/12/2026
 
 
 
@@ -4700,7 +4705,7 @@ Minerador
 
 
                                                            PROFISSÕES, COLETA E FABRICAÇÃO      73
-CLOVER • LIVRO DO JOGADOR                                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                      EDIÇÃO 13/12/2026
 
 
 
@@ -4785,7 +4790,7 @@ Alquimista
 
 
 74     PROFISSÕES, COLETA E FABRICAÇÃO
-CLOVER • LIVRO DO JOGADOR                                                  EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                  EDIÇÃO 13/12/2026
 
 
 
@@ -4846,7 +4851,7 @@ Alquimista
 
 
                                                      PROFISSÕES, COLETA E FABRICAÇÃO     75
-CLOVER • LIVRO DO JOGADOR                                                  EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                  EDIÇÃO 13/12/2026
 
 
 
@@ -4925,7 +4930,7 @@ Ferreiro
 
 
 76     PROFISSÕES, COLETA E FABRICAÇÃO
-CLOVER • LIVRO DO JOGADOR                                               EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                               EDIÇÃO 13/12/2026
 
 
 
@@ -5063,7 +5068,7 @@ de abertura, encerramento de inscrições e resultados. Consulte     Noite dos  
 
 
 78    FESTIVAIS DO REINO
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -5342,7 +5347,7 @@ avanços.
 
 
 82    REFERÊNCIA RÁPIDA
-CLOVER • LIVRO DO JOGADOR                                             EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                             EDIÇÃO 13/12/2026
 
 
 
@@ -5448,7 +5453,7 @@ exposições dos focos compartilham o limite de uma resolução     turnos segui
 
 
 84    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -5522,7 +5527,7 @@ turnos seguintes.
 
 
                                                                                           CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    85
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -5597,7 +5602,7 @@ ao final.
 
 
 86    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -5670,7 +5675,7 @@ escolha o estágio desbloqueado.                                  separado contr
 
 
                                                                                         CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    87
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -5753,7 +5758,7 @@ uma muralha.
 
 
 88    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -5833,7 +5838,7 @@ mana nos turnos seguintes.                                        turnos seguint
 
 
                                                                                         CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    89
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 13/12/2026
 
 
 
@@ -5903,7 +5908,7 @@ Consulta: /magia Flores de Cerejeira e /afinidade.                contra magia b
 
 
 90    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -5974,7 +5979,7 @@ turno (15), sem acumular com outra fonte.                         por expediçã
 
 
                                                                                         CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    91
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -6036,7 +6041,7 @@ operações por domínio. Tudo desaparece ao terminar.
 
 
 92    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -6104,7 +6109,7 @@ de 20% e resistência V.                                           m e sem pared
 
 
                                                                                         CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    93
-CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 13/12/2026
 
 
 
@@ -6169,7 +6174,7 @@ por expedição; escolha o estágio desbloqueado.                 Cada controle 
 
 
 94    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -6238,7 +6243,7 @@ autônomo.
 
 
                                                                                         CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    95
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 13/12/2026
 
 
 
@@ -6312,7 +6317,7 @@ por expedição; escolha o estágio desbloqueado.
 
 
 96    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 13/12/2026
 
 
 
@@ -6401,7 +6406,7 @@ Consulta: /magia Olhos e /afinidade.                             mana nos turnos
 
 
                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    97
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -6475,7 +6480,7 @@ rajada N tenta empurrão de 2 m com resistência F. Mergulhar
 
 
 98    CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 13/12/2026
 
 
 
@@ -6545,7 +6550,7 @@ por expedição; escolha o estágio desbloqueado.
 
 
                                                                                       CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS    99
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -6620,7 +6625,7 @@ sólidas e contenção impedem a travessia.                          10 m; raio 
 
 
 100 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -6713,7 +6718,7 @@ Consulta: /magia Som e /afinidade.                                seguir POS usa
 
 
                                                                                         CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   101
-CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 13/12/2026
 
 
 
@@ -6785,7 +6790,7 @@ seguintes.                                                      Cunhas de Gelo �
 
 
 102 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -6873,7 +6878,7 @@ ilumina a posição atingida sem apagar Invisível. Feixes
 
 
                                                                                          CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   103
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -6945,7 +6950,7 @@ encontro. Passagens usam ação, carga e movimento normal,          mana nos tur
 
 
 104 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -7016,7 +7021,7 @@ para um feixe com resistência D. Não concede leitura de
 
 
                                                                                         CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   105
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -7082,7 +7087,7 @@ Consulta: /magia Memória e /afinidade.
 
 
 106 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 13/12/2026
 
 
 
@@ -7156,7 +7161,7 @@ Massa estrutural total de 100/150/200/250 HP é dividida entre   nunca cresce po
 
 
                                                                                       CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   107
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 13/12/2026
 
 
 
@@ -7228,7 +7233,7 @@ adicional exige nova resistência P.                             alcance 15 m; r
 
 
 108 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -7296,7 +7301,7 @@ Consulta: /magia Balança e /afinidade.                            alcance 12 m;
 
 
                                                                                          CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   109
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -7378,7 +7383,7 @@ ressuscita personagens ou gera loot/XP novamente. Até três
 
 
 110 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 13/12/2026
 
 
 
@@ -7453,7 +7458,7 @@ alcance ou renovar HP.                                           Quatro conjunto
 
 
                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   111
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 13/12/2026
 
 
 
@@ -7541,7 +7546,7 @@ Consulta: /magia Catalisador e /afinidade.                         estágio desb
 
 
 112 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 13/12/2026
 
 
 
@@ -7608,7 +7613,7 @@ resistência V.                                                   turnos seguint
 
 
                                                                                        CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   113
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 13/12/2026
 
 
 
@@ -7675,7 +7680,7 @@ carga, ação e custo normal de controle. arrastar N permite D
 
 
 114 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 13/12/2026
 
 
 
@@ -7762,7 +7767,7 @@ mana nos turnos seguintes.
 
 
                                                                                       CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   115
-CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 13/12/2026
 
 
 
@@ -7838,7 +7843,7 @@ técnicas. Não cria mana infinita ou torna impossível apagar    estágio desbl
 
 
 116 CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -7907,7 +7912,7 @@ resgatados em até 3 m com ação e carga, sem atravessar
 
 
                                                                                         CATÁLOGO DOS 104 ATRIBUTOS MÁGICOS   117
-CLOVER • LIVRO DO JOGADOR                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                      EDIÇÃO 13/12/2026
 
 
 
@@ -7973,7 +7978,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                    CATÁLOGO DAS TÉCNICAS    119
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -8046,7 +8051,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 120 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -8118,7 +8123,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                        CATÁLOGO DAS TÉCNICAS   121
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -8186,7 +8191,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 122 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -8259,7 +8264,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                        CATÁLOGO DAS TÉCNICAS   123
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -8328,7 +8333,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 124 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -8370,7 +8375,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                        CATÁLOGO DAS TÉCNICAS   125
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -8412,7 +8417,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 126 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -8483,7 +8488,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                        CATÁLOGO DAS TÉCNICAS     127
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -8555,7 +8560,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 128 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -8627,7 +8632,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                     CATÁLOGO DAS TÉCNICAS       129
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -8697,7 +8702,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 130 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -8738,7 +8743,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                      CATÁLOGO DAS TÉCNICAS       131
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -8779,7 +8784,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 132 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -8823,7 +8828,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                        CATÁLOGO DAS TÉCNICAS     133
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -8863,7 +8868,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 134 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -8935,7 +8940,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                        CATÁLOGO DAS TÉCNICAS      135
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -8980,7 +8985,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 136 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -9051,7 +9056,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                      CATÁLOGO DAS TÉCNICAS      137
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -9123,7 +9128,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 138 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -9171,7 +9176,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                        CATÁLOGO DAS TÉCNICAS   139
-CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 13/12/2026
 
 
 
@@ -9214,7 +9219,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 140 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -9287,7 +9292,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                       CATÁLOGO DAS TÉCNICAS    141
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -9358,7 +9363,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 142 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -9399,7 +9404,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                       CATÁLOGO DAS TÉCNICAS    143
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 13/12/2026
 
 
 
@@ -9439,7 +9444,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 144 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -9479,7 +9484,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                      CATÁLOGO DAS TÉCNICAS   145
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -9524,7 +9529,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 146 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -9566,7 +9571,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                        CATÁLOGO DAS TÉCNICAS   147
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -9638,7 +9643,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 148 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -9680,7 +9685,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                        CATÁLOGO DAS TÉCNICAS   149
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -9721,7 +9726,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 150 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -9761,7 +9766,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                       CATÁLOGO DAS TÉCNICAS   151
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -9803,7 +9808,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 152 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -9881,7 +9886,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
                                                                                                       CATÁLOGO DAS TÉCNICAS   153
-CLOVER • LIVRO DO JOGADOR                                                 EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                 EDIÇÃO 13/12/2026
 
 
 
@@ -9972,7 +9977,7 @@ Técnicas especializadas atuais                                  G02 — Rajada 
 
 
 154 CATÁLOGO DAS TÉCNICAS
-CLOVER • LIVRO DO JOGADOR                                EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                EDIÇÃO 13/12/2026
 
 
 
@@ -10056,7 +10061,7 @@ pelo organizador.
 
 
 156 CATÁLOGO DE ITENS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 13/12/2026
 
 
 
@@ -10137,7 +10142,7 @@ a Arena é sempre não letal.                                     campanha.
 
 
                                                                                                 CATÁLOGO DE ITENS MÁGICOS   157
-CLOVER • LIVRO DO JOGADOR                                               EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                               EDIÇÃO 13/12/2026
 
 
 
@@ -10223,7 +10228,7 @@ Preços do Mercado do Reino
 
 
 158 CATÁLOGO DE ITENS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                             EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                             EDIÇÃO 13/12/2026
 
 
 
@@ -10296,7 +10301,7 @@ Fichas dos equipamentos                                   Concede +2 D enquanto 
 
 
                                                                                        CATÁLOGO DE ITENS MÁGICOS    159
-CLOVER • LIVRO DO JOGADOR                                                                               EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                               EDIÇÃO 13/12/2026
 
 
 
@@ -10375,7 +10380,7 @@ Fichas dos equipamentos                                   Concede +2 D enquanto 
 
 
 160 CATÁLOGO DE ITENS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 13/12/2026
 
 
 
@@ -10453,7 +10458,7 @@ Fichas dos equipamentos                                   Concede +2 D enquanto 
 
 
                                                                                                CATÁLOGO DE ITENS MÁGICOS   161
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -10530,7 +10535,7 @@ Fichas dos equipamentos                                   Concede +2 D enquanto 
 
 
 162 CATÁLOGO DE ITENS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 13/12/2026
 
 
 
@@ -10602,7 +10607,7 @@ Fichas dos equipamentos                                   Concede +2 D enquanto 
 
 
                                                                                                CATÁLOGO DE ITENS MÁGICOS   163
-CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                      EDIÇÃO 13/12/2026
 
 
 
@@ -10674,7 +10679,7 @@ Fichas dos equipamentos                                   Concede +2 D enquanto 
 
 
 164 CATÁLOGO DE ITENS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                   EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                   EDIÇÃO 13/12/2026
 
 
 
@@ -10745,7 +10750,7 @@ Fichas dos equipamentos                                   Concede +2 D enquanto 
 
 
                                                                                             CATÁLOGO DE ITENS MÁGICOS   165
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 13/12/2026
 
 
 
@@ -10820,7 +10825,7 @@ Fichas dos equipamentos                                   Concede +2 D enquanto 
 
 
 166 CATÁLOGO DE ITENS MÁGICOS
-CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 13/12/2026
 
 
 
@@ -10902,7 +10907,7 @@ Fichas dos equipamentos                                   Concede +2 D enquanto 
 
 
                                                                                                     CATÁLOGO DE ITENS MÁGICOS      167
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -11022,7 +11027,7 @@ Encontros antigos preservam suas fichas anteriores.
 
 
                                                                   BESTIÁRIO DOS ENCONTROS   169
-CLOVER • LIVRO DO JOGADOR                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -11113,7 +11118,7 @@ Encontros antigos preservam suas fichas anteriores.
 
 
 170 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                                 EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                                 EDIÇÃO 13/12/2026
 
 
 
@@ -11201,7 +11206,7 @@ Vigor do grupo. Mana mágica é 60% da mediana da mana
 
 
                                                                                                            BESTIÁRIO DOS ENCONTROS    171
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -11284,7 +11289,7 @@ oponentes desta espécie.
 
 
 172 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 13/12/2026
 
 
 
@@ -11356,7 +11361,7 @@ e ação por alcance e dano esperado.                            esquiva quando 
 
 
                                                                                                          BESTIÁRIO DOS ENCONTROS   173
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -11443,7 +11448,7 @@ resposta é narrativa, sem ação ou recompensa automática.
 
 
 174 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                            EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                            EDIÇÃO 13/12/2026
 
 
 
@@ -11518,7 +11523,7 @@ quatro personagens NV21, todos P I M, atributos iniciais sem    treinos extras, 
 
 
                                                                                                         BESTIÁRIO DOS ENCONTROS   175
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -11603,7 +11608,7 @@ oponentes desta espécie.
 
 
 176 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 13/12/2026
 
 
 
@@ -11684,7 +11689,7 @@ oponentes desta espécie.                                       Nível / treinam
 
 
                                                                                                        BESTIÁRIO DOS ENCONTROS   177
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -11758,7 +11763,7 @@ custo 100 mana; usa o dano base e a jogada de ataque da ficha.
 
 
 178 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 13/12/2026
 
 
 
@@ -11828,7 +11833,7 @@ construto • Conjurador • incomum                               oponentes des
 
 
                                                                                                        BESTIÁRIO DOS ENCONTROS   179
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -11908,7 +11913,7 @@ oponentes desta espécie.                                         /M
 
 
 180 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 13/12/2026
 
 
 
@@ -11979,7 +11984,7 @@ Lançar ou preparar magia exige reserva acima de 100; o
 
 
                                                                                                        BESTIÁRIO DOS ENCONTROS   181
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -12051,7 +12056,7 @@ ação por alcance e dano esperado.
 
 
 182 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                               EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                               EDIÇÃO 13/12/2026
 
 
 
@@ -12137,7 +12142,7 @@ mana suficientes.
 
 
                                                                                                            BESTIÁRIO DOS ENCONTROS   183
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -12212,7 +12217,7 @@ calculados para a formação e congelados no encontro. Perfil
 
 
 184 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 13/12/2026
 
 
 
@@ -12288,7 +12293,7 @@ lâmina: 150% de dano com preparação; recarga em 4 rodadas.
 
 
                                                                                                        BESTIÁRIO DOS ENCONTROS   185
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -12366,7 +12371,7 @@ quatro personagens NV30, todos P I M, atributos iniciais sem
 
 
 186 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                            EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                            EDIÇÃO 13/12/2026
 
 
 
@@ -12442,7 +12447,7 @@ oponentes desta espécie.
 
 
                                                                                                         BESTIÁRIO DOS ENCONTROS   187
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -12539,7 +12544,7 @@ oponentes desta espécie.
 
 
 188 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 13/12/2026
 
 
 
@@ -12612,7 +12617,7 @@ oponentes desta espécie.                                       oponentes desta 
 
 
                                                                                                        BESTIÁRIO DOS ENCONTROS   189
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -12689,7 +12694,7 @@ oponentes desta espécie.                                       Nível / treinam
 
 
 190 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                            EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                            EDIÇÃO 13/12/2026
 
 
 
@@ -12767,7 +12772,7 @@ alcance e dano esperado.                                        Reações: usa a
 
 
                                                                                                         BESTIÁRIO DOS ENCONTROS   191
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -12841,7 +12846,7 @@ da atividade.                                                    Consulta: /cria
 
 
 192 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 13/12/2026
 
 
 
@@ -12935,7 +12940,7 @@ Consulta: /criatura B48. Adaptação mecânica da campanha.
 
 
                                                                                                        BESTIÁRIO DOS ENCONTROS   193
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -13024,7 +13029,7 @@ Consulta: /criatura B50. Adaptação mecânica da campanha.
 
 
 194 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 13/12/2026
 
 
 
@@ -13100,7 +13105,7 @@ quatro personagens NV20, todos P I M, atributos iniciais sem     Nível / treina
 
 
                                                                                                          BESTIÁRIO DOS ENCONTROS   195
-CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                       EDIÇÃO 13/12/2026
 
 
 
@@ -13181,7 +13186,7 @@ oponentes desta espécie.                                       oponentes desta 
 
 
 196 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 13/12/2026
 
 
 
@@ -13279,7 +13284,7 @@ oponentes desta espécie.
 
 
                                                                                                          BESTIÁRIO DOS ENCONTROS   197
-CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                        EDIÇÃO 13/12/2026
 
 
 
@@ -13362,7 +13367,7 @@ oponentes desta espécie.
 
 
 198 BESTIÁRIO DOS ENCONTROS
-CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                           EDIÇÃO 13/12/2026
 
 
 
@@ -13447,7 +13452,7 @@ oponentes desta espécie.
 
 
                                                                                                        BESTIÁRIO DOS ENCONTROS   199
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 13/12/2026
 
 
 
@@ -13585,7 +13590,7 @@ Cursos: P, M, protecao, pele. Missão: O01.
 
 
                                                                                                   ELENCO OFICIAL E SERVIÇOS   201
-CLOVER • LIVRO DO JOGADOR                                                                                  EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                  EDIÇÃO 13/12/2026
 
 
 
@@ -13652,7 +13657,7 @@ campanha; cargo de referência não ocupa cargo de jogador.   Funções, disponi
 
 
 202 ELENCO OFICIAL E SERVIÇOS
-CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                     EDIÇÃO 13/12/2026
 
 
 
@@ -13723,7 +13728,7 @@ Cargo de referência: Capitão. Disponibilidade: disponivel.     Local: Sede dos
 
 
                                                                                                 ELENCO OFICIAL E SERVIÇOS   203
-CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 13/12/2026
 
 
 
@@ -13794,7 +13799,7 @@ campanha; cargo de referência não ocupa cargo de jogador.
 
 
 204 ELENCO OFICIAL E SERVIÇOS
-CLOVER • LIVRO DO JOGADOR                                                                                            EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                            EDIÇÃO 13/12/2026
 
 
 
@@ -13873,7 +13878,7 @@ campanha; cargo de referência não ocupa cargo de jogador.           Local: Clo
 
 
                                                                                                       ELENCO OFICIAL E SERVIÇOS   205
-CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                         EDIÇÃO 13/12/2026
 
 
 
@@ -13940,7 +13945,7 @@ Cursos: F, D, mobilidade. Missão: Q01.                            Cursos: P, V,
 
 
 206 ELENCO OFICIAL E SERVIÇOS
-CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                          EDIÇÃO 13/12/2026
 
 
 
@@ -14014,7 +14019,7 @@ Cursos: espirito. Missão: Nenhuma missão registrada.
 
 
                                                                                                     ELENCO OFICIAL E SERVIÇOS   207
-CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                             EDIÇÃO 13/12/2026
 
 
 
@@ -14089,7 +14094,7 @@ campanha; cargo de referência não ocupa cargo de jogador.
 
 
 208 ELENCO OFICIAL E SERVIÇOS
-CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 06/12/2026
+CLOVER • LIVRO DO JOGADOR                                                                                    EDIÇÃO 13/12/2026
 
 
 

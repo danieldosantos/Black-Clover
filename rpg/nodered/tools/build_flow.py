@@ -134,10 +134,10 @@ def build():
     hash_code = (SRC / 'sha256.js').read_text().split("if(typeof module")[0]
     filter_code = SNIPPETS['filter'].replace(
         "const text=data.message?.conversation||data.message?.extendedTextMessage?.text||'';",
-        "const selectedButton=buttonResponseId(data);const buttonAction=selectedButton?commandForButton(selectedButton):null;if(selectedButton&&!buttonAction)return reject(200,'ignored');let text=buttonAction?.command||data.message?.conversation||data.message?.extendedTextMessage?.text||'';let menuRequest=!!buttonAction?.menuRequest||text.trim().toLowerCase()==='/menu';if(menuRequest)text='/menu';"
+        "const selectedButton=buttonResponseId(data);const buttonAction=selectedButton?commandForButton(selectedButton):null;if(selectedButton&&!buttonAction)return reject(200,'ignored');let text=buttonAction?.command||data.message?.conversation||data.message?.extendedTextMessage?.text||'';let menuRequest=!!buttonAction?.menuRequest||text.toLowerCase()==='/menu';if(menuRequest)text='/menu';"
     ).replace(
-        "msg.rpg={moderation,identityAliases,id:sha256(p.instance+':'+jid+':'+id),uid,jid,text,natural,retries:0,agent:",
-        "msg.rpg={moderation,identityAliases,id:sha256(p.instance+':'+jid+':'+id),uid,jid,text,natural,menuRequest,retries:0,agent:"
+        "msg.rpg={moderation,identityAliases,id:sha256(p.instance+':'+jid+':'+id),uid,jid,text,natural,menuNumber,retries:0,agent:",
+        "msg.rpg={moderation,identityAliases,id:sha256(p.instance+':'+jid+':'+id),uid,jid,text,natural,menuNumber,menuRequest,retries:0,agent:"
     )
     assert filter_code != SNIPPETS['filter'] and 'menuRequest,retries' in filter_code
     function('filter', 'Autenticar · grupos · remetente · comandos e botões', 520, 130,

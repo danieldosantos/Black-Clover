@@ -418,7 +418,7 @@ Depois de limpar cada sala intermediária, o primeiro participante consciente qu
 /avancar
 ```
 
-Não é possível pular uma sala. HP, mana, itens consumidos, condições e recargas continuam, sem recuperação automática. Na nova sala, o grupo é posicionado na entrada e a iniciativa é organizada. O tesouro só é revelado e distribuído depois de derrotar todos os inimigos da última sala, incluindo o boss. Masmorras já iniciadas na versão anterior mantêm as regras antigas.
+Não é possível pular uma sala. HP, mana, itens consumidos, condições e recargas continuam, sem recuperação automática. Entre salas, participantes conscientes podem usar /usar-item ID para poções e tratamentos de condições. /acao-bonus ID também funciona para poções. Cada uso consome uma unidade e não gasta um turno. Na nova sala, o grupo é posicionado na entrada e a iniciativa é organizada. O tesouro só é revelado e distribuído depois de derrotar todos os inimigos da última sala, incluindo o boss. Masmorras já iniciadas na versão anterior mantêm as regras antigas.
 
 ## Vitória, tesouro e saída
 A recompensa só é entregue na vitória. O XP considera o nível médio da formação: no nível 1, o maior valor entre 3 e a média × 0,5; no nível 2, entre 8 e a média; no nível 3, entre 30 e a média × 2. Arredonde o resultado para cima. Além do pagamento normal do combate, há um bônus fixo:

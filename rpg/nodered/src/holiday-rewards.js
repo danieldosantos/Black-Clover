@@ -2,6 +2,13 @@
 function createHolidayRewards(clock=()=>new Date()){
  function period(at=clock()){const p=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(new Date(at)).map(x=>[x.type,x.value]));const year=Number(p.year),active=year>=2026&&p.month==='12'&&(p.day==='24'||p.day==='25'&&Number(p.hour)<18);return {id:'natal-'+year,year,active,multiplier:active?2:1,timezone:'America/Sao_Paulo',start:`24/12/${year} 00h`,end:`25/12/${year} 18h`};}
  function weekend(at=clock()){const date=new Date(at),p=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'2-digit',hourCycle:'h23'}).formatToParts(date).map(x=>[x.type,x.value]));const active=p.weekday==='Fri'&&Number(p.hour)>=18||p.weekday==='Sat'||p.weekday==='Sun'&&Number(p.hour)<23;return {active,multiplier:active?2:1,timezone:'America/Sao_Paulo'};}
+ // Paixão de Cristo é sempre sexta-feira e já está coberta pela regra semanal.
+ const nationalDays=new Set(['01-01','04-21','05-01','09-07','10-12','11-02','11-15','11-20','12-25']);
+ const trainingCalendar=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',weekday:'short',month:'2-digit',day:'2-digit'});
+ function unlimitedTraining(at=clock()){
+  const parts=Object.fromEntries(trainingCalendar.formatToParts(new Date(at)).map(({type,value})=>[type,value]));
+  return ['Fri','Sat','Sun'].includes(parts.weekday)||nationalDays.has(parts.month+'-'+parts.day);
+ }
  function activityXp(at=clock()){const natal=period(at),weekly=weekend(at);return {multiplier:Math.max(natal.multiplier,weekly.multiplier),weekend:weekly.active,christmas:natal.active,at:new Date(at).toISOString()};}
  function weekendInfo(){return '⚔️ Fim de semana de XP em dobro\nToda sexta-feira às 18h até domingo às 23h, horário de São Paulo.\nXP de missões, quests, eventos e masmorras ×2, conforme o horário da conclusão. Não exige inscrição. Não acumula com o Natal: o XP permanece ×2. Treinos, moedas, fama, méritos, itens e XP de profissão não recebem este bônus semanal. Estado: '+(weekend().active?'ATIVO':'fora do período')+'.';}
  const factor=at=>period(at).multiplier;
@@ -12,6 +19,6 @@ function createHolidayRewards(clock=()=>new Date()){
  function newYearInfo(){const p=newYear();return `✨ Virada dos Portais — evento anual\nDe 31/12 às 00h até 02/01 às 00h (todo o dia 1º), São Paulo, a partir de 2026/2027.\nEstado: ${p.active?'ATIVO':'programado'}.\nDurante o evento: abertura de portal 80% por tentativa; entre os portais abertos, níveis 1/2/3 em 50%/35%/15%. Tentativas às 10h, 14h, 16h e 20h.\nEquipamento extra por participante: 40%/70%/100%, conforme o nível 1/2/3. Sorteio congelado ao formar a masmorra; entrega somente após vitória e com elegibilidade. Raridades permanecem iguais.\nNão substitui masmorra ativa; nível 3 mantém NV71 e patente Grande Cavaleiro. Fora do evento: abertura 45%, níveis 89%/10%/1%, equipamento 20%/35%/60%. /evento ano-novo.`;}
  function newYearTick(s,cfg){if(!cfg.ANNOUNCEMENT_GROUP_JID)return [];const p=newYear();if(p.startYear<2026)return [];const store=s.annual_reward_events ||= {},row=store[p.id] ||= {start_year:p.startYear};if(p.active&&!row.opened_at){row.opened_at=new Date(clock()).toISOString();return [{key:p.id+':open',jid:cfg.ANNOUNCEMENT_GROUP_JID,agent:'admin',body:'✨ Virada dos Portais começou!\nAté 02/01 às 00h (São Paulo): abertura de portais 80%; níveis 1/2/3 em 50%/35%/15%. Equipamento extra nas masmorras: 40%/70%/100%, entregue após vitória. Horários e requisitos preservados. /evento ano-novo.'}];}if(!p.active&&row.opened_at&&!row.closed_at){row.closed_at=new Date(clock()).toISOString();return [{key:p.id+':closed',jid:cfg.ANNOUNCEMENT_GROUP_JID,agent:'admin',body:'✨ Virada dos Portais encerrada.\nAs chances normais retornaram às 00h de 02/01 (São Paulo). Planos e saques já sorteados permanecem preservados. O evento retorna em 31/12.'}];}return [];}
  const tick=(s,cfg)=>[...christmasTick(s,cfg),...newYearTick(s,cfg)];
- return {period,factor,receipt,info,newYear,newYearInfo,weekend,activityXp,weekendInfo,tick};
+ return {period,factor,receipt,info,newYear,newYearInfo,weekend,unlimitedTraining,activityXp,weekendInfo,tick};
 }
 if(typeof module!=='undefined')module.exports={createHolidayRewards};

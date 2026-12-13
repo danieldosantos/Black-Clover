@@ -11,3 +11,15 @@ test('interpretação, ações confirmadas e tendência por episódios',()=>{
  assert.match(explainAlignment([scene('1','/cena alvo 1 "morra, verme"'),scene('2','/cena alvo 2 "morra"')]),/Moral — Em formação · 0 episódio/);
  assert.match(explainAlignment([protect('1'),protect('2')]),/Moral — Bom/);
 });
+test('testemunhas diferentes e encontros diferentes recebem apenas seu próprio histórico',()=>{
+ const {knownAlignment}=require('../src/alignment');
+ const history=[
+  {...protect('a:quest'),npcs:['N01'],enemies:['1']},
+  {...scene('a:outra','/cena honro minha promessa'),npcs:['N02'],enemies:['1']},
+  {...scene('a:quest','/cena alvo 2 "desobedeço a ordem"'),enemies:['2']}
+ ];
+ assert.equal(knownAlignment(history,'N01').observedProtection,true);
+ assert.equal(knownAlignment(history,'N02').observedProtection,false);
+ assert.equal(knownAlignment(history,1,'a:quest').order,null);
+ assert.equal(knownAlignment(history,2,'a:quest').order,'Caótico');
+});

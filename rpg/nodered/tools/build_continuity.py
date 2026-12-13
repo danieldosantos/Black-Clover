@@ -9,7 +9,7 @@ def instrument(root,nodes,add,function,pg,inject,nid):
         n['func']=prefix+body(n['func'])
     function('pipeline-entry','Registrar entrada aceita do RPG',700,80,'return msg;',[['read']])
     next(n for n in nodes if n['id']==nid('filter'))['wires'][0]=[nid('pipeline-entry')]
-    mark('pipeline-entry',lambda s:"trace('entrada','concluido');\n"+s)
+    mark('pipeline-entry',lambda s:"if(msg.rpg.menuNumber==null)trace('entrada','concluido');\n"+s)
     for key in ['rules-fichas','rules-mestre','rules-quests','rules-carreira']:
         mark(key,lambda s:"trace('processamento','em_andamento');\n"+s.replace('msg.rpg.result=result;',"trace('processamento','concluido');msg.rpg.result=result;"))
     mark('commit',lambda s:"trace('gravacao','em_andamento');\n"+s)

@@ -4,12 +4,12 @@ function createMedical(clock=()=>new Date()){
  const now=()=>clock().getTime(),copy=x=>JSON.parse(JSON.stringify(x));
  const blocked=c=>c?.medical?.status==='dead'||(c?.medical?.status==='hospitalized'&&now()<c.medical.release_at);
  const stamp=t=>new Date(t).toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo',hour12:false});
- function hit(e,c,hit,hpBefore,damage){if(e.medical_version!==1||hpBefore<=0)return '';const report=assess(hpBefore,c.max_hp,damage);if(hit.roll)Object.assign(hit.roll,{effective_damage:report.effective_damage,overkill:report.overkill,hp_before:hpBefore,max_hp:c.max_hp});if(!report.knocked_out)return '';
+ function hit(e,c,hit,hpBefore,damage){if((e.medical_version!==1&&!e.demonic_dungeon)||hpBefore<=0)return '';const report=assess(hpBefore,c.max_hp,damage);if(hit.roll)Object.assign(hit.roll,{effective_damage:report.effective_damage,overkill:report.overkill,hp_before:hpBefore,max_hp:c.max_hp});if(!report.knocked_out)return '';
   if(c.medical?.status==='dead'||c.medical?.status==='hospitalized')return '';
-  const lethal=hit.intent==='letal'&&e.arena_version!==1,dead=lethal&&report.massive_by_max_hp,severe=report.effective_damage>=c.max_hp*.75||report.overkill>=c.max_hp*.25;
+  const lethal=hit.intent==='letal'&&e.arena_version!==1&&!e.demonic_dungeon,dead=lethal&&report.massive_by_max_hp,severe=report.effective_damage>=c.max_hp*.75||report.overkill>=c.max_hp*.25;
   const hours=dead?0:severe?48:24,entered=now(),id='ME-'+String((c.medical_sequence||0)+1).padStart(6,'0');c.medical_sequence=(c.medical_sequence||0)+1;
   const diagnosis=dead?'Ferimento fatal por dano massivo.':`${severe?'Lesões graves':'Lesões moderadas'} por ${hit.kind==='físico'?'trauma físico':'impacto mágico'}, com incapacidade de continuar o combate.`;
-  const record={id,version:1,status:dead?'dead':'hospitalized',entered_at:entered,release_at:dead?null:entered+hours*3600000,hours,diagnosis,intent:e.arena_version===1?'nao-letal':hit.intent||'nao-letal',report,source_enemy:hit.enemy??null,context:e.arena_version===1?'arena':e.dungeon_run?'masmorra':'aventura',encounter_name:e.setting||'Combate'};
+  const record={id,version:1,status:dead?'dead':'hospitalized',entered_at:entered,release_at:dead?null:entered+hours*3600000,hours,diagnosis,intent:e.arena_version===1||e.demonic_dungeon?'nao-letal':hit.intent||'nao-letal',report,source_enemy:hit.enemy??null,context:e.arena_version===1?'arena':e.dungeon_run?'masmorra':'aventura',encounter_name:e.setting||'Combate'};
   c.medical=record;(c.medical_history ||= []).push(copy(record));c.condition=dead?'morto':severe?'internado — grave':'internado — moderado';c.defeat_intent=record.intent;(e.medical_removed ||= []).push(hit.target);
   return dead?`${c.name} morreu: dano efetivo ${damage}, limite fatal ${hpBefore+c.max_hp}.`:`${c.name} encaminhado à enfermaria por ${hours} horas. ${diagnosis} Alta prevista: ${stamp(record.release_at)} (São Paulo); cura não antecipa a alta.`;
  }

@@ -55,13 +55,24 @@ function createEnemyVoices(R){
   if(roll?.critical_failure&&trigger==='player_miss')rows.unshift('A pressa não está ajudando sua precisão.');
   return rows;
  }
- function compose(state,e,g,u,text,kind,previous,history=[]){let d=dialogue(e,u,state.chars,text,kind),rs=reactions(e,state.chars,previous,text,u,kind);rs=rs.filter(r=>!R.battleConditions.hard(e,'e:'+r.enemy_id)).map(r=>R.battleConditions.has(e,'e:'+r.enemy_id,'silenciado')?{...r,mode:'nonverbal',quote:'Mantém a atenção no confronto, sem emitir palavras.'}:r);if(!d&&!rs.length)return {dialogue:d,reactions:rs};
+ function compose(state,e,g,u,text,kind,previous,history=[],witnesses=[]){let d=dialogue(e,u,state.chars,text,kind),rs=reactions(e,state.chars,previous,text,u,kind);rs=rs.filter(r=>!R.battleConditions.hard(e,'e:'+r.enemy_id)).map(r=>R.battleConditions.has(e,'e:'+r.enemy_id,'silenciado')?{...r,mode:'nonverbal',quote:'Mantém a atenção no confronto, sem emitir palavras.'}:r);if(!d&&!rs.length)return {dialogue:d,reactions:rs};
   const store=state.npc_voice_memory ||= {version:1,order:[],encounters:{}},key=g+':'+(identity(e)||'legacy:'+e.setting);if(!store.encounters[key]){store.encounters[key]={speakers:{}};store.order.push(key);while(store.order.length>6)delete store.encounters[store.order.shift()];}const entry=store.encounters[key],speaker=id=>entry.speakers[id] ||= {used:[],recent:[],topic:'other',count:0};
   // Importa somente falas públicas do mesmo confronto, incluindo variações da IA já entregues.
   for(const h of [...history].reverse()){if(h.session_id!==key)continue;if(h.dialogue){const m=speaker(h.dialogue.enemy_id);remember(m,h.model_speech||h.dialogue.fallback_quote);if(h.dialogue.utterance)m.topic=topic(h.dialogue.utterance);}for(const r of h.reactions||[])remember(speaker(r.enemy_id),r.quote);}
-  const choose=(n,trigger,m,base,utterance='',roll=null)=>{const context=contextual(n,trigger,m,utterance,roll),pool=[...new Set([...context,base,...(banks[style(n)][trigger]||[])])].filter(Boolean),available=pool.filter(q=>!m.used.includes(canonical(q)));if(!available.length)return null;const line=context.find(q=>available.includes(q))||available[m.count%available.length];m.count++;return line;};
+  const witnessed=n=>(typeof knownAlignment==='function'?knownAlignment:require('./alignment').knownAlignment)(witnesses,n.id,key);
+  const choose=(n,trigger,m,base,utterance='',roll=null)=>{const context=contextual(n,trigger,m,utterance,roll);
+   if(trigger==='taunt'){
+    const known=witnessed(n);
+    if(known.moral==='Bom'&&known.observedProtection)context.unshift(style(n)==='hostil'?'Já vi você parar para ajudar. Vai fazer isso de novo agora?':'Você se ocupou em proteger alguém. O que está disposto a arriscar por essa escolha?');
+    else if(known.moral==='Bom')context.push('Ouvi você falar em proteger os outros. Quanto isso pesa na sua escolha agora?');
+    else if(known.order==='Leal')context.push('Você falou em cumprir sua palavra. Diga o que ela vale aqui.');
+    else if(known.order==='Caótico')context.push('Você falou em desafiar ordens. Então diga o que quer por conta própria.');
+   }
+   const pool=[...new Set([...context,base,...(banks[style(n)][trigger]||[])])].filter(Boolean),available=pool.filter(q=>!m.used.includes(canonical(q)));if(!available.length)return null;const line=context.find(q=>available.includes(q))||available[m.count%available.length];m.count++;return line;};
   if(d){const n=e.enemies.find(n=>n.id===d.enemy_id),m=speaker(d.enemy_id),recent=[...m.recent],line=choose(n,'taunt',m,d.fallback_quote,text);if(line){d={...d,fallback_quote:line,recent_quotes:recent,topic:topic(text)};m.topic=d.topic;remember(m,line);}else{d={...d,fallback_quote:'Sustenta o olhar diante da provocação, sem responder em palavras.',fallback_mode:'nonverbal',recent_quotes:recent,topic:topic(text)};m.topic=d.topic;}}
-  rs=rs.flatMap(r=>{const n=e.enemies.find(n=>n.id===r.enemy_id),m=speaker(r.enemy_id);if(r.mode!=='speech'){if(m.used.includes(canonical(r.quote)))return [];remember(m,r.quote);return [r];}const roll=e.attack_log?.find(x=>x.id===r.roll_id),line=choose(n,r.trigger,m,r.quote,'',roll);if(!line)return [];remember(m,line);return [{...r,quote:line}];});return {dialogue:d,reactions:rs};
+  rs=rs.flatMap(r=>{const n=e.enemies.find(n=>n.id===r.enemy_id),m=speaker(r.enemy_id);if(r.mode!=='speech'){
+    if(r.trigger==='taunt'&&witnessed({id:r.enemy_id}).observedProtection)r={...r,quote:'A criatura hesita e divide a atenção entre você e quem ficou sob sua guarda.'};
+    if(m.used.includes(canonical(r.quote)))return [];remember(m,r.quote);return [r];}const roll=e.attack_log?.find(x=>x.id===r.roll_id),line=choose(n,r.trigger,m,r.quote,'',roll);if(!line)return [];remember(m,line);return [{...r,quote:line}];});return {dialogue:d,reactions:rs};
  }
  return {match,dialogue,reactions,canSpeak,alive,quote,compose};
 }

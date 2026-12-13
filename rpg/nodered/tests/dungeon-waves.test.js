@@ -13,3 +13,18 @@ for(const outcome of ['retirada ou derrota','encerrado pelo administrador, sem r
 
 {const f=setup(1),e=f.s.dungeons.encounter;for(const c of Object.values(f.s.chars))c.hp=0;clear(f);assert.equal(Object.values(f.s.dungeons.runs)[0].status,'failed');assert(e.outcome.includes('ninguém pode avançar'));console.log('OK incapacidade de todo o grupo encerra sem travar entre salas');}
 {const f=setup(1);f.s.chars.u.stats.F=5;let e=f.s.dungeons.encounter;for(const n of e.enemies){n.hp=1;n.stats.V=0;n.mana=0;for(const a of ['D','I'])e.av['e:'+n.id][a].left=0;}e.cursor=e.order.indexOf('p:u');e.positions['p:u']=6;for(const n of [...e.enemies]){e=f.s.dungeons.encounter;e.turn_action=false;const result=f.send('/acao atacar '+n.id);assert(result.valid,result.reply);}e=f.s.dungeons.encounter;assert.equal(e.phase,'between_waves');assert(!e.outcome);assert(!f.s.dungeons.runs[e.dungeon_run].awarded);console.log('OK ataques reais passam pelo motor e liberam a próxima sala sem premiar');}
+{
+ const f=setup(1);clear(f);
+ const c=f.s.chars.v;c.hp-=300;c.mana-=180;c.inventory={P01:2,P02:2};
+ const e=f.s.dungeons.encounter,turn=[e.cursor,e.turn_action,e.round];
+ for(const command of ['/usar-item P01','/usar-item P01','/acao-bonus P02','/acao-bonus P02']){
+  const r=f.send(command,'v');assert(r.valid,r.reply);
+ }
+ assert.equal(f.s.chars.v.hp,c.max_hp);assert.equal(f.s.chars.v.mana,c.max_mana);
+ assert.equal(f.s.chars.v.inventory.P01,0);assert.equal(f.s.chars.v.inventory.P02,0);
+ const after=f.s.dungeons.encounter;
+ assert.deepEqual([after.cursor,after.turn_action,after.round],turn);
+ assert.equal(after.item_used?.v?.potion,undefined);
+ const r=f.send('/avancar');assert(r.valid,r.reply);
+ assert.equal(f.s.dungeons.encounter.dungeon_room,2);
+}

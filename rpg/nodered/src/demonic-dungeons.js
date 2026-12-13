@@ -3,7 +3,7 @@ function createDemonicDungeons(R,D,clock,random){
  const copy=x=>JSON.parse(JSON.stringify(x)),catalog=D.DEVIL_CONTRACTS;
  const draw=list=>list[Math.floor(random()*list.length)];
  const ofTier=t=>catalog.entities.filter(x=>x.tier===t);
- const warning='🔥 Masmorra Demoníaca · dificuldade desconhecida. Cair a 0 HP significa perder a ficha permanentemente: o personagem vira um receptáculo inimigo. Para aceitar o risco, envie /start aceitar. Inscrições por cinco minutos após a publicação.';
+ const warning='🔥 Masmorra Demoníaca · dificuldade desconhecida. Cair a 0 HP leva o personagem à Enfermaria e deixa uma cópia demoníaca inimiga. Para aceitar o risco, envie /start aceitar. Inscrições por cinco minutos após a publicação.';
  function enemy(base,devil){
   const profile=D.BESTIARY.find(x=>x.id===catalog.tiers[devil.tier-1].bestiary_id);
   const n=copy(base),scale=[1,1.25,1.55,1.9][devil.tier-1];
@@ -71,9 +71,11 @@ function createDemonicDungeons(R,D,clock,random){
   if(previous.length){const wave=e.dungeon_waves[2],slot=wave.enemies.length-1,n=vessel(base,draw(previous),e);n.id=wave.enemies[slot].id;wave.enemies[slot]=n;}
   e.enemies=copy(e.dungeon_waves[0].enemies);
  }
- function capture(s,e){
+ function capture(s,e,before){
   if(!e?.demonic_dungeon)return '';
   const r=s.dungeons.runs[e.dungeon_run],lines=[];
+  const prior=before?.dungeons?.encounter;
+  if(!r||r.status!=='active'&&(prior?.dungeon_run!==e.dungeon_run||prior.outcome))return '';
   for(const uid of e.members){
    const c=s.chars[uid];
    if(!c||c.hp>0||(e.escaped||[]).includes(uid)||r.demonic_losses?.[uid])continue;
@@ -82,29 +84,14 @@ function createDemonicDungeons(R,D,clock,random){
    (r.demonic_losses ||= {})[uid]=id;
    const sheet=copy(c);delete sheet.medical;delete sheet.medical_history;delete sheet.demonic_last_enemy;
    (s.demonic_vessels ||= {})[id]={id,devil_id:devil.id,sheet,personality:voice(sheet,devil,id),created_at:clock().getTime()};
-   (s.demonic_retirements ||= {})[uid]={id,name:c.name,run:e.dungeon_run};
-   lines.push('🔥 '+c.name+' caiu a 0 HP e virou receptáculo de '+devil.name+'. A conta pode criar outra ficha com /criar.');
+   if(c.medical?.status!=='hospitalized'){
+    const hpBefore=Math.max(1,before?.chars?.[uid]?.hp||1);
+    R.medical.hit(e,c,{target:uid,enemy:c.demonic_last_enemy??null,kind:'mágico',intent:'nao-letal'},hpBefore,hpBefore);
+   }
+   delete c.demonic_last_enemy;
+   lines.push('🔥 '+c.name+' foi encaminhado à Enfermaria. Uma cópia demoníaca ficou na masmorra como receptáculo de '+devil.name+'.');
   }
   return lines.join('\n');
- }
- function retire(s){
-  const e=s.dungeons?.encounter;
-  if(!e?.demonic_dungeon)return;
-  const r=s.dungeons.runs[e.dungeon_run],uids=Object.keys(r.demonic_losses||{}).filter(uid=>e.members.includes(uid));
-  if(!uids.length)return;
-  const lost=new Set(uids),current=e.order?.[e.cursor],next=e.order?.slice(e.cursor).find(t=>!t.startsWith('p:')||!lost.has(t.slice(2)));
-  e.members=e.members.filter(uid=>!lost.has(uid));
-  if(e.order){e.order=e.order.filter(t=>!t.startsWith('p:')||!lost.has(t.slice(2)));e.cursor=Math.max(0,e.order.indexOf(next||current));}
-  for(const uid of uids){
-   delete s.chars[uid];
-   for(const k of ['quest_menus','story_pending','delete_pending'])if(s[k])delete s[k][uid];
-   for(const k of Object.keys(s.choice_menus||{}))if(k.endsWith('\n'+uid))delete s.choice_menus[k];
-   for(const [key,who] of Object.entries(s.offices||{}))if(who===uid)delete s.offices[key];
-   for(const k of ['relationships','marriages','marriage_requests','trade_pending'])for(const [id,value] of Object.entries(s[k]||{}))if(value.members?.includes(uid)||[value.from,value.to,value.proposer,value.recipient].includes(uid))delete s[k][id];
-   for(const history of [s.quest_runs,s.dungeons.runs])for(const old of Object.values(history||{})){
-    if(old.eligible_members)old.eligible_members=old.eligible_members.filter(w=>w!==uid);
-   }
-  }
  }
  function bonus(s,r){
   const eligible=r.eligible_members;
@@ -124,6 +111,6 @@ function createDemonicDungeons(R,D,clock,random){
   }
   return lines.filter(Boolean).join('\n');
  }
- return {warning,populate,capture,retire,bonus};
+ return {warning,populate,capture,bonus};
 }
 if(typeof module!=='undefined')module.exports={createDemonicDungeons};

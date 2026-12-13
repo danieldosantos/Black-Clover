@@ -14,7 +14,7 @@ TRÊS SALAS
 2: segunda onda de inimigos.
 3: onda final com boss.
 Após limpar a sala, o líder usa /avancar. Sem pular salas.
-HP, mana, condições e recargas continuam entre salas, sem recuperação automática. Derrote o boss e toda a última onda.
+HP, mana, condições e recargas continuam entre salas, sem recuperação automática. Durante o intervalo, participantes conscientes podem usar /usar-item ID para poções e tratamentos de condições. /acao-bonus ID também funciona para poções. Cada uso consome uma unidade e não gasta um turno. Derrote o boss e toda a última onda.
 
 COMBATE
 /status · /grimorio · /tecnica ID · /inventario
@@ -57,6 +57,6 @@ Em Fichas e Esquadrões, use `/equipar ID` para colocar uma joia e `/desequipar 
 
 ## Masmorra Demoníaca
 
-O portal demoníaco tem 10% de chance por tentativa automática (10h, 14h, 16h e 20h, horário de São Paulo), em uma faixa própria que preserva a chance normal. O administrador também pode abrir com `/criar-masmorra demoniaca`. Cada jogador precisa aceitar pessoalmente com `/start aceitar`. A dificuldade fica oculta na inscrição. Cair a 0 HP causa perda permanente da ficha: o personagem se torna um receptáculo inimigo e a conta pode criar outra ficha com `/criar` em Fichas e Esquadrões.
+O portal demoníaco tem 10% de chance por tentativa automática (10h, 14h, 16h e 20h, horário de São Paulo), em uma faixa própria que preserva a chance normal. O administrador também pode abrir com `/criar-masmorra demoniaca`. Cada jogador precisa aceitar pessoalmente com `/start aceitar`. A dificuldade fica oculta na inscrição. Cair a 0 HP encaminha o personagem à Enfermaria. Sua ficha permanece vinculada ao jogador. Uma cópia demoníaca pode aparecer na sala final de uma expedição futura.
 
 A vitória final concede de 4 a 6 vezes o XP e os ouros da base da masmorra, além de tesouros e uma rolagem de relíquia por expedição. As chances são 35% inferior, 20% intermediária, 10% superior, 5% suprema e 30% sem relíquia. Quando uma cai, é vinculada a um sobrevivente elegível sorteado.

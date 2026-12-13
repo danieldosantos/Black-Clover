@@ -102,9 +102,9 @@ Reúna as três pistas e feche o acordo para concluir a investigação. Sucesso 
 ## Masmorra Demoníaca
 Nos Portões da Masmorra, o portal demoníaco tem 10% de chance por tentativa automática às 10h, 14h, 16h e 20h de São Paulo, quando o canal está livre. A chance do portal normal continua a mesma. A inscrição dura cinco minutos após a entrega do aviso. Para aceitar o risco, cada jogador envia /start aceitar.
 
-A dificuldade fica oculta. A expedição tem três salas, com chefe na última, e pode encontrar demônios de escalão inferior a supremo. Cair a 0 HP causa a perda permanente da ficha, mesmo que o grupo vença. A conta pode criar outro personagem de nível 1 com /criar em Fichas e Esquadrões.
+A dificuldade fica oculta. A expedição tem três salas, com chefe na última, e pode encontrar demônios de escalão inferior a supremo. Cair a 0 HP encaminha o personagem à Enfermaria, mesmo que o grupo vença. A ficha continua vinculada ao jogador.
 
-A ficha perdida é arquivada e o personagem vira um receptáculo. Em futuras masmorras demoníacas, um receptáculo pode aparecer na sala final ao lado do chefe. Ele pode usar técnicas do antigo grimório e poderes do demônio que o possuiu. Sua fala combina traços da ficha original e da entidade.
+Ao cair, o personagem deixa uma cópia demoníaca como receptáculo inimigo. Em futuras masmorras demoníacas, um receptáculo pode aparecer na sala final ao lado do chefe. Ele pode usar técnicas do antigo grimório e poderes do demônio que o possuiu. Sua fala combina traços da ficha original e da entidade.
 
 A vitória final concede 4 a 6 vezes o XP e os ouros da base, além de tesouros como equipamentos e consumíveis. Há uma rolagem de relíquia para a expedição. Quando cai, ela é vinculada a um sobrevivente elegível sorteado.
 
