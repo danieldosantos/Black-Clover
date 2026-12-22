@@ -22,7 +22,7 @@ INSERT INTO analytics_points
  SELECT 'squad',q.id,'baseline',m.started_at,jsonb_build_object('merits',COALESCE(s.body::jsonb->'squads'->q.id->'merits',to_jsonb(q.merits)),'stars',COALESCE(s.body::jsonb->'squads'->q.id->'stars',to_jsonb(q.stars)),'fame',COALESCE(s.body::jsonb->'squads'->q.id->'fame',to_jsonb(q.fame))),'{}'
  FROM squads q CROSS JOIN state s CROSS JOIN analytics_meta m WHERE s.id=1 AND m.id=1 ON CONFLICT DO NOTHING;
 CREATE OR REPLACE FUNCTION rpg_analytics_capture() RETURNS TRIGGER LANGUAGE plpgsql AS $$
-DECLARE current_s JSONB=NEW.body::jsonb; old_s JSONB=OLD.body::jsonb; category TEXT; container TEXT; uid TEXT; c JSONB; previous JSONB; values_now JSONB; values_old JSONB; delta JSONB; metric TEXT; metrics TEXT[]; at_time TIMESTAMPTZ=clock_timestamp();
+DECLARE current_s JSONB=NEW.body_parsed; old_s JSONB=OLD.body_parsed; category TEXT; container TEXT; uid TEXT; c JSONB; previous JSONB; values_now JSONB; values_old JSONB; delta JSONB; metric TEXT; metrics TEXT[]; at_time TIMESTAMPTZ=clock_timestamp();
 BEGIN
  DELETE FROM analytics_points WHERE entity_type='player' AND NOT(current_s->'chars' ? entity_id);
  FOREACH category IN ARRAY ARRAY['player','squad'] LOOP

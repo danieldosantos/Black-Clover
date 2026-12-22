@@ -71,3 +71,24 @@ console.log('Mentores: sorteio compatível para F/D/V/P/I/M, disponibilidade atu
  assert(empty.valid,empty.reply);
  assert.equal(empty.state.chars.u.attribute_training.battle_memory,undefined);
 }
+
+{
+ const friday=Date.parse('2026-12-18T12:00:00Z');
+ let clock=friday;
+ const rules=createRules(D,()=>new Date(clock),()=>.5);
+ let state=fixture(rules);
+ const history=[1,2,3,4].map(i=>({session:'battle-'+i,kind:'mechanical',input:'/usar G01 1',body:`Aprendiz usa Técnica ${i} (G01): 25 mana; ação principal consumida.\nAlvo: ${i*20} dano.`}));
+ const openings=new Set(),closings=new Set(),facts=new Set();
+ for(let i=0;i<4;i++){
+  const result=rules.handle(state,'u','s','/treinar-com BC_JULIUS M | '+description,{...cfg,MENTOR_MEMORY:history});
+  assert(result.valid,result.reply);
+  const t=result.state.chars.u.attribute_training;
+  openings.add(t.mentor_opening);closings.add(t.mentor_closing);facts.add(t.battle_memory.fact);
+  clock=t.ends_at;state=rules.handleMedicalSystem(result.state,cfg).state;
+ }
+ assert.equal(openings.size,4);assert.equal(closings.size,4);assert.equal(facts.size,4);
+ const random=fixture(rules);for(const n of Object.values(random.official_npcs.npcs))if(n.id!=='BC_JULIUS')n.status='restrito';
+ const result=rules.handle(random,'u','s','/treinar M '+description,{...cfg,MENTOR_MEMORY:history});
+ assert(result.valid,result.reply);assert(result.state.chars.u.attribute_training.battle_memory);assert(result.state.chars.u.attribute_training.mentor_opening);
+ console.log('Quatro sessões consecutivas com falas, encerramentos e feitos diferentes; mentoria sorteada também contextualizada.');
+}

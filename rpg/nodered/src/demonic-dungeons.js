@@ -55,17 +55,31 @@ function createDemonicDungeons(R,D,clock,random){
   const oldPact=catalog.entities.find(d=>d.id===c.devil_pact?.id);
   if(oldPact&&oldPact.id!==record.devil_id)n.demonic_techniques.push(...oldPact.techniques.slice(0,c.devil_pact.level).map(t=>({...copy(t),id:oldPact.id+'-'+t.id})));
   return {...n,name:c.name+' — Receptáculo de '+n.name,element:c.element,level:c.level,stats:copy(c.stats),max_hp:c.max_hp,hp:c.max_hp,max_mana:c.max_mana,mana:c.max_mana,damage:R.magic(c),weapon_profile:R.items.weapon(c)||null,
-   equipment:copy(c.equipment||{}),inventory:copy(c.inventory||{}),technique_names:copy(c.technique_names||{}),specialization:c.specialization,magic_version:c.magic_version,magic_choices:copy(c.magic_choices||{}),magic_variant:c.magic_variant,grimoire:copy(c.grimoire||{}),level_damage:c.level_damage,spell_bonus:c.spell_bonus,
+   equipment:copy(c.equipment||{}),inventory:copy(c.inventory||{}),technique_names:copy(c.technique_names||{}),specialization:c.specialization,magic_version:c.magic_version,magic_choices:copy(c.magic_choices||{}),magic_variant:c.magic_variant,grimoire:copy(c.grimoire||{}),level_damage:c.level_damage,spell_bonus:c.spell_bonus,career:{stage:c.career?.stage??9},
    vessel_id:record.id,vessel_voice:personality,character_techniques:copy(R.specializations.known(c,e))};
+ }
+ function extraordinaryBoss(wave,event){
+  const devil=catalog.entities.find(d=>d.id===event.devil_id&&d.tier===2);
+  if(!devil)throw new R.RuleError('Evento extraordinário exige um demônio de escalão intermediário.');
+  const base=copy(wave.enemies.find(n=>n.boss)||wave.enemies[0]);
+  base.hp=base.max_hp=wave.enemies.reduce((total,n)=>total+n.max_hp,0);
+  const boss=enemy(base,devil);boss.boss=true;boss.special_dungeon_boss=true;
+  boss.ability='basic';boss.name=devil.name+' — Demônio intermediário';
+  return boss;
  }
  function populate(s,e,difficulty){
   const previous=Object.values(s.demonic_vessels||{});
   const base=copy(e.dungeon_waves[0].enemies[0]);
+  const recent=new Set(Object.values(s.dungeons?.runs||{}).filter(r=>r.id!==e.dungeon_run).sort((a,b)=>(a.started_at||0)-(b.started_at||0)).slice(-2).flatMap(r=>(r.waves_at_start||[]).flatMap(w=>w.enemies.map(n=>n.devil_id).filter(Boolean))));
+  const selected=[];
   for(const [index,wave] of e.dungeon_waves.entries()){
    const maximum=index===2?difficulty:Math.max(1,difficulty-2+index);
    wave.enemies=wave.enemies.map((n,i)=>{
     const tier=index===2&&i===0?difficulty:1+Math.floor(random()*maximum);
-    return enemy(n,draw(ofTier(tier)));
+    const choices=ofTier(tier),count=id=>selected.filter(x=>x===id).length,min=Math.min(...choices.map(x=>count(x.id)));
+    const pool=choices.filter(x=>count(x.id)===min),fresh=pool.filter(x=>!recent.has(x.id));
+    const entity=draw(fresh.length?fresh:pool);selected.push(entity.id);
+    return enemy(n,entity);
    });
   }
   if(previous.length){const wave=e.dungeon_waves[2],slot=wave.enemies.length-1,n=vessel(base,draw(previous),e);n.id=wave.enemies[slot].id;wave.enemies[slot]=n;}
@@ -111,6 +125,6 @@ function createDemonicDungeons(R,D,clock,random){
   }
   return lines.filter(Boolean).join('\n');
  }
- return {warning,populate,capture,bonus};
+ return {warning,populate,capture,bonus,extraordinaryBoss};
 }
 if(typeof module!=='undefined')module.exports={createDemonicDungeons};

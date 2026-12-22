@@ -6,7 +6,7 @@ CREATE OR REPLACE FUNCTION rpg_specializations_project() RETURNS TRIGGER LANGUAG
 DECLARE uid TEXT;c JSONB;spec JSONB;tid TEXT;t JSONB;ids JSONB;
 BEGIN
  DELETE FROM character_spellbook;
- FOR uid,c IN SELECT * FROM jsonb_each(NEW.body::jsonb->'chars') LOOP
+ FOR uid,c IN SELECT * FROM jsonb_each(NEW.body_parsed->'chars') LOOP
   IF (c->>'magic_version')::int IS DISTINCT FROM 2 OR c->>'specialization' IS NULL THEN CONTINUE;END IF;
   SELECT definition INTO spec FROM magic_specialization_catalog WHERE id=c->>'specialization';IF spec IS NULL THEN RAISE EXCEPTION 'Especialização inválida';END IF;
   ids=spec->'initial';FOR tid IN SELECT jsonb_each_text.value FROM jsonb_each_text(COALESCE(c->'magic_choices','{}')) LOOP ids=ids||jsonb_build_array(tid);END LOOP;

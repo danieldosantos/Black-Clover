@@ -104,7 +104,23 @@ Ordens são registros narrativos consultáveis, não obrigam ações de jogadore
 | 1 | 85 | 25 |
 | 0 | 100 | 30 |
 
-O estágio inicial é 9. Cada avanço exige avaliação administrativa e uma vitória cujo contrato tenha nível mínimo igual ou superior ao exigido na tabela. Cada vitória só pode ser usada uma vez nesta trilha; não é necessário gastar ou apagar méritos. Use `/avaliar-magia Nome | ID`. O estágio não soma dano diretamente nem obriga promoção militar. O mesmo personagem pode ter estágio numérico modesto e ser reconhecido como arcano.
+O estágio inicial é 9. Cada avanço exige avaliação administrativa e uma vitória cujo contrato tenha nível mínimo igual ou superior ao exigido na tabela. Cada vitória só pode ser usada uma vez nesta trilha; não é necessário gastar ou apagar méritos. Use `/avaliar-magia Nome | ID`. O estágio concede os benefícios cumulativos abaixo e é independente da promoção militar. O mesmo personagem pode ter estágio numérico modesto e ser reconhecido como arcano.
+
+Os benefícios do estágio são permanentes e cumulativos. O estágio 9 é inicial e a progressão preserva a escala de domínio reconhecido.
+
+| Estágio | Benefício novo |
+|---:|---|
+| 8 | +50 mana máxima |
+| 7 | 5% de redução no custo dos feitiços |
+| 6 | +50 dano mágico |
+| 5 | +1 defesa mágica |
+| 4 | +100 mana máxima |
+| 3 | +5% de redução adicional no custo dos feitiços |
+| 2 | +100 dano mágico |
+| 1 | +1 precisão mágica |
+| 0 | +150 dano mágico e +200 mana máxima |
+
+No estágio 0, o total é +350 mana máxima, +300 dano mágico, 10% de redução de custo, +1 defesa mágica e +1 precisão mágica. A economia vale para ataques mágicos comuns e técnicas do grimório, arredondando o custo para cima e acumulando com a redução de quatro folhas. O ataque mágico básico usa sua fração habitual do dano. Custos próprios de disciplinas, itens e vínculos permanecem conforme suas regras. Os bônus de mana são creditados uma única vez por marco. Consulte /perfil para os valores acumulados.
 
 ## Caminho arcano
 

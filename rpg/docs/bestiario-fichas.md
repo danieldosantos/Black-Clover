@@ -31,7 +31,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 205 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -67,7 +67,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -105,7 +105,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 232 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -141,7 +141,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -179,7 +179,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 253 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -215,7 +215,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -253,7 +253,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum mágico: uma ação, alcance 20 m, custo 100 mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -293,7 +293,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Guarda:** aplica-se também a técnicas de grimório, itens e técnicas espirituais; termina no começo do próximo turno, mesmo se esse turno for perdido.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -333,7 +333,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 342 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -371,7 +371,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -409,7 +409,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -447,7 +447,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Guarda:** aplica-se também a técnicas de grimório, itens e técnicas espirituais; termina no começo do próximo turno, mesmo se esse turno for perdido.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -485,7 +485,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 369 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -523,7 +523,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 300 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -559,7 +559,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum mágico: uma ação, alcance 20 m, custo 100 mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -595,7 +595,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -633,7 +633,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Guarda:** aplica-se também a técnicas de grimório, itens e técnicas espirituais; termina no começo do próximo turno, mesmo se esse turno for perdido.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -671,7 +671,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 436 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -707,7 +707,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum mágico: uma ação, alcance 20 m, custo 100 mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -745,7 +745,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Guarda:** aplica-se também a técnicas de grimório, itens e técnicas espirituais; termina no começo do próximo turno, mesmo se esse turno for perdido.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -781,7 +781,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -819,7 +819,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 546 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -857,7 +857,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 615 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -895,7 +895,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 682 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -935,7 +935,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 205 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** É desativado ao chegar a zero HP; não concede recompensa adicional por abate. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -971,7 +971,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1011,7 +1011,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Guarda:** aplica-se também a técnicas de grimório, itens e técnicas espirituais; termina no começo do próximo turno, mesmo se esse turno for perdido.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1051,7 +1051,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 300 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1089,7 +1089,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1129,7 +1129,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 280 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1169,7 +1169,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 573 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1207,7 +1207,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1247,7 +1247,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 403 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1287,7 +1287,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 750 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1325,7 +1325,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1365,7 +1365,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 778 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1405,7 +1405,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 744 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1445,7 +1445,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 778 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1485,7 +1485,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Dano preparado no exemplo:** 778 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1523,7 +1523,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Desativado ao chegar a zero HP; não deixa de ser um construto por intenção narrativa. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1559,7 +1559,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum mágico: uma ação, alcance 20 m, custo 100 mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1597,7 +1597,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1633,7 +1633,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1671,7 +1671,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum mágico: uma ação, alcance 20 m, custo 100 mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1709,7 +1709,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum mágico: uma ação, alcance 20 m, custo 100 mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1747,7 +1747,7 @@ Exemplos numéricos calculados pelo motor; valores reais variam com o encontro.
 
 **Habilidade:** Ataque comum mágico: uma ação, alcance 20 m, custo 100 mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1788,7 +1788,7 @@ Segue vibrações de mana em galerias que a campanha associa a Zagred.
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1828,7 +1828,7 @@ Guarda uma fissura atribuída a resquícios do Submundo no arco da Capital.
 
 **Dano preparado no exemplo:** 540 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1870,7 +1870,7 @@ Um vigia nascido de um selo élfico mantém a guarda diante de marcos antigos.
 
 **Guarda:** aplica-se também a técnicas de grimório, itens e técnicas espirituais; termina no começo do próximo turno, mesmo se esse turno for perdido.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1910,7 +1910,7 @@ Raízes cercam o vigia junto a um antigo caminho da Floresta das Bruxas.
 
 **Guarda:** aplica-se também a técnicas de grimório, itens e técnicas espirituais; termina no começo do próximo turno, mesmo se esse turno for perdido.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1948,7 +1948,7 @@ O brilho do selo identifica um vigia de uma trilha élfica desativada.
 
 **Habilidade:** Ataque comum mágico: uma ação, alcance 20 m, custo 100 mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -1988,7 +1988,7 @@ A fera caça em águas ricas em mana nas rotas usadas por emissários de Coraç�
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -2026,7 +2026,7 @@ Uma ave territorial vigia os bancos de areia onde o vento marca as travessias.
 
 **Habilidade:** Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -2066,7 +2066,7 @@ Placas numeradas identificam uma máquina de patrulha abandonada na fronteira de
 
 **Guarda:** aplica-se também a técnicas de grimório, itens e técnicas espirituais; termina no começo do próximo turno, mesmo se esse turno for perdido.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -2106,7 +2106,7 @@ Restos de um comboio de Diamante deixaram este mecanismo guardando a estrada.
 
 **Dano preparado no exemplo:** 471 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -2146,7 +2146,7 @@ Um orbe de vigilância cobre um recinto inspirado na simbologia do Olho do Sol d
 
 **Dano preparado no exemplo:** 573 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -2187,7 +2187,7 @@ Vigia de uma facção élfica da campanha. Guarda as testemunhas do selo e respo
 
 **Guarda:** aplica-se também a técnicas de grimório, itens e técnicas espirituais; termina no começo do próximo turno, mesmo se esse turno for perdido.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -2229,7 +2229,7 @@ Núcleo de uma sala élfica. Ao chegar à metade dos PV, o núcleo fica exposto 
 
 **Dano preparado no exemplo:** 675 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Incapacitação ou derrota conforme intenção registrada. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -2269,7 +2269,7 @@ Chefe de raid. Sua fala anuncia a descarga que o motor permite preparar. Feitiç
 
 **Dano preparado no exemplo:** 709 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -2309,7 +2309,7 @@ Chefe de raid com conjuração e guarda do núcleo. As marcas da cena não aplic
 
 **Habilidade:** Ataque comum mágico: uma ação, alcance 20 m, custo 100 mana; usa o dano base e a jogada de ataque da ficha.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 
@@ -2351,7 +2351,7 @@ Chefe de raid com pressão e ataques preparados. A gravidade é o tema da cena e
 
 **Dano preparado no exemplo:** 846 antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.
 
-**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.
+**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.
 
 **Derrota:** Manifestação contida: vitória dispersa a manifestação, sem afirmar morte definitiva de demônio. Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.
 

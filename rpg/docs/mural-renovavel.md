@@ -27,7 +27,7 @@ A definição da missão iniciada fica congelada no registro da execução. Miss
 
 ## Recompensas e limites
 
-A edição original mantém os valores previstos. As renovações preservam requisitos de nível/patente, dificuldade, XP, fama, méritos e condições da modalidade, mas **não repetem estrelas**. Ouro, itens e bônus opcionais seguem as regras existentes, sem prêmio extra pela renovação.
+A edição original mantém os valores previstos. As renovações preservam requisitos de nível/patente, dificuldade, XP, fama, méritos e condições da modalidade, e concedem ao menos uma estrela por vitória completa. Ouro, itens e bônus opcionais seguem as regras existentes, sem prêmio extra pela renovação.
 
 Renovações e contratos chamados de diários não têm cota diária por jogador ou esquadrão. É possível concluir sucessivas edições do mesmo modelo no mesmo dia, respeitando requisitos e disponibilidade do canal. Cada edição é encerrada e premiada uma vez; a próxima usa outro ID. O descanso é limitado a quatro recuperações por jogador/dia, com renovação à meia-noite de São Paulo.
 

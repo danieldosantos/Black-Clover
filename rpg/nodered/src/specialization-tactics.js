@@ -8,7 +8,7 @@ function createSpecializationTactics(R,D,random=Math.random){
  function clean(e){if(!enabled(e))return;e.specialization_effects=(e.specialization_effects||[]).filter(x=>x.until>=e.round&&x.charges>0);e.specialization_zones=(e.specialization_zones||[]).filter(x=>x.until>=e.round);}
  function effects(e,t,op){if(!enabled(e))return [];clean(e);return (e.specialization_effects||[]).filter(x=>x.target===t&&(!op||x.op===op));}
  function zones(e,t,op){if(!enabled(e))return [];clean(e);const pos=e.positions?.[t];return (e.specialization_zones||[]).filter(z=>z.mode===op&&Math.abs(pos-z.position)<=z.radius&&(['slow','range_lock'].includes(op)?!ally(e,z.source,t):ally(e,z.source,t)));}
- function put(e,source,target,x){const value={...clone(x),label:names[x.op]||x.op,source,target,charges:x.charges||1,until:e.round+(x.duration||2)-1};e.specialization_effects ||= [];const old=effects(e,target,x.op)[0];if(old){if((value.amount||0)>=(old.amount||0)&&(value.scale||0)>=(old.scale||0)){const until=Math.max(old.until,value.until),charges=Math.max(old.charges,value.charges);Object.assign(old,value,{until,charges});}return old;}e.specialization_effects.push(value);return value;}
+ function put(e,source,target,x){if(source.startsWith('p:')&&target.startsWith('p:')&&source!==target)R.bestiary.noteSupport(e,uid(source));const value={...clone(x),label:names[x.op]||x.op,source,target,charges:x.charges||1,until:e.round+(x.duration||2)-1};e.specialization_effects ||= [];const old=effects(e,target,x.op)[0];if(old){if((value.amount||0)>=(old.amount||0)&&(value.scale||0)>=(old.scale||0)){const until=Math.max(old.until,value.until),charges=Math.max(old.charges,value.charges);Object.assign(old,value,{until,charges});}return old;}e.specialization_effects.push(value);return value;}
  function modifiers(e,a,t){return {accuracy:-Math.min(2,Math.max(0,...effects(e,a,'accuracy_down').map(x=>x.amount))),cover:Math.min(2,Math.max(0,...effects(e,t,'cover').map(x=>x.amount),...zones(e,t,'cover').map(x=>x.amount)))};}
  function scale(e,a,t){if(!enabled(e))return 1;let value=1;for(const [who,op,sign]of [[a,'weaken',-1],[a,'focus',1],[t,'expose',1]]){const x=effects(e,who,op)[0];if(x){value+=sign*x.amount;x.charges--;}}return Math.max(.5,Math.min(1.5,value));}
  function stride(e,t){return Math.max(-4,Math.min(4,Math.max(0,...zones(e,t,'haste').map(x=>x.amount))-Math.max(0,...effects(e,t,'slow').map(x=>x.amount),...zones(e,t,'slow').map(x=>x.amount))));}
@@ -28,7 +28,7 @@ function createSpecializationTactics(R,D,random=Math.random){
  function controlled(e,t){const n=e.enemies.find(n=>'e:'+n.id===t);return rooted(e,t)||effects(e,t,'slow').length>0||n?.rooted||R.conditions.active(e,t,'slow');}
  function condition(e,p,t,kind){const c=entity(e,p,t),prepared=!!(c.prepared||c.tactical_preparation||(e.combination_requests&&Object.values(e.combination_requests).some(x=>x.status==='pending'&&token(x.leader)===t)));return kind==='wounded'?c.hp<=c.max_hp*.5:kind==='prepared'?prepared:kind==='prepared_or_wounded'?prepared||c.hp<=c.max_hp*.5:kind==='guarded'?!!(c.bestiary_guard||e.wards?.[uid(t)]||effects(e,t,'ward').length||e.defended.includes(uid(t))):kind==='controlled'?controlled(e,t):kind==='marked'?effects(e,t,'expose').length>0:kind==='debuffed'?effects(e,t).some(x=>['root','slow','weaken','accuracy_down','range_lock','expose'].includes(x.op))||!!R.conditions.active(e,t,'dot'):false;}
  function effect(e,p,source,t,x){const caster=entity(e,p,source),c=entity(e,p,t);if(!c||!alive(e,p,t))return '';if(x.op==='condition')return R.battleConditions.applyText(e,p,t,x.condition,{source,origin:(x.effect_key?x.effect_key.split(':')[0]:'técnica')+' de '+caster.name,hostile:true,dc:10+R.items.stat(caster,'P')+R.training(caster),...x,source_key:x.effect_key,hostile:source!==t,save:x.save,duration:x.duration,damage:x.sequence?0:x.condition==='sangrando'?25:0});if(x.save&&!save(e,p,caster,t,x.op,x.save))return `${c.name} resistiu ou mantém imunidade a ${names[x.op]||x.op}.`;
-  if(x.op==='heal'){const raw=Math.floor((100+50*R.items.stat(caster,'P'))*(x.scale+(x.condition&&condition(e,p,t,x.condition)?x.bonus||0:0)));return `${c.name}: +${heal(e,p,t,raw)} HP.`;}
+  if(x.op==='heal'){const raw=Math.floor((100+50*R.items.stat(caster,'P'))*(x.scale+(x.condition&&condition(e,p,t,x.condition)?x.bonus||0:0)));const restored=heal(e,p,t,raw);if(restored&&source.startsWith('p:')&&t.startsWith('p:')&&source!==t)R.bestiary.noteSupport(e,uid(source));return `${c.name}: +${restored} HP.`;}
   if(x.op==='cleanse'){cleanse(e,p,t,x.types);return `${c.name}: tratamento de ${x.types.map(v=>names[v]||({dot:'dano mágico gradual'}[v]||v)).join(', ')}; internação e morte não são alteradas.`;}
   if(x.op==='ward'){put(e,source,t,{...x,amount:Math.floor((100+100*R.items.stat(caster,'P'))*x.scale)});return `${c.name}: escudo tático preparado.`;}
   if(x.op==='mend'){put(e,source,t,{...x,amount:Math.floor((100+50*R.items.stat(caster,'P'))*x.scale)});return c.name+': resposta vital preparada.';}
@@ -112,18 +112,30 @@ function createSpecializationTactics(R,D,random=Math.random){
   const source='e:'+n.id,origin=e.positions[source],distance=t=>Math.abs(e.positions[t]-origin);
   const hostiles=players.map(token).sort((a,b)=>distance(a)-distance(b));
   const friends=e.enemies.filter(x=>x.hp>0).map(x=>'e:'+x.id);
-  const offset=n.vessel_cast_index||0;
-  for(let i=0;i<available.length;i++){
-   let t=available[(offset+i)%available.length];
+  const offset=n.vessel_cast_index||0,indices=available.map((_,i)=>(offset+i)%available.length);
+  if(e.enemy_pressure_version===1)indices.sort((a,b)=>Number(available[b].program.some(x=>x.op==='attack'))-Number(available[a].program.some(x=>x.op==='attack')));
+  for(const index of indices){
+   let t=available[index];
    t=R.battleConditions.enrich(e,n,R.grimoires.technique(e,source,n,t));
    if(n.mana<t.mana||(n.vessel_ready?.[t.id]||0)>e.round||t.limit&&(n.vessel_uses?.[t.id]||0)>=t.limit)continue;
    const move=t.action==='movement'||t.uses_movement;
    if(move&&rooted&&!t.escape_root)continue;
    const hostile=t.target_mode==='enemy',attack=t.program.find(x=>x.op==='attack'),max=t.reach||0;
-   let targets=hostile?hostiles.filter(x=>distance(x)<=max).slice(0,t.targets||1):friends.filter(x=>distance(x)<=max);
+   const reachable=players.filter(u=>distance(token(u))<=max),scale=attack?Math.max(.1,(t.kind==='basic'?R.basicMagic(n):R.magic(n))*attack.scale/Math.max(1,n.damage)):1;
+   let targets=hostile?R.bestiary.rankTargets(e,p,n,reachable,{kind:'magic',scale,prepared:false}).map(token).slice(0,t.targets||1):friends.filter(x=>distance(x)<=max);
    if(t.target_mode==='position'||t.target_mode==='self')targets=[source];
    if(t.ally_only||t.target_mode==='ally_position'||t.program.some(x=>x.op==='swap'))targets=targets.filter(x=>x!==source);
    if(t.recovery||t.program.some(x=>x.op==='mana'))targets=targets.filter(x=>{const c=entity(e,p,x);return c.hp<c.max_hp||c.mana<c.max_mana||t.program.some(y=>y.op==='cleanse');});
+   if(e.enemy_pressure_version===1&&hostile&&!attack){
+    if(n.last_enemy_action==='control')continue;
+    targets=targets.filter(target=>t.program.some(x=>{
+     if(x.op==='interrupt')return Object.values(e.combination_requests||{}).some(r=>r.status==='pending'&&r.leader===uid(target));
+     if(['slow','root'].includes(x.op)){const latest=(e.attack_log||[]).filter(r=>r.actor_token===target).at(-1);return latest?.kind==='physical'&&distance(target)>2&&!effects(e,target,x.op).length;}
+     if(x.op==='range_lock')return distance(target)>x.amount&&!effects(e,target,x.op).length;
+     if(x.op==='condition')return !R.battleConditions.has(e,target,x.condition);
+     return ['weaken','accuracy_down','expose'].includes(x.op)&&!effects(e,target,x.op).length;
+    }));
+   }
    if(!targets.length)continue;
    if(t.radius&&targets.length>1)targets=targets.filter(x=>Math.abs(e.positions[x]-e.positions[targets[0]])<=t.radius);
    if(t.target_mode!=='allies'&&!(hostile&&t.targets>1))targets=targets.slice(0,1);
@@ -140,10 +152,13 @@ function createSpecializationTactics(R,D,random=Math.random){
     R.battleConditions.attackGate(e,p,source,hostile?targets[0]:null,{voice:t.requires_voice===true||R.battleConditions.vocal(e,n),physical:!!move,sight:hostile&&t.requires_sight!==false});
     if(move&&dest!==origin)R.battleConditions.movement(e,p,source,dest,false,!!t.escape_root);
    }catch(error){if(error instanceof R.RuleError)continue;throw error;}
-   n.mana-=t.mana;n.vessel_cast_index=(offset+i+1)%available.length;
+   n.mana-=t.mana;n.vessel_cast_index=(index+1)%available.length;if(e.enemy_pressure_version===1)n.last_enemy_action=hostile?(attack?'attack':'control'):'support';
    (n.vessel_ready ||= {})[t.id]=e.round+(t.cooldown||0);
    (n.vessel_uses ||= {})[t.id]=(n.vessel_uses[t.id]||0)+1;
-   const name=n.technique_names?.[t.id]||t.name,lines=[n.name+' usa '+name+' ('+t.id+'), '+t.mana+' mana.'];
+   const name=n.technique_names?.[t.id]||t.name;
+   const action=hostile?(attack?'attack':'control'):t.program.some(x=>['ward','guard','intercept','cover','heal','mend','regen','mana','cleanse'].includes(x.op))?'support':null;
+   const exchange=action?R.enemyVoices.teamExchange(e,p,n,{action,target:hostile?uid(targets[0]):null,ally:!hostile?Number(uid(targets[0])):null,kind:'magic'}):'';
+   const lines=[exchange,n.name+' usa '+name+' ('+t.id+'), '+t.mana+' mana.'];
    if(n.vessel_voice){
     const demon=t.specialization==='demonica',moment=demon?'possessed':'remembered';
     const spoken=n.vessel_spoken ||= {};
@@ -165,6 +180,7 @@ function createSpecializationTactics(R,D,random=Math.random){
    }
    const effects=t.program.filter(x=>!['attack','move','approach','retreat','carry','zone','rally','on_defeat'].includes(x.op));
    if(!attack||!hostile){
+    if(hostile)for(const target of targets)R.bestiary.record(e,n,{target:uid(target),action:'hostile-control',reason:'controle tático de alvo selecionado'});
     for(const target of targets)for(const x of effects)lines.push(effect(e,p,source,target,x));
     return {done:true,text:lines.filter(Boolean).join('\n')};
    }
@@ -180,14 +196,15 @@ function createSpecializationTactics(R,D,random=Math.random){
    const spec=e.enemy_skill_hits.shift(),n=e.enemies.find(x=>x.id===spec.enemy),defender=p[spec.target];
    if(!n?.hp||!defender||!R.active(e,p,spec.target))continue;
    const source='e:'+n.id,target=token(spec.target),attack=spec.attack;
-   const raw=Math.floor(spec.base*(attack.scale+(attack.condition&&condition(e,p,target,attack.condition)?attack.bonus||0:0)));
+   const scale=attack.scale+(attack.condition&&condition(e,p,target,attack.condition)?attack.bonus||0:0),raw=R.bestiary.pressureRaw(e,n,defender,Math.floor(spec.base*scale),{pierce:attack.pierce||0,scale});
    const roll=R.attackRoll(e,n,defender,'magic',source,target,p,{damaging:true,mana_cost:spec.mana});
    Object.assign(roll,{technique:spec.id,attack_mode:'técnica do inimigo',intent:'letal',mana_cost:spec.mana,...(spec.demonic?{devil_technique_name:spec.technique}:{})});
    R.saveRoll(e,roll);lines.push(R.rollText(roll));
    if(!roll.success)continue;
    const hit={enemy:n.id,target:spec.target,raw,speed:R.items.stat(n,'I'),boosted:false,kind:'mágico',intent:'letal',roll,specialization_pierce:attack.pierce||0,specialization_payload:{source_token:source,effects:spec.effects,pre:spec.pre,post:spec.post}};
+   R.bestiary.capEnemyHit(e,n,defender,hit);const counter=R.bestiary.barrierCounter(e,n,hit);if(counter)lines.push(counter);
    const av=e.av?.[target],required=Math.max(0,hit.speed-1);
-   const reaction=R.battleConditions.reaction(e,target)&&!R.surprise.blocked(e,target)&&e.reactions[spec.target]!==e.round&&((av?.D?.left>0&&R.items.stat(defender,'D')>=required)||(av?.I?.left>0&&R.items.stat(defender,'I')>=required&&defender.mana>=100)||R.canAntimagic(e,defender,spec.target));
+   const reaction=R.battleConditions.reaction(e,target)&&!R.surprise.blocked(e,target)&&R.reactionAvailable(e,target)&&((R.items.stat(defender,'D')>=required)||(R.items.stat(defender,'I')>=required&&defender.mana>=100)||R.canAntimagic(e,defender,spec.target));
    if(reaction){e.pending=hit;lines.push('Impacto contra '+defender.name+' aguarda /reagir.');}
    else lines.push(R.applyDamage(e,p,hit));
   }

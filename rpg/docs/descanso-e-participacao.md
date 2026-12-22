@@ -2,7 +2,7 @@
 
 ## Quests e missões
 
-Não há limite diário de conclusões por jogador nem por esquadrão. Contratos chamados de diários e edições renovadas podem ser feitos sucessivamente: conclua a edição atual e selecione a próxima. Cada edição continua sendo premiada uma vez, e renovações não repetem estrelas. A fila, os requisitos de nível/patente, as condições do personagem e a disponibilidade do canal continuam sendo validados.
+Não há limite diário de conclusões por jogador nem por esquadrão. Contratos chamados de diários e edições renovadas podem ser feitos sucessivamente: conclua a edição atual e selecione a próxima. Cada edição continua sendo premiada uma vez, e renovações concedem suas próprias estrelas quando concluídas integralmente. A fila, os requisitos de nível/patente, as condições do personagem e a disponibilidade do canal continuam sendo validados.
 
 Missões pessoais aprovadas também não têm cota diária de tentativas. Continuam respeitando o marco do personagem, o dono da missão, uma sessão por vez no canal e a concessão única do despertar. Limites técnicos de geração da proposta por IA não são limites de participação na missão já aprovada.
 

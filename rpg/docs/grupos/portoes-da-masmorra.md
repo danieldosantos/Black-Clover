@@ -14,7 +14,7 @@ TRÊS SALAS
 2: segunda onda de inimigos.
 3: onda final com boss.
 Após limpar a sala, o líder usa /avancar. Sem pular salas.
-HP, mana, condições e recargas continuam entre salas, sem recuperação automática. Durante o intervalo, participantes conscientes podem usar /usar-item ID para poções e tratamentos de condições. /acao-bonus ID também funciona para poções. Cada uso consome uma unidade e não gasta um turno. Derrote o boss e toda a última onda.
+HP, mana, condições e recargas continuam entre salas, sem recuperação automática. Durante o intervalo, participantes conscientes podem usar /descansar para recuperar HP e mana, consumindo um dos quatro descansos do dia. Também podem usar /usar-item ID para poções e tratamentos de condições. /acao-bonus ID também funciona para poções. Cada uso consome uma unidade e não gasta um turno. Derrote o boss e toda a última onda.
 
 COMBATE
 /status · /grimorio · /tecnica ID · /inventario
@@ -27,7 +27,7 @@ COMBATE
 /afinidade · /combinacoes
 
 TESOURO
-Tesouro somente na vitória final. Materiais variados; níveis superiores podem trazer componentes raros. Sem cota diária. Excedente da mochila: /recolher-materiais em Fichas ou no Mercado.
+Tesouro e estrelas somente na vitória final. Cada esquadrão elegível ganha 1–3 estrelas conforme o nível da masmorra, +1 por chefe extraordinário, ou 3–6 em masmorra demoníaca conforme a dificuldade. Materiais variados; níveis superiores podem trazer componentes raros. Sem cota diária. Excedente da mochila: /recolher-materiais em Fichas ou no Mercado.
 Encontros anteriores podem manter suas regras; siga /status.
 Admin: /criar-masmorra 1, 2 ou 3.
 Admin: /adicionar-masmorra Nome ou ID — inclui jogador em masmorra já iniciada; respeita lotação, nível, saúde e atividades ativas. Entra no fim da rodada atual (combate) ou na próxima sala.

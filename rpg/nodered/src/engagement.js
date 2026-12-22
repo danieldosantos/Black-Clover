@@ -11,15 +11,15 @@ function createEngagement(R){
  const entity=(e,p,t)=>t.startsWith('p:')?p[t.slice(2)]:e.enemies.find(n=>'e:'+n.id===t);
  const alive=(e,p,t)=>t.startsWith('p:')?!!p[t.slice(2)]&&R.active(e,p,t.slice(2)):entity(e,p,t)?.hp>0;
  const foes=(e,p,t)=>t.startsWith('e:')?(e.members||Object.keys(p)).map(u=>'p:'+u):e.arena_version===1?e.members.filter(u=>'p:'+u!==t).map(u=>'p:'+u):e.enemies.map(n=>'e:'+n.id);
- const used=(e,t)=>t.startsWith('p:')?e.reactions?.[t.slice(2)]===e.round:e.npc_reactions?.[t]===e.round;
+ const used=(e,t)=>!R.reactionAvailable(e,t);
  const ready=(e,p,t)=>R.battleConditions.reaction(e,t)&&!R.battleConditions.has(e,t,'congelado')&&!R.surprise.blocked(e,t)&&alive(e,p,t)&&!used(e,t)&&!entity(e,p,t)?.sealed&&!e.sealed?.[t.slice(2)]&&!(t.startsWith('p:')&&R.combinations.holding(e,t.slice(2)));
  const safe=(e,t)=>e.disengaged?.token===t&&e.disengaged.round===e.round&&e.disengaged.cursor===e.cursor&&e.order?.[e.cursor]===t;
  function disengage(e,p,u){R.own(e,p,u);if(!enabled(e))throw new R.RuleError('Este encontro conserva as regras anteriores de movimento.');if(e.turn_action)throw new R.RuleError('Ação principal já utilizada.');e.turn_action=true;e.disengaged={token:'p:'+u,round:e.round,cursor:e.cursor};e.actions[u]={action:'desengajar'};return p[u].name+' desengaja: ação principal consumida; movimento seguro até o fim desta vez. Não concede movimento extra.';}
  function strike(e,p,source,target){
   const a=entity(e,p,source),c=entity(e,p,target),isPlayer=source.startsWith('p:');
-  if(isPlayer)(e.reactions ||= {})[source.slice(2)]=e.round;else(e.npc_reactions ||= {})[source]=e.round;
+  R.spendReaction(e,source);
   const roll=R.attackRoll(e,a,c,'physical',source,target,p,{damaging:true,mana_cost:0});Object.assign(roll,{attack_mode:'oportunidade',intent:e.arena_version===1||e.festival_nonlethal?'nao-letal':isPlayer?'nao-letal':a.intent||(e.medical_version===1?'letal':'nao-letal'),mana_cost:0,engagement_version:1});
-  const lines=[`Ataque de oportunidade: ${a.name} contra ${c.name}; reação da rodada consumida.`,R.rollText(roll)];
+  const lines=[`Ataque de oportunidade: ${a.name} contra ${c.name}; reação consumida até o próximo turno.`,R.rollText(roll)];
   if(e.performance&&isPlayer)e.performance[source.slice(2)].attacks++;
   const zettenScale=isPlayer?R.kiControl.consume(e,source.slice(2)):1;
   if(roll.success){

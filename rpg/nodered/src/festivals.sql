@@ -5,12 +5,12 @@ CREATE INDEX IF NOT EXISTS festival_claims_status ON festival_claims(status,occu
 CREATE OR REPLACE FUNCTION rpg_festivals_project() RETURNS TRIGGER LANGUAGE plpgsql AS $$
 DECLARE o JSONB;c JSONB;
 BEGIN
- IF OLD.body::jsonb->'festivals' IS NOT DISTINCT FROM NEW.body::jsonb->'festivals' THEN RETURN NEW;END IF;
+ IF OLD.body_parsed->'festivals' IS NOT DISTINCT FROM NEW.body_parsed->'festivals' THEN RETURN NEW;END IF;
  DELETE FROM festival_claims;DELETE FROM festival_occurrences;
- FOR o IN SELECT value FROM jsonb_each(COALESCE(NEW.body::jsonb->'festivals'->'occurrences','{}')) LOOP
+ FOR o IN SELECT value FROM jsonb_each(COALESCE(NEW.body_parsed->'festivals'->'occurrences','{}')) LOOP
   INSERT INTO festival_occurrences VALUES(o->>'id',o->>'festival',to_timestamp((o->>'starts_at')::double precision/1000),to_timestamp((o->>'ends_at')::double precision/1000),o->>'status',(o->>'budget')::bigint,(o->>'committed')::bigint,(o->>'paid')::bigint,o);
  END LOOP;
- FOR c IN SELECT value FROM jsonb_each(COALESCE(NEW.body::jsonb->'festivals'->'claims','{}')) LOOP
+ FOR c IN SELECT value FROM jsonb_each(COALESCE(NEW.body_parsed->'festivals'->'claims','{}')) LOOP
   IF c->>'uid' IS NOT NULL THEN INSERT INTO festival_claims VALUES(c->>'id',c->>'occurrence',c->>'uid',(c->>'gold')::bigint,c->>'status',c);END IF;
  END LOOP;
  RETURN NEW;

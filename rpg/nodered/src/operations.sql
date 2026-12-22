@@ -11,11 +11,11 @@ BEGIN
 END $$;
 CREATE OR REPLACE FUNCTION rpg_observe_service(s TEXT,v TEXT) RETURNS VOID LANGUAGE plpgsql AS $$ BEGIN IF s NOT IN('evolution','redis') OR v NOT IN('connected','disconnected','available','unavailable','unknown') THEN RAISE EXCEPTION 'Observação inválida';END IF;INSERT INTO service_observations VALUES(s,v,clock_timestamp()) ON CONFLICT(service) DO UPDATE SET status=EXCLUDED.status,checked_at=EXCLUDED.checked_at;END $$;
 CREATE OR REPLACE FUNCTION rpg_operations_state() RETURNS TRIGGER LANGUAGE plpgsql AS $$
-DECLARE uid TEXT;
+DECLARE uid TEXT; previous JSONB=OLD.body_parsed; current_state JSONB=NEW.body_parsed;
 BEGIN
- IF OLD.body::jsonb->'encounter' IS DISTINCT FROM NEW.body::jsonb->'encounter' THEN INSERT INTO session_activity VALUES('adventure',now()) ON CONFLICT(session_key) DO UPDATE SET changed_at=EXCLUDED.changed_at;END IF;
- IF OLD.body::jsonb->'dungeons'->'encounter' IS DISTINCT FROM NEW.body::jsonb->'dungeons'->'encounter' THEN INSERT INTO session_activity VALUES('dungeon',now()) ON CONFLICT(session_key) DO UPDATE SET changed_at=EXCLUDED.changed_at;END IF;
- FOR uid IN SELECT jsonb_object_keys(OLD.body::jsonb->'chars') LOOP IF NOT NEW.body::jsonb->'chars' ? uid THEN UPDATE admin_audit SET username='WhatsApp: [removido]' WHERE username='WhatsApp: '||uid;UPDATE admin_audit SET targets=(SELECT COALESCE(jsonb_agg(CASE WHEN v->>'uid'=uid THEN jsonb_build_object('name','[removido]') ELSE v END),'[]') FROM jsonb_array_elements(targets)v) WHERE targets @> jsonb_build_array(jsonb_build_object('uid',uid));END IF;END LOOP;
+ IF previous->'encounter' IS DISTINCT FROM current_state->'encounter' THEN INSERT INTO session_activity VALUES('adventure',now()) ON CONFLICT(session_key) DO UPDATE SET changed_at=EXCLUDED.changed_at;END IF;
+ IF previous->'dungeons'->'encounter' IS DISTINCT FROM current_state->'dungeons'->'encounter' THEN INSERT INTO session_activity VALUES('dungeon',now()) ON CONFLICT(session_key) DO UPDATE SET changed_at=EXCLUDED.changed_at;END IF;
+ FOR uid IN SELECT jsonb_object_keys(previous->'chars') LOOP IF NOT current_state->'chars' ? uid THEN UPDATE admin_audit SET username='WhatsApp: [removido]' WHERE username='WhatsApp: '||uid;UPDATE admin_audit SET targets=(SELECT COALESCE(jsonb_agg(CASE WHEN v->>'uid'=uid THEN jsonb_build_object('name','[removido]') ELSE v END),'[]') FROM jsonb_array_elements(targets)v) WHERE targets @> jsonb_build_array(jsonb_build_object('uid',uid));END IF;END LOOP;
  RETURN NEW;
 END $$;
 DROP TRIGGER IF EXISTS rpg_operations_state ON state;

@@ -18,7 +18,7 @@ def creature_sheet(b,r):
     text+='**Comportamento:** '+b['behavior']+' Escolhe alvo e ação por alcance e dano esperado.'+'\n\n**Habilidade:** '+ability+'\n\n'
     if b['skill'] in ['charge','surge']:text+=f"**Dano preparado no exemplo:** {r['prepared_damage']} antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.\n\n"
     elif b['skill']=='guard':text+='**Guarda:** aplica-se também a técnicas de grimório, itens e técnicas espirituais; termina no começo do próximo turno, mesmo se esse turno for perdido.\n\n'
-    text+='**Reações:** usa as reservas de Av e a única reação por rodada; esquiva quando elegível. Barreira só com Inteligência, Av e mana suficientes.\n\n**Derrota:** '+b['defeat']+' Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.\n\n**Limites:** '+b['limits']+'\n\n**Consulta:** `/criatura '+b['id']+'`. Adaptação mecânica da campanha.\n'
+    text+='**Reações:** usa uma reação compartilhada, renovada no início do próprio turno; esquiva quando elegível. Barreira exige Inteligência e mana suficientes.\n\n**Derrota:** '+b['defeat']+' Sem XP, ouro ou saque adicional por abate; valem as recompensas da atividade.\n\n**Limites:** '+b['limits']+'\n\n**Consulta:** `/criatura '+b['id']+'`. Adaptação mecânica da campanha.\n'
     if b.get('communication',{}).get('can_speak'):text+='\n**Diálogo:** compreende e fala o idioma comum. Em uma cena, cite seu nome completo ou alvo N para dirigir-lhe a fala. A resposta é narrativa, sem ação ou recompensa automática.\n'
     if b.get('proposed_ability'):text+='\n**Conceito adicional pendente (não executado):** '+b['proposed_ability']+'\n'
     return text

@@ -4,8 +4,8 @@ CREATE INDEX IF NOT EXISTS payroll_payments_player ON payroll_payments(player_ji
 CREATE OR REPLACE FUNCTION rpg_payroll_project() RETURNS TRIGGER LANGUAGE plpgsql AS $$
 DECLARE uid TEXT; c JSONB; receipt JSONB;
 BEGIN
- DELETE FROM payroll_payments WHERE NOT(NEW.body::jsonb->'chars' ? player_jid);
- FOR uid,c IN SELECT * FROM jsonb_each(NEW.body::jsonb->'chars') LOOP
+ DELETE FROM payroll_payments WHERE NOT(NEW.body_parsed->'chars' ? player_jid);
+ FOR uid,c IN SELECT * FROM jsonb_each(NEW.body_parsed->'chars') LOOP
   receipt=c->'salary';IF receipt IS NULL OR receipt='null' THEN CONTINUE;END IF;
   INSERT INTO payroll_payments VALUES((receipt->>'day')::date,uid,(receipt->>'amount')::int,(receipt->>'rank')::int,receipt->>'office',receipt->>'squad_id',to_timestamp((receipt->>'paid_at')::double precision/1000)) ON CONFLICT DO NOTHING;
  END LOOP;RETURN NEW;

@@ -15,4 +15,18 @@ test('administrador internado mantém os comandos liberados; jogador comum é ig
 test('administrador morto continua bloqueado',()=>{const f=fixture();f.hit(1500);const r=f.R.handle(f.state,'u','s','/ficha',{...f.cfg,ADMIN_JIDS:'u'});assert(r.ignored);});
 test('alta administrativa antecipada libera o personagem e gera aviso',()=>{const f=fixture();f.p.u.hp=200;f.hit(200);const cfg={...f.cfg,ADMIN_JIDS:'v'},before=JSON.parse(JSON.stringify(f.state));const r=f.R.handle(f.state,'v','s','/alta-admin Ana',cfg);assert(r.valid,r.reply);assert(r.reply.includes('alta antecipada'));const c=r.state.chars.u;assert.equal(c.medical.status,'released');assert(c.medical.discharged_at<c.medical.release_at);assert.equal(c.hp,c.max_hp);assert.equal(c.mana,c.max_mana);assert(!c.condition);const notes=f.R.medical.notifications(before,r.state,cfg);assert.equal(notes.length,1);assert.equal(notes[0].jid,'h');assert(notes[0].body.includes('Alta administrativa antecipada'));});
 test('alta administrativa exige administrador, grupo de fichas e personagem internado vivo',()=>{const f=fixture();let r=f.R.handle(f.state,'u','s','/alta-admin Ana',{...f.cfg,ADMIN_JIDS:'v'});assert(!r.valid);assert(r.reply.includes('Somente administradores'));r=f.R.handle(f.state,'v','a','/alta-admin Ana',{...f.cfg,ADMIN_JIDS:'v'});assert(!r.valid);assert(r.reply.includes('Fichas e Esquadrões'));r=f.R.handle(f.state,'v','s','/alta-admin Ana',{...f.cfg,ADMIN_JIDS:'v'});assert(!r.valid);assert(r.reply.includes('não está internado'));f.hit(1500);r=f.R.handle(f.state,'v','s','/alta-admin Ana',{...f.cfg,ADMIN_JIDS:'v'});assert(!r.valid);assert(r.reply.includes('morreu'));assert.equal(f.p.u.medical.status,'dead');});
+test('restfull libera todos os internados, exige administrador e não revive mortos',()=>{
+ const f=fixture();f.p.u.hp=200;f.hit(200);
+ const admin=f.p.v;admin.hp=200;f.R.applyDamage(f.e,f.p,{target:'v',enemy:1,raw:200,kind:'físico',intent:'nao-letal'});
+ const late=f.R.create('Falecido','Fogo',['F','D','P']);late.medical={status:'dead'};late.hp=0;f.p.dead=late;
+ const denied=f.R.handle(f.state,'u','h','/restfull',f.cfg);
+ assert(!denied.valid);assert.deepEqual(denied.state,f.state);
+ const result=f.R.handle(f.state,'v','h','/restfull',f.cfg);
+ assert(result.valid,result.reply);assert.match(result.reply,/2 personagem/);
+ for(const id of ['u','v']){const c=result.state.chars[id];assert.equal(c.medical.status,'released');assert.equal(c.hp,c.max_hp);assert.equal(c.mana,c.max_mana);}
+ assert.equal(result.state.chars.dead.medical.status,'dead');
+ assert.equal(result.notifications.length,2);assert(result.notifications.every(n=>n.jid==='h'));
+ assert(result.state.encounter.medical_removed.includes('u'));
+ const again=f.R.handle(result.state,'v','s','/restfull',f.cfg);assert(again.valid);assert.equal(again.notifications.length,0);
+});
 let failed=0;for(const [n,f]of tests){try{f();console.log('OK',n);}catch(e){failed++;console.error('FAIL',n,e.stack);}}if(failed)process.exitCode=1;else console.log(`${tests.length} testes clínicos passaram.`);

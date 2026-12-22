@@ -335,16 +335,16 @@ O padrão dos ataques dos jogadores é **não letal**. Declare `letal` ou `nao-l
 Inimigos dos novos combates clínicos usam intenção letal por padrão. Para personagens, uma queda a zero HP pode internar ou matar conforme o dano efetivo; não há testes de morte adicionais. NPCs derrotados mantêm suas condições narrativas próprias. Leia o capítulo 8 antes de assumir riscos.
 
 ## Reação antes do dano
-Você dispõe de uma reação por rodada, compartilhada entre esquiva e barreira. Quando um inimigo acerta e há recursos para reagir, o mestre pausa antes de descontar HP. Apenas o alvo responde.
+Você dispõe de uma reação, renovada no início do próprio turno, compartilhada entre esquiva e barreira. Quando um inimigo acerta e há recursos para reagir, o mestre pausa antes de descontar HP. Apenas o alvo responde.
 
-'''+table(['Resposta','Custo','Resultado'],[('esquiva','1 Av D','Outro d20; vale o menor para o ataque.'),('barreira','1 Av I + 100 mana','Absorve 100 + 100 × P.'),('aceitar','Sem reação','Recebe com as reduções aplicáveis.')])+r'''
+'''+table(['Resposta','Custo','Resultado'],[('esquiva','1 reação','Outro d20; vale o menor para o ataque.'),('barreira','1 reação + 100 mana','Absorve 100 + 100 × P.'),('aceitar','Sem reação','Recebe com as reduções aplicáveis.')])+r'''
 
 Use `/reagir esquiva` (também aceita `/reagir esquivar`), `/reagir barreira` ou `/reagir aceitar`. Esquivar só evita dano se o novo resultado errar a defesa. Aceitar não gasta a reação. Se já a usou, isso não cria outra.
 
 A reação exige velocidade suficiente: contra ataque acelerado, seu atributo de reação precisa igualar ou superar o atributo anunciado. Sem aceleração, admite até um nível inferior. Sem reação possível, o dano é aplicado automaticamente. Você tem 3 minutos para responder. Ao fim do prazo, a reação segue como /reagir aceitar, sem defesa.
 
 ## Av e descanso
-Av D é compartilhado por ataques físicos acelerados e esquivas. Av I, por magia acelerada e barreiras. Ataque acelerado não aumenta dano: ao acertar, impede o alvo de usar Av no próximo ataque dele.
+Av D é usado para ataques físicos acelerados. Av I, por magia acelerada. Ataque acelerado não aumenta dano: ao acertar, impede o alvo de usar Av no próximo ataque dele.
 
 '''+table(['Atributo','Av D / espera','Av I / espera'],[(i,f'{cat["AV"]["D"][i][0]} / {cat["AV"]["D"][i][1]}',f'{cat["AV"]["I"][i][0]} / {cat["AV"]["I"][i][1]}') for i in range(6)])+r'''
 
@@ -366,7 +366,7 @@ Encontros aceitam de um a oito jogadores, conforme os requisitos. O desafio cons
 ## Contratos e operações
 `/quests` mostra até cinco opções compatíveis com seus requisitos individuais; `/quests proxima` mostra outra página; `/quests diarias` mostra operações diárias. `/quests bloqueadas` explica requisitos e `/quests todas` mantém o mural completo. `/quest 1` consulta a opção da sua própria página, que vale por quinze minutos. `/quests historico` mostra os resultados anteriores. `/quest ID` apresenta requisitos e recompensa da edição indicada no mural. Há 22 modelos de combate, três de objetivos e 21 modelos diários. Todos precisam cumprir nível e patente e possuir esquadrão aprovado para um contrato de esquadrão.
 
-Cada edição concluída ou parcialmente concluída é encerrada e uma nova edição variada aparece com outro ID. Edições originais mantêm a recompensa prevista; renovações não repetem estrelas e não têm cota diária por jogador ou esquadrão. Cada edição paga uma vez e libera uma nova edição. Diárias não concedem estrelas.
+Cada edição concluída ou parcialmente concluída é encerrada e uma nova edição variada aparece com outro ID. Edições originais mantêm a recompensa prevista; renovações concedem estrelas por vitória completa e não têm cota diária por jogador ou esquadrão. Cada edição paga uma vez e libera uma nova edição. Diárias não concedem estrelas.
 
 ## Sua expedição na fila
 Jogadores livres podem organizar a próxima expedição enquanto outro grupo está em missão. Cada jogador participa de uma única expedição na fila e só confirma a si mesmo. Quem propôs a primeira expedição ou um administrador pode usar `/iniciar` quando o canal estiver livre. Todos os requisitos são conferidos novamente; a fila não reserva HP, mana ou recursos. Não há início automático nem passagem automática à frente de um grupo com pendências.
@@ -425,7 +425,7 @@ A recompensa só é entregue na vitória. O XP considera o nível médio da form
 
 '''+table(['Masmorra','Ouro extra','Méritos pessoais'],[(i+1,t['coins'],t['merits']) for i,t in enumerate(cat['DUNGEONS']['tiers'])])+r'''
 
-O total de fama de referência é 20 / 60 / 180, dividido pelas representações; não há estrelas por essas masmorras. O tesouro habitual é preservado. Cada jogador elegível ainda tem chance de um equipamento extra: **20% / 35% / 60%** por nível. Veja o catálogo no capítulo 11.
+O total de fama de referência é 20 / 60 / 180, dividido pelas representações; cada esquadrão elegível ganha 1 / 2 / 3 estrelas na vitória final, conforme o nível, com uma estrela extra por chefe extraordinário; masmorras demoníacas concedem 3 a 6 conforme a dificuldade. O tesouro habitual é preservado. Cada jogador elegível ainda tem chance de um equipamento extra: **20% / 35% / 60%** por nível. Veja o catálogo no capítulo 11.
 
 Quem fugiu ou morreu não recebe a recompensa individual. Um internado que permaneceu ainda pode receber se o grupo vencer. O sorteio extra é salvo no início, sem nova rolagem por consulta ou reinício. Masmorras antigas não ganham saque novo retroativamente.
 
@@ -512,6 +512,22 @@ O estágio inicial é 9; avaliações podem levá-lo até 0. Cada etapa exige n�
 
 '''+table(['Estágio','NV mínimo','Soma dos atributos'],[(9-i,cat['STAGE_LEVELS'][i],cat['STAGE_STATS'][i]) for i in range(1,10)])+r'''
 
+Os benefícios do estágio são permanentes e cumulativos. O estágio 9 é inicial e a progressão preserva a escala de domínio reconhecido.
+
+| Estágio | Benefício novo |
+|---:|---|
+| 8 | +50 mana máxima |
+| 7 | 5% de redução no custo dos feitiços |
+| 6 | +50 dano mágico |
+| 5 | +1 defesa mágica |
+| 4 | +100 mana máxima |
+| 3 | +5% de redução adicional no custo dos feitiços |
+| 2 | +100 dano mágico |
+| 1 | +1 precisão mágica |
+| 0 | +150 dano mágico e +200 mana máxima |
+
+No estágio 0, o total é +350 mana máxima, +300 dano mágico, 10% de redução de custo, +1 defesa mágica e +1 precisão mágica. A economia vale para ataques mágicos comuns e técnicas do grimório, arredondando o custo para cima e acumulando com a redução de quatro folhas. O ataque mágico básico usa sua fração habitual do dano. Custos próprios de disciplinas, itens e vínculos permanecem conforme suas regras. Os bônus de mana são creditados uma única vez por marco. Consulte /perfil para os valores acumulados.
+
 Arcano é independente do estágio numérico. O caminho implementado exige descoberta validada; treinamento em três dias distintos após a descoberta; I≥2 e P≥2; validação do treino; outra vitória em contrato NV20+ como prova prática. Descoberta, treino e prova usam vitórias diferentes.
 
 `/treino-arcano` aceita descrição de pelo menos 40 caracteres, uma vez por dia, sem XP extra. O administrador avalia a coerência; escolher uma magia ou alcançar estágio 0 não concede Arcano automaticamente.
@@ -543,6 +559,29 @@ O ganho pessoal de méritos é o informado no contrato para cada participante, n
 
 ## Ranking e boletim
 `/ranking` ordena por estrelas, depois fama, méritos e nome. Fama não se converte automaticamente em estrelas. O Boletim do Reino publica os esquadrões, seus capitães, vices, estrelas e feitos confirmados no domingo às 10h de São Paulo.
+
+## Ranking do Reino e premiações mensais
+
+A aba Ranking do Reino no Dashboard Clover apresenta a classificação coletiva histórica, a classificação do mês e o ranking individual. Estrelas, fama e méritos dos contratos e masmorras concluídos são atribuídos aos integrantes elegíveis em partes iguais dentro de cada esquadrão, incluindo participações de suporte. Sucessos parciais contabilizam os reconhecimentos efetivamente recebidos. Cada estrela atribuída vale 50 pontos, cada mérito coletivo vale 2 e cada ponto de fama vale 1. Os totais históricos coletivos permanecem os registrados pelo Reino.
+
+O mês segue o horário de São Paulo e encerra à meia-noite do dia 1º seguinte. A primeira apuração encerra em 01/01/2027, às 00h. Os três esquadrões com maior classificação e contribuição positiva premiam os integrantes ativos que contribuíram no período e permanecem no esquadrão. Os dez jogadores com maior pontuação positiva recebem o prêmio individual. Os dois prêmios acumulam.
+
+| Posição do esquadrão | Ouro por integrante | Joia | XP equivalente |
+|---:|---:|---|---:|
+| 1 | 15.000 | Lendária | 3 níveis |
+| 2 | 10.000 | Rara | 2 níveis |
+| 3 | 5.000 | Incomum | 1 nível |
+
+| Posição individual | Ouro | Joia | XP equivalente |
+|---|---:|---|---:|
+| 1 | 25.000 | Lendária | 5 níveis |
+| 2 | 20.000 | Lendária | 4 níveis |
+| 3 | 15.000 | Rara | 3 níveis |
+| 4–5 | 10.000 | Rara | 2 níveis |
+| 6–10 | 5.000 | Incomum | 1 nível |
+
+O ouro é registrado na contabilidade como premiação do ranking. O XP equivale à soma dos custos dos próximos níveis, respeitando o nível 100. A joia é escolhida entre os itens da raridade indicada. Se o personagem estiver ocupado ou sem espaço para os itens, o pagamento aguarda disponibilidade e o recibo permanece pendente. O fechamento registra a classificação e os prêmios uma única vez, com histórico no Dashboard e resultado no Boletim do Reino. O Festival das Estrelas conserva a classificação acumulada da campanha.
+
 
 A janela habitual dos feitos vai de domingo às 10h até domingo às 10h. O MVP usa outra janela, explicitada abaixo. Salários e óbitos também são publicados no Boletim, em avisos próprios.
 
@@ -673,7 +712,7 @@ Uma ação principal, um movimento de até 6 + 2D m, antes ou depois da ação. 
 Físico: d20 + F + treinamento contra 10 + D + treinamento. Mágico: d20 + P + treinamento contra 10 + I + treinamento. Equipamentos válidos somam seus bônus. Casados juntos e ativos no encontro somam +2 ao ataque, sem aumentar dano ou defesa. Igualar acerta; natural 1 erra; natural 20 acerta.
 
 ## Para reagir
-`/reagir esquiva`: Av D, pior de dois d20 no ataque. `/reagir barreira`: Av I e 100 mana, absorve 100 + 100P. `/reagir aceitar`: recebe com reduções. Uma reação por rodada e requisitos de velocidade.
+`/reagir esquiva`: uma reação, pior de dois d20 no ataque. `/reagir barreira`: uma reação e 100 mana, absorve 100 + 100P. `/reagir aceitar`: recebe com reduções. Uma reação renovada no início do próprio turno e requisitos de velocidade.
 
 ## Para preservar recursos
 Básico físico: metade do golpe, zero mana. Básico mágico: metade do projétil sem aprimoramentos, 25 mana. Comuns: físico zero, mágico 100. Usar uma poção ocupa a ação e o limite compartilhado do encontro.
@@ -885,6 +924,23 @@ Novos encontros selecionam pela faixa permitida ao integrante de menor nível, p
 Animais sem magia têm mana zero e continuam atacando fisicamente. Humanos e criaturas mágicas usam as mesmas defesas, Vigor, reações e custos do combate. Guarda é escolhida quando a criatura está ferida e sob ameaça, sem uma finalização imediata ao alcance. Consome uma ação e reduz à metade a perda de HP até o próximo turno próprio, com recarga de quatro rodadas. A seleção combina alcance, chance de acerto, Vigor/proteções e dano esperado. Caçadores valorizam alvos isolados; conjuradores mantêm distância quando podem lançar e se aproximam para ataque físico quando falta mana. Golpes preparados são evitados quando um ataque comum é mais eficiente ou pode finalizar o alvo. Av ofensivo é poupado quando a aceleração não impediria uma reação disponível.
 
 Investida e descarga consomem uma ação de preparação com alvo anunciado. No próximo turno próprio, fazem um ataque de 150% do dano; sair do alcance pode evitar a execução. Não há ataque extra; recarga de quatro rodadas após executar. No nível 3 de masmorra, o guardião do núcleo muda para golpes preparados quando chega à metade do HP, sem cura ou ações extras. Os fatores de elite continuam HP ×1,4 e dano ×1,2.
+
+## Pressão e adaptação dos inimigos
+
+Nos novos confrontos de Aventuras e Masmorras, a pressão ofensiva do plano passa a 15% no normal e 20% no difícil. O dano base continua registrado na formação; o impacto de cada ataque considera Vigor e HP máximo do alvo, com faixas indicativas antes das reações e demais proteções.
+
+| Categoria | Faixa de dano após Vigor, antes das reações |
+|---|---|
+| Criatura comum | 15–20% do HP máximo |
+| Elite | 20–30% do HP máximo |
+| Chefe | 25–40% do HP máximo |
+| Golpe especial preparado | 40–55% do HP máximo |
+
+Técnicas de dano reduzido e efeitos defensivos preservam sua função. Críticos podem elevar o teto em 10 pontos percentuais. Elites recebem +1 no acerto e chefes +2. A distribuição de ataques continua considerando a ameaça, o alcance e a pressão recente sobre cada jogador, respeitando diferenças de nível.
+
+Preparações táticas de criaturas comuns são interrompidas após perda acumulada de 15% do HP máximo da criatura desde o início; elites e chefes exigem 20%. Selos, deslocamento, incapacidade e a desativação do núcleo continuam oferecendo contra-ataques. Criaturas inteligentes que observam um ataque completamente absorvido por barreira podem anunciar uma adaptação uma vez por alvo, ignorando 25% da absorção dessa barreira no próximo impacto bem-sucedido. Esquiva, Vigor e outras proteções ainda se aplicam.
+
+Controladores evitam gastar ações com lentidão quando ela não dificulta a luta. Demônios priorizam técnicas ofensivas disponíveis e utilizam controle quando há utilidade, evitando repetir apenas controle. Chefes alternam ataques e preparações anunciadas na segunda fase, com núcleo desativável. A quantidade de ações permanece a mesma. Encontros iniciados antes da melhoria preservam as regras congeladas na abertura.
 
 Não há voo mecânico, veneno, petrificação, regeneração ou invulnerabilidade apenas pelo nome. Uma manifestação demoníaca derrotada é dissipada: não se afirma morte definitiva de entidade do Submundo. XP, ouro, fama e loot continuam ligados à atividade, sem prêmio extra por abate. Encontros antigos preservam suas fichas anteriores.
 

@@ -1,9 +1,9 @@
 BEGIN;
 CREATE TABLE IF NOT EXISTS medical_cases(player_jid TEXT NOT NULL,case_id TEXT NOT NULL,status TEXT NOT NULL,details JSONB NOT NULL,PRIMARY KEY(player_jid,case_id));
 CREATE OR REPLACE FUNCTION rpg_medical_project() RETURNS TRIGGER LANGUAGE plpgsql AS $$
-DECLARE uid TEXT; c JSONB; m JSONB;
+DECLARE uid TEXT; c JSONB; m JSONB; previous JSONB=OLD.body_parsed->'chars';
 BEGIN
- FOR uid,c IN SELECT * FROM jsonb_each(NEW.body::JSONB->'chars') LOOP
+ FOR uid,c IN SELECT * FROM jsonb_each(NEW.body_parsed->'chars') WHERE value->'medical_history' IS DISTINCT FROM previous->key->'medical_history' LOOP
   FOR m IN SELECT * FROM jsonb_array_elements(COALESCE(c->'medical_history','[]'::jsonb)) LOOP
    INSERT INTO medical_cases VALUES(uid,m->>'id',m->>'status',m) ON CONFLICT(player_jid,case_id) DO UPDATE SET status=EXCLUDED.status,details=EXCLUDED.details;
   END LOOP;
@@ -22,7 +22,9 @@ BEGIN
    IF notice->>'jid' !~ '@g[.]us$' OR notice->>'key' IS NULL THEN RAISE EXCEPTION 'Invalid medical destination or event'; END IF;
    INSERT INTO outbox(jid,body,agent,event_id) VALUES(notice->>'jid',notice->>'body',CASE WHEN notice->>'agent' IN('payroll','spirit','marriage','arena') THEN notice->>'agent' ELSE 'medical' END,notice->>'key') ON CONFLICT DO NOTHING;
   END LOOP;
-  PERFORM rpg_moderation_project(p_state::jsonb);
+  IF p_state::jsonb IS DISTINCT FROM p_expected::jsonb THEN
+   PERFORM rpg_moderation_project(p_state::jsonb);
+  END IF;
  END IF;
  RETURN result;
 END $$;

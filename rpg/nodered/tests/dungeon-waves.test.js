@@ -28,3 +28,74 @@ for(const outcome of ['retirada ou derrota','encerrado pelo administrador, sem r
  const r=f.send('/avancar');assert(r.valid,r.reply);
  assert.equal(f.s.dungeons.encounter.dungeon_room,2);
 }
+{
+ const f=setup(1),e=f.s.dungeons.encounter;
+ e.yami_visit={room:1,turns:0};
+ e.cursor=e.order.indexOf('p:u');
+ for(const enemy of e.enemies){
+  enemy.hp=enemy.max_hp=1000;enemy.level=1;enemy.stats.I=0;enemy.stats.V=0;
+  e.positions['e:'+enemy.id]=6;
+ }
+ e.positions['p:u']=0;
+ f.s.chars.u.hp=500;
+ const party={u:f.s.chars.u,v:f.s.chars.v};
+ e.yami_turn_ready=true;
+ const first=f.R.advance(e,party);
+ assert.match(first,/Yami Sukehiro entra na batalha/);
+ assert.match(first,/Yami usa Corte de Trevas/);
+ assert.equal(e.yami_visit.turns,1);
+ assert(e.enemies.some(enemy=>enemy.hp<1000));
+ assert.deepEqual(e.members,['u','v']);
+ e.yami_turn_ready=true;
+ assert.doesNotMatch(f.R.advance(e,party),/Yami usa/);
+ e.round++;e.yami_turn_ready=true;
+ assert.match(f.R.advance(e,party),/Yami usa/);
+ e.round++;e.yami_turn_ready=true;
+ assert.match(f.R.advance(e,party),/Yami baixa a espada/);
+ assert.equal(e.yami_visit.turns,3);
+ e.round++;e.yami_turn_ready=true;
+ assert.doesNotMatch(f.R.advance(e,party),/Yami usa/);
+}
+for(const demonic of [false,true]){
+ const f=setup(1);
+ if(demonic)f.s.dungeons.encounter.demonic_dungeon={difficulty:1};
+ f.s.chars.u.hp-=100;f.s.chars.u.mana-=100;
+ assert(!f.send('/descansar').valid);
+ clear(f);
+ const result=f.send(demonic?'/descansarr':'/descansar');
+ assert(result.valid,result.reply);
+ const c=f.s.chars.u;
+ assert.equal(c.hp,c.max_hp);assert.equal(c.mana,c.max_mana);assert.equal(c.rest_usage.count,1);
+ assert.equal(f.s.dungeons.encounter.phase,'between_waves');
+ c.rest_usage.count=4;c.hp-=80;
+ const exhausted=f.send('/descansar');
+ assert(!exhausted.valid);assert.match(exhausted.reply,/quatro descansos/);
+ }
+
+// The production routing guide must allow both forms during the intermission.
+for(const verb of ['/descansar','/descansarr']){
+ const f=setup(1);
+ f.cfg.GUIDANCE_ENABLED='true';
+ clear(f);
+ const player=f.s.dungeons.encounter.members.find(u=>u!==f.R.partyLeader(f.s.dungeons.encounter,f.s.chars));
+ f.s.chars[player].hp-=100;
+ f.s.chars[player].mana-=50;
+ const menu=f.send('/menu',player);
+ assert(menu.valid,menu.reply);
+ assert.match(menu.reply,/Descansar/);
+ const result=f.send(verb,player);
+ assert(result.valid,result.reply);
+ assert.equal(f.s.chars[player].hp,f.s.chars[player].max_hp);
+ assert.equal(f.s.chars[player].mana,f.s.chars[player].max_mana);
+ assert.equal(f.s.chars[player].rest_usage.count,1);
+}
+
+// Ordinary rooms are independently drawn rather than cloned from the entrance.
+{
+ const f=setup(1),waves=f.s.dungeons.encounter.dungeon_waves;
+ const signatures=waves.map(w=>w.enemies.map(n=>n.bestiary_id).join(','));
+ assert.notEqual(signatures[0],signatures[1]);
+ assert(waves.every(w=>new Set(w.enemies.map(n=>n.id)).size===w.enemies.length));
+ assert.equal(waves[2].enemies.length,waves[0].enemies.length+1);
+ assert.equal(waves[2].enemies.filter(n=>n.boss).length,1);
+}

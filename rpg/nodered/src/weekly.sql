@@ -53,6 +53,11 @@ END $$;
 DROP TRIGGER IF EXISTS rpg_weekly_capture ON character_events;
 CREATE TRIGGER rpg_weekly_capture AFTER INSERT ON character_events FOR EACH ROW EXECUTE FUNCTION rpg_weekly_capture_quest();
 
+-- A consulta histórica procura apenas mudanças de esquadrão posteriores a um evento.
+CREATE INDEX IF NOT EXISTS character_events_squad_change ON character_events(player_jid,id)
+ WHERE changes::jsonb ? 'squad';
+CREATE INDEX IF NOT EXISTS character_events_created ON character_events(created);
+
 CREATE OR REPLACE FUNCTION rpg_weekly_prepare(p_destination TEXT,p_now TIMESTAMPTZ DEFAULT clock_timestamp()) RETURNS JSONB LANGUAGE plpgsql AS $$
 DECLARE scheduled TIMESTAMPTZ; end_at TIMESTAMPTZ; start_at TIMESTAMPTZ; s JSONB; snapshot JSONB;
 BEGIN
@@ -64,6 +69,9 @@ BEGIN
  SELECT a.snapshot INTO snapshot FROM weekly_announcements a WHERE a.period_end=end_at;
  IF FOUND THEN RETURN snapshot; END IF;
  SELECT body::JSONB INTO s FROM state WHERE id=1 FOR UPDATE;
+ -- O relatório usa fichas, cargos e totais dos esquadrões; não precisa
+ -- carregar os catálogos nem as batalhas do estado em cada linha histórica.
+ s=jsonb_build_object('chars',s->'chars','offices',s->'offices','squads',s->'squads');
  WITH events AS (
   SELECT e.*,e.changes::JSONB AS delta,
    CASE WHEN e.changes::JSONB ? 'squad' THEN e.changes::JSONB->'squad'->>'after'

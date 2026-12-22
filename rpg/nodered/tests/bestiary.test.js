@@ -13,3 +13,12 @@ assert(R.bestiary.command('/criatura B01').includes('Adaptação'));assert(R.bes
 console.log('OK bestiário: 61 fichas, faixas 1–100, habitats, orçamento, mana zero, preparação, evasão, guarda, fase de chefe e valores congelados.');
 
 const training=R.encounter(Object.values(p),'normal',null,2,'defense-d20-v1',1,{enabled:true,training:true,creature_ids:['B25']});assert(training.enemies.every(n=>n.bestiary_id==='B25'));
+
+// Low-level magical beasts have several distinct eligible profiles.
+const novice=party(1,3),context={enabled:true,biome:'ruinas',enemy_categories:['besta_magica']};
+const first=R.encounter(Object.values(novice),'normal',null,2,'defense-d20-v1',1,context);
+assert.equal(new Set(first.plan.bestiary.enemy_ids).size,3);
+assert(first.enemies.every(n=>n.bestiary_snapshot.category==='besta_magica'&&n.bestiary_snapshot.min_level===1));
+const solo=party(1,1);
+const next=R.encounter(Object.values(solo),'normal',null,2,'defense-d20-v1',1,{...context,recent_enemy_ids:[first.enemies[0].bestiary_id]});
+assert.notEqual(next.enemies[0].bestiary_id,first.enemies[0].bestiary_id);

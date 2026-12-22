@@ -9,9 +9,10 @@ function recoveryCandidates(records, cfg, now) {
   for (const data of records) {
     const key = data?.key;
     const age = now - Number(data?.messageTimestamp) * 1000;
-    if (!key?.id || key.fromMe !== false || !groups.has(key.remoteJid) ||
+    if (!key?.id || key.fromMe !== false || (!groups.has(key.remoteJid) && key.remoteJid!==cfg.INFIRMARY_GROUP_JID) ||
         !Number.isFinite(age) || age < 5000 || age > 30000) continue;
     const text = data.message?.conversation || data.message?.extendedTextMessage?.text || '';
+    if (key.remoteJid===cfg.INFIRMARY_GROUP_JID && !/^\/restfull(?:\s|$)/i.test(text)) continue;
     if (!/^(?:\/|(?:0|[1-9]\d?)$)/.test(text) && !buttonResponseId(data)) continue;
     const id = sha256(cfg.EVOLUTION_INSTANCE + ':' + key.remoteJid + ':' + key.id);
     events.set(id, {id, data, event:'messages.upsert', instance:cfg.EVOLUTION_INSTANCE});

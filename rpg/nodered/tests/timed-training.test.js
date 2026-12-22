@@ -23,3 +23,30 @@ for(const [start,expected] of [
   if(expected)assert.equal(r.state.chars.u.attribute_training.ends_at-at,3600000);
  }
 }
+
+// A next mentor session must settle the previous one even if the timer has not run.
+{
+ let at=new Date('2026-12-20T12:00:00Z');
+ const rules=createRules(D,()=>at,()=>.5);
+ let state={chars:{u:rules.create('Treino','Fogo',['P','I','M'])},lobby:[]};
+ rules.ensure(state);
+ const command='/treinar-com BC_MEREOLEONA V | Testo a resistência mantendo a guarda durante todas as repetições.';
+ let r=rules.handle(state,'u','s',command,cfg);
+ assert(r.valid,r.reply);
+ state=r.state;
+ const first=state.chars.u.attribute_training;
+ at=new Date(first.ends_at);
+ r=rules.handle(state,'u','s',command,cfg);
+ assert(r.valid,r.reply);
+ assert.equal(r.state.chars.u.xp.V,1);
+ assert.equal(r.state.chars.u.attribute_training.id,'TR-2');
+ assert.deepEqual(r.notifications.map(n=>n.key),['training:u:TR-1:finished']);
+ assert.equal(rules.handleMedicalSystem(r.state,cfg).notifications.length,0);
+ state=r.state;
+ at=new Date(state.chars.u.attribute_training.ends_at);
+ r=rules.handle(state,'u','s','/treinar-com BC_MEREOLEONA V | curto',cfg);
+ assert.equal(r.valid,false);
+ assert.equal(r.state.chars.u.xp.V,2);
+ assert.equal(r.state.chars.u.attribute_training.status,'completed');
+ assert.deepEqual(r.notifications.map(n=>n.key),['training:u:TR-2:finished']);
+}

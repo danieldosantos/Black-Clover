@@ -32,10 +32,10 @@ O personagem continua começando no **nível 1**, com **três atributos diferent
 | Atributo | Impacto |
 |---|---|
 | F — Força | Bônus para acertar e dano físico |
-| D — Destreza | Defesa física, iniciativa, movimento e Av de esquiva/ataque |
+| D — Destreza | Defesa física, iniciativa, movimento e Av de ataque físico |
 | V — Vigor | Redução do dano recebido após um acerto; não soma à Defesa de Combate |
 | P — Poder | Bônus para acertar e dano mágico; potência da barreira |
-| I — Inteligência | Defesa mágica, desempate de iniciativa, velocidade mágica e Av de barreira/magia |
+| I — Inteligência | Defesa mágica, desempate de iniciativa, velocidade mágica e Av de ataque mágico |
 | M — Mana | Reserva para magias e barreiras, inclusive tentativas que erram |
 
 Comandos novos:
@@ -68,13 +68,13 @@ Uma tentativa válida consome a ação, a mana da magia e o Av do ataque acelera
 
 O mestre publica a conta do ataque. Se um inimigo errar, não causa dano e não abre uma reação. Se acertar e o jogador tiver recursos para reagir, o ataque fica pendente antes de perder HP:
 
-- `/reagir esquiva`: gasta Av D e a reação da rodada; rola outro d20 para o mesmo ataque e usa o **menor** dos dois. Só evita dano se o novo resultado errar a defesa. Não é uma esquiva garantida.
-- `/reagir barreira`: gasta Av I, 100 mana e a reação; absorve 100 +100/P após um acerto.
+- `/reagir esquiva`: gasta a reação disponível; rola outro d20 para o mesmo ataque e usa o **menor** dos dois. Só evita dano se o novo resultado errar a defesa. Não é uma esquiva garantida.
+- `/reagir barreira`: gasta 100 mana e a reação; absorve 100 +100/P após um acerto.
 - `/reagir aceitar`: recebe o golpe, aplicando Vigor e eventual defesa principal.
 
-Os requisitos de velocidade de Av e o limite de uma reação por rodada continuam valendo. Vigor subtrai 100/V; a ação defender reduz pela metade o dano restante. Mana zero não incapacita: o personagem consciente mantém combate físico, defesa, movimento e itens permitidos. Barreiras e magias exigem o custo indicado.
+Os requisitos de velocidade e o limite de uma reação, renovada no início do próprio turno continuam valendo. Vigor subtrai 100/V; a ação defender reduz pela metade o dano restante. Mana zero não incapacita: o personagem consciente mantém combate físico, defesa, movimento e itens permitidos. Barreiras e magias exigem o custo indicado.
 
-Os inimigos também têm nível, bônus, defesas, Av e reserva de mana. Após um acerto do jogador, podem gastar uma reação automática: esquiva válida primeiro; na ausência dela, barreira compatível se houver recursos. Eles não esquivam de um ataque que já errou. A barreira dos NPCs consome mana e Av; a IA tática preserva uma reserva mínima em vez de gastar a última mana. Não há recursos defensivos infinitos.
+Os inimigos também têm nível, bônus, defesas, Av e reserva de mana. Após um acerto do jogador, podem gastar uma reação automática: esquiva válida primeiro; na ausência dela, barreira compatível se houver recursos. Eles não esquivam de um ataque que já errou. A barreira dos NPCs consome a reação disponível e 100 mana. Não há recursos defensivos infinitos.
 
 Ataques acelerados mantêm seu efeito de impedir Av no próximo ataque do alvo, mas só quando acertam. O **Selo Arcano também faz teste mágico** e pode sofrer esquiva; uma barreira de absorção não neutraliza o selo, pois ele não causa dano. Mesmo errando, o selo gasta seus 250 de mana, a ação e a recarga pessoal. A resistência temporária do alvo só começa se o selo entrar.
 

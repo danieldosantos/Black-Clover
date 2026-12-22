@@ -13,10 +13,26 @@ no(s,'/validar-controle Akira | pele | Mentor | Demonstrou controle estável dur
 s=ok(s,'/validar-controle Akira | pele | Mentor | Demonstrou controle estável durante toda a travessia de treinamento.','admin','s');s=ok(s,'/controle aprender pele','u','s');no(s,'/controle aprender pele','u','s');assert(s.chars.u.mana_control.learned.pele);
 // Pele persiste, termina por turno próprio, teto e uso único.
 s=fixture();s=ok(s,'/controle usar pele');assert.equal(s.chars.u.mana,2900);no(s,'/controle usar pele');let e=s.encounter;
+assert.equal(R.attackRoll(e,e.enemies[0],s.chars.u,'magic','e:1','p:u',s.chars).defense,R.defenses(s.chars.u).magic_defense);
+// Pele reduces actual incoming damage, while Ki still only changes the hit defense.
+for(const kind of ['físico','mágico']){
+ const before=s.chars.u.hp;
+ const report=R.applyDamage(e,s.chars,{target:'u',raw:500,kind,intent:'nao-letal'});
+ assert.equal(before-s.chars.u.hp,400);
+ assert(report.includes('Pele de Mana absorve 100'));
+}
+s.chars.u.ki_control={learned:{ki:{}}};e.turn_action=false;
+s=ok(s,'/ki usar basico');e=s.encounter;
 assert.equal(R.attackRoll(e,e.enemies[0],s.chars.u,'magic','e:1','p:u',s.chars).defense,R.defenses(s.chars.u).magic_defense+1);
+let hpBefore=s.chars.u.hp;
+R.applyDamage(e,s.chars,{target:'u',raw:500,kind:'mágico',intent:'nao-letal'});
+assert.equal(hpBefore-s.chars.u.hp,400);
+e.wards={u:{amount:100}};hpBefore=s.chars.u.hp;
+R.applyDamage(e,s.chars,{target:'u',raw:500,kind:'mágico',intent:'nao-letal'});
+assert.equal(hpBefore-s.chars.u.hp,320);
 e.item_cover={u:2};assert.equal(R.attackRoll(e,e.enemies[0],s.chars.u,'magic','e:1','p:u',s.chars).defense,R.defenses(s.chars.u).magic_defense+2);
 const saved=JSON.parse(JSON.stringify(s));R.manaControl.turn(e,'u',s.chars.u);assert.deepEqual(e.mana_control,saved.encounter.mana_control);
-for(let i=0;i<3;i++){e.round++;R.manaControl.turn(e,'u',s.chars.u);assert(e.mana_control.u.pele);}e.round++;R.manaControl.turn(e,'u',s.chars.u);assert(!e.mana_control.u.pele);e.turn_action=false;no(s,'/controle usar pele');
+for(let i=0;i<3;i++){e.round++;R.manaControl.turn(e,'u',s.chars.u);assert(e.mana_control.u.pele);}e.round++;R.manaControl.turn(e,'u',s.chars.u);assert(!e.mana_control.u.pele);const expiredHp=s.chars.u.hp;R.applyDamage(e,s.chars,{target:'u',raw:500,kind:'mágico',intent:'nao-letal'});assert.equal(expiredHp-s.chars.u.hp,500);e.turn_action=false;no(s,'/controle usar pele');
 // Zona: custos exatos, uma escolha, persistência e parada segura.
 s=fixture();s=ok(s,'/controle usar zona');s=ok(s,'/controle modo percepcao');no(s,'/controle modo passo');e=s.encounter;assert.equal(R.manaControl.defense(e,'u'),1);e.round++;R.manaControl.turn(e,'u',s.chars.u);assert.equal(s.chars.u.mana,2700);assert(!e.mana_control.u.zona.mode);R.manaControl.turn(e,'u',s.chars.u);assert.equal(s.chars.u.mana,2700);e.round++;R.manaControl.turn(e,'u',s.chars.u);assert.equal(s.chars.u.mana,2600);e.round++;R.manaControl.turn(e,'u',s.chars.u);assert(!e.mana_control.u.zona);assert.equal(s.chars.u.mana,2600);
 s=fixture();s=ok(s,'/controle usar zona');e=s.encounter;s.chars.u.mana=100;e.round++;R.manaControl.turn(e,'u',s.chars.u);assert(!e.mana_control.u.zona);assert.equal(s.chars.u.mana,100);
@@ -34,6 +50,6 @@ s=base();s.chars.v=R.create('Breno','Terra',['P','I','D']);for(const c of Object
 // Requisitos, bloqueios e execução ambiental no ciclo real (sem dupla aplicação por status).
 s=base();s.chars.u.level=9;no(s,'/controle treinar pele | Pratico uma camada estável de mana durante a travessia supervisionada.','u','s');s.chars.u.level=60;no(s,'/controle treinar zona | Pratico o controle da mana ao redor durante a travessia supervisionada.','u','s');
 s=fixture();s.encounter.pending={target:'u'};no(s,'/controle usar pele');s=fixture();s=ok(s,'/controle usar pele');s=ok(s,'/controle encerrar pele');assert(!s.encounter.mana_control.u.pele);s.encounter.turn_action=false;no(s,'/controle usar pele');
-s=fixture();s.encounter.order=['p:u'];s.encounter.cursor=0;s.encounter.av_limits={'p:u':{D:1,I:1}};s=ok(s,'/ambiente-mana frio suportavel 100 nao-letal','admin');s=ok(s,'/controle usar pele');const initialHp=s.chars.u.hp;s=ok(s,'/fim');assert.equal(initialHp-s.chars.u.hp,50);const afterHazard=JSON.stringify(s);s=ok(s,'/status');assert.equal(JSON.stringify(s),afterHazard);
+s=fixture();s.encounter.order=['p:u'];s.encounter.cursor=0;s.encounter.av_limits={'p:u':{D:1,I:1}};s=ok(s,'/ambiente-mana frio suportavel 100 nao-letal','admin');s=ok(s,'/controle usar pele');const initialHp=s.chars.u.hp;s=ok(s,'/fim');assert.equal(initialHp-s.chars.u.hp,50);const afterHazard=JSON.stringify(s);s=ok(s,'/status');const beforeStatus=JSON.parse(afterHazard);assert.deepEqual(s.encounter,beforeStatus.encounter);assert.deepEqual(s.chars,beforeStatus.chars);
 s=fixture();s=ok(s,'/controle usar zona');s.encounter.round++;R.manaControl.turn(s.encounter,'u',s.chars.u);s.encounter.turn_action=false;s=ok(s,'/controle modo amplificacao');s.encounter.positions['e:1']=11;const distantHp=s.encounter.enemies[0].hp;s=ok(s,'/usar G02 1');assert.equal(distantHp-s.encounter.enemies[0].hp,R.magic(s.chars.u));
 console.log('Controle de mana: aprendizado, autoridade, duração, custos, teto, modos, legado, ambiente, persistência e Arena OK.');

@@ -18,16 +18,16 @@ Os nomes dos nove esquadrões seguem a [ambientação de referência](https://rp
 
 | ID | Missão | Nível mínimo | Jogadores | Dificuldade | Fama | Méritos | Estrelas | Tipo |
 |---|---|---:|---|---|---:|---:|---:|---|
-| Q01 | Patrulha de Hage | 1 | 1–8 | normal | 10 | 2 | 0 | Única |
-| Q02 | Suprimentos da fronteira | 1 | 1–8 | normal | 12 | 2 | 0 | Única |
-| Q03 | Colheita ameaçada | 1 | 1–8 | normal | 10 | 2 | 0 | Única |
-| Q04 | Passagem do desfiladeiro | 2 | 2–8 | normal | 20 | 4 | 0 | Única |
-| Q05 | Arquivo selado | 2 | 1–8 | normal | 18 | 3 | 0 | Única |
-| Q06 | Defesa de Kikka | 2 | 2–8 | dificil | 30 | 6 | 1 | Única |
-| Q07 | Feras da nascente | 3 | 2–8 | normal | 25 | 5 | 0 | Única |
-| Q08 | Ruptura da barreira | 3 | 2–8 | dificil | 40 | 8 | 1 | Única |
-| Q09 | Comboio real | 3 | 3–8 | dificil | 45 | 9 | 1 | Única |
-| Q10 | Fortaleza clandestina | 4 | 3–8 | dificil | 55 | 11 | 1 | Única |
+| Q01 | Patrulha de Hage | 1 | 1–8 | normal | 10 | 2 | 1 | Única |
+| Q02 | Suprimentos da fronteira | 1 | 1–8 | normal | 12 | 2 | 1 | Única |
+| Q03 | Colheita ameaçada | 1 | 1–8 | normal | 10 | 2 | 1 | Única |
+| Q04 | Passagem do desfiladeiro | 2 | 2–8 | normal | 20 | 4 | 1 | Única |
+| Q05 | Arquivo selado | 2 | 1–8 | normal | 18 | 3 | 1 | Única |
+| Q06 | Defesa de Kikka | 2 | 2–8 | dificil | 30 | 6 | 2 | Única |
+| Q07 | Feras da nascente | 3 | 2–8 | normal | 25 | 5 | 1 | Única |
+| Q08 | Ruptura da barreira | 3 | 2–8 | dificil | 40 | 8 | 2 | Única |
+| Q09 | Comboio real | 3 | 3–8 | dificil | 45 | 9 | 2 | Única |
+| Q10 | Fortaleza clandestina | 4 | 3–8 | dificil | 55 | 11 | 2 | Única |
 | Q11 | Cerco à torre | 5 | 3–8 | dificil | 70 | 14 | 2 | Única |
 | Q12 | Proteção de Clover | 5 | 4–8 | dificil | 90 | 18 | 2 | Única |
 | Q13 | Incursão na fronteira | 10 | 2–8 | dificil | 30 | 20 | 2 | Única |
@@ -40,27 +40,27 @@ Os nomes dos nove esquadrões seguem a [ambientação de referência](https://rp
 | Q20 | Crise dos reinos | 80 | 3–8 | dificil | 240 | 160 | 3 | Única |
 | Q21 | Prova de sucessão | 90 | 3–8 | dificil | 270 | 180 | 5 | Única |
 | Q22 | Última defesa de Clover | 100 | 3–8 | dificil | 300 | 200 | 5 | Única |
-| R01 | Patrulha da Fronteira | 1 | 1–8 | normal | 11 | 2 | 0 | Diária |
-| R02 | Escolta de Suprimentos | 5 | 1–8 | normal | 15 | 4 | 0 | Diária |
-| R03 | Ninho de Feras | 10 | 1–8 | normal | 20 | 7 | 0 | Diária |
-| R04 | Estrada Bloqueada | 15 | 1–8 | normal | 25 | 9 | 0 | Diária |
-| R05 | Ruínas do Selo | 20 | 1–8 | dificil | 30 | 12 | 0 | Diária |
-| R06 | Caçada ao Saqueador | 25 | 1–8 | dificil | 35 | 14 | 0 | Diária |
-| R07 | Guarda da Ponte | 30 | 1–8 | dificil | 40 | 17 | 0 | Diária |
-| R08 | Mina Contaminada | 35 | 1–8 | dificil | 45 | 19 | 0 | Diária |
-| R09 | Torre Abandonada | 40 | 2–8 | dificil | 50 | 22 | 0 | Diária |
-| R10 | Confronto na Floresta | 45 | 2–8 | dificil | 55 | 24 | 0 | Diária |
-| R11 | Círculo de Pedras | 50 | 2–8 | dificil | 60 | 27 | 0 | Diária |
-| R12 | Ataque ao Comboio | 55 | 2–8 | dificil | 65 | 29 | 0 | Diária |
-| R13 | Defesa do Vilarejo | 60 | 2–8 | dificil | 70 | 32 | 0 | Diária |
-| R14 | Cripta dos Ecos | 65 | 2–8 | dificil | 75 | 34 | 0 | Diária |
-| R15 | Fenda de Mana | 70 | 2–8 | dificil | 80 | 37 | 0 | Diária |
-| R16 | Cerco à Fortaleza | 75 | 2–8 | dificil | 85 | 39 | 0 | Diária |
-| R17 | Incursão ao Submundo | 80 | 2–8 | dificil | 90 | 42 | 0 | Diária |
-| R18 | Guardiões do Abismo | 85 | 2–8 | dificil | 95 | 44 | 0 | Diária |
-| R19 | Tempestade Arcana | 90 | 2–8 | dificil | 100 | 47 | 0 | Diária |
-| R20 | Portão do Limiar | 95 | 2–8 | dificil | 105 | 49 | 0 | Diária |
-| R21 | Última Patrulha | 100 | 2–8 | dificil | 110 | 52 | 0 | Diária |
+| R01 | Patrulha da Fronteira | 1 | 1–8 | normal | 11 | 2 | 1 | Diária |
+| R02 | Escolta de Suprimentos | 5 | 1–8 | normal | 15 | 4 | 1 | Diária |
+| R03 | Ninho de Feras | 10 | 1–8 | normal | 20 | 7 | 1 | Diária |
+| R04 | Estrada Bloqueada | 15 | 1–8 | normal | 25 | 9 | 1 | Diária |
+| R05 | Ruínas do Selo | 20 | 1–8 | dificil | 30 | 12 | 2 | Diária |
+| R06 | Caçada ao Saqueador | 25 | 1–8 | dificil | 35 | 14 | 2 | Diária |
+| R07 | Guarda da Ponte | 30 | 1–8 | dificil | 40 | 17 | 2 | Diária |
+| R08 | Mina Contaminada | 35 | 1–8 | dificil | 45 | 19 | 2 | Diária |
+| R09 | Torre Abandonada | 40 | 2–8 | dificil | 50 | 22 | 2 | Diária |
+| R10 | Confronto na Floresta | 45 | 2–8 | dificil | 55 | 24 | 2 | Diária |
+| R11 | Círculo de Pedras | 50 | 2–8 | dificil | 60 | 27 | 2 | Diária |
+| R12 | Ataque ao Comboio | 55 | 2–8 | dificil | 65 | 29 | 2 | Diária |
+| R13 | Defesa do Vilarejo | 60 | 2–8 | dificil | 70 | 32 | 2 | Diária |
+| R14 | Cripta dos Ecos | 65 | 2–8 | dificil | 75 | 34 | 2 | Diária |
+| R15 | Fenda de Mana | 70 | 2–8 | dificil | 80 | 37 | 2 | Diária |
+| R16 | Cerco à Fortaleza | 75 | 2–8 | dificil | 85 | 39 | 2 | Diária |
+| R17 | Incursão ao Submundo | 80 | 2–8 | dificil | 90 | 42 | 2 | Diária |
+| R18 | Guardiões do Abismo | 85 | 2–8 | dificil | 95 | 44 | 2 | Diária |
+| R19 | Tempestade Arcana | 90 | 2–8 | dificil | 100 | 47 | 2 | Diária |
+| R20 | Portão do Limiar | 95 | 2–8 | dificil | 105 | 49 | 2 | Diária |
+| R21 | Última Patrulha | 100 | 2–8 | dificil | 110 | 52 | 2 | Diária |
 
 ## Participação e recompensas
 
@@ -70,9 +70,33 @@ As quests estão abertas a todos os nove esquadrões. A formação pode reunir e
 
 Em uma missão de um só esquadrão, ele recebe os totais previstos. Em equipes mistas, a fama e os méritos coletivos são divididos proporcionalmente ao número de representantes de cada esquadrão no início. O arredondamento usa maiores restos, com desempate por ID de esquadrão, preservando o total anunciado. As estrelas previstas são concedidas integralmente a cada esquadrão elegível, uma vez por contrato, independentemente de quantos integrantes ele trouxe. Cada jogador que não fugiu recebe os méritos pessoais indicados, além do XP, moedas e tesouro de vitória já previstos pelo combate. Derrotas, retirada total e cancelamento não concedem recompensas do contrato e permitem nova tentativa. Os valores não são aleatórios: contratos mais difíceis explicitam quando concedem estrelas.
 
-Cada contrato único só concede reconhecimento uma vez por esquadrão nesta campanha, inclusive por equipes diferentes. Se algum esquadrão da formação já tiver concluído o contrato, a equipe precisa escolher outra missão. Se todos os representantes de um esquadrão fugirem, ele não recebe fama, méritos ou estrelas e não é marcado como premiado. Sua cota não é redistribuída. Um personagem inconsciente que não fugiu ainda conta como representante ao final de uma vitória do grupo. Contratos únicos não têm reset automático; contratos marcados como diários seguem as cotas de carreira. Um webhook duplicado não repete recompensas. Os membros e recompensas são congelados no início. Encontros livres iniciados com `/iniciar` não rendem fama, méritos ou estrelas de esquadrão.
+Cada edição concede reconhecimento uma vez por esquadrão, inclusive por equipes diferentes. A nova edição pode ser selecionada após a conclusão. Se todos os representantes de um esquadrão fugirem, ele não recebe fama, méritos ou estrelas e não é marcado como premiado. Sua cota não é redistribuída. Um personagem inconsciente que não fugiu ainda conta como representante ao final de uma vitória do grupo. As edições renovadas e operações diárias seguem as regras de seleção e fila do mural. Um webhook duplicado não repete recompensas. Os membros e recompensas são congelados no início. Encontros livres iniciados com `/iniciar` não rendem fama, méritos ou estrelas de esquadrão.
+
+Vitórias completas em missões normais concedem pelo menos uma estrela e as difíceis pelo menos duas, preservando os prêmios superiores dos contratos originais. Caçadas demoníacas concedem 2 a 5 estrelas conforme o escalão; expedições de refinamento concedem 3. Masmorras normais concedem 1 a 3 conforme o nível, com uma estrela extra por chefe extraordinário. Masmorras demoníacas concedem 3 a 6 conforme a dificuldade. Estudos pessoais de despertar e festivais conservam as regras próprias. Sucesso parcial ou derrota não concede novas estrelas.
 
 Ranking: estrelas primeiro; desempates por fama, méritos e nome. As estrelas não são convertidas automaticamente de fama. A classificação é local desta campanha e começa em zero para todos, sem importar pontuações do anime.
+
+## Ranking do Reino e premiações mensais
+
+A aba Ranking do Reino no Dashboard Clover apresenta a classificação coletiva histórica, a classificação do mês e o ranking individual. Estrelas, fama e méritos dos contratos e masmorras concluídos são atribuídos aos integrantes elegíveis em partes iguais dentro de cada esquadrão, incluindo participações de suporte. Sucessos parciais contabilizam os reconhecimentos efetivamente recebidos. Cada estrela atribuída vale 50 pontos, cada mérito coletivo vale 2 e cada ponto de fama vale 1. Os totais históricos coletivos permanecem os registrados pelo Reino.
+
+O mês segue o horário de São Paulo e encerra à meia-noite do dia 1º seguinte. A primeira apuração encerra em 01/01/2027, às 00h. Os três esquadrões com maior classificação e contribuição positiva premiam os integrantes ativos que contribuíram no período e permanecem no esquadrão. Os dez jogadores com maior pontuação positiva recebem o prêmio individual. Os dois prêmios acumulam.
+
+| Posição do esquadrão | Ouro por integrante | Joia | XP equivalente |
+|---:|---:|---|---:|
+| 1 | 15.000 | Lendária | 3 níveis |
+| 2 | 10.000 | Rara | 2 níveis |
+| 3 | 5.000 | Incomum | 1 nível |
+
+| Posição individual | Ouro | Joia | XP equivalente |
+|---|---:|---|---:|
+| 1 | 25.000 | Lendária | 5 níveis |
+| 2 | 20.000 | Lendária | 4 níveis |
+| 3 | 15.000 | Rara | 3 níveis |
+| 4–5 | 10.000 | Rara | 2 níveis |
+| 6–10 | 5.000 | Incomum | 1 nível |
+
+O ouro é registrado na contabilidade como premiação do ranking. O XP equivale à soma dos custos dos próximos níveis, respeitando o nível 100. A joia é escolhida entre os itens da raridade indicada. Se o personagem estiver ocupado ou sem espaço para os itens, o pagamento aguarda disponibilidade e o recibo permanece pendente. O fechamento registra a classificação e os prêmios uma única vez, com histórico no Dashboard e resultado no Boletim do Reino. O Festival das Estrelas conserva a classificação acumulada da campanha.
 
 ## Comandos
 
@@ -106,17 +130,17 @@ Ana e Bruno são do Touro Negro; Clara é da Rosa Azul. Os três já têm ingres
 1. No grupo de aventuras, cada um envia `/entrar` pelo seu próprio WhatsApp.
 2. Qualquer participante consulta `/quest Q06` para ver o objetivo e os requisitos.
 3. O administrador envia `/iniciar-quest Q06`.
-4. O mestre confirma os três personagens, cria os inimigos para as fichas reais e publica a divisão: Touro Negro, 20 fama/4 méritos/1 estrela; Rosa Azul, 10 fama/2 méritos/1 estrela.
+4. O mestre confirma os três personagens, cria os inimigos para as fichas reais e publica a divisão: Touro Negro, 20 fama/4 méritos/2 estrelas; Rosa Azul, 10 fama/2 méritos/2 estrelas.
 5. Cada jogador declara sua ação: `/acao magia 1 descrição`, `/acao atacar 2 descrição`, `/acao defender` ou `/acao fugir`. Use o número de um alvo vivo mostrado em `/status`. Respeite a iniciativa publicada, use `/mover` se precisar alcançar o alvo e `/fim` após agir. Quando o mestre abrir uma reação, o alvo responde com `/reagir esquiva`, `/reagir barreira` ou `/reagir aceitar`. Leia as regras de [combate v2](combate.md).
 6. Na vitória, os ganhos são salvos automaticamente no PostgreSQL. Cada um que não fugiu recebe 6 méritos pessoais, 1 XP de missão, 50 moedas e 1 Cristal de mana. A meta do nível pode ser atingida e consumir o XP para avançar.
 7. `/ranking` mostra os totais dos esquadrões; `/esquadrao`, `/ficha`, `/inventario` e `/historico` mostram os dados pessoais.
 
-A Q01 também permite equipe mista no nível 1, mas não concede estrelas. Não é necessário criar um grupo WhatsApp para cada esquadrão: os participantes usam o grupo de aventuras já configurado. A versão atual suporta uma missão ativa por vez nesse grupo, de 1 a 8 jogadores conforme o contrato.
+A Q01 permite equipe mista ou individual no nível 1 e concede uma estrela por vitória completa. Não é necessário criar um grupo WhatsApp para cada esquadrão: os participantes usam o grupo de aventuras já configurado. A versão atual suporta uma missão ativa por vez nesse grupo, de 1 a 8 jogadores conforme o contrato.
 
 
 ## Atualização de carreira
 
-O quadro tem 22 contratos únicos e 21 operações diárias. As diárias seguem cotas próprias de repetição, sem estrelas; os contratos únicos mantêm a restrição por esquadrão descrita acima. Consulte [carreira](carreira.md) para patentes de acesso, XP proporcional, provas, cargos e despertar arcano. `/quests` lista os únicos, `/quests diarias` lista os diários.
+O quadro tem 22 contratos únicos e 21 operações diárias. As operações diárias e renovações concedem estrelas por edição concluída integralmente. Consulte [carreira](carreira.md) para patentes de acesso, XP proporcional, provas, cargos e despertar arcano. `/quests` lista os únicos, `/quests diarias` lista os diários.
 
 ## Briefings da campanha
 

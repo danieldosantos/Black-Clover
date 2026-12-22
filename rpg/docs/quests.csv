@@ -1,14 +1,14 @@
 ﻿id,title,min_level,min_party,difficulty,fame,merits,stars,objective,repeatable,mission_xp,min_rank
-Q01,Patrulha de Hage,1,1,normal,10,2,0,Derrote as feras que bloqueiam a estrada de Hage.,False,1,0
-Q02,Suprimentos da fronteira,1,1,normal,12,2,0,Neutralize os saqueadores que impedem a entrega de provisões.,False,1,0
-Q03,Colheita ameaçada,1,1,normal,10,2,0,Dissipe os construtos hostis que ocupam os campos.,False,1,0
-Q04,Passagem do desfiladeiro,2,2,normal,20,4,0,Derrote os bandidos que cobram um pedágio ilegal.,False,1,0
-Q05,Arquivo selado,2,1,normal,18,3,0,Desative os guardiões arcanos do arquivo abandonado.,False,1,0
-Q06,Defesa de Kikka,2,2,dificil,30,6,1,Repila o destacamento invasor que ameaça Kikka.,False,1,0
-Q07,Feras da nascente,3,2,normal,25,5,0,Derrote as feras de mana que impedem o acesso à nascente.,False,1,0
-Q08,Ruptura da barreira,3,2,dificil,40,8,1,Destrua os sentinelas responsáveis pela barreira hostil.,False,1,0
-Q09,Comboio real,3,3,dificil,45,9,1,Derrote os assaltantes mágicos antes de liberar a rota real.,False,1,0
-Q10,Fortaleza clandestina,4,3,dificil,55,11,1,Neutralize os magos da fortaleza clandestina.,False,2,0
+Q01,Patrulha de Hage,1,1,normal,10,2,1,Derrote as feras que bloqueiam a estrada de Hage.,False,1,0
+Q02,Suprimentos da fronteira,1,1,normal,12,2,1,Neutralize os saqueadores que impedem a entrega de provisões.,False,1,0
+Q03,Colheita ameaçada,1,1,normal,10,2,1,Dissipe os construtos hostis que ocupam os campos.,False,1,0
+Q04,Passagem do desfiladeiro,2,2,normal,20,4,1,Derrote os bandidos que cobram um pedágio ilegal.,False,1,0
+Q05,Arquivo selado,2,1,normal,18,3,1,Desative os guardiões arcanos do arquivo abandonado.,False,1,0
+Q06,Defesa de Kikka,2,2,dificil,30,6,2,Repila o destacamento invasor que ameaça Kikka.,False,1,0
+Q07,Feras da nascente,3,2,normal,25,5,1,Derrote as feras de mana que impedem o acesso à nascente.,False,1,0
+Q08,Ruptura da barreira,3,2,dificil,40,8,2,Destrua os sentinelas responsáveis pela barreira hostil.,False,1,0
+Q09,Comboio real,3,3,dificil,45,9,2,Derrote os assaltantes mágicos antes de liberar a rota real.,False,1,0
+Q10,Fortaleza clandestina,4,3,dificil,55,11,2,Neutralize os magos da fortaleza clandestina.,False,2,0
 Q11,Cerco à torre,5,3,dificil,70,14,2,Derrote a guarnição arcana que tomou a torre de vigia.,False,2,0
 Q12,Proteção de Clover,5,4,dificil,90,18,2,Elimine os construtos do ataque coordenado à fronteira.,False,2,0
 Q13,Incursão na fronteira,10,2,dificil,30,20,2,Derrote a força hostil responsável por incursão na fronteira.,False,5,1
@@ -21,24 +21,24 @@ Q19,Conspiração dos generais,70,3,dificil,210,140,3,Derrote a força hostil re
 Q20,Crise dos reinos,80,3,dificil,240,160,3,Derrote a força hostil responsável por crise dos reinos.,False,40,16
 Q21,Prova de sucessão,90,3,dificil,270,180,5,Derrote a força hostil responsável por prova de sucessão.,False,45,16
 Q22,Última defesa de Clover,100,3,dificil,300,200,5,Derrote a força hostil responsável por última defesa de clover.,False,50,16
-R01,Patrulha da Fronteira,1,1,normal,11,2,0,Neutralize a força hostil de nível 1 na região designada.,True,1,0
-R02,Escolta de Suprimentos,5,1,normal,15,4,0,Neutralize a força hostil de nível 5 na região designada.,True,2,0
-R03,Ninho de Feras,10,1,normal,20,7,0,Neutralize a força hostil de nível 10 na região designada.,True,5,1
-R04,Estrada Bloqueada,15,1,normal,25,9,0,Neutralize a força hostil de nível 15 na região designada.,True,7,1
-R05,Ruínas do Selo,20,1,dificil,30,12,0,Neutralize a força hostil de nível 20 na região designada.,True,10,1
-R06,Caçada ao Saqueador,25,1,dificil,35,14,0,Neutralize a força hostil de nível 25 na região designada.,True,12,1
-R07,Guarda da Ponte,30,1,dificil,40,17,0,Neutralize a força hostil de nível 30 na região designada.,True,15,6
-R08,Mina Contaminada,35,1,dificil,45,19,0,Neutralize a força hostil de nível 35 na região designada.,True,17,6
-R09,Torre Abandonada,40,2,dificil,50,22,0,Neutralize a força hostil de nível 40 na região designada.,True,20,6
-R10,Confronto na Floresta,45,2,dificil,55,24,0,Neutralize a força hostil de nível 45 na região designada.,True,22,6
-R11,Círculo de Pedras,50,2,dificil,60,27,0,Neutralize a força hostil de nível 50 na região designada.,True,25,11
-R12,Ataque ao Comboio,55,2,dificil,65,29,0,Neutralize a força hostil de nível 55 na região designada.,True,27,11
-R13,Defesa do Vilarejo,60,2,dificil,70,32,0,Neutralize a força hostil de nível 60 na região designada.,True,30,11
-R14,Cripta dos Ecos,65,2,dificil,75,34,0,Neutralize a força hostil de nível 65 na região designada.,True,32,11
-R15,Fenda de Mana,70,2,dificil,80,37,0,Neutralize a força hostil de nível 70 na região designada.,True,35,11
-R16,Cerco à Fortaleza,75,2,dificil,85,39,0,Neutralize a força hostil de nível 75 na região designada.,True,37,16
-R17,Incursão ao Submundo,80,2,dificil,90,42,0,Neutralize a força hostil de nível 80 na região designada.,True,40,16
-R18,Guardiões do Abismo,85,2,dificil,95,44,0,Neutralize a força hostil de nível 85 na região designada.,True,42,16
-R19,Tempestade Arcana,90,2,dificil,100,47,0,Neutralize a força hostil de nível 90 na região designada.,True,45,16
-R20,Portão do Limiar,95,2,dificil,105,49,0,Neutralize a força hostil de nível 95 na região designada.,True,47,16
-R21,Última Patrulha,100,2,dificil,110,52,0,Neutralize a força hostil de nível 100 na região designada.,True,50,16
+R01,Patrulha da Fronteira,1,1,normal,11,2,1,Neutralize a força hostil de nível 1 na região designada.,True,1,0
+R02,Escolta de Suprimentos,5,1,normal,15,4,1,Neutralize a força hostil de nível 5 na região designada.,True,2,0
+R03,Ninho de Feras,10,1,normal,20,7,1,Neutralize a força hostil de nível 10 na região designada.,True,5,1
+R04,Estrada Bloqueada,15,1,normal,25,9,1,Neutralize a força hostil de nível 15 na região designada.,True,7,1
+R05,Ruínas do Selo,20,1,dificil,30,12,2,Neutralize a força hostil de nível 20 na região designada.,True,10,1
+R06,Caçada ao Saqueador,25,1,dificil,35,14,2,Neutralize a força hostil de nível 25 na região designada.,True,12,1
+R07,Guarda da Ponte,30,1,dificil,40,17,2,Neutralize a força hostil de nível 30 na região designada.,True,15,6
+R08,Mina Contaminada,35,1,dificil,45,19,2,Neutralize a força hostil de nível 35 na região designada.,True,17,6
+R09,Torre Abandonada,40,2,dificil,50,22,2,Neutralize a força hostil de nível 40 na região designada.,True,20,6
+R10,Confronto na Floresta,45,2,dificil,55,24,2,Neutralize a força hostil de nível 45 na região designada.,True,22,6
+R11,Círculo de Pedras,50,2,dificil,60,27,2,Neutralize a força hostil de nível 50 na região designada.,True,25,11
+R12,Ataque ao Comboio,55,2,dificil,65,29,2,Neutralize a força hostil de nível 55 na região designada.,True,27,11
+R13,Defesa do Vilarejo,60,2,dificil,70,32,2,Neutralize a força hostil de nível 60 na região designada.,True,30,11
+R14,Cripta dos Ecos,65,2,dificil,75,34,2,Neutralize a força hostil de nível 65 na região designada.,True,32,11
+R15,Fenda de Mana,70,2,dificil,80,37,2,Neutralize a força hostil de nível 70 na região designada.,True,35,11
+R16,Cerco à Fortaleza,75,2,dificil,85,39,2,Neutralize a força hostil de nível 75 na região designada.,True,37,16
+R17,Incursão ao Submundo,80,2,dificil,90,42,2,Neutralize a força hostil de nível 80 na região designada.,True,40,16
+R18,Guardiões do Abismo,85,2,dificil,95,44,2,Neutralize a força hostil de nível 85 na região designada.,True,42,16
+R19,Tempestade Arcana,90,2,dificil,100,47,2,Neutralize a força hostil de nível 90 na região designada.,True,45,16
+R20,Portão do Limiar,95,2,dificil,105,49,2,Neutralize a força hostil de nível 95 na região designada.,True,47,16
+R21,Última Patrulha,100,2,dificil,110,52,2,Neutralize a força hostil de nível 100 na região designada.,True,50,16

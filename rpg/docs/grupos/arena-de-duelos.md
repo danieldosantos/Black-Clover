@@ -26,7 +26,7 @@ Poções por /acao-bonus não estão disponíveis na Arena. Técnicas exclusivas
 Zero HP pode causar 24–48h de enfermaria, nunca morte. Sem atividade paralela; níveis não são igualados. Admin: /encerrar-duelo.
 /ajuda · /canais
 
-ENGAJAMENTO (novos combates): até 2 m. /acao desengajar gasta a ação para sair andando com segurança nesta vez. Sair sem desengajar pode provocar golpe físico automático, usando a reação da rodada. Técnicas de deslocamento e empurrões não provocam.
+ENGAJAMENTO (novos combates): até 2 m. /acao desengajar gasta a ação para sair andando com segurança nesta vez. Sair sem desengajar pode provocar golpe físico automático, usando a reação disponível. Técnicas de deslocamento e empurrões não provocam.
 
 🎲 Novos combates: 20 natural = +50% dano bruto; 1 natural = erro com custos normais.
 GRIMÓRIOS: 4 folhas — técnicas -10% mana; /sorte usar|manter (1/atividade). 5 — potência +10%; /transgressao preparar|cancelar (+50%, 10% HP, 1/atividade). /grimorio: regras.

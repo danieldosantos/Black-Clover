@@ -12,6 +12,23 @@ O gerador preserva um inimigo e uma ação por rodada para cada participante, re
 
 Identidade da criatura, ficha temática, atributos, HP, dano, mana e plano ficam congelados no estado persistido. HP/mana atuais, preparo e condições mudam normalmente durante o combate. Não há reajuste por o grupo estar vencendo. Encontros anteriores continuam com as regras registradas na abertura. `BESTIARY_ENABLED=false` desativa somente a seleção para próximos encontros.
 
+## Pressão e adaptação dos inimigos
+
+Nos novos confrontos de Aventuras e Masmorras, a pressão ofensiva do plano passa a 15% no normal e 20% no difícil. O dano base continua registrado na formação; o impacto de cada ataque considera Vigor e HP máximo do alvo, com faixas indicativas antes das reações e demais proteções.
+
+| Categoria | Faixa de dano após Vigor, antes das reações |
+|---|---|
+| Criatura comum | 15–20% do HP máximo |
+| Elite | 20–30% do HP máximo |
+| Chefe | 25–40% do HP máximo |
+| Golpe especial preparado | 40–55% do HP máximo |
+
+Técnicas de dano reduzido e efeitos defensivos preservam sua função. Críticos podem elevar o teto em 10 pontos percentuais. Elites recebem +1 no acerto e chefes +2. A distribuição de ataques continua considerando a ameaça, o alcance e a pressão recente sobre cada jogador, respeitando diferenças de nível.
+
+Preparações táticas de criaturas comuns são interrompidas após perda acumulada de 15% do HP máximo da criatura desde o início; elites e chefes exigem 20%. Selos, deslocamento, incapacidade e a desativação do núcleo continuam oferecendo contra-ataques. Criaturas inteligentes que observam um ataque completamente absorvido por barreira podem anunciar uma adaptação uma vez por alvo, ignorando 25% da absorção dessa barreira no próximo impacto bem-sucedido. Esquiva, Vigor e outras proteções ainda se aplicam.
+
+Controladores evitam gastar ações com lentidão quando ela não dificulta a luta. Demônios priorizam técnicas ofensivas disponíveis e utilizam controle quando há utilidade, evitando repetir apenas controle. Chefes alternam ataques e preparações anunciadas na segunda fase, com núcleo desativável. A quantidade de ações permanece a mesma. Encontros iniciados antes da melhoria preservam as regras congeladas na abertura.
+
 ## Habilidades disponíveis
 
 - Ataque comum: físico até 2 m; mágico até 20 m, custo de 100 mana e reserva segura acima desse custo. Animais sem magia têm mana zero, não lançam magia, não usam barreira e continuam podendo agir fisicamente.
@@ -27,7 +44,7 @@ Cada arquétipo tem um papel distinto e um custo fixo no orçamento do encontro.
 - **Cura:** nenhum arquétipo restaura HP. A invocação cria uma criatura com HP retirado do corpo do pai, mana zero, dano físico básico e sem turno próprio; ela só ataca enquanto o pai ainda aguarda o seu turno. O protetor absorve dano do aliado, o controle prepara lentidão sem dano automático e o perseguidor só marca, sem dano extra.
 - **Ressurreição:** não há mecanismo de ressurreição para inimigos. Quando uma criatura perde a vida, permanece eliminada. O único desfazer é do invocador: abater o pai e a invocação no mesmo ataque, sem nova criatura, sem cura e sem recompensa.
 - **Ações extras:** cada criatura executa uma ação e um movimento por turno, como os jogadores. O invocador não ganha um turno próprio — divide o turno do pai. O chefe em fase 2 mantém HP, dano e quantidade de ações fixos; o núcleo exposto é um alvo de posição, não um aumento de recursos. O protetor remove um golpe de um aliado, sem ação própria; o controlador prepara lentidão na seguinte rodada, sem dano automático.
-- **Respostas dos jogadores:** use `/ameacas` no dashboard e nos grupos para ver todos os avisos ativos; o protetor pode ser contornado, o perseguidor interrompido (aliado a até 3 m, fora de alcance ou com dano), o controlador desfeito com `/interagir foco N` (até 2 m) e a invocação contida com dano, deslocamento ou derrota do pai.
+- **Respostas dos jogadores:** use `/ameacas` no dashboard e nos grupos para ver todos os avisos ativos; o protetor pode ser contornado, o perseguidor interrompido (aliado a até 3 m, fora de alcance ou com dano suficiente), o controlador desfeito com `/interagir foco N` (até 2 m) e a invocação contida com dano suficiente, deslocamento ou derrota do pai.
 
 Voo, teias que paralisam, veneno, regeneração, petrificação e invulnerabilidade não foram habilitados nesta versão. Nomes como “alado” ou “aranha de mana” não concedem esses efeitos. A ficha de consulta explicita os limites.
 

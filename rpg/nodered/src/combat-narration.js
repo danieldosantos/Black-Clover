@@ -1,24 +1,33 @@
 /* Estado público autoritativo: a prosa de combate nasce dos efeitos confirmados. */
-function safeCombatNarration(ctx,dialogue=''){
+function validatedNpcSpeech(ctx,dialogue){
+ const d=ctx?.enemy_dialogue||ctx?.npc_dialogue,f=ctx?.combat_facts||{};if(!d||typeof dialogue!=='string')return null;
+ const s=dialogue.trim().replace(/^[“”"]|[“”"]$/g,'');
+ const normalize=value=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ const n=normalize(s),canonical=value=>normalize(value).replace(/[^a-z0-9]+/g,' ').trim();
+ // Dialogue can mention narrative threats, resources and intentions. The engine remains responsible for outcomes.
+ if(!s||s.length>350||/[\d<>/@\n]|https?:|[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(s))return null;
+ if(/\b(hp|xp|rodada|turno|reacao pendente|recompensa|meritos|nivel|bonus|rola[rg]em|acerto critico|falha critica)\b/.test(n))return null;
+ if(/\b(?:destruiu|destrui|destrui[rd]o|incendiei|incendiou|congelei|congelou|derrotei|derrotou|morreu|matou|matei|paralisei|paralisou|desarmei|desarmou|recuperou|recuperei|curei|curou|concedi|ganhou|perdeu|causou|causei|recuou|avancei|avancou|ativou|ativei|ergueu|criou|criei)\b/.test(n))return null;
+ if(/(?:^|[.!?]\s*)(?:eu\s+)?(?:me rendo|desisto|aceito (?:o|a) (?:acordo|troca|proposta)|confirmo (?:o|a) (?:acordo|troca|proposta))\b/.test(n))return null;
+ if(/\b(?:voce|tu|ele|ela)\s+(?:esta|estas|ficou|foi)\s+(?:morto|morta|paralisado|paralisada|congelado|congelada|derrotado|derrotada|incapacitado|incapacitada)\b/.test(n))return null;
+ const confirmed=normalize([f.narration,...(f.dialogue_references||[]),...(d.public_facts||[]),d.goal,d.utterance].join(' '));
+ const newElement=(n.match(/\b(?:escudo|barreira|dano|chamas|fogo|gelo)s?\b/g)||[]).some(term=>!new RegExp('\\b'+term.replace(/s$/,'')+'s?\\b').test(confirmed));
+ if(newElement)return null;
+ if((d.recent_quotes||[]).some(q=>canonical(q)===canonical(s)))return null;
+ const generic=/^(?:voce fala com coragem|sua ousadia e maior que sua prudencia|nao confunda minha atencao com respeito|estou ouvindo|fala mortal|fale mortal|voce me subestimou)[.!? ]*$/;
+ if(d.topic&&d.topic!=='other'&&generic.test(n))return null;
+ if(d.version!==2){const topicWords={range:/distancia|alcance|perto|longe|passo|mira/,surrender:/ajoelh|clemencia|joelhos|mandou|proposta|ped[iu]/,named_attack:/nome|golpe|tecnic|fenix|desafi|intimid|discurso|ceder/,holding_back:/leve|poup|segur|cortesi|conten/,threat:/ameac|promess|ousad|desafi|susten|amedront|impression/,mockery:/insult|piad|deboch|provoc|humor|intimid|ridicul|chamar/,insult:/insult|fraco|covard|chamar|provoc|opini|desafi/};if(topicWords[d.topic]&&!topicWords[d.topic].test(n))return null;}
+ return s;
+}
+function safeCombatNarration(ctx,dialogue='',includeRecorded=true){
  const f=ctx?.combat_facts;if(f?.version!==1)return null;let text=f.narration;
- if(ctx.enemy_dialogue){
+ if(ctx.enemy_dialogue&&(includeRecorded||!ctx.enemy_dialogue.recorded_line)){
   const header='\n\n*'+ctx.enemy_dialogue.enemy_name+' → '+ctx.enemy_dialogue.player_name+'*\n';
   if(dialogue.startsWith(text+header))dialogue=dialogue.slice((text+header).length);
-  const s=String(dialogue||'').trim(),n=s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-  // Diálogo pode expressar atitude, mas não publicar regras, estado ou ações novas.
-  const blocked=/[\d<>/\n]|\b(hp|mana|vida|rodada|turno|protecao|cura|curou|acert|errou|pendente|reacao|moveu|avancou|recuou|morreu|morto|derrotado|paralis|teleport|congel|queim|recompensa|ouro|moeda|merito|fama|nivel|venceu|desist|rendeu|guerreira|guerreiro|critico|critica|quebr|desarm)\w*/i.test(n);
-  const confirmed=[f.narration,...(f.dialogue_references||[])].join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-  const unconfirmed=(n.match(/\b(?:escudo|barreira|dano|chamas|fogo|gelo)s?\b/g)||[]).some(term=>!new RegExp('\\b'+term.replace(/s$/,'')+'s?\\b').test(confirmed));
-  const outcome=/\b(absorv|bloque|ergu|criou|ativ|levant|dissip|romp|destru|feri|retir|perdeu|caus|ating|incendi|congel|recebeu|rend|recu|avanc|desvi|esquiv)\w*\b/i.test(n);
-  const names=(ctx.party||[]).flatMap(p=>String(p.name).split(/\s+/)).filter(x=>x.length>=4);
-  const near=(a,b)=>{a=a.toLowerCase();b=b.toLowerCase();if(Math.abs(a.length-b.length)>2)return false;let prev=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const row=[i];for(let j=1;j<=b.length;j++)row[j]=Math.min(row[j-1]+1,prev[j]+1,prev[j-1]+Number(a[i-1]!==b[j-1]));prev=row;}return prev[b.length]<=2;};
-  const nameDrift=(s.match(/[\p{L}]+/gu)||[]).some(word=>names.some(name=>word.toLowerCase()!==name.toLowerCase()&&near(word,name)));
-  const repeated=(ctx.enemy_dialogue.recent_quotes||[]).some(q=>String(q).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()===n.replace(/[^a-z0-9]+/g,' ').trim());
-  const topicWords={range:/distancia|alcance|perto|longe|passo|mira/,surrender:/ajoelh|clemencia|joelhos|mandou|proposta|ped[iu]/,named_attack:/nome|golpe|tecnic|fenix|desafi|intimid|discurso|ceder/,holding_back:/leve|poup|segur|cortesi|conten/,threat:/ameac|promess|ousad|desafi|susten|amedront|impression/,mockery:/insult|piad|deboch|provoc|humor|intimid|ridicul|chamar/,insult:/insult|fraco|covard|chamar|provoc|opini|desafi/},relevant=!topicWords[ctx.enemy_dialogue.topic]||topicWords[ctx.enemy_dialogue.topic].test(n);
-  const accepted=s&&s.length<=350&&!blocked&&!unconfirmed&&!outcome&&!nameDrift&&!repeated&&relevant,speech=accepted?s:ctx.enemy_dialogue.fallback_quote||'Estou atento ao que você diz.';
+  const accepted=validatedNpcSpeech(ctx,dialogue),speech=accepted||ctx.enemy_dialogue.fallback_quote||'Estou atento ao que você diz.';
   text+=(!accepted&&ctx.enemy_dialogue.fallback_mode==='nonverbal'?'\n\n*'+ctx.enemy_dialogue.enemy_name+'*\n':header)+speech;
  }
- for(const r of (ctx.enemy_reactions||[]).slice(0,2)){if(!r.quote||r.enemy_id===ctx.enemy_dialogue?.enemy_id)continue;const header=r.mode==='speech'?'\n\n*'+r.enemy_name+' → '+r.player_name+'*\n':'\n\n*'+r.enemy_name+'*\n';text+=header+r.quote;}
+ for(const r of (ctx.enemy_reactions||[]).slice(0,2)){if(!r.quote||r.enemy_id===ctx.enemy_dialogue?.enemy_id||!includeRecorded&&r.recorded_line)continue;const header=r.mode==='speech'?'\n\n*'+r.enemy_name+' → '+r.player_name+'*\n':'\n\n*'+r.enemy_name+'*\n';text+=header+r.quote;}
  return text;
 }
 function createCombatNarration(R){
@@ -72,9 +81,9 @@ function createCombatNarration(R){
  }
  function reactionOptions(e,c,u){
   if(!e?.pending||e.pending.target!==u||!c)return [];
-  const hit=e.pending,required=Math.max(0,hit.speed-(hit.boosted?0:1)),av=e.av?.['p:'+u],used=!R.battleConditions.reaction(e,'p:'+u)||R.surprise.blocked(e,'p:'+u)||e.reactions?.[u]===e.round,options=[];
-  if(!used&&(c.stats?.D||0)>=required&&av?.D?.left>0)options.push('/reagir esquiva');
-  if(!used&&(c.stats?.I||0)>=required&&av?.I?.left>0&&c.mana>=100)options.push('/reagir barreira');
+  const hit=e.pending,required=Math.max(0,hit.speed-(hit.boosted?0:1)),used=!R.battleConditions.reaction(e,'p:'+u)||R.surprise.blocked(e,'p:'+u)||!R.reactionAvailable(e,'p:'+u),options=[];
+  if(!used&&R.items.stat(c,'D')>=required)options.push('/reagir esquiva');
+  if(!used&&R.items.stat(c,'I')>=required&&c.mana>=100)options.push('/reagir barreira');
   if(!used&&hit.kind==='mágico'&&R.canAntimagic(e,c,u))options.push('/reagir antimagia');
   return [...options,'/reagir aceitar'];
  }
@@ -99,7 +108,7 @@ function createCombatNarration(R){
    if(cmd==='/acao'&&/^\/acao\s+desengajar(?:\s|$)/i.test(text)&&e.disengaged?.token==='p:'+u)lines.push(`${chars[u].name} desengaja; a retirada está protegida nesta vez.`);
    if(!lines.length)lines.push('A ação confirmada foi registrada. O quadro abaixo informa o estado atual.');
   }
-  const addressed=intention&&R.enemyVoices.match(e,u,text);
+  const addressed=intention&&R.enemyVoices.match(e,u,text,chars);
   const dialogue_references=addressed?(e.attack_log||[]).filter(r=>r.id!==e.pending?.roll?.id&&Number.isFinite(r.damage)&&
    [r.actor_token,r.target_token].includes('p:'+u)&&[r.actor_token,r.target_token].includes('e:'+addressed.id))
    .slice(-2).map(r=>describeRoll(r,e,chars)):[];
@@ -176,4 +185,4 @@ function createCombatNarration(R){
  }
  return {snapshot,reactionOptions,epicCriticals,decorate};
 }
-if(typeof module!=='undefined')module.exports={createCombatNarration,safeCombatNarration};
+if(typeof module!=='undefined')module.exports={createCombatNarration,safeCombatNarration,validatedNpcSpeech};

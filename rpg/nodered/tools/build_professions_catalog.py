@@ -16,7 +16,8 @@ for id,name,lv,effect in [('C14','Proteção de Ferro',1,{'physical_defense':1})
  x=product(id,name,'I10',lv,effect=effect);x['description']='Enquanto equipada: '+', '.join('+'+str(v)+' na defesa '+('física' if k=='physical_defense' else 'mágica') for k,v in effect.items())+'. Respeita os tetos compartilhados de equipamento; não concede magia ou turno adicional.'
 for id,name,dice,kind in [('C18','Martelo de Ruptura','1d12','concussivo'),('C19','Lâmina de Vanguarda','2d6','cortante')]:
  x=product(id,name,'W19',25,weapon={'damage_dice':dice,'damage_type':kind,'reach':2});x['effect']={'physical_attack':1};x['description']=f'+1 no acerto físico e +{dice} dano físico no acerto. Alcance 2 m; dado somado depois de multiplicadores e antes de reduções; sem efeito em ataques mágicos.'
-d['ITEMS']=[i for i in d['ITEMS'] if i['source'] not in ['material','crafted']]+items
+generated_ids={i['id'] for i in items}
+d['ITEMS']=[i for i in d['ITEMS'] if i['id'] not in generated_ids]+items
 jobs=[]
 def task(id,prof,name,level,minutes,output,inputs=None,xp=20,branch=None):jobs.append(dict(id=id,profession=prof,name=name,level=level,minutes=minutes,output=output,inputs=inputs or {},xp=xp,branch=branch))
 for a in [('H01','Bosque de Hage: ervas',1,15,{'M01':4},'medicinal'),('H02','Bosque de Hage: madeira',1,15,{'M07':4},'botanica'),('H03','Campos de Kikka: flores',11,20,{'M02':3},'botanica'),('H04','Bosque de Hage: raízes',11,20,{'M03':3},'medicinal'),('H05','Coleta medicinal selecionada',21,30,{'M01':6,'M03':2},'medicinal'),('H06','Coleta botânica selecionada',21,30,{'M02':4,'M07':3},'botanica'),('H07','Campos de Kikka: flor de luar',31,45,{'M10':2},'botanica'),('H08','Reserva medicinal profunda',31,45,{'M03':5,'M01':5},'medicinal'),('H09','Colheita mestra medicinal',41,60,{'M01':8,'M03':6},'medicinal'),('H10','Colheita mestra de luar',41,60,{'M10':4,'M02':5},'botanica')]:
@@ -27,6 +28,8 @@ for a in [('A01','Tônico de Ervas',1,15,{'C01':1},{'M01':3,'M08':1},'vitalidade
  id,name,lv,mins,out,ins,branch=a;task(id,'alquimista',name,lv,mins,out,ins,20+lv,branch)
 for a in [('F01','Adaga de Oficina',1,15,{'C11':1},{'M04':4,'M07':2},'armas'),('F02','Proteção de Ferro',1,15,{'C14':1},{'M04':6,'M05':2},'protecoes'),('F03','Lança de Oficina',11,20,{'C12':1},{'M04':6,'M07':4},'armas'),('F04','Espada de Oficina',11,20,{'C13':1},{'M04':8,'M05':2,'M07':2},'armas'),('F05','Proteção de Aço-mana',21,30,{'C15':1},{'M04':10,'M06':4,'M05':3},'protecoes'),('F06','Lote de Adagas',21,30,{'C11':3},{'M04':12,'M07':6},'armas'),('F07','Proteção de Vanguarda',31,45,{'C16':1},{'M11':4,'M04':8,'M06':4},'protecoes'),('F08','Proteção de Retaguarda',31,45,{'C17':1},{'M11':3,'M12':3,'M05':4},'protecoes'),('F09','Martelo de Ruptura',41,60,{'C18':1},{'M11':6,'M07':4,'M12':2,'M09':2},'armas'),('F10','Lâmina de Vanguarda',41,60,{'C19':1},{'M11':6,'M12':4,'M07':3,'M09':2},'armas')]:
  id,name,lv,mins,out,ins,branch=a;task(id,'ferreiro',name,lv,mins,out,ins,20+lv,branch)
+generated_jobs={j['id'] for j in jobs}
+jobs.extend(j for j in d.get('PROFESSIONS',{}).get('jobs',[]) if j['id'] not in generated_jobs)
 d['PROFESSIONS']={'version':1,'daily_starts':6,'max_level':50,'switch_days':7,'entries':[{'id':id,'name':name,'branches':branches} for id,name,branches in [('herbalista','Herbalista',['medicinal','botanica']),('minerador','Minerador',['metais','cristais']),('alquimista','Alquimista',['vitalidade','mana']),('ferreiro','Ferreiro',['armas','protecoes'])]],'jobs':jobs}
 ids={i['id'] for i in d['ITEMS']};assert len(ids)==len(d['ITEMS'])
 assert all(set(j['inputs'])|set(j['output'])<=ids for j in jobs)

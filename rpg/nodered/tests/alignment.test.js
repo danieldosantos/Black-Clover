@@ -23,3 +23,15 @@ test('testemunhas diferentes e encontros diferentes recebem apenas seu próprio 
  assert.equal(knownAlignment(history,1,'a:quest').order,null);
  assert.equal(knownAlignment(history,2,'a:quest').order,'Caótico');
 });
+
+// A reviewed initial tendency fills axes with insufficient evidence and can evolve.
+{
+ const {resolveAlignment}=require('../src/alignment');
+ const reference={order:'Leal',moral:'Bom',confidence:'moderada',reason:'Avaliação inicial sustentada pelos feitos.'};
+ const initial=resolveAlignment([],reference);
+ assert.equal(initial.label,'Leal e Bom');
+ assert.match(explainAlignment([],reference),/Avaliação de referência/);
+ const future=resolveAlignment(['a','b'].map(session=>({session,kind:'player_intent',input:'/cena desobedeço a ordem'})),reference);
+ assert.equal(future.label,'Caótico e Bom');
+ assert(!future.order.provisional);
+}

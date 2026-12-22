@@ -177,7 +177,7 @@ Exemplo de corpo para o endpoint `/webhook/set/{instancia}` da Evolution v2:
     "url": "http://node_red:1880/rpg/evolution",
     "webhookByEvents": false,
     "webhookBase64": false,
-    "events": ["MESSAGES_UPSERT"],
+    "events": ["MESSAGES_UPSERT", "GROUP_PARTICIPANTS_UPDATE"],
     "headers": {"x-webhook-secret": "SEU_SEGREDO_PRIVADO"}
   }
 }
@@ -196,7 +196,14 @@ A correção é reaplicar o webhook dedicado com `POST /webhook/set/{instancia}`
 - `x-webhook-secret`: segredo do fluxo (`WEBHOOK_SECRET`).
 - `UPSTREAM_WEBHOOK_HEADERS_JSON`: cópia dos cabeçalhos seguros já existentes, usada pelo fluxo.
 
+Em instalações que compartilham a rede Docker com o runtime do ERP, o nome `node_red` pode resolver para mais de um contêiner. Use o nome exclusivo do contêiner do RPG — por exemplo, `http://tuxtech-erp-node_red-1:1880/webhook/whatsapp` — e preserve o cabeçalho seguro existente. Mantenha também o webhook global desabilitado (`WEBHOOK_GLOBAL_ENABLED=false`); ele não envia o cabeçalho autenticado e pode entregar eventos ao destino errado.
+
 No runtime privado, `TUXTECH_ALLOW_PRIVATE_WEBHOOK=true` libera a entrega vinda da rede Docker na proteção HTTP; o fluxo continua exigindo o segredo no cabeçalho. Recriar ou reconectar pelo painel do dashboard já reaplica o webhook automaticamente — o problema ocorre quando a instância é recriada por fora desse caminho. Depois de reaplicar, reenvie um comando de teste e confirme a nova linha em `inbox`.
+
+## Participante recém-adicionado e mensagens carregando
+Mensagens de grupo no WhatsApp são cifradas por participante. Quem acabou de entrar ainda não recebeu a chave de remetente do número do bot e vê as primeiras respostas com o relógio de carregamento; o próprio bot também pode não decifrar a primeira mensagem do novato. A sincronização se completa em poucos minutos e, nesse intervalo, o comando do jogador pode ser reenviado. Não é atraso da fila, do webhook ou da outbox: confira `sent=1` e o horário em `outbox` antes de atribuir o sintoma ao RPG.
+
+Para reduzir o impacto, mantenha `GROUP_PARTICIPANTS_UPDATE` entre os eventos do webhook dedicado. Ao receber a entrada de um participante em um dos canais do RPG, o fluxo consulta o grupo na Evolution, converte o LID em telefone e enfileira uma única mensagem privada de boas-vindas (`event_id` `welcome:...`), com os comandos básicos e o aviso de espera. A mensagem privada abre a conversa com o novo jogador; o envio obedece `SEND_ENABLED`.
 
 ## Grupos e identidade
 Crie os 11 grupos e adicione o número da Evolution. Informe IDs completos terminados em `@g.us`; nomes parecidos não substituem o ID configurado. O dashboard Grupos é a fonte persistida usada depois de salvar; as variáveis da aba são os valores de base.

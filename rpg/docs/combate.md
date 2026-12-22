@@ -4,7 +4,7 @@ Estas regras são adaptações autorizadas da campanha, inspiradas nos atributos
 
 ## Iniciativa
 
-Personagens e inimigos entram na mesma ordem: Destreza maior primeiro, depois Inteligência maior. Empates completos são sorteados uma única vez no início. A ordem fica salva no PostgreSQL e não muda ao reiniciar ou consultar `/status`. O mestre executa automaticamente o turno dos inimigos até chegar a um jogador ou abrir uma reação. Mortos, inconscientes e personagens que fugiram são ignorados pela ordem. Mana zero não incapacita nem provoca retirada: ataques físicos, movimento, defesa e itens sem custo de mana continuam disponíveis na própria vez. Nos novos encontros clínicos, queda a zero HP por dano causa internação ou morte por dano massivo, conforme a regra da Enfermaria; encontros anteriores mantêm sua versão.
+Personagens e inimigos rolam d20 + Destreza + Inteligência para a iniciativa. O maior total age primeiro; os empates são sorteados uma única vez no início do combate ou da nova sala. A ordem fica salva no PostgreSQL e não muda ao reiniciar ou consultar `/status`. O mestre executa automaticamente o turno dos inimigos até chegar a um jogador ou abrir uma reação. Mortos, inconscientes e personagens que fugiram são ignorados pela ordem. Mana zero não incapacita nem provoca retirada: ataques físicos, movimento, defesa e itens sem custo de mana continuam disponíveis na própria vez. Nos novos encontros clínicos, queda a zero HP por dano causa internação ou morte por dano massivo, conforme a regra da Enfermaria; encontros anteriores mantêm sua versão.
 
 Com o bestiário habilitado, a criatura recebe o perfil e os ajustes do planejador descritos em [Bestiário](bestiario.md), congelados na abertura. O cálculo genérico de mediana é a base legada/alternativa, não uma ficha universal de todos os monstros. Não se reajusta a criatura durante o combate para forçar um resultado. Encontros anteriores conservam a versão registrada.
 
@@ -36,15 +36,15 @@ Inimigos seguem o mesmo limite de deslocamento, aproximam-se do personagem ativo
 
 ## Reações antes do dano
 
-Cada jogador dispõe de **uma reação por rodada**, compartilhada entre esquiva e barreira. Se o ataque acertar a defesa, houver Av para uma reação e a reação da rodada não tiver sido usada, o mestre anuncia o atacante, alvo, tipo, velocidade, Av e dano bruto, e pausa antes de alterar o HP. Apenas o alvo pode responder.
+Cada jogador dispõe de **uma reação, renovada no início do próprio turno**, compartilhada entre esquiva e barreira. Se o ataque acertar a defesa, houver uma reação elegível e ela estiver disponível, o mestre anuncia o atacante, alvo, tipo, velocidade, Av e dano bruto, e pausa antes de alterar o HP. Apenas o alvo pode responder.
 
 | Resposta | Custo | Efeito |
 |---|---|---|
-| `/reagir esquiva` | 1 Av de D | Rola outro d20 para o ataque e usa o pior resultado; evita dano se ele errar a defesa |
-| `/reagir barreira` | 1 Av de I e 100 mana | Absorve 100 + 100 × P de dano, além da redução por Vigor |
+| `/reagir esquiva` | 1 reação | Rola outro d20 para o ataque e usa o pior resultado; evita dano se ele errar a defesa |
+| `/reagir barreira` | 1 reação e 100 mana | Absorve 100 + 100 × P de dano, além da redução por Vigor |
 | `/reagir aceitar` | Nenhum recurso de reação | Recebe o ataque; Vigor e defesa principal continuam valendo |
 
-Defesa por velocidade: contra ataque acelerado, o atributo da reação precisa ser igual ou superior ao atributo de velocidade anunciado. Sem Av no ataque, a reação admite até um nível inferior. Uma reação impossível é recusada sem gasto; o jogador pode tentar outra opção ou aceitar. Se não existir Av disponível, faltar mana para a única opção ou a reação da rodada já tiver sido usada, o mestre aplica o dano automaticamente.
+Defesa por velocidade: contra ataque acelerado, o atributo da reação precisa ser igual ou superior ao atributo de velocidade anunciado. Sem Av no ataque, a reação admite até um nível inferior. Uma reação impossível é recusada sem gasto; o jogador pode tentar outra opção ou aceitar. Se faltar velocidade, mana para a única opção ou a reação já tiver sido usada, o mestre aplica o dano automaticamente.
 
 Ordem do dano: máximo de zero entre dano bruto menos Vigor (100 × V) menos barreira, e depois metade se o personagem estiver defendendo, arredondada para baixo. Não existe dano negativo ou cura por excesso de defesa. Uma barreira que gaste a última mana pode impedir o golpe, mas deixa o personagem inconsciente. Ao aceitar um ataque, a reação não é gasta; isso não concede uma segunda reação caso já tenha usado uma antes.
 
@@ -61,7 +61,7 @@ Uma reação pendente tem **3 minutos** para ser escolhida. Ao vencer o prazo, o
 | 4 | 3 | 5 | 2 | 3 |
 | 5 | 3 | 4 | 3 | 3 |
 
-Av D é compartilhado por ataques físicos acelerados e esquivas. Av I é compartilhado por feitiços acelerados e barreiras. O descanso começa quando os usos da reserva chegam a zero. Ao terminar, todos os usos daquela reserva retornam. Exemplo: o último Av de D=1 gasto na rodada 1 exige esperar as rodadas 2, 3 e 4 completas; volta na rodada 5. Os Avs são recursos do encontro e são reiniciados no começo de uma nova missão; HP e mana não são restaurados por isso.
+Av D é usado para ataques físicos acelerados. Av I é usado para feitiços acelerados. O descanso começa quando os usos da reserva chegam a zero. Ao terminar, todos os usos daquela reserva retornam. Exemplo: o último Av de D=1 gasto na rodada 1 exige esperar as rodadas 2, 3 e 4 completas; volta na rodada 5. Os Avs são recursos do encontro e são reiniciados no começo de uma nova missão; HP e mana não são restaurados por isso.
 
 O par D=2 com 2 usos/7 descansos e I=2 com 1 uso/5 descansos segue os exemplos das fontes. Os demais números são adaptações, e não há conversão de km/h nesta versão. As habilidades especiais de atributo 5 continuam sem implementação.
 
@@ -81,7 +81,7 @@ O invasor anuncia ataque contra Ana. Antes de perder HP, ela decide:
 Ana: /reagir esquiva
 ```
 
-Se a esquiva cumprir os requisitos, Ana consome Av e sua reação da rodada e o ataque usa o menor de dois dados. Ela evita o dano somente se esse resultado errar sua defesa. O mestre continua até a vez de Bruno. Se outro inimigo atacar Ana na mesma rodada, ela não terá uma segunda reação. `/status` mostra o estado atualizado.
+Se a esquiva cumprir os requisitos, Ana consome sua reação disponível e o ataque usa o menor de dois dados. Ela evita o dano somente se esse resultado errar sua defesa. O mestre continua até a vez de Bruno. Se outro inimigo atacar Ana antes do próximo turno dela, ela não terá uma segunda reação. `/status` mostra o estado atualizado.
 
 ## Persistência e validação
 
@@ -103,7 +103,7 @@ A prosa de combate usa resultados confirmados pelo motor. Proteções consumidas
 
 ## Engajamento
 
-Novos encontros têm engajamento automático a 2 m. Sair andando pode provocar um golpe físico automático que gasta a reação da rodada, compartilhada com esquiva/barreira, sem Av ou mana. `/acao desengajar` gasta a ação para proteger o movimento dessa vez. Deslocamentos de técnicas e deslocamentos forçados não provocam. [Regra completa e exemplos](engajamento.md).
+Novos encontros têm engajamento automático a 2 m. Sair andando pode provocar um golpe físico automático que gasta a reação disponível, compartilhada com esquiva/barreira, sem Av ou mana. `/acao desengajar` gasta a ação para proteger o movimento dessa vez. Deslocamentos de técnicas e deslocamentos forçados não provocam. [Regra completa e exemplos](engajamento.md).
 
 ## Críticos
 

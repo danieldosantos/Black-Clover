@@ -26,8 +26,8 @@ Administração, testes, backups e atualização conservadora.
 
 
 
-EDIÇÃO 28/11/2026 • ARQUIVOS PÚBLICOS E MARCADORES DE CONFIGURAÇÃO
-CLOVER / MANUAL TÉCNICO                                                                    EDIÇÃO 28/11/2026
+EDIÇÃO 21/12/2026 • ARQUIVOS PÚBLICOS E MARCADORES DE CONFIGURAÇÃO
+CLOVER / MANUAL TÉCNICO                                                                    EDIÇÃO 21/12/2026
 
 
 
@@ -45,7 +45,7 @@ serviços em execução.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                      1
-CLOVER / MANUAL TÉCNICO                                                                                             EDIÇÃO 28/11/2026
+CLOVER / MANUAL TÉCNICO                                                                                             EDIÇÃO 21/12/2026
 
 
 
@@ -118,140 +118,142 @@ Como usar este manual                                                           
 
   Instância recriada e comandos sem resposta . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
 
+  Participante recém-adicionado e mensagens carregando            . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+
   Grupos e identidade       . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
 
   Proteção de ingresso e banimentos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
 
   Exemplo de extensão em homologação            . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
 
-  Prova de recebimento sem publicar no grupo          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+  Prova de recebimento sem publicar no grupo          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
 
 
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                                                2
-CLOVER / MANUAL TÉCNICO                                                                                             EDIÇÃO 28/11/2026
+CLOVER / MANUAL TÉCNICO                                                                                             EDIÇÃO 21/12/2026
 
 
 
 
-07 — Variáveis e ativação dos serviços                                                                                            12
-  Onde configurar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+07 — Variáveis e ativação dos serviços                                                                                            13
+  Onde configurar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
 
-  Ativação gradual . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+  Ativação gradual . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
 
-  Provedores . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+  Provedores . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
 
-  Arcos privados     . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
-
-
-
-08 — Dashboard e administração da campanha                                                                                        13
-  Autenticação e rotas      . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
-
-  Consultar e executar são ações distintas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
-
-  Rotina diária    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
-
-  Moderação       . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+  Arcos privados     . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
 
 
 
-09 — Backup, restauração e mudança de servidor                                                                                    14
-  O que guardar      . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+08 — Dashboard e administração da campanha                                                                                        14
+  Autenticação e rotas      . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
 
-  Conferir o dump . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+  Consultar e executar são ações distintas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
 
-  Restaurar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+  Rotina diária    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
 
-
-
-10 — Atualizações e desenvolvimento                                                                                               15
-  Alterar a fonte correta    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
-
-  Banco e verificação após atualizar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
-
-  Testes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+  Moderação       . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
 
 
 
-11 — Diagnóstico por sintoma                                                                                                      16
-  Nenhuma resposta nos grupos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+09 — Backup, restauração e mudança de servidor                                                                                    15
+  O que guardar      . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
 
-  Existe resposta no banco, mas não no WhatsApp          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+  Conferir o dump . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
 
-  Dashboard com 401, 403 ou página sem dados           . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
-
-  Tipos de nó desconhecidos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
-
-  Narração falha ou análise de arco recusada       . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
-
-  Foto, descrição, remoção ou exclusão recusada . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+  Restaurar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
 
 
 
-12 — Documentação, publicação e manutenção dos PDFs                                                                               17
-  Dois documentos de públicos diferentes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+10 — Atualizações e desenvolvimento                                                                                               16
+  Alterar a fonte correta    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
 
-  Gerar os arquivos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+  Banco e verificação após atualizar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
 
-  Conferir e distribuir . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
-
-  Referências de infraestrutura . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
-
-  Alcance da validação desta revisão . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+  Testes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
 
 
 
-Apêndice — Referência administrativa da campanha                                                                                  18
-  Autoridade e limites . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+11 — Diagnóstico por sintoma                                                                                                      17
+  Nenhuma resposta nos grupos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
 
-  Preparar e encerrar sessões      . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+  Existe resposta no banco, mas não no WhatsApp          . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
 
-  Ingresso e provas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+  Dashboard com 401, 403 ou página sem dados           . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
 
-  Memória de ambientação . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+  Tipos de nó desconhecidos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
 
-  Exclusão com confirmação . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+  Narração falha ou análise de arco recusada       . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+
+  Foto, descrição, remoção ou exclusão recusada . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+
+
+
+12 — Documentação, publicação e manutenção dos PDFs                                                                               18
+  Dois documentos de públicos diferentes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+
+  Gerar os arquivos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+
+  Conferir e distribuir . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+
+  Referências de infraestrutura . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+
+  Alcance da validação desta revisão . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+
+
+
+Apêndice — Referência administrativa da campanha                                                                                  19
+  Autoridade e limites . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+
+  Preparar e encerrar sessões      . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+
+  Ingresso e provas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+
+  Memória de ambientação . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
 
 
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                                                3
-CLOVER / MANUAL TÉCNICO                                                                                           EDIÇÃO 28/11/2026
+CLOVER / MANUAL TÉCNICO                                                                                           EDIÇÃO 21/12/2026
 
 
 
 
-  Grupos e configurações . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+  Exclusão com confirmação . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
 
-  Evolução e MVP no painel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+  Grupos e configurações . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
 
-  Administração dos vínculos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+  Evolução e MVP no painel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
 
-  Configurar a igreja   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+  Administração dos vínculos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
 
-  Painel de economia do Reino . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+  Configurar a igreja   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
 
-  Casamentos no dashboard . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+  Painel de economia do Reino . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
 
-  Bestiário no painel   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+  Casamentos no dashboard . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
 
-  Central do Mestre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+  Bestiário no painel   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
 
-  DeepSeek local de reserva . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+  Central do Mestre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
 
-  Ligar e liberar o DeepSeek pelo painel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+  DeepSeek local de reserva . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+
+  Ligar e liberar o DeepSeek pelo painel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
 
 
 
-Apêndice — Inventário público de variáveis                                                                                      22
+Apêndice — Inventário público de variáveis                                                                                      23
 
 
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                                              4
-CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 28/11/2026
+CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 21/12/2026
 
 
 
@@ -296,7 +298,7 @@ credenciais da instalação atual.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                           5
-CLOVER / MANUAL TÉCNICO                                                                                    EDIÇÃO 28/11/2026
+CLOVER / MANUAL TÉCNICO                                                                                    EDIÇÃO 21/12/2026
 
 
 
@@ -364,7 +366,7 @@ privada do contexto de construção.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                                      6
-CLOVER / MANUAL TÉCNICO                                                                       EDIÇÃO 28/11/2026
+CLOVER / MANUAL TÉCNICO                                                                       EDIÇÃO 21/12/2026
 
 
 
@@ -429,7 +431,7 @@ coordenada, com backup e atualização das conexões.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                          7
-CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 28/11/2026
+CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 21/12/2026
 
 
 
@@ -475,7 +477,7 @@ independente.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            8
-CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 28/11/2026
+CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 21/12/2026
 
 
 
@@ -525,7 +527,7 @@ históricos ou credenciais em logs públicos.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            9
-CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 28/11/2026
+CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 21/12/2026
 
 
 
@@ -553,7 +555,7 @@ Exemplo de corpo para o endpoint /webhook/set/{instancia} da Evolution v2:
       "url": "http://node_red:1880/rpg/evolution",
       "webhookByEvents": false,
       "webhookBase64": false,
-      "events": ["MESSAGES_UPSERT"],
+      "events": ["MESSAGES_UPSERT", "GROUP_PARTICIPANTS_UPDATE"],
       "headers": {"x-webhook-secret": "SEU_SEGREDO_PRIVADO"}
     }
 }
@@ -585,18 +587,38 @@ privado).
 
 • UPSTREAM_WEBHOOK_HEADERS_JSON: cópia dos cabeçalhos seguros já existentes, usada pelo fluxo.
 
+Em instalações que compartilham a rede Docker com o runtime do ERP, o nome node_red pode resolver para
+mais de um contêiner. Use o nome exclusivo do contêiner do RPG — por exemplo,
+http://tuxtech-erp-node_red-1:1880/webhook/whatsapp — e preserve o cabeçalho seguro existente. Mantenha
+também o webhook global desabilitado (WEBHOOK_GLOBAL_ENABLED=false); ele não envia o cabeçalho autenticado
+
+
+
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                           10
+CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 21/12/2026
+
+
+
+
+e pode entregar eventos ao destino errado.
+
 No runtime privado, TUXTECH_ALLOW_PRIVATE_WEBHOOK=true libera a entrega vinda da rede Docker na proteção
 HTTP; o fluxo continua exigindo o segredo no cabeçalho. Recriar ou reconectar pelo painel do dashboard já
 reaplica o webhook automaticamente — o problema ocorre quando a instância é recriada por fora desse
 caminho. Depois de reaplicar, reenvie um comando de teste e confirme a nova linha em inbox.
 
+Participante recém-adicionado e mensagens carregando
+Mensagens de grupo no WhatsApp são cifradas por participante. Quem acabou de entrar ainda não recebeu a
+chave de remetente do número do bot e vê as primeiras respostas com o relógio de carregamento; o próprio
+bot também pode não decifrar a primeira mensagem do novato. A sincronização se completa em poucos
+minutos e, nesse intervalo, o comando do jogador pode ser reenviado. Não é atraso da fila, do webhook ou da
+outbox: confira sent=1 e o horário em outbox antes de atribuir o sintoma ao RPG.
 
-
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                           10
-CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 28/11/2026
-
-
-
+Para reduzir o impacto, mantenha GROUP_PARTICIPANTS_UPDATE entre os eventos do webhook dedicado. Ao
+receber a entrada de um participante em um dos canais do RPG, o fluxo consulta o grupo na Evolution,
+converte o LID em telefone e enfileira uma única mensagem privada de boas-vindas (event_id welcome:...),
+com os comandos básicos e o aviso de espera. A mensagem privada abre a conversa com o novo jogador; o
+envio obedece SEND_ENABLED.
 
 Grupos e identidade
 Crie os 11 grupos e adicione o número da Evolution. Informe IDs completos terminados em @g.us; nomes
@@ -631,6 +653,15 @@ O script cria backup e deve recusar versões incompatíveis. Execute primeiro em
 Para conservar o resultado ao recriar o serviço, distribua uma imagem derivada validada; o Compose
 fornecido aponta para a imagem de base, não inclui automaticamente essa modificação.
 
+
+
+
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                          11
+CLOVER / MANUAL TÉCNICO                                                                   EDIÇÃO 21/12/2026
+
+
+
+
 Prova de recebimento sem publicar no grupo
 Mantenha SEND_ENABLED=false. Confira se a rota existe, se requisições sem segredo são recusadas e se um
 evento autenticado da instância e grupo de testes chega ao processamento. Use um grupo isolado antes da
@@ -639,8 +670,8 @@ campanha. Uma instância conectada não comprova que webhook, fila e permissões
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                          11
-CLOVER / MANUAL TÉCNICO                                                                              EDIÇÃO 28/11/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                    12
+CLOVER / MANUAL TÉCNICO                                                                              EDIÇÃO 21/12/2026
 
 
 
@@ -687,8 +718,8 @@ nos grupos.
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                               12
-CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 28/11/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                               13
+CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 21/12/2026
 
 
 
@@ -734,8 +765,8 @@ necessárias no WhatsApp.
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                         13
-CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 28/11/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                         14
+CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 21/12/2026
 
 
 
@@ -789,8 +820,8 @@ volumes como forma de “corrigir” conexão: isso apaga o estado persistente.
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                           14
-CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 28/11/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                           15
+CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 21/12/2026
 
 
 
@@ -842,8 +873,8 @@ comprova permissões ou exibição em todos os clientes WhatsApp.
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                         15
-CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 28/11/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                         16
+CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 21/12/2026
 
 
 
@@ -887,8 +918,8 @@ confirmação da API e o estado final.
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                         16
-CLOVER / MANUAL TÉCNICO                                                                     EDIÇÃO 28/11/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                         17
+CLOVER / MANUAL TÉCNICO                                                                     EDIÇÃO 21/12/2026
 
 
 
@@ -949,8 +980,8 @@ WhatsApp, o QR e a entrega real dependem do operador e não são realizados ao g
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                        17
-CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 28/11/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                        18
+CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 21/12/2026
 
 
 
@@ -1012,8 +1043,8 @@ Mensagens já enviadas no WhatsApp, exportações e backups antigos não são ap
 desfazer. A permissão administrativa do número permanece. O administrador pode usar /delete mesmo sob
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                         18
-CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 28/11/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                         19
+CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 21/12/2026
 
 
 
@@ -1076,8 +1107,8 @@ falecimento aparecem ao desmarcar o filtro, com duração encerrada na data do �
 acompanha o painel, aproximadamente a cada dez segundos.
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            19
-CLOVER / MANUAL TÉCNICO                                                                       EDIÇÃO 28/11/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            20
+CLOVER / MANUAL TÉCNICO                                                                       EDIÇÃO 21/12/2026
 
 
 
@@ -1138,8 +1169,8 @@ reserva de envio de cinco minutos para evitar concorrência na mesma entrega.
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                        20
-CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 28/11/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                        21
+CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 21/12/2026
 
 
 
@@ -1162,14 +1193,14 @@ alteram a campanha, e seus tokens locais aparecem como agente local-admin.
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            21
-CLOVER / MANUAL TÉCNICO                                                                  EDIÇÃO 28/11/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            22
+CLOVER / MANUAL TÉCNICO                                                                  EDIÇÃO 21/12/2026
 
 
 
 
 Apêndice — Inventário público de variáveis
-O pacote desta revisão contém 203 nós. Os valores abaixo são os padrões do gerador público, não uma
+O pacote desta revisão contém 217 nós. Os valores abaixo são os padrões do gerador público, não uma
 exportação da campanha em execução. A instalação independente adota outros padrões iniciais para manter
 serviços opcionais desligados até a configuração.
 
@@ -1205,6 +1236,8 @@ serviços opcionais desligados até a configuração.
 
  EVOLUTION_API_KEY                     Configurar de forma privada
 
+ BANK_GROUP_JID                        Vazio; configurar se usado
+
  CHURCH_GROUP_JID                      Vazio; configurar se usado
 
  SHOP_GROUP_JID                        Vazio; configurar se usado
@@ -1225,26 +1258,28 @@ serviços opcionais desligados até a configuração.
 
  DUNGEON_HOURS                         10,14,16,20
 
+ DEMONIC_PORTALS_ENABLED               true
+
  DUNGEON_ENABLED                       false
 
  GRIMOIRE_GROUP_JID                    Vazio; configurar se usado
 
  ADVENTURE_GROUP_JID                   Vazio; configurar se usado
 
- ADMIN_JIDS                            Vazio; configurar se usado
-
- GEMINI_API_KEY                        Configurar de forma privada
 
 
 
-
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                   22
-CLOVER / MANUAL TÉCNICO                                              EDIÇÃO 28/11/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                   23
+CLOVER / MANUAL TÉCNICO                                              EDIÇÃO 21/12/2026
 
 
 
 
  Variável                              Padrão do pacote público
+
+ ADMIN_JIDS                            Vazio; configurar se usado
+
+ GEMINI_API_KEY                        Configurar de forma privada
 
  GEMINI_MODEL                          Vazio; configurar se usado
 
@@ -1297,5 +1332,5 @@ INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                  
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                               23
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                               24
 

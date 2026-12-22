@@ -140,8 +140,38 @@ def build():
         "msg.rpg={moderation,identityAliases,id:sha256(p.instance+':'+jid+':'+id),uid,jid,text,natural,menuNumber,menuRequest,retries:0,agent:"
     )
     assert filter_code != SNIPPETS['filter'] and 'menuRequest,retries' in filter_code
+    participant_route = "const eventName=String(p.event||'').toLowerCase().replace(/[_.-]/g,'');if(eventName==='groupparticipantsupdate'&&p.instance===cfg.EVOLUTION_INSTANCE){const reply=msg.req?{req:msg.req,res:msg.res,statusCode:200,payload:{status:'accepted'}}:null;return [null,reply,{payload:p}];}"
+    filter_code = filter_code.replace(
+        "if(p.instance!==cfg.EVOLUTION_INSTANCE||String(p.event||'').toLowerCase().replaceAll('_','.')!=='messages.upsert')return reject(200,'ignored');",
+        participant_route + "\nif(p.instance!==cfg.EVOLUTION_INSTANCE||String(p.event||'').toLowerCase().replaceAll('_','.')!=='messages.upsert')return reject(200,'ignored');"
+    )
+    assert participant_route in filter_code
     function('filter', 'Autenticar · grupos · remetente · comandos e botões', 520, 130,
-             hash_code + '\n' + MODERATION_CODE + '\n' + BUTTON_MENUS_CODE + '\n' + filter_code, [['read'], ['response-gate']])
+             hash_code + '\n' + MODERATION_CODE + '\n' + BUTTON_MENUS_CODE + '\n' + filter_code, [['read'], ['response-gate'], ['welcome-event']])
+    WELCOME_CODE = (SRC / 'participant-welcome.js').read_text().split("if (typeof module")[0]
+    function('welcome-event', 'Novo participante · consultar grupo na Evolution', 900, 520,
+             SNIPPETS['configuration'] + '\n' + WELCOME_CODE + '''
+const event=welcomeEvent(msg.payload,msg._rpgCfg);
+delete msg.payload;
+if(!event)return null;
+msg.welcomeEvent=event;
+msg.method='GET';
+msg.url=msg._rpgCfg.EVOLUTION_URL.replace(/\\/$/,'')+'/group/fetchAllGroups/'+encodeURIComponent(msg._rpgCfg.EVOLUTION_INSTANCE)+'?getParticipants=true';
+msg.headers={'apikey':msg._rpgCfg.EVOLUTION_API_KEY};
+msg.requestTimeout=5000;
+return msg;
+''', [['welcome-groups-http']])
+    http('welcome-groups-http', 'Evolution · participantes atuais do grupo', 1240, 520, [['welcome-targets']])
+    function('welcome-targets', 'Resolver LID em telefone · enfileirar boas-vindas', 1580, 520,
+             WELCOME_CODE + '''
+const rows=welcomeTargets(msg.welcomeEvent,msg.payload,msg._rpgCfg);
+delete msg.payload;delete msg.headers;delete msg.url;delete msg.welcomeEvent;
+if(!rows.length)return null;
+msg.query="INSERT INTO outbox(jid,body,agent,event_id) SELECT jid,body,'admin',event_id FROM jsonb_to_recordset($1::jsonb) AS t(jid text,body text,event_id text) ON CONFLICT DO NOTHING RETURNING id";
+msg.params=[JSON.stringify(rows)];
+return msg;
+''', [['welcome-pg']])
+    pg('welcome-pg', 'PostgreSQL · boas-vindas privadas na fila', 1920, 520, [[]])
     inject('webhook-recovery-clock', 'Conferir lacunas do webhook', 220, 420, [['webhook-recovery-request']], repeat='5')
     function('webhook-recovery-request', 'Consultar mensagens recentes da instância', 540, 420, SNIPPETS['configuration'] + r'''
 if(!cfg.EVOLUTION_URL||!cfg.EVOLUTION_INSTANCE||!cfg.EVOLUTION_API_KEY)return null;
@@ -173,10 +203,14 @@ const missing=new Set((msg.payload||[]).map(row=>row.candidate));
 const events=msg.recovered.filter(event=>missing.has(event.id)).map(({data,event,instance})=>({rpgInternal:true,payload:{data,event,instance}}));
 return events.length?[events]:null;
 ''', [['filter']])
+    function('expedition-queue', 'Ordenar ações por atividade', 805, 260,
+             (SRC / 'expedition-queue.js').read_text().split("if (typeof module")[0]
+             + '\nreturn expeditionQueue(msg, context, flow, env);', [['read'], ['response-gate']])
     function('read', 'Consultar ficha, encontro e histórico', 820, 130, SNIPPETS['configuration'] + "\nmsg._rpgCfg.DEMONIC_PORTALS_ENABLED=String(env.get('DEMONIC_PORTALS_ENABLED')??'');\n" + SNIPPETS['read'], [['read-pg']])
     pg('read-pg', 'PostgreSQL · ler estado e dedup', 1100, 130, [['route']])
-    function('route', 'Rotear função do agente', 1350, 130, SNIPPETS['route'], [['rules-fichas'], ['rules-mestre'], ['rules-quests'], ['rules-carreira'], ['response-gate']])
+    function('route', 'Rotear função do agente', 1350, 130, SNIPPETS['route'].replace('req:msg.req', 'expeditionQueueSlots:msg.expeditionQueueSlots,req:msg.req'), [['rules-fichas'], ['rules-mestre'], ['rules-quests'], ['rules-carreira'], ['response-gate']])
     common = hash_code + '\n' + MODERATION_CODE + '\n' + PUNISHMENTS_CODE + '\n' + 'const CATALOG=' + json.dumps(CATALOG, ensure_ascii=False, separators=(',', ':')) + ';\n' + HOLIDAY_REWARDS_CODE + '\n' + MEDICAL_CODE + '\n' + DUNGEON_CODE + '\n' + CONTINUITY_CODE + '\n' + STORY_CODE + '\n' + DELETION_CODE + '\n' + PAYROLL_CODE + '\n' + PROFESSIONS_CODE + '\n' + ITEMS_CODE + '\n' + SPIRITS_CODE + '\n' + RELATIONSHIPS_CODE + '\n' + TRADING_CODE + '\n' + CREATURE_TACTICS_CODE + '\n' + BESTIARY_CODE + '\n' + SPECIALIZATIONS_CODE + '\n' + SPECIALIZATION_TACTICS_CODE + '\n' + GUIDANCE_CODE + '\n' + TECHNIQUE_CONDITION_SOURCES_CODE + '\n' + BATTLE_CONDITIONS_CODE + '\n' + TURN_NOTIFICATIONS_CODE + '\n' + ENEMY_VOICES_CODE + '\n' + DEVIL_CONTRACTS_CODE + '\n' + GRIMOIRE_BONUSES_CODE + '\n' + SURPRISE_CODE + '\n' + ENGAGEMENT_CODE + '\n' + COMBAT_NARRATION_CODE + '\n' + PRESENTATION_CODE + '\n' + PROFILE_CODE + '\n' + TRAINING_CODE + '\n' + FESTIVAL_CODE + '\n' + ARENA_CODE + '\n' + OBJECTIVES_CODE + '\n' + OFFICIAL_NPC_CODE + '\n' + KI_CONTROL_CODE + '\n' + NPC_CODE + '\n' + AWAKENINGS_CODE + '\n' + MANA_CONTROL_CODE + '\n' + FAMILIES_CODE + '\n' + COMBINATIONS_CODE + '\n' + QUEST_BOARD_CODE + '\n' + QUEST_SELECTION_CODE + '\n' + BUTTON_MENUS_CODE + '\n' + CHOICE_MENUS_CODE + '\n' + CODE + '\nconst RPG=createRules(CATALOG);\n'
+    common = (SRC / 'realm-ranking.js').read_text().split("if(typeof module")[0] + '\n' + common
     common = (SRC / 'mega.js').read_text().split("if(typeof module")[0] + '\n' + common
     common = (SRC / 'alignment.js').read_text().split("if(typeof module")[0] + '\n' + common
     common = (SRC / 'bank.js').read_text().split("if(typeof module")[0] + '\n' + common
@@ -197,8 +231,8 @@ return events.length?[events]:null;
                  '(msg.rpg.result.suppressDelivery?\'\':msg.rpg.result.interactive?encodeInteractiveReply(msg.rpg.result.interactive):msg.rpg.result.reply),msg.rpg.agent'
              ), [['commit-pg']])
     pg('commit-pg', 'PostgreSQL · commit, histórico e outbox', 2380, 180, [['committed']])
-    function('committed', 'Conflito? reler · duplicado? ignorar', 2680, 180, SNIPPETS['committed'], [['read'], ['response-gate']])
-    function('response-gate', 'Responder somente ao HTTP original', 2360, 350, 'return msg.res ? msg : null;', [['response']])
+    function('committed', 'Conflito? reler · duplicado? ignorar', 2680, 180, SNIPPETS['committed'].replace('req:msg.req', 'expeditionQueueSlots:msg.expeditionQueueSlots,req:msg.req'), [['read'], ['response-gate']])
+    function('response-gate', 'Responder somente ao HTTP original', 2360, 350, "return [msg.res ? msg : null, msg.expeditionQueueSlots ? {expeditionQueueSlots:msg.expeditionQueueSlots,expeditionQueueFinished:true} : null];", [['response'], ['expedition-queue']])
     add('response', 'http response', 'HTTP · confirmação de recebimento', 2670, 350, [], statusCode='', headers={})
 
     inject('festival-clock','Calendário do Reino · verificar eventos a cada minuto',270,2480,[['festival-tick']],repeat='60',once=True)
@@ -264,12 +298,23 @@ return events.length?[events]:null;
     add('agents-title', 'comment', '2 · Agentes de IA visíveis → Gemini / Groq → Evolution', 620, 630, info='A IA apresenta o registro, sem alterar regras ou recursos. Dados já foram confirmados antes desta etapa. Entrega com fila, lease, limite de tentativas e ordem por grupo.')
     inject('poll', 'Entregar fila · a cada 1 s', 220, 750, [['claim']], repeat='1')
     function('claim', 'Retirar próximo envio da fila', 530, 750, SNIPPETS['configuration'] + '\n' + SNIPPETS['claim'], [['claim-pg']])
-    pg('claim-pg', 'PostgreSQL · reservar saída', 820, 750, [['story-context-start']])
+    deadline_code = (SRC / 'delivery-deadline.js').read_text().split("if (typeof module")[0]
+    pg('claim-pg', 'PostgreSQL · reservar saída', 820, 750, [['delivery-deadline']])
+    function('delivery-deadline', 'Prazo de 4,5 s para preparar resposta', 843, 860,
+             deadline_code + "\nreturn [startDeliveryDeadline(msg,flow,setTimeout,fallback=>node.send([null,fallback])),null];",
+             [['story-context-start'], ['delivery']])
     delivery_code = SNIPPETS['delivery'].replace(
         "if(['weekly','medical','admin','payroll','spirit','marriage','arena'].includes(job.agent))return [null,null,null,null,null,msg];",
-        "if(isInteractiveReply(job.body))return [null,null,null,null,null,null,msg];if(['weekly','medical','admin','payroll','spirit','marriage','arena'].includes(job.agent))return [null,null,null,null,null,msg];"
+        "if(isInteractiveReply(job.body)||msg.deliveryDeadlineFallback||(!job.story_ref&&['weekly','medical','admin','payroll','spirit','marriage','arena'].includes(job.agent)&&!job.event_id?.startsWith('continuity:')))return [null,null,null,null,null,null,msg];if(['weekly','medical','admin','payroll','spirit','marriage','arena'].includes(job.agent))return [null,null,null,null,null,msg];"
     )
-    assert delivery_code != SNIPPETS['delivery']
+    delivery_code = delivery_code.replace(
+        "if(![cfg.PUNISHMENT_GROUP_JID,",
+        "const directWelcome=job.agent==='admin'&&String(job.event_id||'').startsWith('welcome:')&&/^\\d{8,15}@s\\.whatsapp\\.net$/.test(job.jid);if((!directWelcome&&![cfg.PUNISHMENT_GROUP_JID,"
+    ).replace(
+        "cfg.INFIRMARY_GROUP_JID].includes(job.jid)||!cfg.EVOLUTION_INSTANCE||!cfg.EVOLUTION_API_KEY){",
+        "cfg.INFIRMARY_GROUP_JID].includes(job.jid))||!cfg.EVOLUTION_INSTANCE||!cfg.EVOLUTION_API_KEY){"
+    )
+    assert delivery_code != SNIPPETS['delivery'] and 'directWelcome' in delivery_code
     function('delivery', 'Escolher agente responsável', 1090, 750, COMBAT_NARRATION_CODE + '\n' + BUTTON_MENUS_CODE + '\n' + delivery_code,
              [['agent-fichas'], ['agent-mestre'], ['agent-quests'], ['agent-carreira'], ['nack'], ['cache'], ['send']])
     roles = [('fichas', 'Agente · Fichas e Grimórios', 'Você orienta a criação e o desenvolvimento de personagens de Black Clover. Explique o próximo passo a partir da ficha confirmada.'),
@@ -278,16 +323,16 @@ return events.length?[events]:null;
              ('carreira', 'Agente · Carreira e Arcano', 'Você orienta a carreira dos Cavaleiros Mágicos. Distinga nível, patente, cargo e estágio arcano conforme o registro confirmado.')]
     for i, (domain, title, role) in enumerate(roles):
         function('agent-' + domain, title, 1420, 650 + i*85, 'const ROLE=' + json.dumps(role, ensure_ascii=False) + ';\n' + SNIPPETS['agentBase'], [['provider']])
-    function('provider', 'Selecionar modelo · fallback automático', 1790, 750, SNIPPETS['provider'], [['gemini'], ['groq'], ['cache'], ['mistral'], ['ollama']])
+    function('provider', 'Selecionar modelo · fallback automático', 1790, 750, SNIPPETS['provider'].replace('d.narrationDeadline ??= Date.now()', 'd.narrationDeadline ??= msg.deliveryDeadlineAt ?? Date.now()'), [['gemini'], ['groq'], ['cache'], ['mistral'], ['ollama']])
     http('gemini', 'Gemini · gerar resposta do agente', 2110, 690, [['parsed']])
     http('groq', 'Groq · gerar resposta / alternativa', 2110, 810, [['parsed']])
     http('mistral', 'Mistral · terceira alternativa', 2110, 925, [['parsed']])
     http('ollama', 'DeepSeek local · última alternativa', 2110, 1010, [['parsed']])
     function('parsed', 'Resposta válida? tentar próximo provedor', 2450, 750, (SRC / 'ai-metrics.js').read_text().split("if(typeof module")[0]+'\n'+COMBAT_NARRATION_CODE+'\n'+(SRC / 'story-plan.js').read_text().split("if(typeof module")[0]+'\n'+SNIPPETS['parsed'], [['cache'], ['provider'], ['operations-store']])
-    function('cache', 'Guardar narrativa antes do envio', 1450, 1060, SNIPPETS['configuration'] + '\n' + SNIPPETS['cache'], [['cache-pg']])
+    function('cache', 'Guardar narrativa antes do envio', 1450, 1060, SNIPPETS['configuration'] + '\nif(msg.deliveryDeadlineKey&&!flow.get(msg.deliveryDeadlineKey))return null;\n' + SNIPPETS['cache'], [['cache-pg']])
     pg('cache-pg', 'PostgreSQL · cache da narrativa', 1760, 1060, [['send']])
     function('send', 'Montar resposta com registro confirmado', 2080, 1060,
-             COMBAT_NARRATION_CODE + '\n' + (SRC / 'message-layout.js').read_text().split('if(typeof module')[0] + '\n' + BUTTON_MENUS_CODE + '\n' + SNIPPETS['send'].replace(
+             deadline_code + '\nif(!finishDeliveryDeadline(msg,flow))return null;\n' + COMBAT_NARRATION_CODE + '\n' + (SRC / 'message-layout.js').read_text().split('if(typeof module')[0] + '\n' + BUTTON_MENUS_CODE + '\n' + SNIPPETS['send'].replace(
                  "d.stage='evolution';msg.method='POST';msg.url=cfg.EVOLUTION_URL.replace(/\\/$/,'')+'/message/sendText/'+encodeURIComponent(cfg.EVOLUTION_INSTANCE);",
                  "const interactive=decodeInteractiveReply(d.job.body);d.stage='evolution';msg.method='POST';msg.url=cfg.EVOLUTION_URL.replace(/\\/$/,'')+(interactive?'/message/sendButtons/':'/message/sendText/')+encodeURIComponent(cfg.EVOLUTION_INSTANCE);"
              ).replace(
@@ -299,7 +344,7 @@ return events.length?[events]:null;
     function('ack', 'Marcar entregue', 2130, 1200, SNIPPETS['configuration'] + '\n' + SNIPPETS['ack'], [['ack-pg']])
     pg('ack-pg', 'PostgreSQL · entregue', 2420, 1200, [['delivered']])
     function('delivered', 'Entrega concluída', 2690, 1200, SNIPPETS['safeStatus'], [[]])
-    function('nack', 'Falha · reagendar com espera crescente', 1500, 1320, SNIPPETS['configuration'] + '\n' + SNIPPETS['nack'], [['nack-pg']])
+    function('nack', 'Falha · reagendar com espera crescente', 1500, 1320, SNIPPETS['configuration'] + '\n' + deadline_code + '\nif(!finishDeliveryDeadline(msg,flow))return null;\n' + SNIPPETS['nack'], [['nack-pg']])
     pg('nack-pg', 'PostgreSQL · nova tentativa / até 8', 1860, 1320, [['retry-status']])
     function('retry-status', 'Entrega reagendada', 2170, 1320, "node.status({fill:'yellow',shape:'ring',text:'reagendado'});return null;", [[]])
     function('story-context-start', 'Contexto do mestre · consultar Redis', 1020, 940,
@@ -365,7 +410,7 @@ return events.length?[events]:null;
     function('continuity-tick','Políticas aceitas · sem ações automáticas',650,4900,SNIPPETS['configuration']+"\nmsg.rpg={id:'continuity-clock:'+Math.floor(Date.now()/60000),uid:'__clock__',jid:msg._rpgCfg.ADVENTURE_GROUP_JID,text:'/_continuity_tick',agent:'admin',system:'continuity',retries:0};return msg;",[['read']])
     from build_continuity import instrument
     add('catch', 'catch', 'Erros · sem dados sensíveis', 240, 1440, [['error']], scope=[n['id'] for n in nodes if n.get('type') in ('function', 'postgresql', 'http request')], uncaught=False)
-    function('error', 'Preservar evento · fallback ou nova tentativa', 660, 1440, (SRC / 'ai-metrics.js').read_text().split("if(typeof module")[0]+'\n'+SNIPPETS['error'], [['response-gate'], ['provider'], ['nack'], ['operations-store'], ['local-model-error']])
+    function('error', 'Preservar evento · fallback ou nova tentativa', 660, 1440, (SRC / 'ai-metrics.js').read_text().split("if(typeof module")[0]+'\n'+SNIPPETS['error'].replace('if(msg.rpgDelivery){', "if(msg.rpgDelivery?.stage==='cache'&&msg.deliveryDeadlineKey)return null;if(msg.rpgDelivery){").replace('req:msg.req', 'expeditionQueueSlots:msg.expeditionQueueSlots,req:msg.req'), [['response-gate'], ['provider'], ['nack'], ['operations-store'], ['local-model-error']])
     add('notes', 'comment', 'Configuração: abra as propriedades desta aba → Variáveis de ambiente', 740, 1540,
         info='Preencha os dois JIDs, ADMIN_JIDS, as chaves e modelos de IA. SEND_ENABLED=false evita envios durante a configuração. DATABASE_URL, Evolution e webhook podem ser preenchidos pelo gerador local. Use o novo flow completo e remova a antiga ramificação que chamava rpg-master. O flow não usa a porta 8091.')
     instrument(ROOT,nodes,add,function,pg,inject,nid)

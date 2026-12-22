@@ -78,7 +78,7 @@ BEGIN
   meta='{}';category=CASE WHEN prev IS NULL THEN 'opening_balance' ELSE 'adjustment' END;
   SELECT COALESCE(jsonb_agg(value ORDER BY (value->>'sequence')::bigint),'[]'),COALESCE(sum((value->>'amount')::bigint),0) INTO reward_rows,reward_total FROM jsonb_array_elements(COALESCE(c->'reward_receipts','[]')) WHERE prev IS NOT NULL AND (value->>'sequence')::bigint>COALESCE((prev->>'reward_sequence')::bigint,0);
   IF jsonb_array_length(reward_rows)>0 THEN
-   IF reward_total<>delta OR delta<=0 OR EXISTS(SELECT 1 FROM jsonb_array_elements(reward_rows)r WHERE (r->>'amount')::bigint<=0 OR r->>'kind' NOT IN('adventure_reward','dungeon_reward') OR COALESCE(r->>'activity_id','')='') OR (SELECT count(DISTINCT r->>'sequence') FROM jsonb_array_elements(reward_rows)r)<>jsonb_array_length(reward_rows) OR (SELECT count(DISTINCT r->>'kind') FROM jsonb_array_elements(reward_rows)r)<>1 THEN RAISE EXCEPTION 'Recibo de recompensa incompatível com a variação de ouro';END IF;
+   IF reward_total<>delta OR delta<=0 OR EXISTS(SELECT 1 FROM jsonb_array_elements(reward_rows)r WHERE (r->>'amount')::bigint<=0 OR r->>'kind' NOT IN('adventure_reward','dungeon_reward','realm_ranking_reward') OR COALESCE(r->>'activity_id','')='') OR (SELECT count(DISTINCT r->>'sequence') FROM jsonb_array_elements(reward_rows)r)<>jsonb_array_length(reward_rows) OR (SELECT count(DISTINCT r->>'kind') FROM jsonb_array_elements(reward_rows)r)<>1 THEN RAISE EXCEPTION 'Recibo de recompensa incompatível com a variação de ouro';END IF;
    category=reward_rows->0->>'kind';meta=jsonb_build_object('receipts',reward_rows,'activity_id',reward_rows->0->>'activity_id','source',reward_rows->0->>'source');
    PERFORM rpg_economy_move('issuance','player:'||uid,delta,category,uid,c->>'name',meta);CONTINUE;
   END IF;
@@ -107,7 +107,7 @@ BEGIN
   END IF;
  END LOOP;
 END $$;
-CREATE OR REPLACE FUNCTION rpg_economy_state() RETURNS TRIGGER LANGUAGE plpgsql AS $$ BEGIN PERFORM rpg_economy_reconcile(OLD.body::jsonb,NEW.body::jsonb);RETURN NEW;END $$;
+CREATE OR REPLACE FUNCTION rpg_economy_state() RETURNS TRIGGER LANGUAGE plpgsql AS $$ BEGIN PERFORM rpg_economy_reconcile(OLD.body_parsed,NEW.body_parsed);RETURN NEW;END $$;
 DROP TRIGGER IF EXISTS rpg_economy_state ON state;
 CREATE TRIGGER rpg_economy_state AFTER UPDATE OF body ON state FOR EACH ROW EXECUTE FUNCTION rpg_economy_state();
 DO $$ BEGIN IF NOT(SELECT initialized FROM kingdom_treasury WHERE id=1) THEN PERFORM rpg_economy_reconcile('{"chars":{}}', (SELECT body::jsonb FROM state WHERE id=1));UPDATE kingdom_treasury SET initialized=true WHERE id=1;END IF;END $$;

@@ -2029,7 +2029,7 @@
     99
   ],
   "HELP": "🍀 Black Clover RPG — guia dos canais\nEnvie um comando por mensagem. /ajuda mostra os comandos do grupo atual; /passos orienta sua próxima etapa; /canais mostra os destinos configurados; /regras resume as regras da campanha.\n\nFichas e Esquadrões: /criar Nome | masculino | Fogo | P I M; também aceita feminino. Sem Fogo, sorteia outra magia. Depois: /historia texto, /perfil, /esquadroes e /esquadrao identificador. Treino: /treinar P descrição de 40 caracteres, uma hora; /treino acompanha. Equipar e desequipar são feitos aqui.\nPáginas do Grimório: /especializacoes; /especializar destruicao (exemplo); /grimorio; /tecnica G12; /batizar G12 | Nome (se aprendido); /aprender. Use os IDs reais da sua escola. Cura exige Recuperação.\nAventuras e Quests: /quests; /quest Q01; cada jogador /entrar; admin /iniciar-quest Q01. /start aqui mostra ajuda, não entra em missão.\nMasmorras: /masmorra; /start só confirma durante os cinco minutos de inscrição de um portal aberto. Siga a fase de exploração antes do combate.\nCombate: /status mostra rodada e vez. /grimorio e /tecnica ID podem ser consultados no encontro. Na sua vez: uma ação, movimento opcional e /fim sozinho. /usar ID 1 ataca o alvo; /usar ID eu protege ou cura se a técnica permitir. /cena texto registra fala sem executar efeitos. Só o alvo solicitado usa /reagir esquiva (ou esquivar), barreira ou aceitar.\nMercado: /loja, /item I02, /comprar I02 1, /vender I02 1, /trocas, /trocar Nome | I02 1 | ouro 100, /enviar-ouro Nome | 100. Itens por ouro: 10%; presentes ou ofertas só de ouro: 5%, descontados do valor. Troca só de itens é isenta.\nIgreja: /relacao; /casamento; /casar Nome | ouro ou diamante. Exige 500 pontos. Quem pede paga no aceite: 1.000 ou 2.500 ouros. Só o destinatário usa /aceitar-casamento ID.\nArena: /desafiar Nome; adversário /aceitar-duelo ID em cinco minutos. Taxa de 25 ouros do desafiante no aceite. /rank-arena, /arena-perfil e /duelo ID. Nunca causa morte; pode causar internação. Resultado com vencedor é anunciado no Boletim.\nBoletim e Enfermaria recebem avisos automáticos e não processam comandos de jogadores. Internados têm comandos ignorados até a alta. Comandos administrativos exigem o administrador definido no RPG; ser admin do WhatsApp não concede essa função.\nAfinidade: /afinidade consulta o perfil do atributo; /afinidade usar ALVO em combate novo, uma ativação por encontro. /magia Nome mostra a regra de cada atributo.\nCombinações: /combinacoes; /combinar C00 a2 1 na sua vez; parceiro /aceitar-combinacao ID na vez dele. Cada participante paga 100 mana e uma ação; uma participação por encontro novo. /cancelar-combinacao ID interrompe sem devolver preparação. Não disponível na Arena 1×1.\nTáticas de criaturas em combates novos: /ameacas; /zonas; /interagir nucleo N ou /interagir foco N (ação, alcance 2 m).",
-  "RULES": "🍀 Regras atuais da campanha — adaptações para RPG\nAs probabilidades, números, especializações e rotinas abaixo são regras desta campanha, não tabelas oficiais do anime ou mangá. Encontros antigos conservam a versão registrada ao iniciar.\n\nCRIAÇÃO E MAGIA\nTodos começam no nível 1. Informe nome, masculino ou feminino e três atributos diferentes entre F D V P I M; os escolhidos começam em 1, os demais em 0. HP inicial 750; mana 850 + 100 × M. Escolha uma das 18 elementais de /elementos ou omita a magia para sortear uma das outras 72. As 10.800 combinações são temáticas. Grimório aleatório: 3 folhas 97,99%; 4 folhas 2%; 5 folhas 0,01%. Repetir /criar não refaz sorteios; raridade não concede poderes automáticos.\nEscolha a especialização antes de novas aventuras e inscrições: Destruição, Proteção, Controle, Mobilidade ou Recuperação. São três técnicas iniciais próprias; escolhas nos níveis 5,10,20,35,50,65,80,100, até onze técnicas aprendidas. Cura de grimório exige Recuperação principal. A partir do marco 35, até duas escolhas podem ser de uma única escola secundária, sem cura. /grimorio e /tecnica ID mostram as regras da sua ficha. Batizar muda só o nome. O atributo não concede efeitos livres além das técnicas implementadas.\n\nTURNO E ATAQUES\nIniciativa: Destreza, depois Inteligência; empate sorteado e salvo. Uma ação principal e um movimento de até 6 + 2D metros, antes ou depois da ação. /mover indica posição absoluta; mapa linear de -30 a 30 m. /fim encerra a vez e deve ser enviado sozinho. /cena não executa ataques.\nAtaque físico: d20 + F + treinamento; mágico: d20 + P + treinamento. Defesas: 10 + D + treinamento (física), 10 + I + treinamento (mágica), com bônus e efeitos previstos. Treinamento +2 no NV1–20, +3 no 21–40, +4 no 41–60, +5 no 61–80, +6 no 81–100. Igualar acerta; 1 natural erra; 20 natural acerta sem multiplicar dano.\nNo NV1, sem equipamento: golpe físico 150 + 100F, sem mana, alcance 2 m; projétil comum 200 + 100P, custo 100 mana, alcance 20 m. Básicos causam metade do dano de referência; mágico básico custa 25 mana e não recebe aprimoramento do projétil. Técnicas avançadas têm valores próprios. Mana, recarga e Av gastos não voltam por erro no dado.\nSó o alvo solicitado pode reagir: /reagir esquiva (também esquivar), barreira ou aceitar. Uma reação por rodada; exige Av, atributos e recursos indicados. Esquiva usa o pior de dois d20 no mesmo ataque; barreira custa 100 mana e absorve 100 + 100P. Aceitar não gasta reação. Defender reduz à metade o dano após Vigor (100V), barreira e proteção. Dano nunca fica negativo. Mana zero não incapacita nem retira do encontro: permite ataques físicos, defesa, movimento e itens sem custo de mana. Magias e barreiras exigem seu custo. Em Aventuras/Masmorras, /acao-bonus P02 recupera até 100 mana na própria vez.\n\nDANO E ENFERMARIA\nEm combates clínicos, golpe letal só causa morte por dano efetivo maior ou igual a HP atual + HP máximo. Outras quedas por dano a zero HP internam por 24h; 48h se o golpe efetivo atingir 75% do HP máximo ou o excesso alcançar 25% do máximo. Não letal nunca mata. Arena e demonstrações não letais de festival impedem morte mesmo por dano massivo. Cura não antecipa alta; internados têm comandos ignorados em todos os grupos. Alta restaura HP e mana. Fora de atividades e sem bloqueio clínico, /descansar recupera HP e mana até quatro vezes por jogador/dia, com renovação à meia-noite de São Paulo. Pedidos bloqueados ou com recursos completos não gastam uso. /ficha e /perfil mostram a cota.\n\nEVOLUÇÃO E RECOMPENSAS\nNível de personagem, patente, cargo, estágio mágico (9 a 0) e condição arcana são progressões distintas. Arcano não tem uma sequência própria de níveis. /perfil mostra valores atuais e requisitos restantes. Próximo nível exige nível atual × 3 XP de missão; máximo 100. Cada nível soma 25 HP máximo; marcos de dano/mana e créditos seguem a progressão. Patentes precisam de méritos e prova validada; cargos exigem nomeação e vaga.\nTreino de atributo: até dois inícios por dia de São Paulo, sequenciais, uma hora cada; só ao concluir dá 1 XP no atributo. Custos para subir de 0 a 5: 3,5,10,15,25 XP. Dois treinos não dão dois pontos de atributo. Durante treino, apenas /treino, /perfil, /nivel e /ficha em Fichas ficam disponíveis ao jogador.\nQuests exigem esquadrão aprovado e requisitos do contrato; equipes mistas são permitidas. Fama e méritos coletivos são divididos pela participação inicial; estrelas previstas são coletivas por esquadrão elegível, sem redistribuir cotas perdidas por fuga. Consulte /quest ID antes de participar. Quests e missões renovadas não têm cota diária por jogador ou esquadrão: cada edição é premiada uma vez, e novas edições ficam disponíveis após a conclusão. Matérias-primas de atividades também não têm cota diária. Festivais têm orçamento e recompensas próprios. Duelos não dão XP, ouro, méritos, fama ou estrelas; têm ranking próprio.\n\nECONOMIA E CANAIS\nSalários de personagens vivos em esquadrão aprovado: diariamente às 12h de São Paulo, conforme patente ou cargo aplicável. Mercado: compras, vendas e trocas; preparar equipamentos é em Fichas. Item por ouro recolhe 10%; presente ou oferta só de ouro recolhe 5%, descontados do valor e arredondados para cima; só itens é isento. Taxas vão ao Tesouro. Arena cobra 25 ouros do desafiante no aceite, sem reembolso após iniciar. Casamento exige 500 pontos e cobra 1.000 ouros (ouro) ou 2.500 (diamante com gala) no aceite. Casados juntos e ativos no mesmo encontro têm +2 no acerto, sem bônus conjugal na Arena.\nNão participe de atividades incompatíveis simultaneamente. /ajuda é específica do canal; /passos orienta a etapa atual; /canais mostra os destinos. /start confirma inscrição apenas em portal de Masmorras; para quests, /entrar e início pelo administrador. IA narra fatos confirmados; história, nomes de técnicas e mensagens livres não criam poderes, itens ou cargos.\n\nAFINIDADES DOS ATRIBUTOS\nTodos os 90 atributos jogáveis possuem um dos dez perfis táticos explícitos; as 10.800 variantes herdam o perfil base. /afinidade consulta e /afinidade usar ALVO ativa uma vez por personagem em combate novo, consumindo uma ação e a mana indicada. Custos, alvos, duração, resistência e não acúmulo são os do perfil. As 14 referências especiais continuam bloqueadas por suas regras. Encontros antigos mantêm suas regras. Afinidades não concedem cura de HP, técnicas adicionais, folhas, espíritos nem condição arcana.\n\nMAGIAS COMBINADAS\nQuatro receitas aprovadas: C00 geral, C01 Fogo/Vento, C02 Água/Raio e C03 Terra/Plantas. Preparador paga 100 mana e uma ação; parceiro confirma na própria vez e paga 100 mana e uma ação. Uma participação por personagem/encontro novo; até fim da rodada seguinte. Dano ao HP ou deslocamento do preparador interrompe; ação/mana preparadas não voltam. Somente efeitos e fórmulas do catálogo, com alvo, alcance e proteções normais. Arena 1×1 não permite. /combinacoes mostra o procedimento e registros.\nControle de mana: /controle. Pele NV10 e Zona NV60 exigem treinos e prova validada; não dependem de cargo. Efeitos, custos e duração somente conforme o motor; sem ações extras ou imunidade automática. Novos encontros apenas.",
+  "RULES": "🍀 Regras atuais da campanha — adaptações para RPG\nAs probabilidades, números, especializações e rotinas abaixo são regras desta campanha, não tabelas oficiais do anime ou mangá. Encontros antigos conservam a versão registrada ao iniciar.\n\nCRIAÇÃO E MAGIA\nTodos começam no nível 1. Informe nome, masculino ou feminino e três atributos diferentes entre F D V P I M; os escolhidos começam em 1, os demais em 0. HP inicial 750; mana 850 + 100 × M. Escolha uma das 18 elementais de /elementos ou omita a magia para sortear uma das outras 72. As 10.800 combinações são temáticas. Grimório aleatório: 3 folhas 97,99%; 4 folhas 2%; 5 folhas 0,01%. Repetir /criar não refaz sorteios; raridade não concede poderes automáticos.\nEscolha a especialização antes de novas aventuras e inscrições: Destruição, Proteção, Controle, Mobilidade ou Recuperação. São três técnicas iniciais próprias; escolhas nos níveis 5,10,20,35,50,65,80,100, até onze técnicas aprendidas. Cura de grimório exige Recuperação principal. A partir do marco 35, até duas escolhas podem ser de uma única escola secundária, sem cura. /grimorio e /tecnica ID mostram as regras da sua ficha. Batizar muda só o nome. O atributo não concede efeitos livres além das técnicas implementadas.\n\nTURNO E ATAQUES\nIniciativa em combate PvE: d20 + Destreza + Inteligência para cada jogador e inimigo; maior total primeiro, empate sorteado. A ordem é salva até o fim do encontro ou da sala. Uma ação principal e um movimento de até 6 + 2D metros, antes ou depois da ação. /mover indica posição absoluta; mapa linear de -30 a 30 m. /fim encerra a vez e deve ser enviado sozinho. /cena não executa ataques.\nAtaque físico: d20 + F + treinamento; mágico: d20 + P + treinamento. Defesas: 10 + D + treinamento (física), 10 + I + treinamento (mágica), com bônus e efeitos previstos. Treinamento +2 no NV1–20, +3 no 21–40, +4 no 41–60, +5 no 61–80, +6 no 81–100. Igualar acerta; 1 natural erra; 20 natural acerta sem multiplicar dano.\nNo NV1, sem equipamento: golpe físico 150 + 100F, sem mana, alcance 2 m; projétil comum 200 + 100P, custo 100 mana, alcance 20 m. Básicos causam metade do dano de referência; mágico básico custa 25 mana e não recebe aprimoramento do projétil. Técnicas avançadas têm valores próprios. Mana, recarga e Av gastos não voltam por erro no dado.\nSó o alvo solicitado pode reagir: /reagir esquiva (também esquivar), barreira ou aceitar. Uma reação compartilhada, renovada no início do próprio turno; exige os atributos e recursos indicados. Esquiva e barreira preservam os Av. Esquiva usa o pior de dois d20 no mesmo ataque; barreira custa 100 mana e absorve 100 + 100P. Aceitar não gasta reação. Defender reduz à metade o dano após Vigor (100V), barreira e proteção. Dano nunca fica negativo. Mana zero não incapacita nem retira do encontro: permite ataques físicos, defesa, movimento e itens sem custo de mana. Magias e barreiras exigem seu custo. Em Aventuras/Masmorras, /acao-bonus P02 recupera até 100 mana na própria vez.\n\nDANO E ENFERMARIA\nEm combates clínicos, golpe letal só causa morte por dano efetivo maior ou igual a HP atual + HP máximo. Outras quedas por dano a zero HP internam por 24h; 48h se o golpe efetivo atingir 75% do HP máximo ou o excesso alcançar 25% do máximo. Não letal nunca mata. Arena e demonstrações não letais de festival impedem morte mesmo por dano massivo. Cura não antecipa alta; internados têm comandos ignorados em todos os grupos. Alta restaura HP e mana. Fora de atividades e sem bloqueio clínico, /descansar recupera HP e mana até quatro vezes por jogador/dia, com renovação à meia-noite de São Paulo. Pedidos bloqueados ou com recursos completos não gastam uso. /ficha e /perfil mostram a cota.\n\nEVOLUÇÃO E RECOMPENSAS\nNível de personagem, patente, cargo, estágio mágico (9 a 0) e condição arcana são progressões distintas. Arcano não tem uma sequência própria de níveis. /perfil mostra valores atuais e requisitos restantes. Próximo nível exige nível atual × 3 XP de missão; máximo 100. Cada nível soma 25 HP máximo; marcos de dano/mana e créditos seguem a progressão. Ao subir de nível, HP e mana são restaurados até os máximos atuais. Personagens internados recuperam os recursos na alta clínica. Patentes precisam de méritos e prova validada; cargos exigem nomeação e vaga.\nTreino de atributo: até dois inícios por dia de São Paulo, sequenciais, uma hora cada; só ao concluir dá 1 XP no atributo. Custos para subir de 0 a 5: 3,5,10,15,25 XP. Dois treinos não dão dois pontos de atributo. Durante treino, apenas /treino, /perfil, /nivel e /ficha em Fichas ficam disponíveis ao jogador.\nQuests exigem esquadrão aprovado e requisitos do contrato; equipes mistas são permitidas. Fama e méritos coletivos são divididos pela participação inicial; estrelas previstas são coletivas por esquadrão elegível, sem redistribuir cotas perdidas por fuga. Consulte /quest ID antes de participar. Quests e missões renovadas não têm cota diária por jogador ou esquadrão: cada edição é premiada uma vez, e novas edições ficam disponíveis após a conclusão. Matérias-primas de atividades também não têm cota diária. Festivais têm orçamento e recompensas próprios. Duelos não dão XP, ouro, méritos, fama ou estrelas; têm ranking próprio.\n\nECONOMIA E CANAIS\nSalários de personagens vivos em esquadrão aprovado: diariamente às 12h de São Paulo, conforme patente ou cargo aplicável. Mercado: compras, vendas e trocas; preparar equipamentos é em Fichas. Item por ouro recolhe 10%; presente ou oferta só de ouro recolhe 5%, descontados do valor e arredondados para cima; só itens é isento. Taxas vão ao Tesouro. Arena cobra 25 ouros do desafiante no aceite, sem reembolso após iniciar. Casamento exige 500 pontos e cobra 1.000 ouros (ouro) ou 2.500 (diamante com gala) no aceite. Casados juntos e ativos no mesmo encontro têm +2 no acerto, sem bônus conjugal na Arena.\nNão participe de atividades incompatíveis simultaneamente. /ajuda é específica do canal; /passos orienta a etapa atual; /canais mostra os destinos. /start confirma inscrição apenas em portal de Masmorras; para quests, /entrar e início pelo administrador. IA narra fatos confirmados; história, nomes de técnicas e mensagens livres não criam poderes, itens ou cargos.\n\nAFINIDADES DOS ATRIBUTOS\nTodos os 90 atributos jogáveis possuem um dos dez perfis táticos explícitos; as 10.800 variantes herdam o perfil base. /afinidade consulta e /afinidade usar ALVO ativa uma vez por personagem em combate novo, consumindo uma ação e a mana indicada. Custos, alvos, duração, resistência e não acúmulo são os do perfil. As 14 referências especiais continuam bloqueadas por suas regras. Encontros antigos mantêm suas regras. Afinidades não concedem cura de HP, técnicas adicionais, folhas, espíritos nem condição arcana.\n\nMAGIAS COMBINADAS\nQuatro receitas aprovadas: C00 geral, C01 Fogo/Vento, C02 Água/Raio e C03 Terra/Plantas. Preparador paga 100 mana e uma ação; parceiro confirma na própria vez e paga 100 mana e uma ação. Uma participação por personagem/encontro novo; até fim da rodada seguinte. Dano ao HP ou deslocamento do preparador interrompe; ação/mana preparadas não voltam. Somente efeitos e fórmulas do catálogo, com alvo, alcance e proteções normais. Arena 1×1 não permite. /combinacoes mostra o procedimento e registros.\nControle de mana: /controle. Pele NV10 e Zona NV60 exigem treinos e prova validada; não dependem de cargo. Efeitos, custos e duração somente conforme o motor; sem ações extras ou imunidade automática. Novos encontros apenas.",
   "MAGIC_CATALOG": [
     {
       "name": "Fogo",
@@ -4636,7 +4636,23 @@
       "rei-mago": 300
     }
   },
-  "DUNGEON_JEWEL_CHANCES": [[25, 0, 0], [30, 8, 0], [30, 15, 3]],
+  "DUNGEON_JEWEL_CHANCES": [
+    [
+      25,
+      0,
+      0
+    ],
+    [
+      30,
+      8,
+      0
+    ],
+    [
+      30,
+      15,
+      3
+    ]
+  ],
   "ITEMS": [
     {
       "id": "J01",
@@ -7082,6 +7098,248 @@
       "description": "Uma ação principal: remove sangrando do usuário consciente. Consome uma unidade; sem restaurar HP ou reduzir internação. Uso apenas em combates com condições unificadas; não usa a reserva bônus de poções.",
       "adaptation": true,
       "origin": "original"
+    },
+    {
+      "id": "C20",
+      "name": "Sabre de Aço-mana",
+      "source": "crafted",
+      "rarity": "raro",
+      "slot": "weapon",
+      "level": 25,
+      "price": 0,
+      "sale": 0,
+      "effect": {
+        "physical_attack": 2,
+        "physical_damage": 25
+      },
+      "weapon": {
+        "damage_dice": "1d10",
+        "damage_type": "cortante",
+        "reach": 2,
+        "material": "metal"
+      },
+      "active": null,
+      "mana": 0,
+      "description": "+2 no acerto físico, +25 dano físico bruto e +1d10 no acerto. Alcance 2 m; respeita os tetos de equipamento. Fabricação exclusiva de Ferreiro.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "C21",
+      "name": "Couraça do Bastião",
+      "source": "crafted",
+      "rarity": "raro",
+      "slot": "body",
+      "level": 30,
+      "price": 0,
+      "sale": 0,
+      "effect": {
+        "physical_defense": 2,
+        "magic_defense": 1
+      },
+      "active": null,
+      "mana": 0,
+      "description": "+2 defesa física e +1 defesa mágica. Respeita os tetos de equipamento. Fabricação exclusiva de Ferreiro.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "C22",
+      "name": "Manto de Cristal Forjado",
+      "source": "crafted",
+      "rarity": "epico",
+      "slot": "body",
+      "level": 35,
+      "price": 0,
+      "sale": 0,
+      "effect": {
+        "physical_defense": 1,
+        "magic_defense": 2,
+        "mana": 100
+      },
+      "active": null,
+      "mana": 0,
+      "description": "+1 defesa física, +2 defesa mágica e +100 mana máxima. Respeita os tetos de equipamento. Fabricação exclusiva de Ferreiro.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "C23",
+      "name": "Cimitarra do Mestre",
+      "source": "crafted",
+      "rarity": "lendario",
+      "slot": "weapon",
+      "level": 40,
+      "price": 0,
+      "sale": 0,
+      "effect": {
+        "physical_attack": 2,
+        "physical_damage": 50
+      },
+      "weapon": {
+        "damage_dice": "2d6",
+        "damage_type": "cortante",
+        "reach": 2,
+        "material": "metal"
+      },
+      "active": null,
+      "mana": 0,
+      "description": "+2 no acerto físico, +50 dano físico bruto e +2d6 no acerto. Alcance 2 m; respeita os tetos de equipamento. Fabricação exclusiva de Ferreiro.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "C24",
+      "name": "Martelo do Mestre",
+      "source": "crafted",
+      "rarity": "lendario",
+      "slot": "weapon",
+      "level": 40,
+      "price": 0,
+      "sale": 0,
+      "effect": {
+        "physical_attack": 2,
+        "physical_damage": 50
+      },
+      "weapon": {
+        "damage_dice": "1d12",
+        "damage_type": "concussivo",
+        "reach": 2,
+        "material": "metal"
+      },
+      "active": null,
+      "mana": 0,
+      "description": "+2 no acerto físico, +50 dano físico bruto e +1d12 no acerto. Alcance 2 m; respeita os tetos de equipamento. Fabricação exclusiva de Ferreiro.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "C25",
+      "name": "Armadura da Forja Real",
+      "source": "crafted",
+      "rarity": "lendario",
+      "slot": "body",
+      "level": 45,
+      "price": 0,
+      "sale": 0,
+      "effect": {
+        "physical_defense": 2,
+        "magic_defense": 2,
+        "mana": 150
+      },
+      "active": null,
+      "mana": 0,
+      "description": "+2 defesa física, +2 defesa mágica e +150 mana máxima. Respeita os tetos de equipamento. Fabricação exclusiva de Ferreiro.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "C26",
+      "name": "Elixir Vital Superior",
+      "source": "crafted",
+      "rarity": "raro",
+      "slot": "consumable",
+      "level": 30,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "active": "heal",
+      "mana": 0,
+      "description": "Recupera até 750 HP do usuário consciente, até seu máximo. Usa /acao-bonus ou /usar-item conforme as regras de poções. Fabricação exclusiva de Alquimista.",
+      "adaptation": true,
+      "restore_amount": 750,
+      "origin": "original"
+    },
+    {
+      "id": "C27",
+      "name": "Elixir de Mana Superior",
+      "source": "crafted",
+      "rarity": "raro",
+      "slot": "consumable",
+      "level": 30,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "active": "mana",
+      "mana": 0,
+      "description": "Recupera até 500 mana do usuário consciente, até seu máximo. Usa /acao-bonus ou /usar-item conforme as regras de poções. Fabricação exclusiva de Alquimista.",
+      "adaptation": true,
+      "restore_amount": 500,
+      "origin": "original"
+    },
+    {
+      "id": "C28",
+      "name": "Essência Vital do Mestre",
+      "source": "crafted",
+      "rarity": "lendario",
+      "slot": "consumable",
+      "level": 45,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "active": "heal",
+      "mana": 0,
+      "description": "Recupera até 1000 HP do usuário consciente, até seu máximo. Usa /acao-bonus ou /usar-item conforme as regras de poções. Fabricação exclusiva de Alquimista.",
+      "adaptation": true,
+      "restore_amount": 1000,
+      "origin": "original"
+    },
+    {
+      "id": "C29",
+      "name": "Essência de Mana do Mestre",
+      "source": "crafted",
+      "rarity": "lendario",
+      "slot": "consumable",
+      "level": 45,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "active": "mana",
+      "mana": 0,
+      "description": "Recupera até 750 mana do usuário consciente, até seu máximo. Usa /acao-bonus ou /usar-item conforme as regras de poções. Fabricação exclusiva de Alquimista.",
+      "adaptation": true,
+      "restore_amount": 750,
+      "origin": "original"
+    },
+    {
+      "id": "C30",
+      "name": "Soro Purificador Duplo",
+      "source": "crafted",
+      "rarity": "raro",
+      "slot": "consumable",
+      "level": 25,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "active": "condition_remedy",
+      "condition_clear": [
+        "envenenado",
+        "sangrando"
+      ],
+      "mana": 0,
+      "description": "Remove envenenado e sangrando ativos do usuário consciente com uma ação principal. Não recupera HP. Fabricação exclusiva de Alquimista.",
+      "adaptation": true,
+      "origin": "original"
+    },
+    {
+      "id": "C31",
+      "name": "Soro de Equilíbrio Térmico",
+      "source": "crafted",
+      "rarity": "epico",
+      "slot": "consumable",
+      "level": 35,
+      "price": 0,
+      "sale": 0,
+      "effect": {},
+      "active": "condition_remedy",
+      "condition_clear": [
+        "queimando",
+        "congelado"
+      ],
+      "mana": 0,
+      "description": "Remove queimando e congelado ativos do usuário consciente com uma ação principal. Não recupera HP. Fabricação exclusiva de Alquimista.",
+      "adaptation": true,
+      "origin": "original"
     }
   ],
   "ITEM_LOOT": {
@@ -7493,10 +7751,11 @@
       "id": "B11",
       "name": "Lobo de Mana",
       "category": "besta_magica",
-      "min_level": 5,
+      "min_level": 1,
       "max_level": 40,
       "habitats": [
-        "floresta"
+        "floresta",
+        "rural"
       ],
       "role": "hunter",
       "attack": "physical",
@@ -7534,11 +7793,12 @@
       "id": "B12",
       "name": "Javali de Pedra",
       "category": "besta_magica",
-      "min_level": 10,
+      "min_level": 1,
       "max_level": 50,
       "habitats": [
         "montanha",
-        "rural"
+        "rural",
+        "ruinas"
       ],
       "role": "sentinel",
       "attack": "physical",
@@ -7621,7 +7881,7 @@
       "id": "B15",
       "name": "Aranha de Mana",
       "category": "besta_magica",
-      "min_level": 10,
+      "min_level": 1,
       "max_level": 55,
       "habitats": [
         "caverna",
@@ -7664,11 +7924,12 @@
       "id": "B16",
       "name": "Lince de Vento",
       "category": "besta_magica",
-      "min_level": 10,
+      "min_level": 1,
       "max_level": 50,
       "habitats": [
         "floresta",
-        "montanha"
+        "montanha",
+        "rural"
       ],
       "role": "skirmisher",
       "attack": "physical",
@@ -20734,6 +20995,227 @@
         },
         "xp": 21,
         "branch": "medicinal"
+      },
+      {
+        "id": "F11",
+        "profession": "ferreiro",
+        "name": "Sabre de Aço-mana",
+        "level": 31,
+        "minutes": 45,
+        "output": {
+          "C20": 1
+        },
+        "inputs": {
+          "M04": 8,
+          "M11": 4,
+          "M09": 2,
+          "M07": 3
+        },
+        "xp": 51,
+        "branch": "armas"
+      },
+      {
+        "id": "F12",
+        "profession": "ferreiro",
+        "name": "Couraça do Bastião",
+        "level": 31,
+        "minutes": 45,
+        "output": {
+          "C21": 1
+        },
+        "inputs": {
+          "M04": 12,
+          "M11": 4,
+          "M06": 3,
+          "M05": 4
+        },
+        "xp": 51,
+        "branch": "protecoes"
+      },
+      {
+        "id": "F13",
+        "profession": "ferreiro",
+        "name": "Manto de Cristal Forjado",
+        "level": 41,
+        "minutes": 60,
+        "output": {
+          "C22": 1
+        },
+        "inputs": {
+          "M11": 6,
+          "M12": 4,
+          "M09": 4,
+          "M07": 4
+        },
+        "xp": 61,
+        "branch": "protecoes"
+      },
+      {
+        "id": "F14",
+        "profession": "ferreiro",
+        "name": "Cimitarra do Mestre",
+        "level": 50,
+        "minutes": 60,
+        "output": {
+          "C23": 1
+        },
+        "inputs": {
+          "M11": 10,
+          "M12": 5,
+          "M09": 6,
+          "M07": 4
+        },
+        "xp": 70,
+        "branch": "armas"
+      },
+      {
+        "id": "F15",
+        "profession": "ferreiro",
+        "name": "Martelo do Mestre",
+        "level": 50,
+        "minutes": 60,
+        "output": {
+          "C24": 1
+        },
+        "inputs": {
+          "M11": 10,
+          "M12": 4,
+          "M09": 6,
+          "M04": 8
+        },
+        "xp": 70,
+        "branch": "armas"
+      },
+      {
+        "id": "F16",
+        "profession": "ferreiro",
+        "name": "Armadura da Forja Real",
+        "level": 50,
+        "minutes": 60,
+        "output": {
+          "C25": 1
+        },
+        "inputs": {
+          "M11": 12,
+          "M12": 6,
+          "M09": 8,
+          "M05": 6
+        },
+        "xp": 70,
+        "branch": "protecoes"
+      },
+      {
+        "id": "A11",
+        "profession": "alquimista",
+        "name": "Elixir Vital Superior",
+        "level": 41,
+        "minutes": 45,
+        "output": {
+          "C26": 1
+        },
+        "inputs": {
+          "M01": 8,
+          "M03": 6,
+          "M10": 3,
+          "M12": 2,
+          "M08": 2
+        },
+        "xp": 61,
+        "branch": "vitalidade"
+      },
+      {
+        "id": "A12",
+        "profession": "alquimista",
+        "name": "Elixir de Mana Superior",
+        "level": 41,
+        "minutes": 45,
+        "output": {
+          "C27": 1
+        },
+        "inputs": {
+          "M02": 8,
+          "M06": 5,
+          "M10": 3,
+          "M09": 3,
+          "M08": 2
+        },
+        "xp": 61,
+        "branch": "mana"
+      },
+      {
+        "id": "A13",
+        "profession": "alquimista",
+        "name": "Essência Vital do Mestre",
+        "level": 50,
+        "minutes": 60,
+        "output": {
+          "C28": 1
+        },
+        "inputs": {
+          "M10": 7,
+          "M03": 10,
+          "M12": 5,
+          "M09": 4,
+          "M08": 3
+        },
+        "xp": 70,
+        "branch": "vitalidade"
+      },
+      {
+        "id": "A14",
+        "profession": "alquimista",
+        "name": "Essência de Mana do Mestre",
+        "level": 50,
+        "minutes": 60,
+        "output": {
+          "C29": 1
+        },
+        "inputs": {
+          "M10": 7,
+          "M02": 10,
+          "M12": 6,
+          "M09": 5,
+          "M08": 3
+        },
+        "xp": 70,
+        "branch": "mana"
+      },
+      {
+        "id": "A15",
+        "profession": "alquimista",
+        "name": "Soro Purificador Duplo",
+        "level": 31,
+        "minutes": 45,
+        "output": {
+          "C30": 1
+        },
+        "inputs": {
+          "M01": 6,
+          "M03": 6,
+          "M10": 2,
+          "M08": 2
+        },
+        "xp": 51,
+        "branch": "vitalidade"
+      },
+      {
+        "id": "A16",
+        "profession": "alquimista",
+        "name": "Soro de Equilíbrio Térmico",
+        "level": 41,
+        "minutes": 60,
+        "output": {
+          "C31": 1
+        },
+        "inputs": {
+          "M03": 5,
+          "M10": 4,
+          "M09": 3,
+          "M12": 2,
+          "M08": 2
+        },
+        "xp": 61,
+        "branch": "mana"
       }
     ]
   },

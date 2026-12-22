@@ -1,0 +1,33 @@
+const assert=require('node:assert/strict');
+const {createRules}=require('../src/rules'),D=require('../src/catalog.json');
+const R=createRules(D,()=>new Date('2026-12-20T15:00:00Z'),()=>.99);
+const c=R.create('Teste','Fogo',['P','I','M']),baseMana=c.max_mana,baseMagic=R.magic(c),baseDefenses=R.defenses(c);
+const stages=[[8,50,0,0,0,0],[7,50,0,5,0,0],[6,50,50,5,0,0],[5,50,50,5,1,0],[4,150,50,5,1,0],[3,150,50,10,1,0],[2,150,150,10,1,0],[1,150,150,10,1,1],[0,350,300,10,1,1]];
+for(const [stage,mana,damage,discount,defense,accuracy] of stages){
+ c.career={stage};
+ R.applyStageMana(c);
+ assert.deepEqual(R.stageBenefits(c),{mana,damage,discount,defense,accuracy});
+ assert.equal(c.max_mana,baseMana+mana);
+ assert.equal(R.applyStageMana(c),0);
+ assert.equal(R.magic(c),baseMagic+damage);
+ assert.equal(R.defenses(c).magic_attack,baseDefenses.magic_attack+accuracy);
+ assert.equal(R.defenses(c).magic_defense,baseDefenses.magic_defense+defense);
+ assert.equal(R.defenses(c).physical_attack,baseDefenses.physical_attack);
+ assert.equal(R.stageManaCost(c,100),100-discount);
+}
+const saved=structuredClone(c);assert.equal(R.applyStageMana(saved),0);
+const empty=R.create('Sem mana','Fogo',['P','I','M']);empty.career={stage:8};empty.mana=0;R.applyStageMana(empty);assert.equal(empty.mana,0);
+const cfg={RULESET_APPROVED:'true',ADMIN_JIDS:'admin',SHEETS_GROUP_JID:'s',ADVENTURE_GROUP_JID:'a',MAGIC_SPECIALIZATIONS_ENABLED:'true'};
+const s={chars:{u:c},lobby:[]};R.ensure(s);c.squad='touros-negros';c.level=100;c.magic_version=2;c.specialization='destruicao';c.magic_choices={};c.grimoire={leaves:3};c.mana=c.max_mana=5000;
+s.encounter=R.encounter([c],'normal');const e=s.encounter;e.members=['u'];R.begin(e,s.chars);e.order=['p:u','e:1'];e.cursor=0;e.turn_action=false;e.pending=null;e.positions['e:1']=2;e.enemies[0].hp=e.enemies[0].max_hp=10000;
+const technique=D.SPECIALIZED_TECHNIQUES.find(t=>t.id==='G02');assert.equal(R.grimoires.technique(e,'u',c,technique).mana,90);
+const result=R.handle(s,'u','a','/usar G02 1',cfg);assert(result.valid,result.reply);assert.equal(result.state.chars.u.mana,4910);
+const common=R.handle(s,'u','a','/acao magia 1',cfg);assert(common.valid,common.reply);assert.equal(common.state.chars.u.mana,4910);
+const four=structuredClone(c);four.grimoire={leaves:4};const fourEncounter=structuredClone(e);fourEncounter.grimoire_bonuses_version=1;delete fourEncounter.grimoire_bonuses;assert.equal(R.grimoires.technique(fourEncounter,'u',four,technique).mana,81);
+console.log('Estágio: benefícios cumulativos, mana única, precisão/defesa, dano, desconto em ataques e grimório, combinação com quatro folhas OK.');
+const newcomer=R.create('Avaliando','Fogo',['P','I','M']);newcomer.squad='touros-negros';newcomer.level=20;
+const evaluation={chars:{w:newcomer},lobby:[],quest_runs:{stage8:{id:'stage8',status:'completed',eligible_members:['w'],rewards:{min_level:10}},stage7:{id:'stage7',status:'completed',eligible_members:['w'],rewards:{min_level:20}}}};R.ensure(evaluation);
+let assessed=R.handle(evaluation,'admin','s','/avaliar-magia Avaliando | stage8',cfg);assert(assessed.valid,assessed.reply);assert.equal(assessed.state.chars.w.career.stage,8);assert.equal(assessed.state.chars.w.max_mana,newcomer.max_mana+50);assert(assessed.reply.includes('+50 mana máxima'));
+const duplicate=R.handle(assessed.state,'admin','s','/avaliar-magia Avaliando | stage8',cfg);assert(!duplicate.valid);assert.equal(duplicate.state.chars.w.max_mana,assessed.state.chars.w.max_mana);
+assessed.state.chars.w.stats.F=2;assessed=R.handle(assessed.state,'admin','s','/avaliar-magia Avaliando | stage7',cfg);assert(assessed.valid,assessed.reply);assert.equal(assessed.state.chars.w.career.stage,7);assert.equal(assessed.state.chars.w.max_mana,newcomer.max_mana+50);assert.equal(R.stageManaCost(assessed.state.chars.w,100),95);
+console.log('Estágio: avaliação administrativa real, bônus automático e prova sem repetição OK.');

@@ -39,7 +39,7 @@ No NV21, /ramo-profissao NOME escolhe um ramo permanente para aquela profissão.
 /recolher
 ```
 
-Fabricantes consultam /receitas e iniciam com /fabricar A01 ou /trabalhar ID. São 40 trabalhos, dez por profissão. Apenas um trabalho pode ficar pendente. Cada personagem pode iniciar seis trabalhos por dia, contando todas as profissões, com renovação à meia-noite de São Paulo. A duração varia de 15 a 60 minutos.
+Fabricantes consultam /receitas e iniciam com /fabricar A01 ou /trabalhar ID. São 54 trabalhos, incluindo 12 receitas exclusivas avançadas de Ferreiro e Alquimista. Apenas um trabalho pode ficar pendente. Cada personagem pode iniciar seis trabalhos por dia, contando todas as profissões, com renovação à meia-noite de São Paulo. A duração varia de 15 a 60 minutos.
 
 Ingredientes são consumidos no início. Nenhum produto ou XP é concedido antes do prazo. Após o prazo, /recolher entrega os produtos e o XP uma única vez. A passagem do tempo não recolhe automaticamente. Trabalhos ficam preservados após reinício. Podem continuar enquanto o jogador realiza outras atividades, mas iniciar e recolher exige estar livre de combate, treino e internação. O limite de inventário é 99 por item; se ficar cheio, libere espaço e recolha novamente.
 
@@ -144,3 +144,39 @@ Poções básicas fabricadas recuperam 150 HP ou 100 mana; elixires, 300 HP ou 2
 | F08 | Proteção de Retaguarda | 31 | 45 | 3 Minério de aço-mana (M11), 3 Cristal lapidável (M12), 4 Minério de cobre (M05) | 1 Proteção de Retaguarda (C17) |
 | F09 | Martelo de Ruptura | 41 | 60 | 6 Minério de aço-mana (M11), 4 Madeira resistente (M07), 2 Cristal lapidável (M12), 2 Fragmento de mana recuperado (M09) | 1 Martelo de Ruptura (C18) |
 | F10 | Lâmina de Vanguarda | 41 | 60 | 6 Minério de aço-mana (M11), 4 Cristal lapidável (M12), 3 Madeira resistente (M07), 2 Fragmento de mana recuperado (M09) | 1 Lâmina de Vanguarda (C19) |
+
+## Receitas exclusivas de alto nível
+
+As seis receitas adicionais de Ferreiro e as seis de Alquimista são exclusivas de fabricação profissional. Os produtos podem ser negociados entre jogadores; nenhuma dessas peças é vendida pela loja. O nível profissional libera a receita e o nível do personagem libera o uso do produto.
+
+| Receita | NV profissional | Minutos | Ingredientes | Produto (ID) | NV de combate |
+|---|---:|---:|---|---|---:|
+| F11 | 31 | 45 | 8 × M04, 4 × M11, 2 × M09, 3 × M07 | Sabre de Aço-mana (C20) | 25 |
+| F12 | 31 | 45 | 12 × M04, 4 × M11, 3 × M06, 4 × M05 | Couraça do Bastião (C21) | 30 |
+| F13 | 41 | 60 | 6 × M11, 4 × M12, 4 × M09, 4 × M07 | Manto de Cristal Forjado (C22) | 35 |
+| F14 | 50 | 60 | 10 × M11, 5 × M12, 6 × M09, 4 × M07 | Cimitarra do Mestre (C23) | 40 |
+| F15 | 50 | 60 | 10 × M11, 4 × M12, 6 × M09, 8 × M04 | Martelo do Mestre (C24) | 40 |
+| F16 | 50 | 60 | 12 × M11, 6 × M12, 8 × M09, 6 × M05 | Armadura da Forja Real (C25) | 45 |
+| A11 | 41 | 45 | 8 × M01, 6 × M03, 3 × M10, 2 × M12, 2 × M08 | Elixir Vital Superior (C26) | 30 |
+| A12 | 41 | 45 | 8 × M02, 5 × M06, 3 × M10, 3 × M09, 2 × M08 | Elixir de Mana Superior (C27) | 30 |
+| A13 | 50 | 60 | 7 × M10, 10 × M03, 5 × M12, 4 × M09, 3 × M08 | Essência Vital do Mestre (C28) | 45 |
+| A14 | 50 | 60 | 7 × M10, 10 × M02, 6 × M12, 5 × M09, 3 × M08 | Essência de Mana do Mestre (C29) | 45 |
+| A15 | 31 | 45 | 6 × M01, 6 × M03, 2 × M10, 2 × M08 | Soro Purificador Duplo (C30) | 25 |
+| A16 | 41 | 60 | 5 × M03, 4 × M10, 3 × M09, 2 × M12, 2 × M08 | Soro de Equilíbrio Térmico (C31) | 35 |
+
+| Produto | Efeito |
+|---|---|
+| C20 — Sabre de Aço-mana | +2 no acerto físico, +25 dano físico bruto e +1d10 no acerto. Alcance 2 m; respeita os tetos de equipamento. Fabricação exclusiva de Ferreiro. |
+| C21 — Couraça do Bastião | +2 defesa física e +1 defesa mágica. Respeita os tetos de equipamento. Fabricação exclusiva de Ferreiro. |
+| C22 — Manto de Cristal Forjado | +1 defesa física, +2 defesa mágica e +100 mana máxima. Respeita os tetos de equipamento. Fabricação exclusiva de Ferreiro. |
+| C23 — Cimitarra do Mestre | +2 no acerto físico, +50 dano físico bruto e +2d6 no acerto. Alcance 2 m; respeita os tetos de equipamento. Fabricação exclusiva de Ferreiro. |
+| C24 — Martelo do Mestre | +2 no acerto físico, +50 dano físico bruto e +1d12 no acerto. Alcance 2 m; respeita os tetos de equipamento. Fabricação exclusiva de Ferreiro. |
+| C25 — Armadura da Forja Real | +2 defesa física, +2 defesa mágica e +150 mana máxima. Respeita os tetos de equipamento. Fabricação exclusiva de Ferreiro. |
+| C26 — Elixir Vital Superior | Recupera até 750 HP do usuário consciente, até seu máximo. Usa /acao-bonus ou /usar-item conforme as regras de poções. Fabricação exclusiva de Alquimista. |
+| C27 — Elixir de Mana Superior | Recupera até 500 mana do usuário consciente, até seu máximo. Usa /acao-bonus ou /usar-item conforme as regras de poções. Fabricação exclusiva de Alquimista. |
+| C28 — Essência Vital do Mestre | Recupera até 1000 HP do usuário consciente, até seu máximo. Usa /acao-bonus ou /usar-item conforme as regras de poções. Fabricação exclusiva de Alquimista. |
+| C29 — Essência de Mana do Mestre | Recupera até 750 mana do usuário consciente, até seu máximo. Usa /acao-bonus ou /usar-item conforme as regras de poções. Fabricação exclusiva de Alquimista. |
+| C30 — Soro Purificador Duplo | Remove envenenado e sangrando ativos do usuário consciente com uma ação principal. Não recupera HP. Fabricação exclusiva de Alquimista. |
+| C31 — Soro de Equilíbrio Térmico | Remove queimando e congelado ativos do usuário consciente com uma ação principal. Não recupera HP. Fabricação exclusiva de Alquimista. |
+
+Use /receitas para consultar o catálogo da profissão ativa, /fabricar ID para consumir os materiais e iniciar o trabalho, /recolher após o prazo, /item ID para conferir os efeitos e /equipar ID para armas ou proteções. As essências de HP e mana usam as regras comuns de poções. Os soros tratam condições com uma ação principal.

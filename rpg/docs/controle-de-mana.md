@@ -24,9 +24,9 @@ A evidência é uma declaração administrativa persistida com autor e data, nã
 
 ## Pele de Mana
 
-`/controle usar pele` consome a ação principal e 100 mana, exigindo pelo menos 1 restante. Uma ativação por encontro. Acrescenta +1 às defesas física e mágica. É uma proteção passiva depois da ativação, não uma reação ou absorção adicional.
+`/controle usar pele` consome a ação principal e 100 mana, exigindo pelo menos 1 restante. Uma ativação por encontro. Reduz em 20% o dano físico e mágico restante após Vigor, escudos e outras proteções, arredondando a redução para baixo. A camada protege passivamente contra impactos. O dano periódico de condições segue sua regra própria. Em perigos ambientais suportáveis, mantém a redução de 50% do dano bruto.
 
-Termina no início do quarto turno próprio seguinte à ativação. Exemplo: ativada no primeiro turno, permanece nos turnos 2, 3 e 4 e termina no início do turno 5. Compartilha o teto combinado de +2 com equipamento, cobertura, evasão, ocultação e percepção da Zona. A Ferramenta de Mana Skin I10 continua concedendo apenas +1 defesa mágica; não ensina a técnica.
+Termina no início do quarto turno próprio seguinte à ativação. Exemplo: ativada no primeiro turno, permanece nos turnos 2, 3 e 4 e termina no início do turno 5. A redução de dano da Pele pode coexistir com o bônus de defesa do Ki. A Ferramenta de Mana Skin I10 continua concedendo apenas +1 defesa mágica; não ensina a técnica.
 
 ## Zona de Mana
 
