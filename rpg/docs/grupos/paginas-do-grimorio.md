@@ -1,4 +1,4 @@
-🧭 /menu ou /opcoes — escolhas numeradas pessoais. Responda com o número; 0 volta. Gastos pedem confirmação. Comandos continuam disponíveis.
+🧭 /menu ou /opcoes — escolhas pessoais por botões ou lista do WhatsApp. Também aceita o número; 0 volta. Gastos pedem confirmação. Comandos continuam disponíveis.
 
 📜 Especializações, aprendizado e consulta das magias do grimório.
 

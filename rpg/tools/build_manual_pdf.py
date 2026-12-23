@@ -253,8 +253,8 @@ def item_description(i):
     return i['description']
 
 def item_card(i):
-    origin='LOJA • '+str(i['price'])+' ouros' if i['source']=='shop' else {'dungeon':'EXCLUSIVO DE MASMORRA','material':'MATÉRIA-PRIMA PROFISSIONAL','crafted':'FABRICAÇÃO PROFISSIONAL'}[i['source']]
-    meta=f'{origin}<br/>NV{i["level"]} • {i["rarity"]} • '+{'weapon':'arma/foco','body':'proteção','accessory':'acessório','jewel':'joia','tool':'ferramenta','consumable':'consumível','material':'material'}[i['slot']]
+    origin='LOJA • '+str(i['price'])+' ouros' if i['source']=='shop' else {'dungeon':'EXCLUSIVO DE MASMORRA','material':'MATÉRIA-PRIMA PROFISSIONAL','crafted':'FABRICAÇÃO PROFISSIONAL','ranking':'PREMIAÇÃO DO RANKING'}[i['source']]
+    meta=f'{origin}<br/>NV{i["level"]} • {i["rarity"]} • '+{'weapon':'arma/foco','body':'proteção','accessory':'acessório','jewel':'joia','tool':'ferramenta','consumable':'consumível','material':'material','chest':'baú'}[i['slot']]
     content=[Paragraph(esc(i['id']+' — '+i['name']),ST['cardtitle']),Paragraph(meta,ST['cardmeta']),Paragraph(esc(item_description(i)),ST['cardbody'])]
     if i['active']:content += [Spacer(1,6),Paragraph(f'<b>Ativação:</b> {i["mana"]} mana. '+esc('/usar-item '+i['id']+(' ALVO' if i['active'] in ['root','absorb','absorb2'] else '')),ST['cardbody'])]
     return [KeepTogether([box(content),Spacer(1,10)])]

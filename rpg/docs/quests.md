@@ -82,21 +82,16 @@ A aba Ranking do Reino no Dashboard Clover apresenta a classificação coletiva 
 
 O mês segue o horário de São Paulo e encerra à meia-noite do dia 1º seguinte. A primeira apuração encerra em 01/01/2027, às 00h. Os três esquadrões com maior classificação e contribuição positiva premiam os integrantes ativos que contribuíram no período e permanecem no esquadrão. Os dez jogadores com maior pontuação positiva recebem o prêmio individual. Os dois prêmios acumulam.
 
-| Posição do esquadrão | Ouro por integrante | Joia | XP equivalente |
-|---:|---:|---|---:|
-| 1 | 15.000 | Lendária | 3 níveis |
-| 2 | 10.000 | Rara | 2 níveis |
-| 3 | 5.000 | Incomum | 1 nível |
+| Colocação | Baú | Lendário | Raro | Incomum | Consumíveis | Ouro |
+|---|---|---:|---:|---:|---:|---:|
+| Esquadrão 1º | B71 | 5% | 15% | 30% | 35% | 15% |
+| Esquadrão 2º | B72 | 3% | 12% | 25% | 40% | 20% |
+| Esquadrão 3º | B73 | 1% | 9% | 20% | 45% | 25% |
+| Individual 1º | B74 | 10% | 20% | 25% | 30% | 15% |
+| Individual 2º–3º | B75 | 5% | 15% | 25% | 35% | 20% |
+| Individual 4º–10º | B76 | 2% | 10% | 23% | 40% | 25% |
 
-| Posição individual | Ouro | Joia | XP equivalente |
-|---|---:|---|---:|
-| 1 | 25.000 | Lendária | 5 níveis |
-| 2 | 20.000 | Lendária | 4 níveis |
-| 3 | 15.000 | Rara | 3 níveis |
-| 4–5 | 10.000 | Rara | 2 níveis |
-| 6–10 | 5.000 | Incomum | 1 nível |
-
-O ouro é registrado na contabilidade como premiação do ranking. O XP equivale à soma dos custos dos próximos níveis, respeitando o nível 100. A joia é escolhida entre os itens da raridade indicada. Se o personagem estiver ocupado ou sem espaço para os itens, o pagamento aguarda disponibilidade e o recibo permanece pendente. O fechamento registra a classificação e os prêmios uma única vez, com histórico no Dashboard e resultado no Boletim do Reino. O Festival das Estrelas conserva a classificação acumulada da campanha.
+Cada prêmio entrega um baú pessoal ao inventário. Use /abrir-bau ID em Fichas ou Mercado. O sorteio concede uma recompensa: equipamento de masmorra da raridade sorteada, cinco poções de HP ou mana, ou ouro (B71: 3.000, B72: 2.000, B73: 1.000, B74: 5.000, B75: 3.000, B76: 1.500). Se faltar espaço, o resultado fica reservado até o jogador liberar a mochila. O baú é consumido uma vez na entrega. Os recibos de premiação já entregues continuam no histórico. O fechamento mensal registra a classificação e os baús uma única vez, com histórico no Dashboard e resultado no Boletim do Reino. O Festival das Estrelas conserva a classificação acumulada da campanha.
 
 ## Comandos
 

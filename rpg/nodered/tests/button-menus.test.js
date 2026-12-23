@@ -111,3 +111,45 @@ for(const [setting,jid]of [['SHEETS_GROUP_JID','s@g.us'],['SHOP_GROUP_JID','m@g.
  const env={get:k=>k===setting?jid:k==='NARRATIVE_ENABLED'?'false':values[k]};
  const msg=request({key:{id:'numeric-'+setting,remoteJid:jid,participant:'u@s.whatsapp.net',fromMe:false},message:{conversation:'1'}});const result=filter(msg,env,Buffer,flowContext);assert(result[0]?.rpg,setting);assert.equal(result[0].rpg.text,'1');
 }
+
+const personal=(count,extra={})=>({
+  valid:true,choice_menu:true,reply:'\n\n*Escolhas de Ana · M42*\nEscolha uma ação\n1 — Opção 1\nResponda com o número. Comandos / continuam disponíveis.',
+  state:{choice_menus:{'s@g.us\nu@s.whatsapp.net':{id:'M42',title:'Menu do RPG',entries:Array.from({length:count},(_,i)=>({label:'Opção '+(i+1),detail:'Detalhe '+(i+1)}))}}},
+  ...extra
+});
+const nativeButtons=menus.attachChoiceInteractive(personal(2),'s@g.us').interactive;
+assert.equal(nativeButtons.buttons.length,3);assert(!nativeButtons.description.includes('1 — Opção 1'));assert(nativeButtons.fallbackText.includes('1 — Opção 1'));
+assert.equal(menus.commandForButton(nativeButtons.buttons[0].id).command,'/escolher M42 1');
+const nativeList=menus.attachChoiceInteractive(personal(6),'s@g.us').interactive;
+assert.equal(nativeList.kind,'list');
+assert.equal(nativeList.sections[0].rows.length,7);
+assert.equal(menus.interactiveDelivery(nativeList,'s@g.us').path,'/message/sendList/');
+assert(!('fallbackText' in menus.interactiveDelivery(nativeList,'s@g.us').payload));
+const clicked=filter(request({
+  key:{id:'list-click',remoteJid:'s@g.us',participant:'u@s.whatsapp.net',fromMe:false},
+  message:{listResponseMessage:{singleSelectReply:{selectedRowId:'rpg:v1:choice:M42:2'}}}
+}),env,Buffer,flowContext);
+assert.equal(clicked[0].rpg.text,'/escolher M42 2');
+assert.equal(menus.buttonResponseId({message:{viewOnceMessage:{message:{listResponseMessage:{singleSelectReply:{selectedRowId:'rpg:v1:choice:M42:0'}}}}}}),'rpg:v1:choice:M42:0');
+assert.equal(menus.buttonResponseId({message:{interactiveResponseMessage:{nativeFlowResponseMessage:{paramsJson:'{"id":"rpg:v1:choice:M42:3"}'}}}}),'rpg:v1:choice:M42:3');
+assert.equal(menus.commandForButton('rpg:v1:choice:M42:10'),null);
+assert.equal(menus.attachChoiceInteractive(personal(6),'a@g.us').interactive,undefined);
+const big=personal(6);big.reply='Registro de combate. '.repeat(300)+big.reply;
+const separate=menus.attachChoiceInteractive(big,'s@g.us');
+assert(!separate.interactive);assert(separate.reply.startsWith('Registro de combate.'));assert(!separate.reply.includes('Escolhas de Ana'));
+assert.equal(menus.decodeInteractiveReply(separate.notifications[0].body).kind,'list');
+const narrative=menus.attachChoiceInteractive(personal(2,{story_event:{context:{}}}),'s@g.us');
+assert(!narrative.interactive);assert.equal(narrative.notifications.length,1);
+const listDelivery=send({...outgoing,rpgDelivery:{job:{...outgoing.rpgDelivery.job,body:menus.encodeInteractiveReply(nativeList)}}},{send(){}},env,Buffer,{get(){},set(){}});
+assert(listDelivery.url.includes('/message/sendList/'));
+assert.equal(listDelivery.payload.sections[0].rows.length,7);
+assert.equal(listDelivery.rpgDelivery.interactiveFallback,nativeList.fallbackText);
+console.log('Menus pessoais: botões, listas, cliques vinculados ao código, resposta factual longa e fallback preservado.');
+
+const nackNode=flow.find(n=>n.id==='bc-full-nack');
+const nack=new Function('msg','node','env','Buffer','flow',nackNode.func);
+const rejected={statusCode:400,rpgDelivery:{job:{id:42,attempts:1},interactiveFallback:'1 — Opção'}};
+const fallback=nack(rejected,{send(){}},{get:k=>k==='DATABASE_URL'?'postgres://test':''},Buffer,{get(){},set(){}});
+assert(fallback.query.includes('SET body=$2'));assert.deepEqual(fallback.params,[42,'1 — Opção']);
+const uncertain=nack({statusCode:500,rpgDelivery:{job:{id:43,attempts:1},interactiveFallback:'Texto'}},{send(){}},{get:k=>k==='DATABASE_URL'?'postgres://test':''},Buffer,{get(){},set(){}});
+assert(!uncertain.query.includes('SET body=$2'));

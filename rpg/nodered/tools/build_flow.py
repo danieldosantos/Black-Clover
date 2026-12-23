@@ -334,10 +334,10 @@ return events.length?[events]:null;
     function('send', 'Montar resposta com registro confirmado', 2080, 1060,
              deadline_code + '\nif(!finishDeliveryDeadline(msg,flow))return null;\n' + COMBAT_NARRATION_CODE + '\n' + (SRC / 'message-layout.js').read_text().split('if(typeof module')[0] + '\n' + BUTTON_MENUS_CODE + '\n' + SNIPPETS['send'].replace(
                  "d.stage='evolution';msg.method='POST';msg.url=cfg.EVOLUTION_URL.replace(/\\/$/,'')+'/message/sendText/'+encodeURIComponent(cfg.EVOLUTION_INSTANCE);",
-                 "const interactive=decodeInteractiveReply(d.job.body);d.stage='evolution';msg.method='POST';msg.url=cfg.EVOLUTION_URL.replace(/\\/$/,'')+(interactive?'/message/sendButtons/':'/message/sendText/')+encodeURIComponent(cfg.EVOLUTION_INSTANCE);"
+                 "const interactive=interactiveDelivery(decodeInteractiveReply(d.job.body),d.job.jid);d.stage='evolution';msg.method='POST';msg.url=cfg.EVOLUTION_URL.replace(/\\/$/,'')+(interactive?interactive.path:'/message/sendText/')+encodeURIComponent(cfg.EVOLUTION_INSTANCE);if(interactive)d.interactiveFallback=interactive.fallback;"
              ).replace(
                  "msg.payload={number:d.job.jid,linkPreview:false,text:(d.job.narration?d.job.narration+'\\n\\n*Registro do RPG*\\n':'')+d.job.body};",
-                 "msg.payload=interactive?{number:d.job.jid,...interactive}:{number:d.job.jid,linkPreview:false,text:(d.job.narration?d.job.narration+'\\n\\n*Registro do RPG*\\n':'')+d.job.body};"
+                 "msg.payload=interactive?interactive.payload:{number:d.job.jid,linkPreview:false,text:(d.job.narration?d.job.narration+'\\n\\n*Registro do RPG*\\n':'')+d.job.body};"
              ).replace('delete msg.pgConfig;return msg;', 'if(!interactive)msg.payload.text=formatRpgMessage(d.job);delete msg.pgConfig;return msg;'), [['evolution'], ['ack']])
     http('evolution', 'Evolution · enviar mensagem ao grupo', 2400, 1060, [['sent']])
     function('sent', 'Confirmar envio ou agendar repetição', 2710, 1060, SNIPPETS['sent'], [['ack'], ['nack']])

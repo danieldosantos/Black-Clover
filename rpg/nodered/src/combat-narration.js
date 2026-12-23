@@ -20,7 +20,7 @@ function validatedNpcSpeech(ctx,dialogue){
  return s;
 }
 function safeCombatNarration(ctx,dialogue='',includeRecorded=true){
- const f=ctx?.combat_facts;if(f?.version!==1)return null;let text=f.narration;
+ const f=ctx?.combat_facts;if(f?.version!==1)return null;let text=f.narration;if(ctx.compact_turns&&text==='A ação confirmada foi registrada. O quadro abaixo informa o estado atual.')text='';
  if(ctx.enemy_dialogue&&(includeRecorded||!ctx.enemy_dialogue.recorded_line)){
   const header='\n\n*'+ctx.enemy_dialogue.enemy_name+' → '+ctx.enemy_dialogue.player_name+'*\n';
   if(dialogue.startsWith(text+header))dialogue=dialogue.slice((text+header).length);

@@ -1,12 +1,28 @@
-# Escolhas numeradas por jogador
+# Menus interativos por jogador
 
 ## Abrir e navegar
 
-Envie **`/menu`** ou **`/opcoes`** no canal em que deseja jogar. O sistema abre uma lista com seu nome e um código, por exemplo M42. Responda com o número da opção. **0** volta, **cancelar** fecha e **/menu** retorna ao início. Listas longas têm Mais opções e Página anterior.
+Envie **`/menu`** ou **`/opcoes`** no canal em que deseja jogar. O sistema abre uma lista com seu nome e um código, por exemplo M42. Toque em um botão ou em **Abrir menu**, escolha uma opção da lista e confirme em **Selecionar**. Também é possível responder com o número. **0** volta, **cancelar** fecha e **/menu** retorna ao início. Listas longas têm Mais opções e Página anterior.
 
 Cada jogador tem sua própria lista em cada canal. A mensagem “Escolhas de Trevor” orienta Trevor; outra pessoa não executa as escolhas dele. Quem quiser usar o código pode enviar `/escolher M42 2`. Os comandos tradicionais continuam funcionando. Números sem uma lista pessoal aberta não executam ações.
 
-A lista vale por cinco minutos. Mudanças no turno, alvos, inventário ou recursos exigem opções atualizadas; o sistema informa e não executa a escolha antiga. Mudar de página, consultar opções ou montar uma seleção não gasta HP, mana, itens, ouro ou sorteios do jogo.
+A lista vale por cinco minutos. Durante a criação da ficha, cada etapa vale quinze minutos. Mudanças no turno, alvos, inventário ou recursos exigem opções atualizadas; o sistema informa e não executa a escolha antiga. Mudar de página, consultar opções ou montar uma seleção não gasta HP, mana, itens, ouro ou sorteios do jogo.
+
+## Criação guiada da ficha
+
+Abra `/criar` ou `/start` em Fichas e Esquadrões se ainda não tiver personagem. O cadastro tem sete etapas:
+
+1. Nome, enviado com `/responder Nome do personagem`.
+2. Sexo.
+3. Magia inicial escolhida ou sorteada entre as demais disponíveis.
+4. Primeiro atributo inicial.
+5. Segundo atributo inicial.
+6. Terceiro atributo inicial.
+7. Revisão e confirmação.
+
+Cada atributo escolhido recebe um ponto. O menu explica a função de cada atributo. Os sorteios e a gravação da ficha ocorrem na confirmação final. `/cancelar-menu` cancela o cadastro antes dessa confirmação. Se outra pessoa interagir com o jogo, o seu rascunho permanece disponível durante o prazo da etapa.
+
+Após criar a ficha, o menu **Completar sua ficha** orienta o registro da história, a escolha da especialização e a solicitação de ingresso num esquadrão, que depende da aprovação administrativa. Envie `/criar` novamente para retomar a preparação de uma ficha existente.
 
 ## No combate
 
@@ -32,7 +48,8 @@ Punições, sessões pausadas, treino, internação, concentração e requisitos
 | Igreja | Relações, casamento, pedidos e respostas elegíveis, preservando consentimento e cobrança no aceite. |
 | Arena | Desafios, respostas, consultas, ranking e escolhas do duelo não letal. |
 | Despertar | Consulta, início de missão disponível e escolhas dos objetivos pessoais. |
+| Banco | Saldo, extrato, depósito e saque com valor informado e confirmação. |
 
-Quando um cadastro ou treino precisar de texto, a lista pede a informação na próxima mensagem. Nas perguntas de texto ou posição, escreva **voltar** para retornar; uma posição 0 continua sendo um destino válido. Também pode usar `/responder texto`. Não é preciso montar o comando inteiro. Criação e escolhas permanentes pedem confirmação; sorteios de criação acontecem somente após confirmar.
+Quando um cadastro ou treino precisar de texto, envie `/responder texto`. O botão **Voltar** permite retornar à etapa anterior. Não é preciso montar o comando inteiro. Criação e escolhas permanentes pedem confirmação; sorteios de criação acontecem somente após confirmar.
 
 Boletim, Enfermaria e Punições mantêm sua função de avisos. OFF-TOPIC continua sendo conversa livre com moderação. Esses canais não recebem menus para executar atividades do RPG.

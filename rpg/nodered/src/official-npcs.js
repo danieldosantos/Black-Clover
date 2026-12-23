@@ -41,7 +41,7 @@ function createOfficialNpcs(R,D,clock=()=>new Date()) {
    else if(['ki','zetten'].includes(course)){reply=R.kiControl.command(s,u,g,`/ki treinar ${course} | ${description}`,cfg);record(c,n,course,{day:R.day(),at:clock().toISOString()});}
     else if(course==='espirito'){if(g!==cfg.SHEETS_GROUP_JID)fail('Treino espiritual exige Fichas.');reply=R.spirits.command(s,u,g,'/treino-espiritual '+description,cfg);record(c,n,course,{day:R.day(),at:clock().toISOString()});}
     else if(course==='arcano'){if(g!==cfg.SHEETS_GROUP_JID)fail('Treino arcano exige Fichas.');reply=R.progression(s,u,'/treino-arcano',description,false);record(c,n,course,{day:R.day(),at:clock().toISOString()});}
-   }else fail('Curso não oferecido por este mentor. Consulte /formacao '+n.id+'.');log(s,u,n,'mentor_training',{course});return `${n.name} — ${n.campaign_role}\n${reply}`;
+   }else fail('Curso não oferecido por este mentor. Consulte /formacao '+n.id+'.');log(s,u,n,'mentor_training',{course});return n.attributes.includes(String(course).toUpperCase())?reply:`${n.name} — ${n.campaign_role}\n${reply}`;
   }
   fail('Comando de mentoria inválido.');
   if(cmd==='/set-faction'){if(!n)return fail('NPC não encontrado.');if(parts.length!==1||!['alinhado','notorio','neutra','s/abandono'].includes(parts[0]))fail('Use /set-faction alinhado|notorio|neutra|s/abandono');if(cfg.RULESET_APPROVED!=='true'||!admin)fail('Requisitos administrativos não atendidos.');const reply=setFaction(s,u,parts[0],'Definição de facção pelo administrador.');n.faction=parts[0];n.public_facts.push('Facção redefinida: '+parts[0]+'.');return reply;}

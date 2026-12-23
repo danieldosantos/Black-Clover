@@ -1,6 +1,6 @@
 # Black Clover RPG — Livro do Jogador
 
-Edição de 21/12/2026. Regras e orientações para jogadores.
+Edição de 22/12/2026. Regras e orientações para jogadores.
 
 # Capítulo 01 — Comece por aqui
 
@@ -792,11 +792,27 @@ Inimigos também podem esquivar ou criar barreiras com reservas finitas. Gastos,
 
 ## Abrir e navegar
 
-Envie **`/menu`** ou **`/opcoes`** no canal em que deseja jogar. O sistema abre uma lista com seu nome e um código, por exemplo M42. Responda com o número da opção. **0** volta, **cancelar** fecha e **/menu** retorna ao início. Listas longas têm Mais opções e Página anterior.
+Envie **`/menu`** ou **`/opcoes`** no canal em que deseja jogar. O sistema abre uma lista com seu nome e um código, por exemplo M42. Toque em um botão ou em **Abrir menu**, escolha uma opção da lista e confirme em **Selecionar**. Também é possível responder com o número. **0** volta, **cancelar** fecha e **/menu** retorna ao início. Listas longas têm Mais opções e Página anterior.
 
 Cada jogador tem sua própria lista em cada canal. A mensagem “Escolhas de Trevor” orienta Trevor; outra pessoa não executa as escolhas dele. Quem quiser usar o código pode enviar `/escolher M42 2`. Os comandos tradicionais continuam funcionando. Números sem uma lista pessoal aberta não executam ações.
 
-A lista vale por cinco minutos. Mudanças no turno, alvos, inventário ou recursos exigem opções atualizadas; o sistema informa e não executa a escolha antiga. Mudar de página, consultar opções ou montar uma seleção não gasta HP, mana, itens, ouro ou sorteios do jogo.
+A lista vale por cinco minutos. Durante a criação da ficha, cada etapa vale quinze minutos. Mudanças no turno, alvos, inventário ou recursos exigem opções atualizadas; o sistema informa e não executa a escolha antiga. Mudar de página, consultar opções ou montar uma seleção não gasta HP, mana, itens, ouro ou sorteios do jogo.
+
+## Criação guiada da ficha
+
+Abra `/criar` ou `/start` em Fichas e Esquadrões se ainda não tiver personagem. O cadastro tem sete etapas:
+
+1. Nome, enviado com `/responder Nome do personagem`.
+2. Sexo.
+3. Magia inicial escolhida ou sorteada entre as demais disponíveis.
+4. Primeiro atributo inicial.
+5. Segundo atributo inicial.
+6. Terceiro atributo inicial.
+7. Revisão e confirmação.
+
+Cada atributo escolhido recebe um ponto. O menu explica a função de cada atributo. Os sorteios e a gravação da ficha ocorrem na confirmação final. `/cancelar-menu` cancela o cadastro antes dessa confirmação. Se outra pessoa interagir com o jogo, o seu rascunho permanece disponível durante o prazo da etapa.
+
+Após criar a ficha, o menu **Completar sua ficha** orienta o registro da história, a escolha da especialização e a solicitação de ingresso num esquadrão, que depende da aprovação administrativa. Envie `/criar` novamente para retomar a preparação de uma ficha existente.
 
 ## No combate
 
@@ -822,8 +838,9 @@ Punições, sessões pausadas, treino, internação, concentração e requisitos
 | Igreja | Relações, casamento, pedidos e respostas elegíveis, preservando consentimento e cobrança no aceite. |
 | Arena | Desafios, respostas, consultas, ranking e escolhas do duelo não letal. |
 | Despertar | Consulta, início de missão disponível e escolhas dos objetivos pessoais. |
+| Banco | Saldo, extrato, depósito e saque com valor informado e confirmação. |
 
-Quando um cadastro ou treino precisar de texto, a lista pede a informação na próxima mensagem. Nas perguntas de texto ou posição, escreva **voltar** para retornar; uma posição 0 continua sendo um destino válido. Também pode usar `/responder texto`. Não é preciso montar o comando inteiro. Criação e escolhas permanentes pedem confirmação; sorteios de criação acontecem somente após confirmar.
+Quando um cadastro ou treino precisar de texto, envie `/responder texto`. O botão **Voltar** permite retornar à etapa anterior. Não é preciso montar o comando inteiro. Criação e escolhas permanentes pedem confirmação; sorteios de criação acontecem somente após confirmar.
 
 Boletim, Enfermaria e Punições mantêm sua função de avisos. OFF-TOPIC continua sendo conversa livre com moderação. Esses canais não recebem menus para executar atividades do RPG.
 
@@ -2174,21 +2191,16 @@ O ganho pessoal de méritos é o informado no contrato para cada participante, n
 
 O mês segue o horário de São Paulo e encerra à meia-noite do dia 1º seguinte. A primeira apuração encerra em 01/01/2027, às 00h. Os três esquadrões com maior classificação e contribuição positiva premiam os integrantes ativos que contribuíram no período e permanecem no esquadrão. Os dez jogadores com maior pontuação positiva recebem o prêmio individual. Os dois prêmios acumulam.
 
-| Posição do esquadrão | Ouro por integrante | Joia | XP equivalente |
-|---:|---:|---|---:|
-| 1 | 15.000 | Lendária | 3 níveis |
-| 2 | 10.000 | Rara | 2 níveis |
-| 3 | 5.000 | Incomum | 1 nível |
+| Colocação | Baú | Lendário | Raro | Incomum | Consumíveis | Ouro |
+|---|---|---:|---:|---:|---:|---:|
+| Esquadrão 1º | B71 | 5% | 15% | 30% | 35% | 15% |
+| Esquadrão 2º | B72 | 3% | 12% | 25% | 40% | 20% |
+| Esquadrão 3º | B73 | 1% | 9% | 20% | 45% | 25% |
+| Individual 1º | B74 | 10% | 20% | 25% | 30% | 15% |
+| Individual 2º–3º | B75 | 5% | 15% | 25% | 35% | 20% |
+| Individual 4º–10º | B76 | 2% | 10% | 23% | 40% | 25% |
 
-| Posição individual | Ouro | Joia | XP equivalente |
-|---|---:|---|---:|
-| 1 | 25.000 | Lendária | 5 níveis |
-| 2 | 20.000 | Lendária | 4 níveis |
-| 3 | 15.000 | Rara | 3 níveis |
-| 4–5 | 10.000 | Rara | 2 níveis |
-| 6–10 | 5.000 | Incomum | 1 nível |
-
-O ouro é registrado na contabilidade como premiação do ranking. O XP equivale à soma dos custos dos próximos níveis, respeitando o nível 100. A joia é escolhida entre os itens da raridade indicada. Se o personagem estiver ocupado ou sem espaço para os itens, o pagamento aguarda disponibilidade e o recibo permanece pendente. O fechamento registra a classificação e os prêmios uma única vez, com histórico no Dashboard e resultado no Boletim do Reino. O Festival das Estrelas conserva a classificação acumulada da campanha.
+Cada prêmio entrega um baú pessoal ao inventário. Use /abrir-bau ID em Fichas ou Mercado. O sorteio concede uma recompensa: equipamento de masmorra da raridade sorteada, cinco poções de HP ou mana, ou ouro (B71: 3.000, B72: 2.000, B73: 1.000, B74: 5.000, B75: 3.000, B76: 1.500). Se faltar espaço, o resultado fica reservado até o jogador liberar a mochila. O baú é consumido uma vez na entrega. Os recibos de premiação já entregues continuam no histórico. O fechamento mensal registra a classificação e os baús uma única vez, com histórico no Dashboard e resultado no Boletim do Reino. O Festival das Estrelas conserva a classificação acumulada da campanha.
 
 A janela habitual dos feitos vai de domingo às 10h até domingo às 10h. O MVP usa outra janela, explicitada abaixo. Salários e óbitos também são publicados no Boletim, em avisos próprios.
 
@@ -7276,6 +7288,30 @@ Remove envenenado e sangrando ativos do usuário consciente com uma ação princ
 ### C31 — Soro de Equilíbrio Térmico
 
 Remove queimando e congelado ativos do usuário consciente com uma ação principal. Não recupera HP. Fabricação exclusiva de Alquimista.
+
+### B71 — Baú de Premiação — Esquadrão Ouro
+
+Uma recompensa: 5% lendário, 15% raro, 30% incomum, 35% consumíveis, 15% ouro. Consumíveis: 5 poções; ouro: 3000. /abrir-bau B71.
+
+### B72 — Baú de Premiação — Esquadrão Prata
+
+Uma recompensa: 3% lendário, 12% raro, 25% incomum, 40% consumíveis, 20% ouro. Consumíveis: 5 poções; ouro: 2000. /abrir-bau B72.
+
+### B73 — Baú de Premiação — Esquadrão Bronze
+
+Uma recompensa: 1% lendário, 9% raro, 20% incomum, 45% consumíveis, 25% ouro. Consumíveis: 5 poções; ouro: 1000. /abrir-bau B73.
+
+### B74 — Baú de Premiação — Individual 1º
+
+Uma recompensa: 10% lendário, 20% raro, 25% incomum, 30% consumíveis, 15% ouro. Consumíveis: 5 poções; ouro: 5000. /abrir-bau B74.
+
+### B75 — Baú de Premiação — Individual 2º–3º
+
+Uma recompensa: 5% lendário, 15% raro, 25% incomum, 35% consumíveis, 20% ouro. Consumíveis: 5 poções; ouro: 3000. /abrir-bau B75.
+
+### B76 — Baú de Premiação — Individual 4º–10º
+
+Uma recompensa: 2% lendário, 10% raro, 23% incomum, 40% consumíveis, 25% ouro. Consumíveis: 5 poções; ouro: 1500. /abrir-bau B76.
 
 ## Chances de tesouro extra
 | Masmorra | Chance extra | Raridade ao encontrar |

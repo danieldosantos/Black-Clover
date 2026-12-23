@@ -65,3 +65,22 @@ console.log('OK menus pessoais: 8 canais, custos/confirmar, RNG isolado, alcance
  delete cfg.NARRATIVE_ENABLED;
  console.log('Nova edição de investigação após resultado parcial e consulta factual OK.');
 }
+
+{
+ const f=fixture();delete f.s.chars.u;
+ let r=send(f,'/criar','u','s');assert(r.valid,r.reply);assert.equal(menu(f,'u','s').descriptor.kind,'create-name');assert.equal(menu(f,'u','s').duration_minutes,15);
+ const native=require('../src/button-menus').attachChoiceInteractive(r,'s');assert(native.interactive?.buttons?.some(b=>b.id.endsWith(':0')));
+ send(f,'/responder Cavaleiro Guiado','u','s');assert.equal(menu(f,'u','s').descriptor.kind,'create-sex');
+ f.s.chars.v.coins=321;choose(f,'masculino','u','s');assert.equal(menu(f,'u','s').descriptor.kind,'create-element');
+ choose(f,'Fogo','u','s');choose(f,'F —','u','s');choose(f,'D —','u','s');
+ send(f,'/escolher '+menu(f,'u','s').id+' 0','u','s');assert.deepEqual(menu(f,'u','s').descriptor.attrs,['F']);
+ choose(f,'D —','u','s');choose(f,'V —','u','s');assert(!f.s.chars.u);assert(menu(f,'u','s').note.includes('Cavaleiro Guiado'));
+ r=send(f,'/criar','u','s');assert(r.reply.includes('revisar ficha'));choose(f,'Confirmar','u','s');assert(f.s.chars.u);assert.equal(f.s.chars.u.element,'Fogo');assert.equal(f.s.chars.u.stats.V,1);assert.equal(menu(f,'u','s').descriptor.kind,'setup');
+ choose(f,'Registrar história','u','s');send(f,'/responder Cresci em uma aldeia distante e quero proteger meus companheiros.','u','s');choose(f,'Confirmar','u','s');assert(f.s.chars.u.history.includes('aldeia'));assert.equal(menu(f,'u','s').descriptor.kind,'setup');
+ choose(f,'Escolher especialização','u','s');choose(f,'Destruição','u','s');choose(f,'Confirmar','u','s');assert.equal(f.s.chars.u.specialization,'destruicao');assert.equal(menu(f,'u','s').descriptor.kind,'setup');
+ choose(f,'Solicitar esquadrão','u','s');choose(f,'Leões Carmesins','u','s');choose(f,'Confirmar','u','s');assert.equal(f.s.chars.u.squad_request,'leoes-carmesins');assert(!f.s.chars.u.squad);assert.equal(menu(f,'u','s').descriptor.kind,'setup');
+}
+{
+ const f=fixture();delete f.s.chars.u;send(f,'/start','u','s');send(f,'/responder Cadastro Cancelado','u','s');send(f,'/cancelar-menu','u','s');assert(!f.s.chars.u);assert(!menu(f,'u','s'));
+}
+console.log('Criação guiada: início direto, nome, botões, magia, 3 atributos, voltar, confirmação atômica, retomada e pós-criação com história, especialização e pedido de esquadrão OK.');

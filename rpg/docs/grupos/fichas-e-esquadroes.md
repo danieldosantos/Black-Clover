@@ -1,8 +1,9 @@
-🧭 /menu ou /opcoes — escolhas numeradas pessoais. Responda com o número; 0 volta. Gastos pedem confirmação. Comandos continuam disponíveis.
+🧭 /menu ou /opcoes — escolhas pessoais por botões ou lista do WhatsApp. Também aceita o número; 0 volta. Gastos pedem confirmação. Comandos continuam disponíveis.
 
 🍀 Fichas, atributos, treinos, esquadrões, carreira e profissões. Use o WhatsApp vinculado à sua ficha.
 
 COMEÇAR
+/criar — criação guiada em sete etapas; use /responder para preencher textos.
 /atributos · /elementos
 /criar Nome | masculino | Fogo | P I M
 Também aceita feminino; escolha três atributos diferentes entre F D V P I M. Sem magia informada, ocorre sorteio.

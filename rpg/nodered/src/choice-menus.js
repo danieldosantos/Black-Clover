@@ -1,10 +1,16 @@
 /* Interface numerada transacional. Simulações locais descartáveis não consomem RNG do jogo. */
 function createChoiceMenus(R,D,clock=()=>new Date()){
  const hash=typeof sha256==='function'?sha256:require('./sha256').sha256;
- const clone=x=>JSON.parse(JSON.stringify(x)),now=()=>clock().getTime(),channels=['SHEETS','GRIMOIRE','ADVENTURE','DUNGEON','SHOP','CHURCH','ARENA','AWAKENING'];
+ const clone=x=>JSON.parse(JSON.stringify(x)),now=()=>clock().getTime(),channels=['SHEETS','GRIMOIRE','ADVENTURE','DUNGEON','SHOP','CHURCH','ARENA','AWAKENING','BANK'];
  const channel=(g,cfg)=>channels.find(k=>cfg[k+'_GROUP_JID']&&cfg[k+'_GROUP_JID']===g),key=(u,g)=>g+'\n'+u;
  const selected=(s,g,cfg)=>g===cfg.ADVENTURE_GROUP_JID?s.encounter:g===cfg.DUNGEON_GROUP_JID?s.dungeons?.encounter:g===cfg.ARENA_GROUP_JID?s.arena?.encounter:g===cfg.AWAKENING_GROUP_JID?s.awakening_encounter:null;
  function stamp(s,g,cfg){const e=selected(s,g,cfg),v=JSON.stringify({e,chars:s.chars,lobby:s.lobby,expeditions:s.quest_expeditions,quests:s.quest_runs,portal:s.dungeons?.portal,festivals:s.festivals,trades:s.trade_pending,marriage_requests:s.marriage_requests,arena:s.arena?.requests,relationships:s.relationships,approved:cfg.RULESET_APPROVED});return hash(v);}
+ const attributes={F:['Força','Dano físico'],D:['Destreza','Acerto físico, defesa física, iniciativa, movimento e esquiva'],V:['Vigor','Redução de dano e resistência física'],P:['Poder mágico','Dano mágico e força da barreira'],I:['Inteligência','Acerto e defesa mágicos, iniciativa e velocidade de magia'],M:['Mana','Aumenta a reserva de mana']};
+ const creationDraft=d=>d?.kind?.startsWith('create-')||d?.kind==='confirm'&&/^\/criar\s/i.test(d.command||'');
+ const setupFlow=d=>d?.kind==='setup'||d?.setup===true;
+ function menuStamp(s,u,g,cfg,d){return creationDraft(d)?hash(JSON.stringify({exists:!!s.chars?.[u],approved:cfg.RULESET_APPROVED})):setupFlow(d)?hash(JSON.stringify({character:s.chars?.[u],busy:R.items.busy(s,u),approved:cfg.RULESET_APPROVED,specializations:cfg.MAGIC_SPECIALIZATIONS_ENABLED})):stamp(s,g,cfg);}
+ function previousCreation(d){if(d.kind==='create-sex')return {kind:'create-name'};if(d.kind==='create-element')return {kind:'create-sex',name:d.name};if(d.kind==='create-attrs')return d.attrs?.length?{...d,attrs:d.attrs.slice(0,-1)}:{kind:'create-element',name:d.name,sex:d.sex};return {kind:'root'};}
+ function setupSummary(c){return `✅ Ficha criada — ${c.name}\nNível ${c.level} · ${c.sex} · Magia ${c.element} · Grimório ${c.grimoire?.leaves||3} trevos\nHP ${c.hp}/${c.max_hp} | Mana ${c.mana}/${c.max_mana}\nAtributos: ${D.ATTRS.map(a=>a+' '+c.stats[a]).join(' · ')}\n/ficha consulta todos os detalhes.`;}
  let sandbox,checks;function probe(s,u,g,command,cfg){const cacheKey=command;if(checks?.has(cacheKey))return checks.get(cacheKey);sandbox ||= (typeof createRules==='function'?createRules:require('./rules').createRules)(D,clock,()=>.5);const shadow={...s};delete shadow.choice_menus;let r;try{r=sandbox.handle(shadow,u,g,command,{...cfg,_CHOICE_PREVIEW:true},[],{natural:false});}catch(error){r={valid:false,reply:'Esta opção não pôde ser verificada. Consulte /status ou /ajuda.'};}const answer={valid:!!r.valid&&!r.ignored,reason:r.reply||'Indisponível neste momento.'};checks?.set(cacheKey,answer);return answer;}
  const option=(label,route,detail='')=>({label,route,detail}),cmd=(label,command,detail='',confirm=true)=>option(label,{kind:'command',command,confirm},detail),route=(label,kind,data={})=>option(label,{...data,kind});
  const member=(e,s)=>e?.pending?.target||(e?.phase==='objective'?e.members[e.cursor]:['approach','between_waves'].includes(e?.phase)?R.partyLeader(e,s.chars):e?.phase==='exploration'?R.partyLeader(e,s.chars):e?.order?.[e.cursor]?.startsWith('p:')?e.order[e.cursor].slice(2):null);
@@ -23,7 +29,14 @@ function createChoiceMenus(R,D,clock=()=>new Date()){
   return out;
  }
  function list(s,u,g,cfg,d){const c=s.chars?.[u],e=selected(s,g,cfg),k=channel(g,cfg),out=[],add=(label,command,detail='',confirm=true)=>{if(probe(s,u,g,command,cfg).valid)out.push(cmd(label,command,detail,confirm));},q=(label,command)=>out.push(cmd(label,command,'',false));let title='Menu de '+(c?.name||'novo jogador'),note='';
-  if(d.kind==='root'){if(e?.phase==='combat'&&R.battleConditions.enabled(e))out.push(route('Condições e tratamentos','condition-care'));
+  if(d.kind==='setup'){title='Completar sua ficha';note='A ficha já está registrada. Escolha as etapas restantes no seu ritmo.';if(!c){out.push(route('Criar personagem','create-name'));return {title,note,out};}
+   if(!c.history?.trim())out.push(route('1. Registrar história','history',{setup:true}));
+   if(cfg.MAGIC_SPECIALIZATIONS_ENABLED==='true'&&!c.specialization)out.push(route('2. Escolher especialização','specializations',{setup:true}));
+   if(!c.squad&&!c.squad_request)out.push(route('3. Solicitar esquadrão','squads',{setup:true}));
+   if(c.squad_request&&!c.squad)note+=' Solicitação de esquadrão registrada; aguarde aprovação.';
+   if(c.specialization)note+=' Técnicas iniciais podem ser consultadas e nomeadas no Grimório.';
+   q('Ver ficha completa','/ficha');out.push(route('Menu de Fichas','root'));return {title,note,out};}
+  if(d.kind==='root'){if(k==='BANK'){title='Banco do Reino';if(!c){note='Crie uma ficha em Fichas e Esquadrões.';q('Ajuda','/ajuda');return {title,note,out};}q('Consultar saldo','/saldo-banco');q('Consultar extrato','/extrato-banco');out.push(route('Depositar ouro','bank-amount',{operation:'depositar'}),route('Sacar ouro','bank-amount',{operation:'sacar'}));q('Ajuda','/ajuda');return {title,note,out};}if(e?.phase==='combat'&&R.battleConditions.enabled(e))out.push(route('Condições e tratamentos','condition-care'));
    if(e&&!e.outcome&&e.members?.includes(u)){
     if(e.grimoire_bonuses?.luck_offer){const offer=e.grimoire_bonuses.luck_offer;title='Sorte do Escolhido';note='O ataque e seus custos aguardam a decisão do autor.';if(offer.actor===u){add('Usar a sorte: nova rolagem','/sorte usar','Consome a única sorte desta atividade; vale o novo resultado.');add('Manter o erro e preservar a sorte','/sorte manter','Confirma o resultado original e os custos normais.');}q('Consultar situação','/status');return {title,note,out};}
     title=(e.pending?'Resposta ao ataque':e.phase==='combat'?'Seu turno':'Sua atividade')+' — '+c.name;
@@ -58,11 +71,11 @@ function createChoiceMenus(R,D,clock=()=>new Date()){
     }
     q('Consultar estado completo','/status');return {title,note,out};
    }
-   if(!c){if(k==='SHEETS')out.push(route('Criar personagem','create-name'));else note='Crie a ficha em Fichas e Esquadrões. /canais mostra os destinos.';q('Ver os canais','/canais');return {title,note,out};}
+   if(!c){if(k==='SHEETS'){title='Bem-vindo ao Clover';note='Crie sua ficha passo a passo. Seus dados só serão gravados após a confirmação final.';out.push(route('Criar personagem','create-name'));}else note='Crie a ficha em Fichas e Esquadrões. /canais mostra os destinos.';q('Ver os canais','/canais');return {title,note,out};}
    if(cfg.DEVIL_CONTRACTS_ENABLED==='true'&&k==='ADVENTURE')out.push(route('📖 Estudos Proibidos','forbidden-studies'));
    if(cfg.DEVIL_CONTRACTS_ENABLED==='true'&&['SHEETS','GRIMOIRE','ADVENTURE'].includes(k))out.push(route('Contratos e relíquias demoníacas','devils'));
    if(R.timedTraining.busy(c)){note='Treino em andamento; outras atividades estão bloqueadas.';if(k==='SHEETS')q('Acompanhar treino','/treino');q('Consultar ficha','/perfil');return {title,note,out};}
-   if(k==='SHEETS'){q('Consultar ficha','/ficha');out.push(route('Escolher esquadrão','squads'),route('Treinar atributo','training'),route('Equipar item','equipment'));if(!c.history)out.push(route('Registrar história','history'));add('Descansar','/descansar','Restaura HP e mana; usa 1 dos 4 descansos diários. Restantes hoje: '+Math.max(0,4-(c.rest_usage?.day===R.day()?c.rest_usage.count:0))+'. Renova à meia-noite de São Paulo.');q('Acompanhar treino','/treino');out.push(route('Profissão e trabalhos','professions'));q('Próxima etapa','/passos');}
+   if(k==='SHEETS'){if(!c.history?.trim()||cfg.MAGIC_SPECIALIZATIONS_ENABLED==='true'&&!c.specialization||!c.squad&&!c.squad_request)out.push(route('Completar ficha','setup'));q('Consultar ficha','/ficha');out.push(route('Escolher esquadrão','squads'),route('Treinar atributo','training'),route('Equipar item','equipment'));if(!c.history)out.push(route('Registrar história','history'));add('Descansar','/descansar','Restaura HP e mana; usa 1 dos 4 descansos diários. Restantes hoje: '+Math.max(0,4-(c.rest_usage?.day===R.day()?c.rest_usage.count:0))+'. Renova à meia-noite de São Paulo.');q('Acompanhar treino','/treino');out.push(route('Profissão e trabalhos','professions'));q('Próxima etapa','/passos');}
    if(k==='GRIMOIRE'){q('Consultar grimório','/grimorio');if(!c.specialization)out.push(route('Escolher especialização','specializations'));else out.push(route('Aprender técnica','learn'));out.push(route('Nomear técnica','name-technique'));q('Conhecer meu atributo mágico','/magia');q('Controle de mana e Ki','/controle');}
    if(k==='ADVENTURE'){out.push(route('Escolher uma quest','quests'),route('Entrar numa expedição','expeditions'));q('Ver fila de grupos','/fila');q('Consultar eventos','/eventos');q('Avaliar formação','/risco');add('Entrar na formação tradicional','/entrar','Confirma sua participação na formação.');add('Sair da minha formação','/sair','Deixa sua expedição ou formação.');if(String(cfg.ADMIN_JIDS||'').split(',').includes(u))add('Iniciar próxima expedição','/iniciar','Somente administrador; valida os participantes e a ordem da fila.');}
    if(k==='DUNGEON'){q('Consultar portal e expedição','/masmorra');if(s.dungeons?.portal?.demonic)add('Aceitar o risco e entrar no portal demoníaco','/start aceitar','Cair a 0 HP leva à Enfermaria e cria uma cópia demoníaca.');else add('Entrar no portal aberto','/start','Confirma sua inscrição durante a janela do portal.');q('Consultar risco','/risco');}
@@ -135,8 +148,9 @@ function createChoiceMenus(R,D,clock=()=>new Date()){
   return {title,note,out};
  }
  const prompts={
+  'bank-amount':'Informe o valor inteiro em ouro com /responder VALOR. A transferência exige confirmação.',
   'movement-position':'Qual posição de destino? Envie um inteiro de -30 a 30. Isso ainda não executa o movimento.',
-  'create-name':'Qual será o nome do personagem? Envie o nome em uma mensagem (2–60 caracteres).',
+  'create-name':'Etapa 1/7 — nome do personagem',
   'history':'Escreva a história do personagem (20–1500 caracteres).',
   'training-text':'Descreva o treino em pelo menos 40 caracteres. Ele dura uma hora e ocupa o personagem.',
   'trade-price':'Quanto ouro deseja pedir por uma unidade? Envie um inteiro de 1 a 1000000. A proposta exige aceite do outro jogador.',
@@ -144,29 +158,31 @@ function createChoiceMenus(R,D,clock=()=>new Date()){
  };
  function show(s,u,g,cfg,d={kind:'root'},back={kind:'root'},prefix=''){
   s.choice_menus ||= {};for(const [k,m]of Object.entries(s.choice_menus))if(m.expires<now())delete s.choice_menus[k];while(Object.keys(s.choice_menus).length>=256)delete s.choice_menus[Object.keys(s.choice_menus)[0]];
-  s.choice_menu_sequence=(s.choice_menu_sequence||0)+1;const id='M'+s.choice_menu_sequence,m={id,descriptor:d,back,expires:now()+300000,stamp:stamp(s,g,cfg),entries:[]};
-  if(prompts[d.kind]){m.input=d.kind;m.values=d;m.title=prompts[d.kind];}
-  else if(d.kind==='confirm'){m.title='Confirmar: '+d.label;m.note=d.detail;m.entries=[option('Confirmar',{kind:'execute',command:d.command}),option('Voltar sem executar',back)];}
-  else if(d.kind==='create-sex'){m.title='Sexo do personagem';m.entries=['masculino','feminino'].map(sex=>route(sex,'create-element',{...d,sex}));}
-  else if(d.kind==='create-element'){m.title='Escolha a magia inicial';const all=[route('Sortear entre as demais magias','create-attrs',{name:d.name,sex:d.sex,element:null,attrs:[]}),...D.CHOOSEABLE_ELEMENTS.map(element=>route(element,'create-attrs',{name:d.name,sex:d.sex,element,attrs:[]}))];paginate(m,all,d);}
-  else if(d.kind==='create-attrs'){m.title='Escolha 3 atributos iniciais — '+(d.attrs||[]).join(', ');m.entries=D.ATTRS.filter(a=>!d.attrs.includes(a)).map(a=>route(a,'create-attribute',{...d,attribute:a}));}
+  const duration=creationDraft(d)?15:5;if(creationDraft(d)&&d.kind!=='confirm')back=previousCreation(d);
+  s.choice_menu_sequence=(s.choice_menu_sequence||0)+1;const id='M'+s.choice_menu_sequence,m={id,descriptor:d,back,duration_minutes:duration,expires:now()+duration*60000,stamp:menuStamp(s,u,g,cfg,d),entries:[]};
+  if(prompts[d.kind]){m.input=d.kind;m.values=d;m.title=prompts[d.kind];if(d.kind==='create-name')m.note='Envie /responder seguido do nome (2–60 caracteres). Exemplo: /responder Kaelith. /cancelar-menu abandona o cadastro.';else if(d.kind==='history'&&d.setup)m.note='Envie /responder com a origem, personalidade e objetivo do personagem (20–1500 caracteres).';}
+  else if(d.kind==='confirm'){m.title=(creationDraft(d)?'Etapa 7/7 — revisar ficha': 'Confirmar: '+d.label);m.note=d.detail;m.entries=[option('Confirmar',{kind:'execute',command:d.command}),option('Voltar sem executar',back)];}
+  else if(d.kind==='create-sex'){m.title='Etapa 2/7 — sexo do personagem';m.note='Nome: '+d.name+'. Escolha uma das opções.';m.entries=['masculino','feminino'].map(sex=>route(sex,'create-element',{...d,sex}));}
+  else if(d.kind==='create-element'){m.title='Etapa 3/7 — magia inicial';m.note='Escolha uma das 18 magias iniciais ou sorteie entre as outras magias. O sorteio ocorre só após confirmar a ficha.';const all=[route('Sortear entre as demais magias','create-attrs',{name:d.name,sex:d.sex,element:null,attrs:[]}),...D.CHOOSEABLE_ELEMENTS.map(element=>route(element,'create-attrs',{name:d.name,sex:d.sex,element,attrs:[]}))];paginate(m,all,d);}
+  else if(d.kind==='create-attrs'){m.title='Etapa '+(4+(d.attrs||[]).length)+'/7 — atributo '+((d.attrs||[]).length+1)+' de 3';m.note='Escolhidos: '+((d.attrs||[]).join(', ')||'nenhum')+'. Escolha três atributos diferentes; cada um recebe 1 ponto.';m.entries=D.ATTRS.filter(a=>!d.attrs.includes(a)).map(a=>option(a+' — '+attributes[a][0],{...d,kind:'create-attribute',attribute:a},attributes[a][1]));}
   else {const data=list(s,u,g,cfg,d);m.title=data.title;m.note=data.note;paginate(m,data.out,d);if(!data.out.length)m.note=(m.note?m.note+'\n':'')+'Nenhuma opção executável agora. Confira recursos, alcance, recargas, requisitos ou aguarde sua vez.';}
   s.choice_menus[key(u,g)]=m;return prefix+render(m,s.chars?.[u]?.name||'novo jogador');
  }
  function paginate(m,all,d){const offset=Math.max(0,Math.min(d.offset||0,Math.max(0,all.length-1)));m.entries=all.slice(offset,offset+7);if(offset+7<all.length)m.entries.push(route('Mais opções','page',{descriptor:{...d,offset:offset+7}}));if(offset>0)m.entries.push(route('Página anterior','page',{descriptor:{...d,offset:Math.max(0,offset-7)}}));}
- function render(m,name){return `\n\n*Escolhas de ${name} · ${m.id}*\n${m.title}${m.note?'\n'+m.note:''}\n`+m.entries.map((x,i)=>`${i+1} — ${x.label}`).join('\n')+`\n${m.input?`Envie /responder seguido do texto solicitado. /escolher ${m.id} 0 — Voltar`:'Responda com o número da opção. 0 — Voltar'}\n/menu — início · /cancelar-menu — fechar. Válido por 5 minutos.\nTambém aceita /escolher ${m.id} NÚMERO. Comandos / continuam disponíveis.`;}
- function confirm(s,u,g,cfg,entry,back){return show(s,u,g,cfg,{kind:'confirm',label:entry.label,detail:entry.detail,command:entry.route.command},back);}
+ function render(m,name){return `\n\n*Escolhas de ${name} · ${m.id}*\n${m.title}${m.note?'\n'+m.note:''}\n`+m.entries.map((x,i)=>`${i+1} — ${x.label}`).join('\n')+`\n${m.input?`Envie /responder seguido do texto solicitado. /escolher ${m.id} 0 — Voltar`:'Responda com o número da opção. 0 — Voltar'}\n/menu — início · /cancelar-menu — fechar. Válido por ${m.duration_minutes||5} minutos.\nTambém aceita /escolher ${m.id} NÚMERO. Comandos / continuam disponíveis.`;}
+ function confirm(s,u,g,cfg,entry,back){return show(s,u,g,cfg,{kind:'confirm',label:entry.label,detail:entry.detail,command:entry.route.command,setup:setupFlow(back)},back);}
  function transition(s,u,g,cfg,entry,old){const d=entry.route;
   if(d.kind==='command')return d.confirm?{reply:confirm(s,u,g,cfg,entry,old.descriptor)}:{execute:d.command};
   if(d.kind==='execute')return {execute:d.command};
   if(d.kind==='page')return {reply:show(s,u,g,cfg,d.descriptor,old.back)};
-  if(d.kind==='create-attribute'){const attrs=[...d.attrs,d.attribute];if(attrs.length<3)return {reply:show(s,u,g,cfg,{...d,kind:'create-attrs',attrs},old.descriptor)};const command='/criar '+d.name+' | '+d.sex+' | '+(d.element?d.element+' | ':'')+attrs.join(' ');return {reply:confirm(s,u,g,cfg,cmd('Criar '+d.name,command,`${d.sex}; magia ${d.element||'sorteada'}; atributos ${attrs.join(', ')}. Grimório e demais sorteios acontecem somente na confirmação real.`),{kind:'root'})};}
+  if(d.kind==='create-attribute'){const attrs=[...d.attrs,d.attribute];if(attrs.length<3)return {reply:show(s,u,g,cfg,{...d,kind:'create-attrs',attrs},old.descriptor)};const command='/criar '+d.name+' | '+d.sex+' | '+(d.element?d.element+' | ':'')+attrs.join(' ');return {reply:confirm(s,u,g,cfg,cmd('Criar '+d.name,command,`Nome: ${d.name}\nSexo: ${d.sex}\nMagia: ${d.element||'sorteio entre as demais'}\nAtributos: ${attrs.map(a=>attributes[a][0]+' (1)').join(', ')}.\nNível 1. Grimório e sorteios só na confirmação. A ficha ainda não foi gravada.`),old.descriptor)};}
   return {reply:show(s,u,g,cfg,d,old.descriptor)};
  }
  function input(s,u,g,cfg,m,text){const d=m.values,t=text.trim();let command,detail;
   if(m.input==='create-name'){if(t.length<2||t.length>60||/[|\n]/.test(t))return {error:'Use um nome de 2–60 caracteres, sem barra vertical ou quebra de linha.'};return {reply:show(s,u,g,cfg,{kind:'create-sex',name:t},m.descriptor)};}
   if(m.input==='movement-position'){if(!/^-?\d+$/.test(t)||Math.abs(Number(t))>30)return {error:'Informe uma posição inteira de -30 a 30.'};command='/mover '+Number(t);detail=movementWarning(selected(s,g,cfg),s,u,Number(t))+' Usa o movimento do turno.';}
   if(m.input==='trade-price'){if(!/^[1-9]\d{0,6}$/.test(t)||Number(t)>1000000)return {error:'Informe de 1 a 1000000 ouros.'};command='/trocar '+d.person+' | '+d.item+' 1 | ouro '+Number(t);detail='Propõe 1 unidade de '+R.items.byId(d.item).name+' por '+Number(t)+' ouros a '+s.chars[d.person].name+'. Não transfere até o aceite. Imposto de 10% sobre o ouro, descontado do recebimento.';}
+  if(m.input==='bank-amount'){if(!/^[1-9]\d{0,9}$/.test(t)||Number(t)>2147483647)return {error:'Informe um valor inteiro positivo de até 2.147.483.647.'};command='/'+d.operation+' '+t;detail=(d.operation==='depositar'?'Deposita ':'Saca ')+t+' moedas de ouro. Confira e confirme para executar.';}
   if(m.input==='history'){if(t.length<20||t.length>1500)return {error:'Escreva entre 20 e 1500 caracteres.'};command='/historia '+t;detail='Registra a história enviada na sua ficha.';}
   if(m.input==='training-text'){if(t.length<40||t.length>1000)return {error:'Descreva o treino em 40–1000 caracteres.'};command='/treinar '+d.attribute+' '+t;detail='Treino de '+d.attribute+' por uma hora; ocupa o personagem e usa uma das duas sessões diárias.';}
   if(m.input==='technique-name'){if(!t||t.length>100||/[|\n]/.test(t))return {error:'Envie um nome de até 100 caracteres, sem barra vertical ou quebra de linha.'};command='/batizar '+d.id+' | '+t;detail='Nomeia '+d.id+' como '+t+'. O efeito não muda.';}
@@ -183,7 +199,7 @@ function createChoiceMenus(R,D,clock=()=>new Date()){
   R.handle=function(state,u,g,text,cfg,history=[],meta={}){
    if(cfg._CHOICE_PREVIEW)return base(state,u,g,text,cfg,history,meta);
    checks=new Map();try{
-    const supported=channel(g,cfg),trim=text.trim(),explicit=trim.match(/^\/escolher\s+(M\d+)\s+(\d{1,2})$/i),m=state.choice_menus?.[key(u,g)],menu=/^\/(menu|opcoes)\s*$/i.test(trim),numeric=/^\d{1,2}$/.test(trim),cancel=/^(cancelar|\/cancelar-menu)$/i.test(trim),backWord=/^voltar$/i.test(trim),response=trim.match(/^\/responder\s+([\s\S]+)$/i),freeInput=m?.input&&!trim.startsWith('/');
+    const supported=channel(g,cfg),trim=text.trim(),explicit=trim.match(/^\/escolher\s+(M\d+)\s+(\d{1,2})$/i),m=state.choice_menus?.[key(u,g)],guidedStart=supported==='SHEETS'&&(/^\/criar\s*$/i.test(trim)||!state.chars?.[u]&&/^\/start\s*$/i.test(trim)),menu=/^\/(menu|opcoes)\s*$/i.test(trim)||guidedStart,numeric=/^\d{1,2}$/.test(trim),cancel=/^(cancelar|\/cancelar-menu)$/i.test(trim),backWord=/^voltar$/i.test(trim),response=trim.match(/^\/responder\s+([\s\S]+)$/i),freeInput=m?.input&&!trim.startsWith('/');
     if(!supported)return base(state,u,g,text,cfg,history,meta);
     if(!(menu||numeric||explicit||cancel||backWord||response||freeInput)){
      if(!trim.startsWith('/')&&!['ADVENTURE','DUNGEON','AWAKENING'].includes(supported)){const r=base(state,u,g,'/ajuda',cfg,history,meta);return {...r,reply:'',ignored:true};}
@@ -191,14 +207,15 @@ function createChoiceMenus(R,D,clock=()=>new Date()){
     }
     
     // A confirmação atravessa novamente todos os bloqueios: moderação, punições, pausa e treino.
-    const selectedEntry=m?.entries?.[Number(explicit?.[2]??trim)-1],executing=!menu&&!cancel&&!freeInput&&!response&&(numeric||explicit)&&m?.stamp===stamp(state,g,cfg)&&m.expires>=now()&&(!explicit||explicit[1].toUpperCase()===m.id)&&selectedEntry?.route?.kind==='execute';
-    if(executing){const command=selectedEntry.route.command,working=clone(state);delete working.choice_menus[key(u,g)];const r=base(working,u,g,command,cfg,history,{...meta,natural:false});r.executed_command=command;r.choice_menu=true;const finished=finish(r,u,g,command,cfg);if(r.valid&&!r.ignored&&r.reply&&(!selected(r.state,g,cfg)||selected(r.state,g,cfg).outcome))finished.reply+=show(r.state,u,g,cfg);return finished;}
+    const selectedEntry=m?.entries?.[Number(explicit?.[2]??trim)-1],executing=!menu&&!cancel&&!freeInput&&!response&&(numeric||explicit)&&m?.stamp===menuStamp(state,u,g,cfg,m?.descriptor)&&m.expires>=now()&&(!explicit||explicit[1].toUpperCase()===m.id)&&selectedEntry?.route?.kind==='execute';
+    if(executing){const command=selectedEntry.route.command,working=clone(state);delete working.choice_menus[key(u,g)];const r=base(working,u,g,command,cfg,history,{...meta,natural:false});r.executed_command=command;r.choice_menu=true;const finished=finish(r,u,g,command,cfg);if(r.valid&&!r.ignored&&r.reply&&(!selected(r.state,g,cfg)||selected(r.state,g,cfg).outcome)){const created=/^\/criar\s/i.test(command)&&!state.chars?.[u]&&r.state.chars?.[u];if(created)finished.reply=setupSummary(r.state.chars[u]);finished.reply+=show(r.state,u,g,cfg,{kind:created||setupFlow(m.back)?'setup':'root'});}return finished;}
     const guarded=base(state,u,g,'/ajuda',cfg,history,{...meta,natural:false});if(!guarded.valid||guarded.ignored)return guarded;
     if(!menu&&!m)return {...guarded,reply:'Você não tem uma lista pessoal aberta neste canal. Envie /menu.',valid:false,administrative:true,choice_menu:true};
     const s=guarded.state,result=reply=>({...guarded,state:s,reply,valid:true,administrative:true,choice_menu:true,story_event:null});
     if(cancel){delete s.choice_menus?.[key(u,g)];return result('Menu fechado. Nenhuma escolha pendente foi executada.');}
+    if(guidedStart){if(s.chars?.[u])return result(show(s,u,g,cfg,{kind:'setup'}));if(m&&creationDraft(m.descriptor)&&m.expires>=now()&&m.stamp===menuStamp(s,u,g,cfg,m.descriptor))return result(render(m,'novo jogador'));return result(show(s,u,g,cfg,{kind:'create-name'}));}
     if(menu)return result(show(s,u,g,cfg));
-    if(!m||m.expires<now()||m.stamp!==stamp(s,g,cfg))return result(show(s,u,g,cfg,{kind:'root'},{kind:'root'},'A situação mudou ou a lista expirou. Atualizei as opções; nenhuma ação foi executada.\n'));
+    if(!m||m.expires<now()||m.stamp!==menuStamp(s,u,g,cfg,m.descriptor))return result(show(s,u,g,cfg,{kind:creationDraft(m?.descriptor)&&!s.chars?.[u]?'create-name':'root'},{kind:'root'},'A situação mudou ou a lista expirou. Atualizei as opções; nenhuma ação foi executada.\n'));
     if(explicit&&explicit[1].toUpperCase()!==m.id)return result('Esse código não corresponde à sua lista atual. Nenhuma ação executada.\n'+render(m,s.chars?.[u]?.name||'Jogador'));
     if(trim==='0'&&!m.input||/^voltar$/i.test(trim)||explicit?.[2]==='0')return result(show(s,u,g,cfg,m.back||{kind:'root'}));
     let answer;
@@ -206,7 +223,7 @@ function createChoiceMenus(R,D,clock=()=>new Date()){
     else if(numeric||explicit){const entry=m.entries[Number(explicit?.[2]??trim)-1];if(!entry)return result('Escolha um número da sua lista.\n'+render(m,s.chars?.[u]?.name||'Jogador'));answer=transition(s,u,g,cfg,entry,m);}
     else return result('Esta lista espera um número.\n'+render(m,s.chars?.[u]?.name||'Jogador'));
     if(answer.error)return result(answer.error+'\n'+render(m,s.chars?.[u]?.name||'Jogador'));
-    if(answer.execute){const r=base(s,u,g,answer.execute,cfg,history,{...meta,natural:false,moderation:null,event:null});r.notifications=[...(guarded.notifications||[]),...(r.notifications||[])];r.changes=[...(guarded.changes||[]),...(r.changes||[])];r.choice_menu=true;if(r.valid&&!r.ignored)r.reply+=show(r.state,u,g,cfg);return r;}
+    if(answer.execute){const r=base(s,u,g,answer.execute,cfg,history,{...meta,natural:false,moderation:null,event:null});r.notifications=[...(guarded.notifications||[]),...(r.notifications||[])];r.changes=[...(guarded.changes||[]),...(r.changes||[])];r.choice_menu=true;if(r.valid&&!r.ignored)r.reply+=show(r.state,u,g,cfg,{kind:setupFlow(m.descriptor)||setupFlow(m.back)?'setup':'root'});return r;}
     return result(answer.reply);
    }finally{checks=null;}
   };
