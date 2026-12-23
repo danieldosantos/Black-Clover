@@ -53,3 +53,12 @@ rpg-backups/
 .DS_Store
 Thumbs.db
 *.swp
+
+# Livros e material de terceiros (não versionar)
+*.pdf
+*.epub
+*.mobi
+
+# Dados locais de campanha
+rpg/assets/recrutamento-tiktok*/
+*.zip
