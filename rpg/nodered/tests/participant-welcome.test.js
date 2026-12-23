@@ -61,7 +61,7 @@ test('welcome-targets resolves LID to phone, skips the bot and enqueues once per
       { id: '223111320498320@lid', phoneNumber: '5511942768256@s.whatsapp.net' },
       { id: '999999999999999@lid' },
       { id: '5511900000000@s.whatsapp.net', phoneNumber: '5511900000000@s.whatsapp.net' },
-      { id: '142705069920278@lid', phoneNumber: '555184850955@s.whatsapp.net' },
+      { id: '142705069920278@lid', phoneNumber: '555100000000@s.whatsapp.net' },
     ],
   }];
   const rows = welcome.welcomeTargets(event, groups, cfg);
