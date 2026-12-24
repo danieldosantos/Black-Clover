@@ -2,7 +2,7 @@
 function createOfficialNpcs(R,D,clock=()=>new Date()) {
  const clone=x=>JSON.parse(JSON.stringify(x)),fail=t=>{throw new R.RuleError(t);};
  const catalog=D.OFFICIAL_NPCS,entries=catalog.entries,byId=new Map(entries.map(n=>[n.id,n]));
- const commands=['/npcs-oficiais','/formacao','/treinar-com','/aprender-com','/missao-npc','/iniciar-missao-npc','/prova-mentor','/set-faction'];
+ const commands=['/npcs-oficiais','/formacao','/treinar-com','/aprender-com','/missao-npc','/iniciar-missao-npc','/set-faction'];
  const norm=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
  function find(value){return byId.get(String(value||'').toUpperCase())||entries.find(n=>norm(n.name)===norm(value));}
  function seed(n){return {...clone(n),role:n.canonical_role,goal:n.campaign_role,origin:n.faction,personality:'Orientação coerente com a função; falas da campanha não são citações da obra.',public_facts:[catalog.reference,n.adaptation],secrets:[],hypotheses:[],relations:{},created_by:'official_catalog',catalog_version:catalog.version};}
@@ -20,12 +20,8 @@ function createOfficialNpcs(R,D,clock=()=>new Date()) {
  function command(s,u,g,text,cfg){const [raw,...rest]=text.trim().split(/\s+/),cmd=raw.toLowerCase();if(!commands.includes(cmd))return null;const channels=['SHEETS','GRIMOIRE','ADVENTURE','DUNGEON','ARENA'];if(!channels.some(k=>cfg[k+'_GROUP_JID']&&cfg[k+'_GROUP_JID']===g))fail('Consulte nos grupos de Fichas, Grimório ou encontros.');
   if(cmd==='/npcs-oficiais')return roster(s,rest.join(' '));
   const parts=rest.join(' ').split('|').map(x=>x.trim());
-  if(cmd==='/prova-mentor'){
-   if(cfg.RULESET_APPROVED!=='true'||g!==cfg.SHEETS_GROUP_JID||!String(cfg.ADMIN_JIDS||'').split(',').includes(u))fail('Prova exige administrador, regras aprovadas e grupo de Fichas.');if(parts.length!==4)fail('Use /prova-mentor Jogador | BC_ID | pele ou zona | ID_EXECUCAO.');
-   const [who,npcId,kind,rid]=parts,n=find(npcId),players=Object.entries(s.chars).filter(([id,c])=>id===who||norm(c.name)===norm(who));if(!n||players.length!==1||!['pele','zona'].includes(kind)||!n.advanced.includes(kind))fail('Jogador, mentor ou curso inválido.');available(s,n);const [target,c]=players[0];free(s,target);const run=s.quest_runs?.[rid];if(!run||run.status!=='completed'||!run.awarded||!run.eligible_members?.includes(target)||run.rewards?.official_npc_id!==n.id)fail('Exige execução concluída com sucesso completo, elegibilidade do jogador e este mentor como solicitante.');const days=new Set((c.mentorship?.records||[]).filter(x=>x.npc===n.id&&x.course===kind&&x.day).map(x=>x.day));if(days.size<3)fail('Complete três dias de treino desta técnica com este mentor.');const reply=R.manaControl.command(s,u,g,`/validar-controle ${target} | ${kind} | ${n.name} | Prova em contrato ${run.quest_id}, execução ${rid}, concluída pelo jogador com participação elegível.`,cfg);c.mana_control.proofs[kind].npc_id=n.id;c.mana_control.proofs[kind].run_id=rid;log(s,u,n,'mentor_proof',{player:target,course:kind,run:rid});return reply+'\nDepois: /controle aprender '+kind+'.';
-  }
   const id=rest[0],n=find(id);if(!n)fail('Informe o ID do NPC: /npcs-oficiais.');
-  if(cmd==='/formacao'){if(rest.length!==1)fail('Use /formacao BC_ID.');return show(s,n.id,u)+`\nTreino: /treinar-com ${n.id} CURSO | descrição (40–1000 caracteres).\nAtributos mantêm 1h e limite de dois por dia; Pele/Zona mantêm três dias e prova.\nTécnica de grimório: /aprender-com ${n.id} GXX, respeitando nível e escolhas da especialização.\nAvançados espirito e arcano exigem vínculo ou saga já habilitados; não concedem contrato, antimagia ou poderes inéditos.`;}
+  if(cmd==='/formacao'){if(rest.length!==1)fail('Use /formacao BC_ID.');return show(s,n.id,u)+`\nTreino: /treinar-com ${n.id} CURSO | descrição (40–1000 caracteres).\nAtributos mantêm 1h e limite de dois por dia; Pele/Zona exigem três dias de treino e são aprendidas automaticamente.\nTécnica de grimório: /aprender-com ${n.id} GXX, respeitando nível e escolhas da especialização.\nAvançados espirito e arcano exigem vínculo ou saga já habilitados; não concedem contrato, antimagia ou poderes inéditos.`;}
   if(cmd==='/missao-npc'){if(rest.length!==1)fail('Use /missao-npc BC_ID.');return mission(s,n,u);}
   if(cfg.RULESET_APPROVED!=='true')fail('Regras aguardam aprovação.');available(s,n);
   if(cmd==='/iniciar-missao-npc'){

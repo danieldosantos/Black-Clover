@@ -587,16 +587,9 @@ Pele exige NV10. Zona exige NV60 e Pele aprendida. Fora de atividades, inscriç�
 ```text
 /controle
 /controle treinar pele | Descrevo como mantenho a camada de mana durante o exercício supervisionado.
-/controle aprender pele
 ```
 
-Cada técnica exige três treinos narrativos em dias distintos de São Paulo, com descrição de 40–1000 caracteres, sem XP ou bônus automático. São registros de prática, não temporizadores de treino de atributos. Depois, o administrador valida mentor e evidência da prova em Fichas:
-
-```text
-/validar-controle Nome exato | pele | Nome do mentor | Evidência concreta da prova de controle realizada pelo personagem, com pelo menos quarenta caracteres.
-```
-
-A evidência é uma declaração administrativa persistida com autor e data, não uma prova certificada automaticamente pelo texto. O jogador então usa `/controle aprender pele`. Para Zona, substitua `pele` por `zona`. Não se permite validar ou aprender durante atividades, internação ou treino de atributos ativo. Validação e aprendizado não podem ser repetidos.
+Cada técnica exige três treinos narrativos em dias distintos de São Paulo, com descrição de 40–1000 caracteres, sem XP ou bônus automático. São registros de prática, não temporizadores de treino de atributos. Ao concluir o terceiro dia, a técnica é aprendida automaticamente, sem prova nem validação do administrador. Quem já tinha os três treinos aprende no próximo comando válido que enviar. Para Zona, substitua `pele` por `zona`. Não se permite treinar durante atividades, internação ou treino de atributos ativo.
 
 ## Pele de Mana
 
@@ -1939,7 +1932,7 @@ Exemplo:
 /treinar I volto a treinar minha inteligência tática em combate
 ```
 
-Um dos especialistas disponíveis em Inteligência, como Julius Novachrono ou Nozel Silva, confirma e apresenta um exercício tático. As falas são originais da campanha, não citações da obra. Não é necessário responder ao exercício para alterar o temporizador: a conclusão segue a regra de uma hora já existente.
+Um dos especialistas disponíveis em Inteligência, como Julius Novachrono ou Nozel Silva, confirma e apresenta um exercício tático. As falas são originais da campanha, não citações da obra. A IA escreve a fala inicial e a despedida a partir do mentor, da descrição do treino e, na abertura, do histórico de batalha; quando ela não responde a tempo, entra uma fala de reserva. Descreva o treino com detalhes para receber uma resposta mais própria. Não é necessário responder ao exercício para alterar o temporizador: a conclusão segue a regra de uma hora já existente.
 
 O comando `/treinar-com BC_ID ATRIBUTO | descrição` mantém o mentor explicitamente escolhido. O anúncio de conclusão também identifica o mentor salvo. Treinos já em andamento antes da melhoria seguem normalmente, sem receber um mentor retroativo.
 
@@ -2758,7 +2751,7 @@ As propostas não aparecem na descrição antes da validação. NPCs aceitos sã
 ## Elenco oficial e serviços
 O apêndice E reúne os 87 personagens com facção, cargo de referência, disponibilidade, cursos e missão. /npc BC_ID consulta o personagem; /formacao BC_ID consulta sua formação. Treinos usam /treinar-com BC_ID CURSO | descrição. /missao-npc BC_ID consulta missões; /iniciar-missao-npc BC_ID exige autoridade administrativa.
 
-Pele e Zona exigem a trilha de treino e prova de mentor; /prova-mentor Jogador | BC_ID | pele ou zona | ID_EXECUCAO registra a prova elegível. Não substitui dias de treino ou aprendizado. Personagens memoriais não oferecem serviços; personagens restritos dependem das regras de disponibilidade. Cargos canônicos não tomam cargos dos jogadores.
+Pele e Zona exigem três dias de treino e são aprendidas automaticamente ao completar os requisitos, sem prova. Personagens memoriais não oferecem serviços; personagens restritos dependem das regras de disponibilidade. Cargos canônicos não tomam cargos dos jogadores.
 
 # Capítulo 23 — Guia dos dez canais
 

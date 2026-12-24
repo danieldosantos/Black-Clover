@@ -186,7 +186,7 @@ function createTimedTraining(R,D,clock=()=>new Date(),random=Math.random){
     return [{session:r.session,index,type:'cast',text:`usou ${technique} com ${cast[2]} mana${damage?' e causou '+damage[1]+' de dano':''}${critical?' em um acerto crítico':''}`}];
    }
    if(move)return [{session:r.session,index,type:'move',text:`mudou para a posição ${move[1]} m`}];
-   if(hit)return [{session:r.session,index,type:'hit',text:`recebeu ${hit[1]} de dano efetivo`}];
+   if(hit&&Number(hit[1])>0)return [{session:r.session,index,type:'hit',text:`recebeu ${hit[1]} de dano efetivo`}];
    if(/^Abordagem frontal confirmada\./.test(body))return [{session:r.session,index,type:'approach',text:'escolheu a abordagem frontal'}];
    if(/^Ataque de oportunidade:/m.test(body))return [{session:r.session,index,type:'opportunity',text:'aproveitou um ataque de oportunidade'}];
    return [];
@@ -266,10 +266,11 @@ function createTimedTraining(R,D,clock=()=>new Date(),random=Math.random){
   const intent=cleanBattleText(description,180);
   const lesson=memory?.fact.includes('causou 0 de dano')?'Observe primeiro o que impediu o ataque de atingir o alvo.':focus||drill[0];
   const reference=memory?`Você ${memory.fact}.${scene}`:`Você veio praticar ${attributes[a].toLowerCase()} com sua magia de ${cleanBattleText(c.element,60)||'origem registrada'}.`;
-  const prompts=[`${name}, ${reference[0].toLowerCase()+reference.slice(1)} ${voice} ${lesson}`,`${voice} ${name}, ${reference} ${lesson}`,`${name}, sua proposta foi: «${intent}». ${voice} ${reference} ${lesson}`,`${reference} ${name}, ${voice} ${lesson} ${drill[0]}`];
+  const low=text=>text[0].toLowerCase()+text.slice(1);
+  const prompts=[`${name}, ${low(reference)} ${voice} ${lesson}`,`${voice} ${name}, ${low(reference)} ${lesson}`,`${voice} ${reference} ${name}, ${low(lesson)}`,`${reference} ${name}, ${low(voice)} ${lesson}`];
   const opening=prompts[phase%prompts.length];
   const farewell=completionLines[mentor.mentor_id]||'Por hoje basta.';
-  const endings=[`${farewell} ${name}, ${drill[1]}`,`${name}, ${lesson} ${farewell}`,`${farewell} Antes da próxima luta, pense no que motivou seu treino de ${attributes[a].toLowerCase()}. ${drill[1]}`,`${voice.split(/(?<=[.!?])\s+/)[0]} ${name}, leve esta correção para a próxima missão. ${farewell.split(/(?<=[.!?])\s+/)[0]}`];
+  const endings=[`${farewell} ${name}, ${low(drill[1])}`,`${name}, ${low(lesson)} ${farewell}`,`${farewell} Antes da próxima luta, pense no que motivou seu treino de ${attributes[a].toLowerCase()}. ${drill[1]}`,`${name}, leve esta correção para a próxima missão. ${farewell}`];
   const closing=endings[phase%endings.length];
   return {exercise_id:memory?a+'-batalha':a+'-mentoria',exercise_variant:variant,exercise_plan:[lesson===drill[0]?null:lesson,drill[0]].filter(Boolean).join(' '),mentor_opening:opening,mentor_closing:closing,...(memory?{battle_memory:memory}:{})};
  }
@@ -283,18 +284,23 @@ function createTimedTraining(R,D,clock=()=>new Date(),random=Math.random){
  return `⏳ ${c.name} está treinando ${attributes[t.attribute]} (${t.attribute}).${mentorStatus(t)}\nInício: ${stamp(t.started_at)} | Término: ${stamp(t.ends_at)} (São Paulo).\nFaltam ${Math.max(1,Math.ceil((t.ends_at-now())/60000))} minuto(s). XP ao concluir; outras atividades bloqueadas.`;}
  function start(s,u,text,cfg,selectedMentor=null){if(cfg.RULESET_APPROVED!=='true')fail('Regras aguardam aprovação.');const c=s.chars[u];if(!c)fail('Crie sua ficha primeiro.');if(c.attribute_training?.status==='active'||R.items.busy(s,u))fail('Aguarde encerrar o encontro, inscrição ou treino atual.');const match=text.trim().match(/^\/treinar\s+([FDVPIM])\s+([\s\S]+)$/i);if(!match||match[2].trim().length<40)fail('Use /treinar P descrição com pelo menos 40 caracteres.');const a=match[1].toUpperCase();if(c.stats[a]>=5)fail('Atributo no limite 5.');const day=R.day(),used=c.training?.[day]||0;if(used>=2&&!R.holidayRewards.unlimitedTraining())fail('Você já iniciou os dois treinos de atributo de hoje.');const mentor=assignMentor(s,a,selectedMentor),startedAt=now();const key=mentor.mentor_id+':'+a;const visits=c.mentor_training_visits||={};const turn=visits[key]??0;const memory=battleMemory(cfg.MENTOR_MEMORY,a,turn);Object.assign(mentor,contextualExercise(mentor,a,memory,c,turn,match[2].trim()));visits[key]=turn+1;c.training={[day]:used+1};c.training_sequence=(c.training_sequence||0)+1;c.attribute_training={id:'TR-'+c.training_sequence,attribute:a,status:'active',started_at:startedAt,ends_at:startedAt+3600000,day,description:match[2].trim().slice(0,1500),...mentor};return confirmation(c,c.attribute_training);}
  function dialogueEvent(result,before,u,g,text,cfg){
-  if(cfg.NARRATIVE_ENABLED!=='true'||g!==cfg.SHEETS_GROUP_JID||!result.valid||result.ignored||!/^\/(?:treinar|treinar-com)\s/i.test(text))return null;
+  if(cfg.NARRATIVE_ENABLED!=='true'||g!==cfg.SHEETS_GROUP_JID||!result.valid||result.ignored)return null;
   const sheet=result.state.chars?.[u],t=sheet?.attribute_training;
-  if(t?.status!=='active'||t.mentor_opening||t.id===before.chars?.[u]?.attribute_training?.id)return null;
+  if(t?.status!=='active'||t.id===before.chars?.[u]?.attribute_training?.id)return null;
   const mentor=D.OFFICIAL_NPCS.entries.find(n=>n.id===t.mentor_id);
   if(!mentor)return null;
   const example=styleExamples[mentor.id];
   const clean=(value,max)=>String(value||'').replace(/https?:\/\/\S+|\d{7,}(?:@[\w.]+)?/gi,'[omitido]').slice(0,max);
+  const approaches=['Reaja a algo específico que o jogador escreveu em description.','Comece com uma pergunta sobre uma escolha que ele fez.','Aponte o erro mais comum neste exercício, do seu jeito.','Proponha uma regra, aposta ou desafio pequeno para a sessão.','Comente battle_memory, se houver; se não houver, a magia dele.','Diga o que você, como mentor, vai observar enquanto ele treina.'];
+  const visits=sheet.mentor_training_visits?.[t.mentor_id+':'+t.attribute]||0;
   const learned=R.specializations.known(sheet).filter(t=>sheet.technique_names?.[t.id]).slice(0,3);
   return {
    session_id:g+':training:'+u,group_jid:g,actor_name:sheet.name,kind:'mechanical',input:'Treino de atributo',text:result.reply,
    context:{title:'Mentoria de atributo',mentor_training:{
     mentor:{name:mentor.name,role:mentor.campaign_role,personality:mentor.id==='BC_LUCK'?'Entusiasmado com adversários fortes, competitivo, brincalhão. Transforma correções em pequenos desafios.':mentor.dialogue_traits,style_example:typeof example==='string'?example:example?.[t.attribute]},
+    approach:approaches[(visits+(sheet.training_sequence||0))%approaches.length],
+    ...(t.battle_memory?{battle_memory:{fact:clean(t.battle_memory.fact,200),speech:clean(t.battle_memory.speech||t.battle_memory.scene,140)}}:{}),
+    ...(t.mentor_opening?{recorded_line:'“'+t.mentor_opening+'”'}:{}),
     attribute:attributes[t.attribute],exercise:t.exercise_plan,description:clean(t.description,500),
     player:{name:clean(sheet.name,60),magic:sheet.element,specialization:sheet.specialization,named_techniques:learned.map(t=>clean(sheet.technique_names[t.id],70))}
    }}

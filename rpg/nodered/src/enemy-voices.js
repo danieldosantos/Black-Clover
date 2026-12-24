@@ -1,5 +1,69 @@
 /* Seleção sem RNG; memória narrativa separada do estado de combate. */
+/* Identidade narrativa: quem o inimigo é e como fala. Nunca altera regras, tática ou recompensas. */
+function createEnemyIdentities(){
+ const p=(temperament,wants,fears,manner)=>({temperament,wants,fears,manner});
+ const pools={
+  bandido:[
+   p('faminto e impaciente','levar comida para quem o espera no esconderijo','voltar de mãos vazias','frases curtas e secas; reclama da fome e do frio'),
+   p('fanfarrão que esconde insegurança','ser temido na estrada','que riam dele diante do bando','conta vantagem, exagera façanhas e se irrita quando duvidam'),
+   p('veterano cansado dessa vida','fazer um último roubo e sumir','morrer por uma bolsa vazia','fala baixo, com ironia e pouca paciência para heróis'),
+   p('ressentido com a nobreza e os cavaleiros','cobrar o que acha que o reino lhe deve','ser esquecido como o resto da sua aldeia','acusa, compara a vida dele com a dos cavaleiros, usa sarcasmo amargo'),
+   p('novato nervoso','provar ao bando que merece ficar','sangue, principalmente o próprio','atropela as palavras, hesita e tenta soar mais duro do que é'),
+   p('debochado que ri do perigo','se divertir e sair com histórias para contar','tédio e celas apertadas','faz piada com o que o outro acabou de dizer e inventa apelidos')],
+  saqueador:[
+   p('orgulhoso de ter aprendido magia sozinho','provar que não precisava da Academia','ser chamado de amador','corrige os outros, fala de magia como ofício e despreza títulos'),
+   p('calculista e ganancioso','sair com algo que valha a viagem','gastar mana à toa','trata a luta como negócio: preço, lucro, prejuízo'),
+   p('expulso que guarda rancor','humilhar quem veste um manto de esquadrão','rever quem o expulsou','polido na superfície, venenoso no fim da frase'),
+   p('curioso e provocador','entender a magia do adversário','encontrar alguém que não consiga decifrar','faz perguntas incômodas e observa em voz alta'),
+   p('supersticioso','cumprir o trabalho antes que a sorte vire','maus presságios','cita ditados e agouros da estrada, resmunga')],
+  mercenario:[
+   p('profissional e seco','receber o pagamento combinado','quebrar a própria palavra','objetivo, sem insultos; fala do contrato e do serviço'),
+   p('ex-soldado com senso de honra','terminar o serviço sem crueldade','repetir uma ordem de que se arrepende','respeita coragem, usa termos de quartel, fala pausado'),
+   p('cínico e bem-humorado','voltar vivo para gastar o que ganhou','morrer por um patrão pão-duro','reclama do patrão e do salário, humor seco'),
+   p('protetor do próprio grupo','levar todos os companheiros de volta','perder mais um dos seus','responde por todos, corta provocação contra os companheiros')],
+  cacador:[
+   p('paciente e frio','a relíquia que persegue há anos','que outro a encontre primeiro','compara pessoas a presas e rastros, nunca levanta a voz'),
+   p('obcecado e falante','provar que a relíquia existe','ter perdido a vida atrás de uma lenda','desvia o assunto para a relíquia, empolga-se e se contém'),
+   p('colecionador vaidoso','um troféu que ninguém mais tenha','ser enganado por uma falsificação','avalia o adversário como se fosse uma peça, elogio que ofende')],
+  abissal:[
+   p('antigo e entediado','sentir algo que ainda o surpreenda','voltar ao silêncio do abismo','calmo, frases longas, trata séculos como dias'),
+   p('cruel e curioso','descobrir o que quebra a vontade de um humano','a esperança que não consegue explicar','pergunta sobre laços e perdas, fala quase com doçura'),
+   p('feroz e orgulhoso','ser reconhecido como superior','submeter-se a outro demônio','ordens e desprezo, frases que soam como sentença'),
+   p('faminto por mana','devorar a magia do adversário','definhar até desaparecer','descreve a mana como cheiro e sabor, fala entrecortado')],
+  elfico:[
+   p('melancólico e digno','proteger o que restou do seu povo','esquecer os nomes dos que partiram','sereno, lembra o passado, escolhe cada palavra'),
+   p('desconfiado dos humanos','impedir que a traição se repita','confiar de novo e errar','formal e cortante, fala da traição sofrida por seu povo sem culpar quem está à frente'),
+   p('sábio e severo','testar a intenção de quem chega','violência sem propósito','responde com perguntas e imagens da natureza')],
+  nobre:[p('altivo e ofendido','preservar o nome da família','o escândalo','vocabulário refinado, desdém educado')],
+  bruxa:[p('astuta e brincalhona','um acordo que a favoreça','dever um favor','insinua mais do que diz, imagens de fios e tramas')],
+  construto:[p('literal e sem emoção','cumprir a ordem de guarda','não possui medo; registra falhas','frases impessoais, como registros de um guardião antigo')],
+  fera:[p('territorial e instintivo','defender o território','o cheiro de fogo e de armadilhas','poucas palavras, sentidos e instintos')],
+  comum:[
+   p('desconfiado','proteger o que considera seu','ser enganado','direto, mede as palavras e devolve perguntas'),
+   p('teimoso e orgulhoso','não ceder diante de estranhos','parecer fraco','responde atravessado, insiste no próprio ponto'),
+   p('contido e observador','entender com quem está lidando','agir cedo demais','fala pouco, comenta detalhes que percebeu')]
+ };
+ const named={
+  B60:p('sádico, paciente e teatral','ver a esperança humana apodrecer diante dele','ser contrariado por quem julga inferior','voz macia, saboreia as palavras e transforma a fala do outro em zombaria'),
+  B61:p('fria e metódica','respostas para sua curiosidade sobre os seres vivos','um resultado que não consiga prever','trata pessoas como objeto de estudo, sem levantar a voz'),
+  B62:p('absoluto e desdenhoso','submissão completa','não admite temer nada; o silêncio o denuncia','frases curtas e definitivas, como quem não precisa convencer')
+ };
+ const kinds={B06:'bandido',B07:'saqueador',B08:'mercenario',B09:'saqueador',B10:'cacador',B42:'saqueador'};
+ function seed(text){let h=2166136261;for(const c of String(text)){h^=c.codePointAt(0);h=Math.imul(h,16777619)>>>0;}return h;}
+ function identity(n,scene,tone){
+  const b=n.bestiary_snapshot||{},id=n.bestiary_id||b.id;
+  if(n.vessel_voice)return p('consciência humana presa junto de um demônio','recuperar a própria voz','ferir quem veio salvá-lo','oscila entre um apelo sincero e o desprezo do demônio');
+  if(named[id])return {...named[id]};
+  const pool=pools[kinds[id]]||pools[{hostil:'bandido'}[tone]||tone]||pools.comum;
+  // Vizinhos do mesmo confronto recebem identidades diferentes enquanto houver opções.
+  const chosen={...pool[(seed(scene+':'+pool.length)+Number(n.id||0))%pool.length]},own=n.personality||b.personality;
+  if(typeof own==='string'&&own.trim())chosen.temperament=own.trim().slice(0,240);
+  return chosen;
+ }
+ return {identity,pools,named};
+}
 function createEnemyVoices(R){
+ const identities=createEnemyIdentities();
  const norm=x=>String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(),has=(text,x)=>x&&(' '+text+' ').includes(' '+x+' ');
  const alive=n=>n?.hp>0&&!n.escaped&&!['dead','unconscious','morto','morta','inconsciente','rendido','rendida','incapacitado','incapacitada'].includes(n.condition);
  const visible=e=>R.surprise.visibleEnemies(e).filter(alive).filter(n=>!R.battleConditions.hard(e,'e:'+n.id)&&!R.battleConditions.has(e,'e:'+n.id,'surdo'));
@@ -30,7 +94,10 @@ function createEnemyVoices(R){
   if(/\b(covarde|medroso|fraco|lixo|inutil)\b/.test(words))return tone==='abissal'?'Sua insolência não me faz perder o propósito, mortal.':'Insultos não tornam seu desafio mais convincente.';
  }if(trigger==='guarded')return {hostil:'Vai precisar de mais que isso para me impressionar.',abissal:'Sua ousadia ainda não me convence.',disciplinado:'Minha preparação exige mais cuidado.',atento:'Seu desafio exige mais precisão.'}[tone]||banks[tone].blocked?.[0]||banks[tone].taunt[0];const rows=banks[tone][trigger]||banks[tone].taunt;return rows[Math.abs(seed)%rows.length];}
  function nonverbal(n,trigger){const category=n.bestiary_snapshot?.category||'';if(category==='construto')return 'Mantém sua postura diante da ameaça.';if(category==='animal'||category==='besta_magica')return trigger==='player_hit'?'Emite um som áspero e mantém a atenção no confronto.':'Emite um som curto de desafio.';return 'Expressa sua oposição sem palavras.';}
- function dialogue(e,u,chars,text,kind){if(kind!=='player_intent')return null;const n=match(e,u,text,chars);if(!n||!canSpeak(n)||R.battleConditions.has(e,'e:'+n.id,'silenciado'))return null;const seed=[...norm(text)].reduce((a,c)=>a+c.charCodeAt(0),n.id+(e.round||0));return {version:2,enemy_id:n.id,enemy_name:n.name,player_name:chars[u]?.name||'Jogador',speaker_state:n.hp/n.max_hp<=.20?'muito ferido':n.hp/n.max_hp<=.50?'ferido':'em condições de lutar',known_techniques:(n.demonic_techniques||[]).map(t=>t.name),utterance:text.replace(/^\/cena\s*/i,'').slice(0,1200),behavior:n.personality||n.bestiary_snapshot?.personality||n.bestiary_snapshot?.behavior||'Oponente atento ao confronto.',voice:style(n),fallback_quote:quote(n,'taunt',seed,text),limits:'Somente fala em primeira pessoa. Não concede ação, dano, recompensa, rendição, acordo ou mudança de estado.'};}
+ function dialogue(e,u,chars,text,kind){if(kind!=='player_intent')return null;const n=match(e,u,text,chars);if(!n||!canSpeak(n)||R.battleConditions.has(e,'e:'+n.id,'silenciado'))return null;const seed=[...norm(text)].reduce((a,c)=>a+c.charCodeAt(0),n.id+(e.round||0));return {version:2,enemy_id:n.id,enemy_name:n.name,player_name:chars[u]?.name||'Jogador',speaker_state:n.hp/n.max_hp<=.20?'muito ferido':n.hp/n.max_hp<=.50?'ferido':'em condições de lutar',known_techniques:(n.demonic_techniques||[]).map(t=>t.name),utterance:text.replace(/^\/cena\s*/i,'').slice(0,1200),behavior:identityFor(e,n).temperament,identity:identityFor(e,n),situation:situation(e,n),voice:style(n),fallback_quote:quote(n,'taunt',seed,text),limits:'Somente fala em primeira pessoa. Não concede ação, dano, recompensa, rendição, acordo ou mudança de estado.'};}
+ // A mesma cena sempre produz a mesma identidade; não usa RNG nem grava estado.
+ function identityFor(e,n){return identities.identity(n,identity(e)||e.setting||'',style(n));}
+ function situation(e,n){const others=(e.enemies||[]).filter(x=>x.id!==n.id),standing=others.filter(alive).length;return {local:e.setting||'',companheiros:!others.length?'luta sozinho':standing===others.length?'os companheiros continuam de pé':standing?'já viu companheiros caírem':'é o último do grupo ainda de pé'};}
  const identity=e=>e&&(e.quest_run||e.dungeon_run||e.campaign_id||e.id);
  function reactions(e,chars,previous,text,u,kind){if(!e||e.combat_version!==2||e.phase!=='combat'||e.arena_version===1||!e.members?.includes(u)&&u!=='__clock__')return [];if(kind==='player_intent'){const n=match(e,u,text,chars);return n&&(!canSpeak(n)||R.battleConditions.has(e,'e:'+n.id,'silenciado'))?[{enemy_id:n.id,enemy_name:n.name,player_name:chars[u]?.name||'Jogador',trigger:'taunt',mode:'nonverbal',quote:nonverbal(n,'taunt')}]:[];}
   previous=previous&&identity(previous)===identity(e)?previous:null;const changed=(e.attack_log||[]).filter(r=>{if(e.pending?.roll?.id===r.id||!Number.isFinite(r.damage))return false;const old=previous?.attack_log?.find(x=>x.id===r.id);return !old||previous?.pending?.roll?.id===r.id||old.used_die!==r.used_die||old.damage!==r.damage||old.success!==r.success;});const out=[],seen=new Set();for(const r of [...changed].reverse()){const enemyToken=r.actor_token?.startsWith('e:')?r.actor_token:r.target_token?.startsWith('e:')?r.target_token:null,n=enemyToken&&e.enemies.find(n=>'e:'+n.id===enemyToken);if(!alive(n)||seen.has(n.id))continue;const own=r.actor_token===enemyToken,playerToken=own?r.target_token:r.actor_token;if(!playerToken?.startsWith('p:'))continue;const player=chars[playerToken.slice(2)];if(!player)continue;const trigger=r.success?(r.damage>0?own?'enemy_hit':'player_hit':own?'blocked':'guarded'):own?'enemy_miss':'player_miss';out.push({enemy_id:n.id,enemy_name:n.name,player_name:player.name,roll_id:r.id,trigger,mode:canSpeak(n)?'speech':'nonverbal',quote:canSpeak(n)?quote(n,trigger,r.id+(e.round||0)+n.id):nonverbal(n,trigger)});seen.add(n.id);if(out.length===2)break;}return out.reverse();
@@ -71,7 +138,7 @@ function createEnemyVoices(R){
  function compose(state,e,g,u,text,kind,previous,history=[],witnesses=[],dungeon=false){let d=dialogue(e,u,state.chars,text,kind),rs=reactions(e,state.chars,previous,text,u,kind);rs=rs.filter(r=>!R.battleConditions.hard(e,'e:'+r.enemy_id)).map(r=>R.battleConditions.has(e,'e:'+r.enemy_id,'silenciado')?{...r,mode:'nonverbal',quote:'Mantém a atenção no confronto, sem emitir palavras.'}:r);if(!d&&!rs.length)return {dialogue:d,reactions:rs};
   const store=state.npc_voice_memory ||= {version:1,order:[],encounters:{}},key=g+':'+(identity(e)||'legacy:'+e.setting);if(!store.encounters[key]){store.encounters[key]={speakers:{}};store.order.push(key);while(store.order.length>6)delete store.encounters[store.order.shift()];}const entry=store.encounters[key],speaker=id=>entry.speakers[id] ||= {used:[],recent:[],topic:'other',count:0};
   // Importa somente falas públicas do mesmo confronto, incluindo variações da IA já entregues.
-  for(const h of [...history].reverse()){if(h.session_id!==key)continue;if(h.dialogue){const m=speaker(h.dialogue.enemy_id);remember(m,h.model_speech||h.dialogue.fallback_quote);if(h.dialogue.utterance)m.topic=topic(h.dialogue.utterance);}for(const r of h.reactions||[])remember(speaker(r.enemy_id),r.quote);}
+  const talks=[];for(const h of [...history].reverse()){if(h.session_id!==key)continue;if(h.dialogue){const m=speaker(h.dialogue.enemy_id);remember(m,h.model_speech||h.dialogue.fallback_quote);if(h.dialogue.utterance){m.topic=topic(h.dialogue.utterance);talks.push({enemy_id:h.dialogue.enemy_id,jogador:h.dialogue.utterance.slice(0,200),voce:(h.model_speech||h.dialogue.fallback_quote||'').slice(0,300)});}}for(const r of h.reactions||[])remember(speaker(r.enemy_id),r.quote);}
   const witnessed=n=>(typeof knownAlignment==='function'?knownAlignment:require('./alignment').knownAlignment)(witnesses.filter(record=>!record.group||record.group===g),n.id,key);
   const renownLines=new Set();
   const choose=(n,trigger,m,base,utterance='',roll=null)=>{const context=contextual(n,trigger,m,utterance,roll);
@@ -93,11 +160,22 @@ function createEnemyVoices(R){
    if(!available.length&&trigger==='taunt')available=pool.filter(q=>!m.recent.slice(-2).some(old=>canonical(old)===canonical(q)));
    if(!available.length&&trigger==='taunt')available=(style(n)==='abissal'?['O que mais pretende me dizer, mortal?','Você parece decidido a continuar esta conversa.','Há algo mais por trás de suas palavras?']:['Diga o que ainda quer saber.','Continue. O que pretende com essa conversa?','Já ouvi o que disse. Quer acrescentar alguma coisa?']).filter(q=>!m.recent.slice(-2).some(old=>canonical(old)===canonical(q)));
    if(!available.length)return null;const line=context.find(q=>available.includes(q))||available[m.count%available.length];m.count++;return line;};
-  if(d){const n=e.enemies.find(n=>n.id===d.enemy_id),m=speaker(d.enemy_id),recent=[...m.recent],line=choose(n,'taunt',m,d.fallback_quote,text);d.renown=(typeof readRenown==='function'?readRenown:require('./alignment').readRenown)(state,u,witnesses,{group:g,id:n.id,session:key,enemy:true,dungeon});if(line){d={...d,fallback_quote:line,from_renown:renownLines.has(line),recent_quotes:recent,topic:topic(text)};m.topic=d.topic;remember(m,line);}else{d={...d,fallback_quote:'Sustenta o olhar diante da provocação, sem responder em palavras.',fallback_mode:'nonverbal',recent_quotes:recent,topic:topic(text)};m.topic=d.topic;}}
+  if(d){d.conversation=talks.filter(x=>x.enemy_id===d.enemy_id).slice(-3).map(({jogador,voce})=>({jogador,voce}));const n=e.enemies.find(n=>n.id===d.enemy_id),m=speaker(d.enemy_id),recent=[...m.recent],line=choose(n,'taunt',m,d.fallback_quote,text);d.renown=(typeof readRenown==='function'?readRenown:require('./alignment').readRenown)(state,u,witnesses,{group:g,id:n.id,session:key,enemy:true,dungeon});if(line){d={...d,fallback_quote:line,from_renown:renownLines.has(line),recent_quotes:recent,topic:topic(text)};m.topic=d.topic;remember(m,line);}else{d={...d,fallback_quote:'Sustenta o olhar diante da provocação, sem responder em palavras.',fallback_mode:'nonverbal',recent_quotes:recent,topic:topic(text)};m.topic=d.topic;}}
   rs=rs.flatMap(r=>{const n=e.enemies.find(n=>n.id===r.enemy_id),m=speaker(r.enemy_id);if(r.mode!=='speech'){
     if(r.trigger==='taunt'&&witnessed({id:r.enemy_id}).observedProtection)r={...r,quote:'A criatura hesita e divide a atenção entre você e quem ficou sob sua guarda.'};
-    if(r.trigger==='taunt'&&m.recent.includes(r.quote)){const category=n.bestiary_snapshot?.category;const variants=category==='construto'?['Ergue a cabeça na direção da voz e permanece em guarda.','Inclina o corpo na direção de quem falou, sem emitir som.']:['Volta a cabeça na direção da voz, atento aos movimentos.','Emite um som grave e observa a origem da provocação.','Mantém o olhar fixo em quem se dirigiu a ele.'];r={...r,quote:variants.find(q=>!m.recent.slice(-2).includes(q))||variants[0]};}else if(r.trigger!=='taunt'&&m.used.includes(canonical(r.quote)))return [];remember(m,r.quote);return [r];}const roll=e.attack_log?.find(x=>x.id===r.roll_id),line=choose(n,r.trigger,m,r.quote,'',roll);if(!line)return [];remember(m,line);return [{...r,quote:line}];});return {dialogue:d,reactions:rs};
+    if(r.trigger==='taunt'&&m.recent.includes(r.quote)){const category=n.bestiary_snapshot?.category;const variants=category==='construto'?['Ergue a cabeça na direção da voz e permanece em guarda.','Inclina o corpo na direção de quem falou, sem emitir som.']:['Volta a cabeça na direção da voz, atento aos movimentos.','Emite um som grave e observa a origem da provocação.','Mantém o olhar fixo em quem se dirigiu a ele.'];r={...r,quote:variants.find(q=>!m.recent.slice(-2).includes(q))||variants[0]};}else if(r.trigger!=='taunt'&&m.used.includes(canonical(r.quote)))return [];remember(m,r.quote);return [r];}const roll=e.attack_log?.find(x=>x.id===r.roll_id);if(!notable(n,m,r,roll)){m.quiet=(m.quiet||0)+1;const move=m.quiet%3===0&&gesture(n,m,r.trigger);if(!move)return [];remember(m,move);return [{...r,mode:'nonverbal',quote:move}];}m.quiet=0;const line=choose(n,r.trigger,m,r.quote,'',roll);if(!line)return [];remember(m,line);return [{...r,quote:line}];});return {dialogue:d,reactions:rs};
  }
+ // Fala em combate é reservada a momentos marcantes; golpes comuns passam em silêncio ou com um gesto.
+ function notable(n,m,r,roll){const ratio=n.max_hp>0?n.hp/n.max_hp:1,band=ratio<=.2?2:ratio<=.5?1:0,worse=band>(m.band||0),first=!m.met;m.met=true;m.band=Math.max(m.band||0,band);return first||worse&&r.trigger==='player_hit'||Boolean(roll?.critical_hit||roll?.critical_failure);}
+ const gestures={
+  player_hit:['Cerra os dentes e segura o gemido.','Cospe para o lado sem tirar os olhos de você.','Leva a mão ao ponto atingido e respira fundo.','Solta um palavrão abafado.'],
+  player_miss:['Acompanha o golpe perdido com um sorriso de canto.','Ergue uma sobrancelha.','Solta o ar devagar, aliviado.'],
+  guarded:['Balança a cabeça, sem se impressionar.','Bate no peito uma vez, desafiador.'],
+  enemy_hit:['Observa sua reação em silêncio.','Deixa escapar uma risada curta.'],
+  enemy_miss:['Estala a língua, irritado consigo mesmo.','Resmunga algo que ninguém entende.'],
+  blocked:['Franze a testa diante da sua defesa.','Assente de leve, a contragosto.']};
+ const abyssal={player_hit:['Inclina a cabeça, mais curioso do que ferido.','Um rosnado grave escapa entre os dentes.'],player_miss:['Observa em silêncio, quase entediado.'],guarded:['Sequer desvia o olhar.'],enemy_hit:['Contempla o resultado sem pressa.'],enemy_miss:['Os olhos se estreitam por um instante.'],blocked:['Um riso baixo ecoa sem alegria.']};
+ function gesture(n,m,trigger){const pool=(style(n)==='abissal'?abyssal:['construto','elfico'].includes(style(n))?{}:gestures)[trigger]||[];return pool.find(q=>!m.used.includes(canonical(q)))||null;}
  // Speech between opponents is part of their confirmed turn, not a new action.
  function teamExchange(e,p,n,detail){
   if(e.phase!=='combat'||e.arena_version===1||!n)return '';
@@ -111,7 +189,9 @@ function createEnemyVoices(R){
   const room=e.dungeon_room||0;
   const memory=e.enemy_team_dialogue ||= {room,round:e.round,speakers:[],recent:[],count:0};
   if(memory.room!==room||memory.round!==e.round)Object.assign(memory,{room,round:e.round,speakers:[]});
-  if(memory.speakers.includes(n.id)||memory.speakers.length>=2)return '';
+  // No máximo uma conversa por rodada e um intervalo entre elas; avisos de preparação continuam.
+  if(memory.last?.room===room&&e.round-memory.last.round<3&&detail.action!=='prepare')return '';
+  if(memory.speakers.includes(n.id)||memory.speakers.length>=1)return '';
   const partner=e.enemies.filter(a=>a.id!==n.id&&communicative(a)&&Math.abs(e.positions['e:'+a.id]-e.positions['e:'+n.id])<=20)
    .sort((a,b)=>Number(memory.speakers.includes(a.id))-Number(memory.speakers.includes(b.id))||Math.abs(e.positions['e:'+a.id]-e.positions['e:'+n.id])-Math.abs(e.positions['e:'+b.id]-e.positions['e:'+n.id]))[0];
   if(!partner)return '';
@@ -135,9 +215,9 @@ function createEnemyVoices(R){
   const options=combinations.filter(x=>!memory.recent.includes(x.a)&&!memory.recent.includes(x.b));
   if(!options.length)return '';
   const selected=options[(memory.count+n.id+partner.id)%options.length];
-  memory.count++;memory.speakers.push(n.id);memory.recent.push(selected.a,selected.b);memory.recent=memory.recent.slice(-6);
+  memory.count++;memory.last={room,round:e.round};memory.speakers.push(n.id);memory.recent.push(selected.a,selected.b);memory.recent=memory.recent.slice(-6);
   return `${n.name}, para ${partner.name}: “${selected.a}”\n${partner.name} responde: “${selected.b}”`;
  }
- return {match,dialogue,reactions,canSpeak,alive,quote,compose,teamExchange};
+ return {match,dialogue,reactions,canSpeak,alive,quote,compose,teamExchange,identityFor};
 }
 if(typeof module!=='undefined')module.exports={createEnemyVoices};

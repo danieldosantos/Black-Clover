@@ -52,7 +52,10 @@ console.log('Mentores: sorteio compatível para F/D/V/P/I/M, disponibilidade atu
  const training=result.state.chars.u.attribute_training;
  assert.equal(training.ends_at-training.started_at,3600000);
  assert.equal(training.exercise_id,'I-batalha');
- assert.equal(rules.timedTraining.dialogueEvent(result,state,'u','s','/treinar-com BC_JULIUS I | '+description,{...cfg,NARRATIVE_ENABLED:'true'}),null);
+ const event=rules.timedTraining.dialogueEvent(result,state,'u','s','1',{...cfg,NARRATIVE_ENABLED:'true'});
+ assert(result.reply.includes(event.context.mentor_training.recorded_line));
+ assert.match(event.context.mentor_training.battle_memory.fact,/Lança de Fogo/);
+ assert.equal(rules.timedTraining.dialogueEvent(result,result.state,'u','s','/treino',{...cfg,NARRATIVE_ENABLED:'true'}),null);
  time=training.ends_at;
  const finished=rules.handleMedicalSystem(JSON.parse(JSON.stringify(result.state)),cfg);
  assert(finished.notifications[0].body.includes(training.mentor_closing));

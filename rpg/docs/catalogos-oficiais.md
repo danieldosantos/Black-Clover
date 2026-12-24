@@ -17,7 +17,7 @@ Em **Esquadrões**, abra “Personagens oficiais deste esquadrão”. Em **Besti
 - `/treinar-com BC_ID CURSO | descrição`: atributos (uma hora, dois por dia), Pele/Zona/Ki (três dias), espírito ou arcano, conforme o mentor e os requisitos existentes.
 - `/aprender-com BC_ID GXX`: técnica da escola ensinada, respeitando nível, escolhas permanentes e limite de escola secundária.
 - `/missao-npc BC_ID`: contrato atual; `/iniciar-missao-npc BC_ID`: início por administrador em Aventuras.
-- `/prova-mentor Jogador | BC_ID | pele ou zona | ID_EXECUCAO`: exige três dias com o mentor e missão dele concluída com participação elegível. Depois, `/controle aprender pele|zona`.
+- Pele e Zona de Mana: três dias de treino; o aprendizado é automático ao completar os requisitos, sem prova.
 
 Resultados de missões atualizam confiança uma única vez. O narrador recebe somente informações públicas dos NPCs vinculados à cena. Treinos não concedem poderes canônicos exclusivos, contratos espirituais ou recompensas fora das regras.
 

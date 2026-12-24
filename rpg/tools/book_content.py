@@ -1024,7 +1024,7 @@ A permissão fica persistida e auditada. Verificações a cada trinta segundos r
         text = official['reference']+'\n\nCargos canônicos são referências dos NPCs; não substituem cargos dos jogadores.\n'
         for n in rows:
             text += '\n## '+n['name']+' — '+n['id']+'\n'+n['canonical_role']+' | '+n['status']+'\n\n'+n['campaign_role']+'\n\nLocal: '+n['location']+'. Treinos: '+(', '.join(n['attributes']+n['schools']+n['advanced']) or 'nenhum')+'. Missão: '+(n['mission_template'] or 'nenhuma')+'.\n\n'+n['adaptation']+'\n'
-        text += '\nConsulte /formacao BC_ID. Treinos: /treinar-com BC_ID CURSO | descrição. Missões: /missao-npc BC_ID; início administrativo: /iniciar-missao-npc BC_ID. Pele/Zona exigem três dias, prova em missão do mentor e aprendizado; use /prova-mentor Jogador | BC_ID | pele ou zona | ID_EXECUCAO.\n'
+        text += '\nConsulte /formacao BC_ID. Treinos: /treinar-com BC_ID CURSO | descrição. Missões: /missao-npc BC_ID; início administrativo: /iniciar-missao-npc BC_ID. Pele/Zona exigem três dias de treino e são aprendidas automaticamente, sem prova.\n'
         add('Elenco oficial: '+faction,'Personagens, cargos e serviços da campanha.',text)
     from book_revision import revised_chapters
     return revised_chapters(C,cat)

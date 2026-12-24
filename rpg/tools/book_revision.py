@@ -154,7 +154,7 @@ No modo factual, os resultados de comandos podem ser entregues sem esperar a nar
 ## Elenco oficial e serviços
 O apêndice E reúne os 87 personagens com facção, cargo de referência, disponibilidade, cursos e missão. /npc BC_ID consulta o personagem; /formacao BC_ID consulta sua formação. Treinos usam /treinar-com BC_ID CURSO | descrição. /missao-npc BC_ID consulta missões; /iniciar-missao-npc BC_ID exige autoridade administrativa.
 
-Pele e Zona exigem a trilha de treino e prova de mentor; /prova-mentor Jogador | BC_ID | pele ou zona | ID_EXECUCAO registra a prova elegível. Não substitui dias de treino ou aprendizado. Personagens memoriais não oferecem serviços; personagens restritos dependem das regras de disponibilidade. Cargos canônicos não tomam cargos dos jogadores.
+Pele e Zona exigem três dias de treino e são aprendidas automaticamente ao completar os requisitos, sem prova. Personagens memoriais não oferecem serviços; personagens restritos dependem das regras de disponibilidade. Cargos canônicos não tomam cargos dos jogadores.
 ''','IV · PROGRESSÃO E REINO')
     add('Guia dos dez canais','Onde consultar, jogar e administrar.',groupbody.replace('nove grupos','dez canais'),'V · CONSULTA E ORGANIZAÇÃO')
     add('Referência rápida','Comandos frequentes, limites e sequência do turno.',old['Referência rápida']+'''

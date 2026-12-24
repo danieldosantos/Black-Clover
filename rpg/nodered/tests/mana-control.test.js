@@ -6,11 +6,20 @@ function base(){const s={chars:{u:R.create('Akira','Fogo',['P','I','D'])},lobby:
 function fixture(){const s=base();s.chars.u.mana_control={learned:{pele:{},zona:{}}};s.encounter=R.encounter([s.chars.u],'normal');s.encounter.members=['u'];R.begin(s.encounter,s.chars);const e=s.encounter;e.order=['p:u','e:1'];e.cursor=0;e.pending=null;e.turn_action=false;for(const n of e.enemies){n.hp=n.max_hp=10000;n.stats.V=n.stats.I=n.stats.D=0;e.av['e:'+n.id].D.left=e.av['e:'+n.id].I.left=0;}return s;}
 function ok(s,t,u='u',g='a'){const r=send(s,t,u,g);assert(r.valid,r.reply);return r.state;}
 function no(s,t,u='u',g='a'){const before=JSON.stringify(s),r=send(s,t,u,g);assert(!r.valid,t);assert.equal(JSON.stringify(s),before);assert.deepEqual(r.state,s);}
-// Aprendizado real: treinos em dias distintos, prova administrativa e requisitos.
-let s=base();no(s,'/controle aprender pele','u','s');
-for(let i=10;i<13;i++){today='2026-11-'+i;s=ok(s,'/controle treinar pele | Pratico a camada de mana durante uma travessia sob supervisão do mentor.','u','s');no(s,'/controle treinar pele | Repito o treinamento de controle sob supervisão do mentor nesta tarde.','u','s');}
-no(s,'/validar-controle Akira | pele | Mentor | Demonstrou controle estável durante toda a travessia de treinamento.','u','s');
-s=ok(s,'/validar-controle Akira | pele | Mentor | Demonstrou controle estável durante toda a travessia de treinamento.','admin','s');s=ok(s,'/controle aprender pele','u','s');no(s,'/controle aprender pele','u','s');assert(s.chars.u.mana_control.learned.pele);
+// Aprendizado automático: três dias distintos e requisitos, sem prova.
+const train=k=>`/controle treinar ${k} | Pratico a camada de mana durante uma travessia sob supervisão do mentor.`;
+let s=base();no(s,'/controle aprender pele','u','s');no(s,train('zona'),'u','s');
+for(let i=10;i<13;i++){today='2026-11-'+i;assert(!s.chars.u.mana_control?.learned?.pele);const r=send(s,train('pele'),'u','s');assert(r.valid,r.reply);assert.equal(r.reply.includes('Pele de Mana aprendida'),i===12);s=r.state;no(s,train('pele'),'u','s');}
+assert(s.chars.u.mana_control.learned.pele);assert(!s.chars.u.mana_control.learned.zona);
+for(let i=13;i<16;i++){today='2026-11-'+i;s=ok(s,train('zona'),'u','s');}assert(s.chars.u.mana_control.learned.zona);
+assert(!R.manaControl.commands.includes('/validar-controle'));assert(!R.officialNpcs.commands.includes('/prova-mentor'));
+// Ficha antiga com 3/3 aguardando prova: aprende uma vez, no próximo comando válido do próprio jogador.
+const waiting=(level=60,days=['2026-12-20','2026-12-21','2026-12-22'],kind='pele')=>{const x=base();x.chars.u.level=level;x.chars.u.mana_control={learned:{},proofs:{},training:{[kind]:days.map(day=>({day}))}};x.chars.v=R.create('Outro','Fogo',['P','I','D']);return x;};
+for(const cmd of ['/controle','/controle aprender pele',train('pele'),'/ficha']){const r=send(waiting(),cmd,'u','s');assert(r.valid,cmd+': '+r.reply);assert(r.state.chars.u.mana_control.learned.pele,cmd);assert.equal(r.state.chars.u.mana_control.training.pele.length,3);const again=send(r.state,'/ficha','u','s');assert(!again.reply.includes('Pele de Mana aprendida'));}
+assert(!ok(waiting(),'/ficha','v','s').chars.u.mana_control.learned.pele);
+assert(!ok(waiting(9),'/ficha','u','s').chars.u.mana_control.learned.pele);
+assert(!ok(waiting(60,['2026-12-20','2026-12-20','2026-12-21']),'/ficha','u','s').chars.u.mana_control.learned.pele);
+assert(!ok(waiting(60,undefined,'zona'),'/ficha','u','s').chars.u.mana_control.learned.zona);
 // Pele persiste, termina por turno próprio, teto e uso único.
 s=fixture();s=ok(s,'/controle usar pele');assert.equal(s.chars.u.mana,2900);no(s,'/controle usar pele');let e=s.encounter;
 assert.equal(R.attackRoll(e,e.enemies[0],s.chars.u,'magic','e:1','p:u',s.chars).defense,R.defenses(s.chars.u).magic_defense);

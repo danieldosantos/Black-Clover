@@ -571,12 +571,9 @@ Pele exige NV10. Zona exige NV60 e Pele aprendida. Fora de atividades, inscriç�
 ```text
 /controle
 /controle treinar pele | Descrevo como mantenho a camada de mana durante o exercício supervisionado.
-/controle aprender pele
 ```
 
-Cada técnica exige três treinos narrativos em dias distintos de São Paulo, com descrição de 40–1000 caracteres, sem XP ou bônus automático. São registros de prática, não temporizadores de treino de atributos. Depois, o administrador valida mentor e evidência da prova em Fichas:
-
-A evidência é uma declaração administrativa persistida com autor e data, não uma prova certificada automaticamente pelo texto. O jogador então usa `/controle aprender pele`. Para Zona, substitua `pele` por `zona`. Não se permite validar ou aprender durante atividades, internação ou treino de atributos ativo. Validação e aprendizado não podem ser repetidos.
+Cada técnica exige três treinos narrativos em dias distintos de São Paulo, com descrição de 40–1000 caracteres, sem XP ou bônus automático. São registros de prática, não temporizadores de treino de atributos. Ao concluir o terceiro dia, a técnica é aprendida automaticamente, sem prova nem validação do administrador. Quem já tinha os três treinos aprende no próximo comando válido que enviar. Para Zona, substitua `pele` por `zona`. Não se permite treinar durante atividades, internação ou treino de atributos ativo.
 
 ## Pele de Mana
 

@@ -371,10 +371,9 @@ async function main(){
     const mc=manaState.chars[manaUid];mc.level=60;mc.hp=mc.max_hp=10000;mc.mana=mc.max_mana=3000;
     mc.mana_control={learned:{},training:{pele:[{day:'2026-01-01'},{day:'2026-01-02'},{day:'2026-01-03'}]},proofs:{}};
     await db.query('UPDATE state SET body=$1 WHERE id=1',[JSON.stringify(manaState)]);
-    await send('/validar-controle Mago de Controle | pele | Instrutor | Prova supervisionada de manutenção da camada durante uma travessia completa.','admin@s.whatsapp.net',groups.SHEETS_GROUP_JID);
-    assert((await state()).chars[manaUid].mana_control.proofs.pele);
     await send('/controle aprender pele',manaUid,groups.SHEETS_GROUP_JID,'mana-learn-once');
     assert.equal((await send('/controle aprender pele',manaUid,groups.SHEETS_GROUP_JID,'mana-learn-once')).status,'duplicate');
+    assert((await state()).chars[manaUid].mana_control.learned.pele);
     const manaFight=await state();manaFight.encounter=familyEngine.encounter([manaFight.chars[manaUid]],'normal');manaFight.encounter.members=[manaUid];familyEngine.begin(manaFight.encounter,{[manaUid]:manaFight.chars[manaUid]});
     manaFight.encounter.order=['p:'+manaUid,'e:1'];manaFight.encounter.cursor=0;manaFight.encounter.pending=null;manaFight.encounter.turn_action=false;
     familyEngine.manaControl.turn(manaFight.encounter,manaUid,manaFight.chars[manaUid]);
@@ -385,7 +384,7 @@ async function main(){
     let manaAfter=await state();assert.equal(manaAfter.chars[manaUid].mana,manaBefore-100);assert(manaAfter.encounter.mana_control[manaUid].pele);
     await send('/status',manaUid,groups.ADVENTURE_GROUP_JID);manaAfter=await state();assert.equal(manaAfter.chars[manaUid].mana,manaBefore-100);
     await send('/controle usar zona',manaUid,groups.ADVENTURE_GROUP_JID);assert.equal((await state()).chars[manaUid].mana,manaBefore-100);
-    console.log('OK controle real: validação, aprendizado, ativação, snapshot PostgreSQL, consulta sem cobrança e deduplicação pelo webhook simulado.');
+    console.log('OK controle real: aprendizado automático, ativação, snapshot PostgreSQL, consulta sem cobrança e deduplicação pelo webhook simulado.');
     }
     const disciplineFlow=RED.nodes.getNode('bc-full-provider').context().flow;
     await db.query('UPDATE admin_settings SET settings=$1 WHERE id=1',[JSON.stringify({...groups,PUNISHMENT_GROUP_JID:'12001@g.us'})]);

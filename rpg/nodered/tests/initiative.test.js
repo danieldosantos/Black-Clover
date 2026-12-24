@@ -20,10 +20,10 @@ const hp=n.hp,mana=n.mana;
 const dialogue=R.enemyVoices.teamExchange(e,p,n,{action:'attack',target:'a',kind:'physical'});
 assert.match(dialogue,/para Bandido da estrada 2/);assert.match(dialogue,/Cavaleiro/);assert.match(dialogue,/responde:/);assert.equal(n.hp,hp);assert.equal(n.mana,mana);
 assert.equal(R.enemyVoices.teamExchange(e,p,n,{action:'attack',target:'a',kind:'physical'}),'');
-e.round++;const next=R.enemyVoices.teamExchange(e,p,n,{action:'attack',target:'a',kind:'physical'});assert(next);assert.notEqual(next,dialogue);
+e.round++;assert.equal(R.enemyVoices.teamExchange(e,p,n,{action:'attack',target:'a',kind:'physical'}),'');assert(R.enemyVoices.teamExchange(JSON.parse(JSON.stringify(e)),p,n,{action:'prepare',target:'a'}));e.round+=2;const next=R.enemyVoices.teamExchange(e,p,n,{action:'attack',target:'a',kind:'physical'});assert(next);assert.notEqual(next,dialogue);
 e.round++;e.enemies[1].hp=0;assert.equal(R.enemyVoices.teamExchange(e,p,n,{action:'attack',target:'a'}),'');e.enemies[1].hp=1000;
 e.enemies[1].bestiary_snapshot=D.BESTIARY.find(x=>x.id==='B01');assert.equal(R.enemyVoices.teamExchange(e,p,n,{action:'attack',target:'a'}),'');
 // Drive the normal PvE turn loop so the exchange is actually present in the reply.
-e.enemies[1].bestiary_snapshot=D.BESTIARY.find(x=>x.id==='B06');e.order=['e:1','p:a','p:b','e:2'];e.cursor=0;e.pending=null;e.round++;e.positions['p:a']=4;e.positions['p:b']=4;e.outcome=null;n.attack_kind='physical';n.damage=10;n.ability='basic';delete n.tactic;delete n.tactical_preparation;delete n.prepared;
+e.enemies[1].bestiary_snapshot=D.BESTIARY.find(x=>x.id==='B06');e.order=['e:1','p:a','p:b','e:2'];e.cursor=0;e.pending=null;e.round+=3;e.positions['p:a']=4;e.positions['p:b']=4;e.outcome=null;n.attack_kind='physical';n.damage=10;n.ability='basic';delete n.tactic;delete n.tactical_preparation;delete n.prepared;
 const reply=R.advance(e,p);assert.match(reply,/responde:/);
 console.log('OK iniciativa aleatória com D/I, persistência e fala coordenada durante o turno real; sem recursos extras ou animais falando.');
