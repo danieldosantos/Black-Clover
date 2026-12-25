@@ -3,7 +3,7 @@ function bankTransaction(state, uid, text, cfg, now) {
   const [command, value, ...extra] = text.trim().split(/\s+/);
   const verb = command.toLowerCase(), deposit = verb === '/depositar', withdraw = verb === '/sacar';
   const error = reply => ({reply,error:true});
-  const help = 'Banco do Reino · /depositar VALOR, /sacar VALOR, /saldo-banco e /extrato-banco. Juros de 1% por 24 horas completas, em moedas inteiras, conforme a reserva do Tesouro.';
+  const help = 'Banco do Reino · /depositar VALOR, /sacar VALOR, /saldo-banco e /extrato-banco. Juros de 1% por 24 horas completas, em moedas inteiras, conforme a reserva do Tesouro. Mega da Virada: /mega, /comprar-bilhete 1 a 5 e /meus-bilhetes. /menu mostra todas as opções.';
   if (['/ajuda','/start'].includes(verb)) return {reply:help};
   if (!deposit && !withdraw && !['/saldo-banco','/extrato-banco'].includes(verb)) return error(help);
   const sheet = state.chars?.[uid], amount = Number(value);

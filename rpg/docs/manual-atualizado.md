@@ -816,6 +816,8 @@ Inimigos também podem esquivar ou criar barreiras com reservas finitas. Gastos,
 
 ## Abrir e navegar
 
+A opção **📚 Todos os comandos** reúne, por assunto, tudo o que aquele grupo aceita; quando o comando precisa de nome, item, ID ou texto, o menu pergunta um campo por vez. Veja [Comandos por grupo](grupos/comandos-por-grupo.md).
+
 Envie **`/menu`** ou **`/opcoes`** no canal em que deseja jogar. O sistema abre uma lista com seu nome e um código, por exemplo M42. Responda com o número da opção. **0** volta, **cancelar** fecha e **/menu** retorna ao início. Listas longas têm Mais opções e Página anterior.
 
 Cada jogador tem sua própria lista em cada canal. A mensagem “Escolhas de Trevor” orienta Trevor; outra pessoa não executa as escolhas dele. Quem quiser usar o código pode enviar `/escolher M42 2`. Os comandos tradicionais continuam funcionando. Números sem uma lista pessoal aberta não executam ações.
@@ -1639,6 +1641,20 @@ Líder ou administrador pode cancelar com `/cancelar-expedicao E001`. Uma ediç�
 De **24 de dezembro às 00h até 25 de dezembro às 18h**, horário de São Paulo, a partir de 2026, os ganhos de XP de missão e treino, fama, méritos pessoais/coletivos e moedas de recompensa/salário são duplicados. O bônus é automático e não exige inscrição. Consulte `/evento natal` em Fichas ou Aventuras; `/eventos` inclui o calendário.
 
 Vale o horário de conclusão da atividade ou pagamento do salário. Treinos usam o término previsto, mesmo que o processamento ocorra após um reinício. Pagamentos pendentes de festivais preservam o valor apurado na conclusão e continuam sujeitos ao saldo do Tesouro. Estrelas, itens, custos, compras, vendas e transferências não são multiplicados. As mesmas regras de elegibilidade e limites diários continuam valendo.
+
+## Caixas de Natal — anual
+De **24 de dezembro às 00h até 31 de dezembro às 23h59**, horário de São Paulo, cada vitória em missão ou masmorra rende uma Caixa de Natal a cada participante elegível, até **cinco por dia**. Fuga, derrota e vitória parcial não rendem caixa. As caixas podem ser abertas até **7 de janeiro às 23h59**.
+
+| Prêmio | Missão até NV14 | Missão NV15+ | Masmorra |
+|---|---|---|---|
+| Consumível | 60% | 45% | 30% |
+| Comum | 25% | 22% | 20% |
+| Incomum | 12% | 20% | 25% |
+| Raro | 3% | 10% | 18% |
+| Épico | — | 2,5% | 5% |
+| Lendário | — | 0,5% | 2% |
+
+Em Fichas ou Aventuras: `/caixas` mostra as guardadas, `/abrir-caixa` abre uma e `/abrir-caixa todas` abre até dez. O sorteio acontece na abertura e prefere itens que o personagem já pode usar. Itens reservados à campanha e baús do ranking não entram. `/evento natal` mostra regras e chances.
 
 ## Virada dos Portais — anual
 De **31 de dezembro às 00h até 2 de janeiro às 00h**, cobrindo os dias 31 e 1º por inteiro, horário de São Paulo, a partir da virada 2026/2027:

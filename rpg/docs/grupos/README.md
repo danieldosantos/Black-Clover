@@ -13,6 +13,8 @@
 | Clover - Desperta | Missões individuais de despertar dos níveis 30, 60 e 90 | [Abrir](desperta.md) |
 | ⚔️ Clover — Arena de Duelos | PvP não letal, ranking e resultados | [Abrir](arena-de-duelos.md) |
 
+Lista completa do que cada `/menu` oferece: [Comandos por grupo](comandos-por-grupo.md).
+
 ## Por onde começar
 
 1. No grupo de fichas: `/atributos`, `/modelos` e `/criar Akira | masculino | P I M`.
