@@ -100,6 +100,8 @@ BEGIN
  DELETE FROM squad_members WHERE player_jid=target;
  DELETE FROM character_careers WHERE player_jid=target;
  DELETE FROM command_offices WHERE player_jid=target;
+ DELETE FROM character_photos WHERE player_jid=target;
+ DELETE FROM character_photo_deliveries WHERE player_jid=target;
  DELETE FROM characters WHERE player_jid=target;
  -- Execuções exclusivas são removidas; execuções compartilhadas mantêm resultados coletivos.
  DELETE FROM squad_awards WHERE run_id IN(SELECT id FROM quest_runs WHERE members::jsonb=jsonb_build_array(target));

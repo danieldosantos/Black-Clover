@@ -30,8 +30,8 @@ A administração abre as expedições com `/iniciar-quest Q27` até `/iniciar-q
 
 | Quest | Formação | Encontro e desfecho |
 |---|---|---|
-| Q27 · Vigília dos reencarnados | NV60+, 2–8 | Contenha os vigias e registre o testemunho que liga a facção élfica ao selo. |
-| Q28 · O Olho da memória élfica | NV70+, 2–8 | Derrote o Olho Mágico e registre o isolamento do núcleo. |
+| Q27 · Vigília dos reencarnados | NV60+, grupo livre | Contenha os vigias e registre o testemunho que liga a facção élfica ao selo. |
+| Q28 · O Olho da memória élfica | NV70+, grupo livre | Derrote o Olho Mágico e registre o isolamento do núcleo. |
 | Q29 · Zagred e o eco das palavras | NV75+, 3–8 | Contenha a manifestação nas ruínas. O discurso do chefe anuncia ataques permitidos pelo motor. |
 | Q30 · Megicula e a câmara dos selos | NV85+, 3–8 | Isole a câmara após conter Megicula. Ela pode usar a ação para proteger um aliado próximo. |
 | Q31 · Lucifero na fronteira | NV95+, 4–8 | Proteja o posto da fronteira e registre a contenção da manifestação. A zona de lentidão tem um foco interagível. |

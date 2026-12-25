@@ -1625,7 +1625,7 @@ Formação, portais, exploração, combate e recompensas.
 ## Formando um grupo
 No grupo **Aventuras e Quests**, use `/quests`, consulte `/quest 1` e escolha `/selecionar 1`. Isso cria sua expedição e confirma você. Os demais participantes usam `/entrar E001`, substituindo E001 pelo código recebido. `/fila` mostra o encontro ativo e os próximos grupos. Antes do início, `/sair` deixa sua expedição; o próximo integrante assume se o líder sair. O administrador inicia um encontro livre ou contrato. Há um encontro ativo nesse grupo; a masmorra possui seu próprio encontro, mas o mesmo jogador não pode participar de ambos ao mesmo tempo.
 
-Missões diárias (R01–R21 e Q23–Q26) aceitam qualquer número de jogadores, e o desafio se ajusta ao grupo no `/iniciar`; os demais encontros aceitam de um a oito, conforme os requisitos. O desafio considera fichas reais; HP, dano e inimigos são fixados ao iniciar. A dificuldade é uma estimativa, não uma garantia de vitória ou duração.
+As missões R01–R21 e Q01–Q28 aceitam qualquer número de jogadores, e o desafio se ajusta ao grupo no `/iniciar`; os demais encontros aceitam de um a oito, conforme os requisitos. O desafio considera fichas reais; HP, dano e inimigos são fixados ao iniciar. A dificuldade é uma estimativa, não uma garantia de vitória ou duração.
 
 ## Contratos e operações
 `/quests` mostra até cinco opções compatíveis com seus requisitos individuais; `/quests proxima` mostra outra página; `/quests diarias` mostra operações diárias. `/quests bloqueadas` explica requisitos e `/quests todas` mantém o mural completo. `/quest 1` consulta a opção da sua própria página, que vale por quinze minutos. `/quests historico` mostra os resultados anteriores. `/quest ID` apresenta requisitos e recompensa da edição indicada no mural. Há 22 modelos de combate, três de objetivos e 21 modelos diários. Todos precisam cumprir nível e patente e possuir esquadrão aprovado para um contrato de esquadrão.
@@ -1643,7 +1643,7 @@ De **24 de dezembro às 00h até 25 de dezembro às 18h**, horário de São Paul
 Vale o horário de conclusão da atividade ou pagamento do salário. Treinos usam o término previsto, mesmo que o processamento ocorra após um reinício. Pagamentos pendentes de festivais preservam o valor apurado na conclusão e continuam sujeitos ao saldo do Tesouro. Estrelas, itens, custos, compras, vendas e transferências não são multiplicados. As mesmas regras de elegibilidade e limites diários continuam valendo.
 
 ## Caixas de Natal — anual
-De **24 de dezembro às 00h até 31 de dezembro às 23h59**, horário de São Paulo, cada vitória em missão ou masmorra rende uma Caixa de Natal a cada participante elegível, até **cinco por dia**. Fuga, derrota e vitória parcial não rendem caixa. As caixas podem ser abertas até **7 de janeiro às 23h59**.
+De **24 de dezembro às 00h até 31 de dezembro às 23h59**, horário de São Paulo, cada vitória em missão ou masmorra rende uma Caixa de Natal a cada participante elegível, **sem limite diário**. Fuga, derrota e vitória parcial não rendem caixa. As caixas podem ser abertas até **7 de janeiro às 23h59**.
 
 | Prêmio | Missão até NV14 | Missão NV15+ | Masmorra |
 |---|---|---|---|

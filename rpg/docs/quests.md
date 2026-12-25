@@ -18,28 +18,28 @@ Os nomes dos nove esquadrões seguem a [ambientação de referência](https://rp
 
 | ID | Missão | Nível mínimo | Jogadores | Dificuldade | Fama | Méritos | Estrelas | Tipo |
 |---|---|---:|---|---|---:|---:|---:|---|
-| Q01 | Patrulha de Hage | 1 | 1–8 | normal | 10 | 2 | 1 | Única |
-| Q02 | Suprimentos da fronteira | 1 | 1–8 | normal | 12 | 2 | 1 | Única |
-| Q03 | Colheita ameaçada | 1 | 1–8 | normal | 10 | 2 | 1 | Única |
-| Q04 | Passagem do desfiladeiro | 2 | 2–8 | normal | 20 | 4 | 1 | Única |
-| Q05 | Arquivo selado | 2 | 1–8 | normal | 18 | 3 | 1 | Única |
-| Q06 | Defesa de Kikka | 2 | 2–8 | dificil | 30 | 6 | 2 | Única |
-| Q07 | Feras da nascente | 3 | 2–8 | normal | 25 | 5 | 1 | Única |
-| Q08 | Ruptura da barreira | 3 | 2–8 | dificil | 40 | 8 | 2 | Única |
-| Q09 | Comboio real | 3 | 3–8 | dificil | 45 | 9 | 2 | Única |
-| Q10 | Fortaleza clandestina | 4 | 3–8 | dificil | 55 | 11 | 2 | Única |
-| Q11 | Cerco à torre | 5 | 3–8 | dificil | 70 | 14 | 2 | Única |
-| Q12 | Proteção de Clover | 5 | 4–8 | dificil | 90 | 18 | 2 | Única |
-| Q13 | Incursão na fronteira | 10 | 2–8 | dificil | 30 | 20 | 2 | Única |
-| Q14 | Ameaça dos selos | 20 | 2–8 | dificil | 60 | 40 | 2 | Única |
-| Q15 | Defesa das províncias | 30 | 2–8 | dificil | 90 | 60 | 2 | Única |
-| Q16 | Proteção dos arquivos reais | 40 | 3–8 | dificil | 120 | 80 | 2 | Única |
-| Q17 | Cerco regional | 50 | 3–8 | dificil | 150 | 100 | 3 | Única |
-| Q18 | Defesa da capital | 60 | 3–8 | dificil | 180 | 120 | 3 | Única |
-| Q19 | Conspiração dos generais | 70 | 3–8 | dificil | 210 | 140 | 3 | Única |
-| Q20 | Crise dos reinos | 80 | 3–8 | dificil | 240 | 160 | 3 | Única |
-| Q21 | Prova de sucessão | 90 | 3–8 | dificil | 270 | 180 | 5 | Única |
-| Q22 | Última defesa de Clover | 100 | 3–8 | dificil | 300 | 200 | 5 | Única |
+| Q01 | Patrulha de Hage | 1 | Livre | normal | 10 | 2 | 1 | Única |
+| Q02 | Suprimentos da fronteira | 1 | Livre | normal | 12 | 2 | 1 | Única |
+| Q03 | Colheita ameaçada | 1 | Livre | normal | 10 | 2 | 1 | Única |
+| Q04 | Passagem do desfiladeiro | 2 | Livre | normal | 20 | 4 | 1 | Única |
+| Q05 | Arquivo selado | 2 | Livre | normal | 18 | 3 | 1 | Única |
+| Q06 | Defesa de Kikka | 2 | Livre | dificil | 30 | 6 | 2 | Única |
+| Q07 | Feras da nascente | 3 | Livre | normal | 25 | 5 | 1 | Única |
+| Q08 | Ruptura da barreira | 3 | Livre | dificil | 40 | 8 | 2 | Única |
+| Q09 | Comboio real | 3 | Livre | dificil | 45 | 9 | 2 | Única |
+| Q10 | Fortaleza clandestina | 4 | Livre | dificil | 55 | 11 | 2 | Única |
+| Q11 | Cerco à torre | 5 | Livre | dificil | 70 | 14 | 2 | Única |
+| Q12 | Proteção de Clover | 5 | Livre | dificil | 90 | 18 | 2 | Única |
+| Q13 | Incursão na fronteira | 10 | Livre | dificil | 30 | 20 | 2 | Única |
+| Q14 | Ameaça dos selos | 20 | Livre | dificil | 60 | 40 | 2 | Única |
+| Q15 | Defesa das províncias | 30 | Livre | dificil | 90 | 60 | 2 | Única |
+| Q16 | Proteção dos arquivos reais | 40 | Livre | dificil | 120 | 80 | 2 | Única |
+| Q17 | Cerco regional | 50 | Livre | dificil | 150 | 100 | 3 | Única |
+| Q18 | Defesa da capital | 60 | Livre | dificil | 180 | 120 | 3 | Única |
+| Q19 | Conspiração dos generais | 70 | Livre | dificil | 210 | 140 | 3 | Única |
+| Q20 | Crise dos reinos | 80 | Livre | dificil | 240 | 160 | 3 | Única |
+| Q21 | Prova de sucessão | 90 | Livre | dificil | 270 | 180 | 5 | Única |
+| Q22 | Última defesa de Clover | 100 | Livre | dificil | 300 | 200 | 5 | Única |
 | R01 | Patrulha da Fronteira | 1 | Livre | normal | 11 | 2 | 1 | Diária |
 | R02 | Escolta de Suprimentos | 5 | Livre | normal | 15 | 4 | 1 | Diária |
 | R03 | Ninho de Feras | 10 | Livre | normal | 20 | 7 | 1 | Diária |
@@ -62,15 +62,15 @@ Os nomes dos nove esquadrões seguem a [ambientação de referência](https://rp
 | R20 | Portão do Limiar | 95 | Livre | dificil | 105 | 49 | 2 | Diária |
 | R21 | Última Patrulha | 100 | Livre | dificil | 110 | 52 | 2 | Diária |
 
-## Diárias com grupo livre
+## Missões com grupo livre
 
 > No jogo desde 25/12/2026.
 
-As 21 diárias (R01–R21) e os quatro Vestígios do Submundo (Q23–Q26) aceitam qualquer número de jogadores. Nível, patente e esquadrão continuam obrigatórios. Missões únicas, masmorras, festivais e encontros livres mantêm suas regras.
+As 21 diárias (R01–R21) e os quatro Vestígios do Submundo (Q23–Q26) aceitam qualquer número de jogadores, assim como as únicas Q01–Q22, Q27 e Q28. Nível, patente e esquadrão continuam obrigatórios. Raids (Q29–Q31), O01–O03, masmorras, festivais e encontros livres mantêm suas regras.
 
 - **Quando é calculado:** no `/iniciar`, com quem está confirmado. O valor fica congelado no encontro (`party_scale`); ninguém entra depois.
 - **Inimigos:** um por jogador até 8; entre 8 e 12 jogadores, 8 inimigos; acima disso, dois para cada três jogadores.
-- **Força:** a vida e o dano por golpe variam conforme o tamanho do grupo e o nível. Demônios de elite têm tabela própria, pois já batem mais forte.
+- **Força:** a vida e o dano por golpe variam conforme o tamanho do grupo e o nível. Têm tabela própria os demônios de elite, as difíceis de grupos abaixo do NV20, a Q27 e a Q28.
 - **Treino:** grupos com atributos abaixo do esperado para o nível recebem menos pressão. Treino além do esperado continua sendo vantagem.
 - **Limite por golpe:** até 50% da vida máxima no golpe comum e 75% no preparado, antes do acréscimo de crítico.
 - **Meta:** cerca de 90% de vitórias no normal e de 65% a 75% no difícil, medida com personagens simulados sem equipamentos, poções ou espíritos. É uma estimativa, não uma garantia.
@@ -145,7 +145,7 @@ Ana e Bruno são do Touro Negro; Clara é da Rosa Azul. Os três já têm ingres
 6. Na vitória, os ganhos são salvos automaticamente no PostgreSQL. Cada um que não fugiu recebe 6 méritos pessoais, 1 XP de missão, 50 moedas e 1 Cristal de mana. A meta do nível pode ser atingida e consumir o XP para avançar.
 7. `/ranking` mostra os totais dos esquadrões; `/esquadrao`, `/ficha`, `/inventario` e `/historico` mostram os dados pessoais.
 
-A Q01 permite equipe mista ou individual no nível 1 e concede uma estrela por vitória completa. Não é necessário criar um grupo WhatsApp para cada esquadrão: os participantes usam o grupo de aventuras já configurado. A versão atual suporta uma missão ativa por vez nesse grupo, de 1 a 8 jogadores nas missões únicas e sem limite nas diárias.
+A Q01 permite equipe mista ou individual no nível 1 e concede uma estrela por vitória completa. Não é necessário criar um grupo WhatsApp para cada esquadrão: os participantes usam o grupo de aventuras já configurado. A versão atual suporta uma missão ativa por vez nesse grupo, sem limite de jogadores nas diárias, em Q01–Q22, Q27 e Q28. As raids Q29–Q31 exigem de 3 ou 4 a 8, e as O01–O03 aceitam de 1 a 8.
 
 
 ## Atualização de carreira

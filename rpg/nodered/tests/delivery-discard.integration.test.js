@@ -1,0 +1,30 @@
+/* PostgreSQL descartável + nós reais do fluxo. Uso: DATABASE_URL=... [FLOW_FILE=...] node este-arquivo */
+const assert=require('node:assert/strict');
+const {Client}=require(process.env.PG_MODULE||'pg');
+const flow=require(process.env.FLOW_FILE||'../black-clover-completo.json');
+const url=process.env.DATABASE_URL;if(!url||!/test/.test(new URL(url).pathname))throw Error('Use um banco exclusivo de teste (nome contendo "test").');
+const node=id=>flow.find(n=>n.id==='bc-full-'+id);
+const env={get:k=>({DATABASE_URL:url,SEND_ENABLED:'false',ANNOUNCEMENT_GROUP_JID:'a@g.us'})[k]},ctx={get(){},set(){}};
+const run=(id,msg)=>new Function('msg','flow','env','node','context','global',node(id).func)(msg,ctx,env,{send(){},status(){},warn(){},error(){}},ctx,ctx);
+(async()=>{
+ const db=new Client({connectionString:url});await db.connect();
+ const setup=[run('setup-query',{payload:''})].flat(2).find(m=>m?.query);await db.query(setup.query);
+ const call=async(body,user='admin')=>{const out=run('manual-send-validate',{req:{rpgAdmin:user?{username:user}:undefined},payload:body});if(out[1])return {statusCode:out[1].statusCode,payload:out[1].payload};return run('manual-send-result',{payload:(await db.query(out[0].query,out[0].params)).rows});};
+ const add=async(attempts,event=null)=>Number((await db.query("INSERT INTO outbox(jid,body,agent,attempts,event_id,last_error) VALUES('a@g.us','aviso','medical',$1,$2,'HTTP 400') RETURNING id",[attempts,event])).rows[0].id);
+ const row=async id=>(await db.query('SELECT * FROM outbox WHERE id=$1',[id])).rows[0];
+ const id=await add(2),rid='descarte-de-teste-0001';
+ assert.equal((await call({action:'discard',job_id:id,request_id:rid},null)).statusCode,401);
+ assert.equal((await call({action:'apagar',job_id:id,request_id:rid})).statusCode,400);
+ assert.equal((await call({job_id:id,request_id:rid})).statusCode,409,'reenvio continua exigindo SEND_ENABLED');
+ let r=await call({action:'discard',job_id:id,request_id:rid});assert.equal(r.statusCode,200);assert.equal(r.payload.status,'discarded');
+ const done=await row(id);assert.equal(done.sent,2);assert.equal(done.sent_at,null);assert.equal(done.body,'aviso');assert.equal(done.attempts,2);assert.match(done.last_error,/Descartado.*HTTP 400/);
+ assert.equal((await call({action:'discard',job_id:id,request_id:rid})).payload.status,'duplicate');
+ assert.equal((await call({action:'discard',job_id:id,request_id:'descarte-de-teste-0002'})).statusCode,409);
+ assert.equal((await db.query("SELECT rpg_manual_delivery($1,'admin','reenvio-de-teste-0001',ARRAY['a@g.us']) r",[id])).rows[0].r.status,'already_discarded');
+ assert.deepEqual((await db.query("SELECT action,targets FROM admin_audit")).rows,[{action:'descartar-informativo',targets:[{job_id:id}]}]);
+ const queued=await add(1);assert.equal((await call({action:'discard',job_id:queued,request_id:'descarte-de-teste-0003'})).statusCode,409);assert.equal((await row(queued)).sent,0);
+ const portal=await add(2,'portal-teste');await db.query("INSERT INTO state(id,body) VALUES(1,$1) ON CONFLICT(id) DO UPDATE SET body=excluded.body",[JSON.stringify({dungeons:{portal:{status:'awaiting_announcement',announcement_event:'portal-teste'}}})]);
+ r=await call({action:'discard',job_id:portal,request_id:'descarte-de-teste-0004'});assert.equal(r.statusCode,409);assert.match(r.payload.message,/masmorra/);assert.equal((await row(portal)).sent,0);
+ const retry=await add(2);assert.equal((await db.query("SELECT rpg_manual_delivery($1,'admin','reenvio-de-teste-0002',ARRAY['a@g.us']) r",[retry])).rows[0].r.status,'queued');
+ console.log('OK descarte: autenticação, registro preservado, auditoria, idempotência, fila ativa e anúncio de masmorra protegidos; reenvio intacto.');await db.end();
+})().catch(e=>{console.error(e);process.exit(1);});

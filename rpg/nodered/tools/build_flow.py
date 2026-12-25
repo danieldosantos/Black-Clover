@@ -31,6 +31,7 @@ assert len(CATALOG.get('MATERIAL_AFFINITIES',{}).get('entries',[])) == 15
 assert sum(len(x['stages']) for x in CATALOG['MATERIAL_AFFINITIES']['entries']) == 60
 
 SPECIALIZATION_TACTICS_CODE = (SRC / 'specialization-tactics.js').read_text().split("if(typeof module")[0]
+CEREMONIES_CODE = (SRC / 'ceremonies.js').read_text().split("if(typeof module")[0]
 HOLIDAY_REWARDS_CODE = (SRC / 'holiday-rewards.js').read_text().split("if(typeof module")[0]
 QUEST_SELECTION_CODE = (SRC / 'quest-selection.js').read_text().split("if(typeof module")[0]
 QUEST_BOARD_CODE = (SRC / 'quest-board.js').read_text().split("if(typeof module")[0]
@@ -51,6 +52,7 @@ TRAINING_CODE = (SRC / 'timed-training.js').read_text().split("if(typeof module"
 PROFILE_CODE = (SRC / 'profile.js').read_text().split("if(typeof module")[0]
 TECHNIQUE_CONDITION_SOURCES_CODE = (SRC / 'technique-condition-sources.js').read_text().split("if(typeof module")[0]
 BATTLE_CONDITIONS_CODE = (SRC / 'battle-conditions.js').read_text().split("if(typeof module")[0]
+WHATSAPP_CONNECTION_CODE = (SRC / 'whatsapp-connection.js').read_text().split("if(typeof module")[0]
 TURN_NOTIFICATIONS_CODE = (SRC / 'turn-notifications.js').read_text().split("if(typeof module")[0]
 ENEMY_VOICES_CODE = (SRC / 'enemy-voices.js').read_text().split("if(typeof module")[0]
 DEVIL_CONTRACTS_CODE = (SRC / 'devil-contracts.js').read_text().split("if(typeof module")[0]
@@ -121,9 +123,9 @@ def build():
         return add(key, 'inject', name, x, y, wires, props=[dict(p='payload')], repeat=repeat,
                    crontab='', once=once, onceDelay=1, topic='', payload='', payloadType='date')
 
-    def http(key, name, x, y, wires):
+    def http(key, name, x, y, wires, senderr=False):
         return add(key, 'http request', name, x, y, wires, method='use', ret='obj', paytoqs='ignore',
-                   url='', tls='', persist=False, proxy='', insecureHTTPParser=False, authType='', senderr=False, headers=[])
+                   url='', tls='', persist=False, proxy='', insecureHTTPParser=False, authType='', senderr=senderr, headers=[])
 
     add('intro', 'comment', '1 · Evolution → PostgreSQL → regras do RPG (JavaScript)', 520, 50, info='Configure a aba e conecte o Link In após autenticação do webhook existente, ou use POST /rpg/evolution com x-webhook-secret. Não crie resposta HTTP adicional no fluxo do ERP.')
     add('http-in', 'http in', 'Evolution · POST /rpg/evolution', 200, 130, [['filter']], url='/rpg/evolution', method='post', upload=False, swaggerDoc='')
@@ -146,8 +148,12 @@ def build():
         participant_route + "\nif(p.instance!==cfg.EVOLUTION_INSTANCE||String(p.event||'').toLowerCase().replaceAll('_','.')!=='messages.upsert')return reject(200,'ignored');"
     )
     assert participant_route in filter_code
+    PHOTO_CODE = (SRC / 'character-photos.js').read_text().split('if(typeof module')[0]
+    photo_entry = "const eligible=(gameGroups"
+    assert filter_code.count(photo_entry) == 1
+    filter_code = filter_code.replace(photo_entry, "const photo=gameGroups.includes(jid)?photoRequest(data):null;if(photo){const at=Number(data.messageTimestamp)*1000;if(at>0&&Date.now()-at>600000)return reject(200,'ignored');const reply=msg.req?{req:msg.req,res:msg.res,statusCode:200,payload:{status:'accepted'}}:null;return [null,reply,null,{_photo:{...photo,uid,jid,keyId:id,event:sha256(p.instance+':'+jid+':'+id),sheets:cfg.SHEETS_GROUP_JID,aliases:[key.participantAlt,data.participantAlt,data.senderPn,data.senderLid].filter(x=>typeof x==='string')}}];}\n"+photo_entry)
     function('filter', 'Autenticar · grupos · remetente · comandos e botões', 520, 130,
-             hash_code + '\n' + MODERATION_CODE + '\n' + BUTTON_MENUS_CODE + '\n' + filter_code, [['read'], ['response-gate'], ['welcome-event']])
+             hash_code + '\n' + MODERATION_CODE + '\n' + PHOTO_CODE + '\n' + BUTTON_MENUS_CODE + '\n' + filter_code, [['read'], ['response-gate'], ['welcome-event'], ['photo-intake']])
     WELCOME_CODE = (SRC / 'participant-welcome.js').read_text().split("if (typeof module")[0]
     function('welcome-event', 'Novo participante · consultar grupo na Evolution', 900, 520,
              SNIPPETS['configuration'] + '\n' + WELCOME_CODE + '''
@@ -210,6 +216,7 @@ return events.length?[events]:null;
     pg('read-pg', 'PostgreSQL · ler estado e dedup', 1100, 130, [['route']])
     function('route', 'Rotear função do agente', 1350, 130, SNIPPETS['route'].replace('req:msg.req', 'expeditionQueueSlots:msg.expeditionQueueSlots,req:msg.req'), [['rules-fichas'], ['rules-mestre'], ['rules-quests'], ['rules-carreira'], ['response-gate']])
     common = hash_code + '\n' + MODERATION_CODE + '\n' + PUNISHMENTS_CODE + '\n' + 'const CATALOG=' + json.dumps(CATALOG, ensure_ascii=False, separators=(',', ':')) + ';\n' + HOLIDAY_REWARDS_CODE + '\n' + MEDICAL_CODE + '\n' + DUNGEON_CODE + '\n' + CONTINUITY_CODE + '\n' + STORY_CODE + '\n' + DELETION_CODE + '\n' + PAYROLL_CODE + '\n' + PROFESSIONS_CODE + '\n' + ITEMS_CODE + '\n' + SPIRITS_CODE + '\n' + RELATIONSHIPS_CODE + '\n' + TRADING_CODE + '\n' + CREATURE_TACTICS_CODE + '\n' + BESTIARY_CODE + '\n' + SPECIALIZATIONS_CODE + '\n' + SPECIALIZATION_TACTICS_CODE + '\n' + GUIDANCE_CODE + '\n' + TECHNIQUE_CONDITION_SOURCES_CODE + '\n' + BATTLE_CONDITIONS_CODE + '\n' + TURN_NOTIFICATIONS_CODE + '\n' + ENEMY_VOICES_CODE + '\n' + DEVIL_CONTRACTS_CODE + '\n' + GRIMOIRE_BONUSES_CODE + '\n' + SURPRISE_CODE + '\n' + ENGAGEMENT_CODE + '\n' + COMBAT_NARRATION_CODE + '\n' + PRESENTATION_CODE + '\n' + PROFILE_CODE + '\n' + TRAINING_CODE + '\n' + FESTIVAL_CODE + '\n' + ARENA_CODE + '\n' + OBJECTIVES_CODE + '\n' + OFFICIAL_NPC_CODE + '\n' + KI_CONTROL_CODE + '\n' + NPC_CODE + '\n' + AWAKENINGS_CODE + '\n' + MANA_CONTROL_CODE + '\n' + FAMILIES_CODE + '\n' + COMBINATIONS_CODE + '\n' + QUEST_BOARD_CODE + '\n' + QUEST_SELECTION_CODE + '\n' + BUTTON_MENUS_CODE + '\n' + CHOICE_MENUS_CODE + '\n' + CODE + '\nconst RPG=createRules(CATALOG);\n'
+    common = CEREMONIES_CODE + '\n' + common
     common = (SRC / 'realm-ranking.js').read_text().split("if(typeof module")[0] + '\n' + common
     common = (SRC / 'mega.js').read_text().split("if(typeof module")[0] + '\n' + common
     common = (SRC / 'alignment.js').read_text().split("if(typeof module")[0] + '\n' + common
@@ -263,6 +270,7 @@ return events.length?[events]:null;
     sql += '\n' + (SRC / 'story.sql').read_text()
     sql += '\n' + (SRC / 'npc-generation.sql').read_text()
     sql += '\n' + (SRC / 'awakening-generation.sql').read_text()
+    sql += '\n' + (SRC / 'character-photos.sql').read_text()
     sql += '\n' + (SRC / 'deletion.sql').read_text()
     sql += '\n' + (SRC / 'admin.sql').read_text()
     sql += '\n' + (SRC / 'admin-arc-analyses.sql').read_text()
@@ -338,7 +346,65 @@ return events.length?[events]:null;
              ).replace(
                  "msg.payload={number:d.job.jid,linkPreview:false,text:(d.job.narration?d.job.narration+'\\n\\n*Registro do RPG*\\n':'')+d.job.body};",
                  "msg.payload=interactive?interactive.payload:{number:d.job.jid,linkPreview:false,text:(d.job.narration?d.job.narration+'\\n\\n*Registro do RPG*\\n':'')+d.job.body};"
-             ).replace('delete msg.pgConfig;return msg;', 'if(!interactive)msg.payload.text=formatRpgMessage(d.job);delete msg.pgConfig;return msg;'), [['evolution'], ['ack']])
+             ).replace('delete msg.pgConfig;return msg;', 'if(!interactive)msg.payload.text=formatRpgMessage(d.job);delete msg.pgConfig;return msg;'), [['photo-lookup'], ['ack']])
+    function('photo-lookup', 'Há foto aprovada para este momento?', 2400, 1140, PHOTO_CODE + '''
+const d=msg.rpgDelivery,subject=msg.url?.includes('/message/sendText/')?photoSubject(d?.job):null;
+if(!subject)return [null,msg];
+msg._photoSend={url:msg.url,headers:msg.headers,payload:msg.payload};
+delete msg.pgConfig;msg.query='SELECT rpg_photo_for($1,$2,$3) AS photo';msg.params=[subject.uid,d.job.id,d.job.event_id];
+return [msg,null];
+''', [['photo-pg'], ['evolution']])
+    pg('photo-pg', 'PostgreSQL · foto do personagem', 2710, 1140, [['photo-decide']])
+    function('photo-decide', 'Momento especial? anexar foto ou manter texto', 3040, 1140, SNIPPETS['configuration'] + '\n' + PHOTO_CODE + '''
+const p=msg._photoSend,d=msg.rpgDelivery;let row=null,moment=null;
+try{row=msg.error?null:msg.payload?.[0]?.photo;moment=photoMoment(d.job,row,cfg);}catch{moment=null;}
+delete msg.query;delete msg.params;delete msg.error;delete msg.pgConfig;delete msg.statusCode;
+msg.method='POST';msg.url=p.url;msg.headers=p.headers;msg.payload=p.payload;msg.requestTimeout=25000;
+if(!moment)return [null,msg];
+const image=photoPayload(p.payload,row,moment);p.uid=row.uid;p.session=row.session;p.kind=moment.kind;p.complete=image.complete;
+msg.url=p.url.replace('/message/sendText/','/message/sendMedia/');msg.payload=image.payload;msg.requestTimeout=15000;
+return [msg,null];
+''', [['photo-http'], ['evolution']])
+    http('photo-http', 'Evolution · enviar foto do personagem', 3370, 1140, [['photo-result']], senderr=True)
+    function('photo-result', 'Foto enviada? registrar; senão, enviar o texto', 3700, 1140, '''
+const p=msg._photoSend,answered=Number.isInteger(msg.statusCode),ok=!msg.error&&answered&&msg.statusCode>=200&&msg.statusCode<300,job=msg.rpgDelivery.job;
+delete msg.error;delete msg.pgConfig;
+// Sem resposta não prova que a foto falhou: registrar evita repeti-la na próxima tentativa.
+if(ok||!answered)node.send([null,null,{query:'INSERT INTO character_photo_deliveries(job_id,player_jid,session_id,kind) VALUES($1,$2,$3,$4) ON CONFLICT DO NOTHING',params:[job.id,p.uid,p.session,p.kind]}]);
+if(ok&&p.complete)return [msg,null,null];
+msg.method='POST';msg.url=p.url;msg.headers=p.headers;msg.payload=p.payload;msg.requestTimeout=25000;delete msg.statusCode;
+return [null,msg,null];
+''', [['sent'], ['evolution'], ['photo-store-pg']])
+    pg('photo-store-pg', 'PostgreSQL · registrar foto enviada', 4030, 1140, [[]])
+    add('photo-send-catch', 'catch', 'Consulta da foto falhou · manter texto', 2710, 1200, [['photo-decide']], scope=[nid('photo-pg')], uncaught=False)
+    add('photo-http-catch', 'catch', 'Envio da foto falhou · manter texto', 3370, 1200, [['photo-result']], scope=[nid('photo-http')], uncaught=False)
+    function('photo-intake', 'Foto · localizar a ficha', 900, 620, SNIPPETS['configuration'] + '''
+msg.query='SELECT body AS state FROM state WHERE id=1';msg.params=[];return msg;
+''', [['photo-intake-pg']])
+    pg('photo-intake-pg', 'PostgreSQL · ficha de quem enviou', 1240, 620, [['photo-check']])
+    function('photo-check', 'Foto · conferir ficha, tamanho e comando', 1580, 620, SNIPPETS['configuration'] + '\n' + PHOTO_CODE + '''
+const j=msg._photo,o=photoOwner(JSON.parse(msg.payload[0].state),j.uid,j.aliases,Date.now());
+delete msg.payload;delete msg.query;delete msg.params;if(o.blocked)return null;
+const notice=body=>{msg.query='SELECT rpg_photo_notice($1,$2,$3)';msg.params=['photo:'+j.event,j.jid,body];return [msg,null];};
+if(!o.uid)return notice('📸 Crie sua ficha com /criar antes de cadastrar a foto do personagem.');
+if(j.sheets&&j.jid!==j.sheets)return notice('📸 O cadastro da foto é feito no grupo de *Fichas*. Envie a imagem lá com a legenda /foto.');
+Object.assign(j,{owner:o.uid,name:o.name});
+if(j.action==='remove'){msg.query='SELECT rpg_photo_remove($1,$2,$3,$4)';msg.params=[o.uid,o.name,j.event,j.jid];return [msg,null];}
+if(j.action==='help')return notice('📸 *Foto do personagem*\\nEnvie uma imagem neste grupo com a legenda */foto*. A administração aprova antes de ela aparecer.\\nPara apagar: /foto remover');
+if(j.size>PHOTO_LIMIT)return notice('📸 A imagem passa de 2 MB. Envie uma versão menor com a legenda /foto.');
+msg.method='POST';msg.url=cfg.EVOLUTION_URL.replace(/\\/$/,'')+'/chat/getBase64FromMediaMessage/'+encodeURIComponent(cfg.EVOLUTION_INSTANCE);
+msg.headers={'Content-Type':'application/json',apikey:cfg.EVOLUTION_API_KEY};msg.requestTimeout=20000;delete msg.pgConfig;
+msg.payload={message:{key:{id:j.keyId}},convertToMp4:false};return [null,msg];
+''', [['photo-save-pg'], ['photo-download']])
+    http('photo-download', 'Evolution · baixar a imagem recebida', 1920, 680, [['photo-validate']], senderr=True)
+    function('photo-validate', 'Foto · conferir o conteúdo da imagem', 2260, 680, SNIPPETS['configuration'] + '\n' + PHOTO_CODE + '''
+const j=msg._photo,r=msg.error||!(msg.statusCode>=200&&msg.statusCode<300)?{error:'download'}:photoImage(msg.payload?.base64);
+delete msg.payload;delete msg.headers;delete msg.url;delete msg.error;
+if(r.error){msg.query='SELECT rpg_photo_notice($1,$2,$3)';msg.params=['photo:'+j.event,j.jid,{large:'📸 A imagem passa de 2 MB. Envie uma versão menor com a legenda /foto.',invalid:'📸 Formato não aceito. Envie uma imagem JPG, PNG ou WebP com a legenda /foto.',download:'📸 Não consegui baixar a imagem. Envie novamente com a legenda /foto.'}[r.error]];return msg;}
+msg.query='SELECT rpg_photo_submit($1,$2,$3,$4,$5,$6)';msg.params=[j.owner,j.name,r.mime,r.data,j.event,j.jid];return msg;
+''', [['photo-save-pg']])
+    add('photo-download-catch', 'catch', 'Falha ao baixar a imagem', 1920, 740, [['photo-validate']], scope=[nid('photo-download')], uncaught=False)
+    pg('photo-save-pg', 'PostgreSQL · foto aguardando aprovação', 2600, 620, [[]])
     http('evolution', 'Evolution · enviar mensagem ao grupo', 2400, 1060, [['sent']])
     function('sent', 'Confirmar envio ou agendar repetição', 2710, 1060, SNIPPETS['sent'], [['ack'], ['nack']])
     function('ack', 'Marcar entregue', 2130, 1200, SNIPPETS['configuration'] + '\n' + SNIPPETS['ack'], [['ack-pg']])
@@ -387,7 +453,20 @@ return events.length?[events]:null;
              SNIPPETS['configuration']+"\nif(msg._rpgCfg.DUNGEON_ENABLED!=='true'||msg._rpgCfg.SEND_ENABLED!=='true'||!msg._rpgCfg.DUNGEON_GROUP_JID.endsWith('@g.us'))return null;msg.rpg={id:'dungeon-clock:'+Math.floor(Date.now()/10000),uid:'__clock__',jid:msg._rpgCfg.DUNGEON_GROUP_JID,text:'/_dungeon_tick',agent:'mestre',system:'dungeon',retries:0};return msg;", [['read']])
     inject('turn-clock', 'Turnos · verificar prazo a cada 5 s', 270, 2160, [['turn-tick']], repeat='5', once=True)
     function('turn-tick', 'Encerrar turnos vencidos', 680, 2160,
-             SNIPPETS['configuration']+"\nmsg.rpg={id:'turn-clock:'+Math.floor(Date.now()/5000),uid:'__clock__',jid:msg._rpgCfg.ADVENTURE_GROUP_JID||'',text:'/_turn_clock',agent:'mestre',system:'turn-clock',retries:0};return msg;", [['read']])
+             SNIPPETS['configuration']+'\n'+WHATSAPP_CONNECTION_CODE+"\nmsg.rpg={id:'turn-clock:'+Math.floor(Date.now()/5000),uid:'__clock__',jid:msg._rpgCfg.ADVENTURE_GROUP_JID||'',text:'/_turn_clock',agent:'mestre',system:'turn-clock',turnsPaused:turnsPaused(flow.get('rpgWhatsapp'),Date.now()),retries:0};return msg;", [['read']])
+    whatsapp_request = "if(!msg._rpgCfg.EVOLUTION_URL||!msg._rpgCfg.EVOLUTION_INSTANCE||!msg._rpgCfg.EVOLUTION_API_KEY)return null;msg.rpgHealthProbe=true;msg.method='GET';msg.url=msg._rpgCfg.EVOLUTION_URL.replace(/\\/$/,'')+'/instance/%s/'+encodeURIComponent(msg._rpgCfg.EVOLUTION_INSTANCE);msg.headers={apikey:msg._rpgCfg.EVOLUTION_API_KEY};msg.requestTimeout=%d;return msg;"
+    inject('whatsapp-clock', 'WhatsApp · vigiar conexão a cada 10 s', 270, 4180, [['whatsapp-probe']], repeat='10', once=True)
+    function('whatsapp-probe', 'Consultar sessão do WhatsApp', 710, 4180, SNIPPETS['configuration']+'\n'+whatsapp_request % ('connectionState', 5000), [['whatsapp-probe-http']])
+    http('whatsapp-probe-http', 'Evolution · sessão atual', 1140, 4180, [['whatsapp-observe']])
+    function('whatsapp-observe', 'Pausar turnos e decidir reconexão', 1560, 4180, WHATSAPP_CONNECTION_CODE+r'''
+const seen=observeWhatsapp(flow.get('rpgWhatsapp'),Number(msg.statusCode),msg.payload,Date.now());flow.set('rpgWhatsapp',seen.next);
+node.status({fill:seen.next.online?'green':'red',shape:'dot',text:seen.next.online?'conectado':seen.next.needs_qr?'aguardando QR Code':'fora do ar · '+seen.next.state});
+if(!seen.connect)return null;node.warn('WhatsApp desconectado; pedindo reconexão, tentativa '+seen.next.attempts+'.');return {payload:''};''', [['whatsapp-connect']])
+    function('whatsapp-connect', 'Pedir reconexão da sessão salva', 710, 4290, SNIPPETS['configuration']+'\n'+whatsapp_request % ('connect', 20000), [['whatsapp-connect-http']])
+    http('whatsapp-connect-http', 'Evolution · reconectar', 1140, 4290, [['whatsapp-connect-result']])
+    function('whatsapp-connect-result', 'Conferir se exige QR Code', 1560, 4290, WHATSAPP_CONNECTION_CODE+r'''
+const next=whatsappConnectResult(flow.get('rpgWhatsapp'),Number(msg.statusCode),msg.payload);flow.set('rpgWhatsapp',next);
+if(next.needs_qr)node.warn('WhatsApp exige novo QR Code; reconexão automática suspensa até o pareamento.');return null;''', [])
     add('medical-title', 'comment', '5 · Enfermaria e óbitos · alta em 24/48h · avisos persistidos', 650, 2240)
     inject('medical-clock', 'Enfermaria · verificar altas a cada 30 s', 270, 2330, [['medical-tick']], repeat='30', once=True)
     function('medical-tick', 'Altas pelo relógio · independente das masmorras', 680, 2330,
@@ -414,7 +493,7 @@ return events.length?[events]:null;
     add('notes', 'comment', 'Configuração: abra as propriedades desta aba → Variáveis de ambiente', 740, 1540,
         info='Preencha os dois JIDs, ADMIN_JIDS, as chaves e modelos de IA. SEND_ENABLED=false evita envios durante a configuração. DATABASE_URL, Evolution e webhook podem ser preenchidos pelo gerador local. Use o novo flow completo e remova a antiga ramificação que chamava rpg-master. O flow não usa a porta 8091.')
     instrument(ROOT,nodes,add,function,pg,inject,nid)
-    next(n for n in nodes if n['id']==nid('catch'))['scope']=[n['id'] for n in nodes if n.get('type') in ('function','postgresql','http request') and n['id']!=nid('error')]
+    next(n for n in nodes if n['id']==nid('catch'))['scope']=[n['id'] for n in nodes if n.get('type') in ('function','postgresql','http request') and n['id'] not in (nid('error'),nid('ceremony-http'),nid('ceremony-pg'),nid('photo-pg'),nid('photo-http'),nid('photo-download'),nid('photo-store-pg'))]
     return nodes
 
 

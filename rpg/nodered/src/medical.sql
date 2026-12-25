@@ -20,7 +20,7 @@ BEGIN
  IF result='accepted' THEN
   FOR notice IN SELECT * FROM jsonb_array_elements(COALESCE(p_notices,'[]'::jsonb)) LOOP
    IF notice->>'jid' !~ '@g[.]us$' OR notice->>'key' IS NULL THEN RAISE EXCEPTION 'Invalid medical destination or event'; END IF;
-   INSERT INTO outbox(jid,body,agent,event_id) VALUES(notice->>'jid',notice->>'body',CASE WHEN notice->>'agent' IN('payroll','spirit','marriage','arena') THEN notice->>'agent' ELSE 'medical' END,notice->>'key') ON CONFLICT DO NOTHING;
+   INSERT INTO outbox(jid,body,agent,event_id) VALUES(notice->>'jid',notice->>'body',CASE WHEN notice->>'agent' IN('payroll','spirit','marriage','arena','ceremony') THEN notice->>'agent' ELSE 'medical' END,notice->>'key') ON CONFLICT DO NOTHING;
   END LOOP;
   IF p_state::jsonb IS DISTINCT FROM p_expected::jsonb THEN
    PERFORM rpg_moderation_project(p_state::jsonb);

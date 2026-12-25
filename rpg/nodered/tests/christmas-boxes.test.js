@@ -19,14 +19,14 @@ assert(!quest('Q01',e=>{e.objective_state={result:'partial',contributions:{u:{ac
  s.dungeons={encounter:e,runs:{'DG-T':{id:'DG-T',tier:1,status:'active',members:['u','v'],eligible_members:[],squads:{'touros-negros':{members:['u','v'],fame:1,merits:1,stars:0}},rewards:{treasure:'Relíquia de teste',rarity:'raro',coins:1,merits:1,fame:1,stars:0,xp:1},awards:{}}}};
  const text=R.dungeon.finish(s);assert.deepEqual(s.chars.u.christmas_boxes.pending.map(b=>b.kind),['masmorra'],text);assert(!s.chars.v.christmas_boxes);R.dungeon.finish(s);assert.equal(s.chars.u.christmas_boxes.pending.length,1);
 }
-// Limite diário, repetição da mesma vitória, virada do dia e comandos.
+// Sem limite diário; repetição da mesma vitória, virada do dia e comandos.
 at('2026-12-26T15:00:00Z');let s=fresh();
 for(let i=0;i<7;i++)R.christmasBoxes.grant(s,['u'],'quest:'+i,'missao');R.christmasBoxes.grant(s,['u'],'quest:1','missao');
-assert.equal(s.chars.u.christmas_boxes.pending.length,5);
-at('2026-12-27T15:00:00Z');R.christmasBoxes.grant(s,['u'],'quest:1','missao');assert.equal(s.chars.u.christmas_boxes.pending.length,5);R.christmasBoxes.grant(s,['u'],'dungeon:9','masmorra');assert.equal(s.chars.u.christmas_boxes.pending.length,6);
-let r=run(s,'/caixas');assert(r.valid);assert.match(r.reply,/5 × Caixa de Natal Rara/);assert.match(r.reply,/1\/5/);assert(!run(s,'/abrir-caixa','m').valid);
+assert.equal(s.chars.u.christmas_boxes.pending.length,7);
+at('2026-12-27T15:00:00Z');R.christmasBoxes.grant(s,['u'],'quest:1','missao');assert.equal(s.chars.u.christmas_boxes.pending.length,7);R.christmasBoxes.grant(s,['u'],'dungeon:9','masmorra');assert.equal(s.chars.u.christmas_boxes.pending.length,8);
+let r=run(s,'/caixas');assert(r.valid);assert.match(r.reply,/7 × Caixa de Natal Rara/);assert.match(r.reply,/Ganhas hoje: 1\./);assert(!run(s,'/abrir-caixa','m').valid);
 assert(!run(s,'/abrir-caixa','s','v').valid);
-r=run(s,'/abrir-caixa','a');assert(r.valid,r.reply);assert.equal(r.state.chars.u.christmas_boxes.pending.length,5);assert.equal(Object.values(r.state.chars.u.inventory).reduce((a,b)=>a+b,0)-Object.values(s.chars.u.inventory||{}).reduce((a,b)=>a+b,0),1);assert.equal(r.state.chars.u.item_events.at(-1).action,'christmas_box');
+r=run(s,'/abrir-caixa','a');assert(r.valid,r.reply);assert.equal(r.state.chars.u.christmas_boxes.pending.length,7);assert.equal(Object.values(r.state.chars.u.inventory).reduce((a,b)=>a+b,0)-Object.values(s.chars.u.inventory||{}).reduce((a,b)=>a+b,0),1);assert.equal(r.state.chars.u.item_events.at(-1).action,'christmas_box');
 assert(run(s,'/menu').reply.includes('Caixa de Natal'));
 r=run(r.state,'/abrir-caixa todas');assert(r.valid,r.reply);assert.equal(r.state.chars.u.christmas_boxes.pending.length,0);assert(!run(r.state,'/abrir-caixa').valid);assert(!run(r.state,'/menu').reply.includes('Caixa de Natal'));
 // Prazo.

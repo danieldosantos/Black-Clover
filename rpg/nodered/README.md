@@ -121,3 +121,23 @@ Verificação: `tests/training-mentors.test.js`, `tests/timed-training.test.js`,
 Cada atributo possui um programa executável próprio, além do perfil compartilhado da ação `/afinidade`. O catálogo é gerado por `tools/build_unique_magic_catalog.js`; a auditoria exige 104 programas distintos sem considerar nomes ou diferenças meramente numéricas. `/magia`, o painel e o manual usam o mesmo catálogo. [Lista completa e limites](../docs/propriedades-magicas-v2.md).
 
 Novos encontros recebem `magic_effects_version=2` e uma cópia das regras. Encontros existentes continuam no interpretador legado. Verificações: `tests/unique-magic.test.js`, `tests/all-magic-effects-v2.test.js` (312 combates), `tests/unique-magic.integration.test.js` (Node-RED/PostgreSQL temporários e Evolution simulada) e testes do interpretador legado.
+
+## Promoções e cerimônias de posse
+
+A aba Promoções (`dashboard/promotions.js`) mostra patentes, requisitos, vagas e histórico, e envia `/nomear` com o texto aprovado. `src/ceremonies.js` detecta a mudança de cargo na própria gravação e cria um único aviso `ceremony:` no Boletim. Pelo painel sai o texto revisado; pelo WhatsApp, o aviso espera a redação por IA (até 180 s) e, se ela falhar, sai a versão pronta. O texto usa só fatos da ficha e é recusado se citar números, missões, méritos ou outros personagens. Testes: `tests/ceremonies.test.js` e `tests/ceremonies.integration.test.js` (este com Node-RED e banco exclusivos de teste).
+
+## Descarte de envios com falha
+
+Na aba Envios, **Descartar** retira da lista um envio em Pendência manual sem entregá-lo: grava `sent=2` (nunca `sent=1`), preserva texto e tentativas e registra `descartar-informativo` na auditoria. O anúncio de que um portal de masmorra ainda depende não pode ser descartado. Teste: `tests/delivery-discard.integration.test.js` (banco exclusivo de teste em `DATABASE_URL`).
+
+## Queda do WhatsApp
+
+`src/whatsapp-connection.js` consulta a sessão da Evolution a cada 10 s. Após duas leituras `close` seguidas, pede `/instance/connect` com espera crescente (até 5 min); se a resposta trouxer QR Code, para e aguarda o pareamento manual. Sem leitura `open` nos últimos 35 s, os prazos de turno ficam parados e, na volta, recomeçam com 3 minutos. Testes: `tests/whatsapp-connection.test.js` e `tests/whatsapp-connection.integration.test.js` (este em container Node-RED isolado).
+
+## Fotos dos personagens
+
+O jogador envia uma imagem no grupo de Fichas com a legenda `/foto` (JPG, PNG ou WebP, até 2 MB, cinco por dia); `/foto remover` apaga. A imagem fica em `character_photos` e só aparece depois de aprovada na aba **Fotos** do painel. A exclusão da ficha apaga a foto.
+
+Modos: `off`, `special` (primeira ação de cada combate, crítico, técnica mais forte, vitória, `/perfil`, subida de patente e cerimônia de posse) e `all`. Crítico e técnica mais forte respeitam 60 segundos entre fotos. A mensagem vira legenda quando tem até 1.000 caracteres; acima disso, a foto sai com um título e o texto segue logo depois. Se a consulta ou o envio da foto falhar, o texto sai normalmente. Menus continuam sem foto.
+
+Testes: `tests/character-photos.test.js` e `tests/character-photos.integration.test.js` (banco exclusivo de teste).

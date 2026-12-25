@@ -12,7 +12,8 @@ function adminRequest(msg,cfg){
  if(['/autorizar-afinidade','/revogar-afinidade'].includes(verb)&&body.group!=='SHEETS_GROUP_JID')return {error:fail(400,'Autorizações restritas exigem Fichas e Esquadrões.')};
  if(verb==='/sessao'&&!/^\/sessao(?:\s+(?:propor|pausar|resumo)(?:\s|$)|$)/i.test(command))return {error:fail(400,'Aceite e recusa são pessoais, pelo WhatsApp de cada participante.')};
  if(!allowed.includes(verb))return {error:fail(400,'Esse comando não está disponível no painel.')};
+ let ceremony;if(body.ceremony!==undefined){const name=command.split('|')[0].replace(/^\/nomear\s+/i,'').trim();if(verb!=='/nomear'||typeof body.ceremony!=='string'||body.ceremony.trim().length<80||body.ceremony.length>3000||/^RPG_/.test(body.ceremony.trim()))return {error:fail(400,'A cerimônia deve ter de 80 a 3.000 caracteres.')};if(!body.ceremony.toLocaleLowerCase().includes(name.toLocaleLowerCase()))return {error:fail(400,'A cerimônia precisa citar o nome do personagem.')};ceremony=body.ceremony.trim();}
  const uid=String(cfg.ADMIN_JIDS||'').split(',').find(Boolean);if(!uid)return {error:fail(503,'Cadastre ADMIN_JIDS no flow RPG.')};
- return {rpg:{id:'dashboard:'+body.request_id,uid,jid:cfg[body.group],text:command,natural:false,retries:0,agent:'fichas',adminRequest:{username:msg.req.rpgAdmin.username,verb}}};
+ return {rpg:{id:'dashboard:'+body.request_id,uid,jid:cfg[body.group],text:command,natural:false,retries:0,agent:'fichas',adminRequest:{username:msg.req.rpgAdmin.username,verb,...(ceremony?{ceremony}:{})}}};
 }
 if(typeof module!=='undefined')module.exports={adminRequest};

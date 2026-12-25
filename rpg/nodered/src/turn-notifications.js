@@ -26,7 +26,7 @@ function createTurnNotifications(R,clock=()=>new Date()){
   const entry=identities(s).find(([,channel])=>cfg[channel+'_GROUP_JID']===jid);
   if(!entry||!jid)return false;
   const [e,channel]=entry,t=waiting(e,s.chars),timer=s.turn_deadlines?.[channel];
-  return t?.u===u&&timer?.stamp===t.stamp&&timer.deadline<=clock().getTime();
+  return t?.u===u&&timer?.stamp===t.stamp&&!timer.paused_at&&timer.deadline<=clock().getTime();
  }
  function tick(state,cfg){
   const now=clock().getTime();
@@ -37,7 +37,16 @@ function createTurnNotifications(R,clock=()=>new Date()){
    const jid=cfg[channel+'_GROUP_JID'];
    const e=identities(s).find(([,key])=>key===channel)?.[0];
    const t=jid&&waiting(e,s.chars), timer=s.turn_deadlines?.[channel];
-   if(!t||!timer||timer.deadline>now)continue;
+   if(!t||!timer)continue;
+   // WhatsApp fora do ar: o prazo para e recomeça inteiro quando a conexão volta.
+   if(cfg.TURNS_PAUSED===true){timer.paused_at ||= now;continue;}
+   if(timer.paused_at){
+    const affected=now-timer.paused_at>=60000||timer.deadline<=now,pausedAt=timer.paused_at;
+    delete timer.paused_at;timer.deadline=now+turnDuration;
+    if(affected)notifications.push({key:'turn-resumed:'+hash(jid+':'+t.stamp+':'+pausedAt),jid,agent:'admin',body:'🔌 A conexão com o WhatsApp voltou. O prazo ficou pausado: '+(s.chars[t.u]?.name||'o participante')+' tem 3 minutos completos para '+(t.kind==='turno'?'agir':t.kind==='reação'?'reagir':'decidir a sorte')+'. /menu mostra as opções.'});
+    continue;
+   }
+   if(timer.deadline>now)continue;
    const result=R.handle(s,t.u,jid,t.command,cfg,[],{automaticTurn:true});
    if(!result.valid||result.ignored)continue;
    const nextEncounter=identities(result.state).find(([,key])=>key===channel)?.[0];

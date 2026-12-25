@@ -7,8 +7,8 @@ function party(R,size,level=60){const s={chars:{},lobby:[],encounter:null};for(l
 const start=(R,size,id='R13',level=60)=>{const s=party(R,size,level);return {s,e:R.questStart(s,id,2,'defense-d20-v1',1,{enabled:true})};};
 
 {const daily=Object.values(D.QUESTS).filter(q=>q.repeatable);assert.equal(daily.length,25);for(const q of daily)assert(q.open_party===true&&q.min_party===1,q.id);
- for(const q of Object.values(D.QUESTS).filter(q=>!q.repeatable))assert(!q.open_party,q.id);
- console.log('OK todas as diárias aceitam grupo livre; missões únicas não mudam');}
+ const closed=Object.values(D.QUESTS).filter(q=>!q.open_party).map(q=>q.id).sort();assert.deepEqual(closed,['O01','O02','O03','Q29','Q30','Q31']);for(const q of Object.values(D.QUESTS).filter(q=>q.open_party))assert.equal(q.min_party,1,q.id);
+ console.log('OK diárias, Q01–Q22, Q27 e Q28 aceitam grupo livre; objetivos O e raids não mudam');}
 
 {for(const [size,foes]of [[1,1],[2,2],[4,4],[8,8],[12,8],[15,10],[20,14]]){const R=make(),{e}=start(R,size);assert.equal(e.enemies.length,foes,'grupo '+size);assert.equal(e.members.length,size);assert.equal(e.party_scale.size,size);assert(e.enemies.every(n=>n.hp===n.max_hp&&n.hp>0));}
  console.log('OK quantidade de inimigos acompanha o grupo, com teto entre 8 e 12 jogadores');}
@@ -18,10 +18,10 @@ const start=(R,size,id='R13',level=60)=>{const s=party(R,size,level);return {s,e
  send('p0','/iniciar');assert.equal(s.encounter.members.length,12);assert.throws(()=>send('p0','/entrar '+id));
  console.log('OK doze jogadores entram pela fila e ninguém entra depois do início');}
 
-{const R=make(),s=party(R,9);assert.throws(()=>R.questStart(s,'Q18',2,'defense-d20-v1',1,{enabled:true}),/3–8 jogadores/);
- const t=party(R,1);assert.throws(()=>R.questStart(t,'Q18',2,'defense-d20-v1',1,{enabled:true}),/3–8 jogadores/);
+{const R=make(),s=party(R,9,75);assert.throws(()=>R.questStart(s,'Q29',2,'defense-d20-v1',1,{enabled:true}),/3–8 jogadores/);
+ const t=party(R,1,75);assert.throws(()=>R.questStart(t,'Q29',2,'defense-d20-v1',1,{enabled:true}),/3–8 jogadores/);
  const lower=party(R,1,40);assert.throws(()=>R.questStart(lower,'R13',2,'defense-d20-v1',1,{enabled:true}),/nível 60/);
- console.log('OK missões únicas mantêm 3–8 e o nível mínimo continua valendo');}
+ console.log('OK raids mantêm 3–8 e o nível mínimo continua valendo');}
 
 {const R=make(),{s,e}=start(R,4);for(const n of e.enemies)for(const c of Object.values(s.chars)){const armor=R.items.stat(c,'V')*100;assert(R.bestiary.pressureRaw(e,n,c,1e6)-armor<=Math.ceil(c.max_hp*.50));assert(R.bestiary.pressureRaw(e,n,c,1e6,{prepared:true})-armor<=Math.ceil(c.max_hp*.75));}
  console.log('OK golpe comum até 50% e preparado até 75% da vida máxima, antes de crítico');}
@@ -35,3 +35,11 @@ const start=(R,size,id='R13',level=60)=>{const s=party(R,size,level);return {s,e
 
 {const R=make(),s=party(R,12),healer=character(R,60,'recuperacao','referencia',0);Object.assign(healer,{name:'Curandeiro',squad:'touros-negros'});R.career(healer).rank=16;s.chars.p0=healer;const e=R.questStart(s,'R13',2,'defense-d20-v1',1,{enabled:true});R.begin(e,s.chars);assert.equal(e.order.length,20);e.cursor=e.order.indexOf('p:p0');e.pending=null;e.turn_action=false;e.turn_moved=false;
  const heal=R.specializations.known(healer,e).find(t=>t.kind==='heal'&&t.target_mode==='ally');assert(heal);s.chars.p11.hp=100;e.positions['p:p11']=e.positions['p:p0'];R.useTechnique(e,s.chars,'p0',heal.id,'a12');assert(s.chars.p11.hp>100);console.log('OK aliados a9 em diante podem ser alvo');}
+
+{const R=make();for(const [id,level]of [['Q01',1],['Q06',2],['Q12',5],['Q18',60],['Q22',100],['Q27',60],['Q28',70]])for(const size of [1,12]){const {e}=start(R,size,id,level);assert.equal(e.members.length,size);assert.equal(e.enemies.length,size===1?1:8,id);assert.equal(e.party_scale.size,size);}
+ const low=start(R,1,'Q06',2).e,high=start(R,1,'Q14',20).e;assert(low.party_scale.damage<1&&high.party_scale.damage>1);
+ console.log('OK missões únicas liberadas começam com 1 e com 12 jogadores');}
+
+{const R=make(),s=party(R,1);s.lobby=[];const send=(u,t)=>R.questSelection.command(s,u,'a',t,cfg);send('p0','/selecionar Q27');const x=s.quest_expeditions.entries[0];x.quest.min_party=2;delete x.quest.open_party;
+ const text=send('p0','/fila');assert(text.includes('Participantes (1)')&&!text.includes('Faltam'));send('p0','/iniciar');assert.equal(s.encounter.members.length,1);
+ console.log('OK expedição criada antes da mudança usa a regra atual');}

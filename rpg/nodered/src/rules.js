@@ -171,14 +171,19 @@ function createRules(D, clock = () => new Date(), random = Math.random) {
   function train(c,a,scene){a=a.toUpperCase();if(!D.ATTRS.includes(a)||scene.trim().length<40)fail('Use /treinar F descrição com pelo menos 40 caracteres.');if(c.stats[a]>=5)fail('Atributo no limite 5.');const d=day(),used=c.training[d]||0;if(used>=2&&!holidayRewards.unlimitedTraining())fail('Você já realizou os dois treinos de hoje.');c.training={[d]:used+1};c.xp[a]+=holidayRewards.factor();if(c.xp[a]>=D.XP[c.stats[a]]){c.xp[a]-=D.XP[c.stats[a]];c.stats[a]++;if(a==='M'){c.max_mana+=100;c.mana+=100;}}return sheet(c);}
 
   // Combate: iniciativa, movimento, ações, reações e reservas de Av/Desc.
-  // Missões diárias: grupo livre; a força é congelada no início conforme o tamanho da formação.
+  // Missões com grupo livre (open_party); a força é congelada no início conforme o tamanho da formação.
   // Calibrado por simulação: cerca de 90% de vitórias no normal e 65–75% no difícil.
   const OPEN_PARTY={
     normal:{size:[[1,.9,1],[2,1.5,1.05],[4,2,1.15],[8,2.1,1.25],[12,2.3,1.35]],level:[[1,.8],[15,1],[25,1.3]]},
     dificil:{size:[[1,1.75,1],[2,2,1.1],[4,2.05,1.25],[8,2.1,1.35],[12,2.4,1.45]],level:[[20,1],[40,.95],[60,1.15],[80,1],[100,.85]]},
     // Demônios de elite já têm golpes mais fortes; por isso crescem menos com o grupo.
     elite_normal:{size:[[1,1.5,1],[2,1.9,1.05],[4,1.65,1.1],[8,1.65,1.2],[12,1.8,1.3]],level:[[50,1]]},
-    elite_dificil:{size:[[1,1.7,1],[2,1.5,1.05],[4,1.45,1.1],[8,1.6,1.25],[12,1.6,1.3]],level:[[75,1],[100,.9]]}
+    elite_dificil:{size:[[1,1.7,1],[2,1.5,1.05],[4,1.45,1.1],[8,1.6,1.25],[12,1.6,1.3]],level:[[75,1],[100,.9]]},
+    // Difíceis antes do NV20 (só missões únicas): personagens ainda têm poucos recursos.
+    dificil_inicial:{size:[[1,.65,1],[2,.85,1.05],[4,1.1,1.15],[8,1.1,1.2],[12,1.5,1.5]],level:[[1,1]]},
+    // Expedições de líder próprio: Vigia élfico (Q27) e Olho Mágico (Q28).
+    B58:{size:[[1,2,1],[2,2.8,1.25],[4,2.85,1.5],[8,3.2,1.65],[12,3.5,1.85]],level:[[60,1],[80,.9],[100,.8]]},
+    B59:{size:[[1,1,1],[2,1.65,1.1],[4,1.65,1.25],[8,2.3,1.45],[12,2.5,1.6]],level:[[70,1],[100,.9]]}
   };
   function interpolate(rows,x,column=1){
     if(x<=rows[0][0])return rows[0][column];
@@ -193,13 +198,13 @@ function createRules(D, clock = () => new Date(), random = Math.random) {
     const trained=chars.reduce((sum,c)=>sum+Object.values(c.stats).sort((a,b)=>b-a).slice(0,3).reduce((a,b)=>a+b,0)/3,0)/chars.length;
     return Math.max(.65,1-.13*Math.max(0,expected-trained));
   }
-  function openPartyScale(chars,difficulty,elite=false){
-    const size=chars.length,level=median(chars.map(c=>c.level)),table=OPEN_PARTY[(elite?'elite_':'')+difficulty],round=x=>Math.round(x*1000)/1000;
+  function openPartyScale(chars,difficulty,elite=false,leader=null){
+    const size=chars.length,level=median(chars.map(c=>c.level)),table=OPEN_PARTY[leader]||OPEN_PARTY[difficulty==='dificil'&&level<20?'dificil_inicial':(elite?'elite_':'')+difficulty],round=x=>Math.round(x*1000)/1000;
     return {damage:round(interpolate(table.size,size,1)*interpolate(table.level,level)*trainingFactor(chars)),hp:round(interpolate(table.size,size,2))};
   }
   function scaleOpenParty(e,chars){
     if(e.bestiary_version!==1)return e;
-    const scale=openPartyScale(chars,e.difficulty,e.enemies.every(n=>bestiary.threatClass(n)!=='common'));
+    const scale=openPartyScale(chars,e.difficulty,e.enemies.every(n=>bestiary.threatClass(n)!=='common'),e.enemies[0].bestiary_id);
     e.party_scale={version:1,size:chars.length,...scale};
     for(const n of e.enemies)n.hp=n.max_hp=Math.max(1,Math.ceil(n.max_hp*scale.hp));
     return e;
@@ -690,8 +695,9 @@ for(w of us)s.chars[w].sessions=(s.chars[w].sessions||0)+1;s.lobby=[];}return `M
     }
     return result;
   }
+  const ceremonies=(typeof createCeremonies==='function'?createCeremonies:require('./ceremonies').createCeremonies)();
   const promotionHandle=api.handle;
-  api.handle=(state,u,g,text,cfg,...args)=>applyAutomaticPromotions(state,promotionHandle(state,u,g,text,cfg,...args),cfg,u);
+  api.handle=(state,u,g,text,cfg,...args)=>ceremonies.appointments(state,applyAutomaticPromotions(state,promotionHandle(state,u,g,text,cfg,...args),cfg,u),cfg,args[1]?.ceremony,clock());
   for(const method of ['handleMedicalSystem','handleSystem','handleFestivalSystem','handleTurnClock','handlePayrollSystem']){
     const original=api[method];
     api[method]=(state,cfg,...args)=>applyAutomaticPromotions(state,original(state,cfg,...args),cfg);

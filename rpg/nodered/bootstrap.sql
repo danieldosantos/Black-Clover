@@ -231,25 +231,25 @@ INSERT INTO squads(id,name) VALUES('cervos-cianos','Cervo Ciano') ON CONFLICT(id
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q01','Patrulha de Hage','1','1','normal','10','2','0','Derrote as feras que bloqueiam a estrada de Hage.') ON CONFLICT(id) DO NOTHING;
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q02','Suprimentos da fronteira','1','1','normal','12','2','0','Neutralize os saqueadores que impedem a entrega de provisões.') ON CONFLICT(id) DO NOTHING;
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q03','Colheita ameaçada','1','1','normal','10','2','0','Dissipe os construtos hostis que ocupam os campos.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q04','Passagem do desfiladeiro','2','2','normal','20','4','0','Derrote os bandidos que cobram um pedágio ilegal.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q04','Passagem do desfiladeiro','2','1','normal','20','4','0','Derrote os bandidos que cobram um pedágio ilegal.') ON CONFLICT(id) DO NOTHING;
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q05','Arquivo selado','2','1','normal','18','3','0','Desative os guardiões arcanos do arquivo abandonado.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q06','Defesa de Kikka','2','2','dificil','30','6','1','Repila o destacamento invasor que ameaça Kikka.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q07','Feras da nascente','3','2','normal','25','5','0','Derrote as feras de mana que impedem o acesso à nascente.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q08','Ruptura da barreira','3','2','dificil','40','8','1','Destrua os sentinelas responsáveis pela barreira hostil.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q09','Comboio real','3','3','dificil','45','9','1','Derrote os assaltantes mágicos antes de liberar a rota real.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q10','Fortaleza clandestina','4','3','dificil','55','11','1','Neutralize os magos da fortaleza clandestina.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q11','Cerco à torre','5','3','dificil','70','14','2','Derrote a guarnição arcana que tomou a torre de vigia.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q12','Proteção de Clover','5','4','dificil','90','18','2','Elimine os construtos do ataque coordenado à fronteira.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q13','Incursão na fronteira','10','2','dificil','30','20','2','Derrote a força hostil responsável por incursão na fronteira.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q14','Ameaça dos selos','20','2','dificil','60','40','2','Derrote a força hostil responsável por ameaça dos selos.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q15','Defesa das províncias','30','2','dificil','90','60','2','Derrote a força hostil responsável por defesa das províncias.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q16','Proteção dos arquivos reais','40','3','dificil','120','80','2','Derrote a força hostil responsável por proteção dos arquivos reais.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q17','Cerco regional','50','3','dificil','150','100','3','Derrote a força hostil responsável por cerco regional.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q18','Defesa da capital','60','3','dificil','180','120','3','Derrote a força hostil responsável por defesa da capital.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q19','Conspiração dos generais','70','3','dificil','210','140','3','Derrote a força hostil responsável por conspiração dos generais.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q20','Crise dos reinos','80','3','dificil','240','160','3','Derrote a força hostil responsável por crise dos reinos.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q21','Prova de sucessão','90','3','dificil','270','180','5','Derrote a força hostil responsável por prova de sucessão.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q22','Última defesa de Clover','100','3','dificil','300','200','5','Derrote a força hostil responsável por última defesa de clover.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q06','Defesa de Kikka','2','1','dificil','30','6','1','Repila o destacamento invasor que ameaça Kikka.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q07','Feras da nascente','3','1','normal','25','5','0','Derrote as feras de mana que impedem o acesso à nascente.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q08','Ruptura da barreira','3','1','dificil','40','8','1','Destrua os sentinelas responsáveis pela barreira hostil.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q09','Comboio real','3','1','dificil','45','9','1','Derrote os assaltantes mágicos antes de liberar a rota real.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q10','Fortaleza clandestina','4','1','dificil','55','11','1','Neutralize os magos da fortaleza clandestina.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q11','Cerco à torre','5','1','dificil','70','14','2','Derrote a guarnição arcana que tomou a torre de vigia.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q12','Proteção de Clover','5','1','dificil','90','18','2','Elimine os construtos do ataque coordenado à fronteira.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q13','Incursão na fronteira','10','1','dificil','30','20','2','Derrote a força hostil responsável por incursão na fronteira.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q14','Ameaça dos selos','20','1','dificil','60','40','2','Derrote a força hostil responsável por ameaça dos selos.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q15','Defesa das províncias','30','1','dificil','90','60','2','Derrote a força hostil responsável por defesa das províncias.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q16','Proteção dos arquivos reais','40','1','dificil','120','80','2','Derrote a força hostil responsável por proteção dos arquivos reais.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q17','Cerco regional','50','1','dificil','150','100','3','Derrote a força hostil responsável por cerco regional.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q18','Defesa da capital','60','1','dificil','180','120','3','Derrote a força hostil responsável por defesa da capital.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q19','Conspiração dos generais','70','1','dificil','210','140','3','Derrote a força hostil responsável por conspiração dos generais.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q20','Crise dos reinos','80','1','dificil','240','160','3','Derrote a força hostil responsável por crise dos reinos.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q21','Prova de sucessão','90','1','dificil','270','180','5','Derrote a força hostil responsável por prova de sucessão.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q22','Última defesa de Clover','100','1','dificil','300','200','5','Derrote a força hostil responsável por última defesa de clover.') ON CONFLICT(id) DO NOTHING;
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R01','Patrulha da Fronteira','1','1','normal','11','2','0','Neutralize a força hostil de nível 1 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R02','Escolta de Suprimentos','5','1','normal','15','4','0','Neutralize a força hostil de nível 5 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R03','Ninho de Feras','10','1','normal','20','7','0','Neutralize a força hostil de nível 10 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
@@ -258,28 +258,28 @@ INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,obj
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R06','Caçada ao Saqueador','25','1','dificil','35','14','0','Neutralize a força hostil de nível 25 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R07','Guarda da Ponte','30','1','dificil','40','17','0','Neutralize a força hostil de nível 30 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R08','Mina Contaminada','35','1','dificil','45','19','0','Neutralize a força hostil de nível 35 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R09','Torre Abandonada','40','2','dificil','50','22','0','Neutralize a força hostil de nível 40 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R10','Confronto na Floresta','45','2','dificil','55','24','0','Neutralize a força hostil de nível 45 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R11','Círculo de Pedras','50','2','dificil','60','27','0','Neutralize a força hostil de nível 50 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R12','Ataque ao Comboio','55','2','dificil','65','29','0','Neutralize a força hostil de nível 55 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R13','Defesa do Vilarejo','60','2','dificil','70','32','0','Neutralize a força hostil de nível 60 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R14','Cripta dos Ecos','65','2','dificil','75','34','0','Neutralize a força hostil de nível 65 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R15','Fenda de Mana','70','2','dificil','80','37','0','Neutralize a força hostil de nível 70 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R16','Cerco à Fortaleza','75','2','dificil','85','39','0','Neutralize a força hostil de nível 75 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R17','Incursão ao Submundo','80','2','dificil','90','42','0','Neutralize a força hostil de nível 80 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R18','Guardiões do Abismo','85','2','dificil','95','44','0','Neutralize a força hostil de nível 85 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R19','Tempestade Arcana','90','2','dificil','100','47','0','Neutralize a força hostil de nível 90 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R20','Portão do Limiar','95','2','dificil','105','49','0','Neutralize a força hostil de nível 95 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R21','Última Patrulha','100','2','dificil','110','52','0','Neutralize a força hostil de nível 100 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R09','Torre Abandonada','40','1','dificil','50','22','0','Neutralize a força hostil de nível 40 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R10','Confronto na Floresta','45','1','dificil','55','24','0','Neutralize a força hostil de nível 45 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R11','Círculo de Pedras','50','1','dificil','60','27','0','Neutralize a força hostil de nível 50 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R12','Ataque ao Comboio','55','1','dificil','65','29','0','Neutralize a força hostil de nível 55 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R13','Defesa do Vilarejo','60','1','dificil','70','32','0','Neutralize a força hostil de nível 60 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R14','Cripta dos Ecos','65','1','dificil','75','34','0','Neutralize a força hostil de nível 65 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R15','Fenda de Mana','70','1','dificil','80','37','0','Neutralize a força hostil de nível 70 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R16','Cerco à Fortaleza','75','1','dificil','85','39','0','Neutralize a força hostil de nível 75 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R17','Incursão ao Submundo','80','1','dificil','90','42','0','Neutralize a força hostil de nível 80 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R18','Guardiões do Abismo','85','1','dificil','95','44','0','Neutralize a força hostil de nível 85 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R19','Tempestade Arcana','90','1','dificil','100','47','0','Neutralize a força hostil de nível 90 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R20','Portão do Limiar','95','1','dificil','105','49','0','Neutralize a força hostil de nível 95 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('R21','Última Patrulha','100','1','dificil','110','52','0','Neutralize a força hostil de nível 100 na região designada.') ON CONFLICT(id) DO UPDATE SET title=EXCLUDED.title WHERE quests.title IS DISTINCT FROM EXCLUDED.title;
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('O01','Abrigo de Hage','1','1','normal','10','2','0','Proteja o abrigo por quatro rodadas e evacue os civis.') ON CONFLICT(id) DO NOTHING;
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('O02','Rastro dos Saqueadores','1','1','normal','10','2','0','Reúna pistas verificáveis e negocie a libertação dos reféns.') ON CONFLICT(id) DO NOTHING;
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('O03','Caravana Perdida','1','1','normal','10','2','0','Resgate os viajantes e escolte a caravana em seis rodadas.') ON CONFLICT(id) DO NOTHING;
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q23','Vestígio do Submundo — Inferior','25','1','normal','20','5','0','Nas ruínas do limiar, contenha a manifestação demoníaca e recupere uma relíquia ligada a uma entidade do escalão inferior.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q24','Vestígio do Submundo — Intermediário','50','2','normal','40','10','0','Nas ruínas do limiar, contenha a manifestação demoníaca e recupere uma relíquia ligada a uma entidade do escalão intermediário.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q25','Vestígio do Submundo — Superior','75','3','dificil','60','15','0','Nas ruínas do limiar, contenha a manifestação demoníaca e recupere uma relíquia ligada a uma entidade do escalão superior.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q26','Vestígio do Submundo — Supremo','100','4','dificil','80','20','0','Nas ruínas do limiar, contenha a manifestação demoníaca e recupere uma relíquia ligada a uma entidade do escalão supremo.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q27','Vigília dos reencarnados','60','2','dificil','0','0','0','Conter a facção do vigia antes de registrar o depoimento das testemunhas.') ON CONFLICT(id) DO NOTHING;
-INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q28','O Olho da memória élfica','70','2','dificil','0','0','0','Vencer o Olho Mágico e registrar como o núcleo foi isolado.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q24','Vestígio do Submundo — Intermediário','50','1','normal','40','10','0','Nas ruínas do limiar, contenha a manifestação demoníaca e recupere uma relíquia ligada a uma entidade do escalão intermediário.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q25','Vestígio do Submundo — Superior','75','1','dificil','60','15','0','Nas ruínas do limiar, contenha a manifestação demoníaca e recupere uma relíquia ligada a uma entidade do escalão superior.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q26','Vestígio do Submundo — Supremo','100','1','dificil','80','20','0','Nas ruínas do limiar, contenha a manifestação demoníaca e recupere uma relíquia ligada a uma entidade do escalão supremo.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q27','Vigília dos reencarnados','60','1','dificil','0','0','0','Conter a facção do vigia antes de registrar o depoimento das testemunhas.') ON CONFLICT(id) DO NOTHING;
+INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q28','O Olho da memória élfica','70','1','dificil','0','0','0','Vencer o Olho Mágico e registrar como o núcleo foi isolado.') ON CONFLICT(id) DO NOTHING;
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q29','Raid · Zagred e o eco das palavras','75','3','dificil','0','0','0','Conter Zagred e impedir que o eco alcance a galeria externa.') ON CONFLICT(id) DO NOTHING;
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q30','Raid · Megicula e a câmara dos selos','85','3','dificil','0','0','0','Conter Megicula e isolar a câmara antes da retirada.') ON CONFLICT(id) DO NOTHING;
 INSERT INTO quests(id,title,min_level,min_party,difficulty,fame,merits,stars,objective) VALUES('Q31','Raid · Lucifero na fronteira','95','4','dificil','0','0','0','Impedir que a manifestação de Lucifero atravesse o posto da fronteira.') ON CONFLICT(id) DO NOTHING;
@@ -517,7 +517,7 @@ BEGIN
  IF result='accepted' THEN
   FOR notice IN SELECT * FROM jsonb_array_elements(COALESCE(p_notices,'[]'::jsonb)) LOOP
    IF notice->>'jid' !~ '@g[.]us$' OR notice->>'key' IS NULL THEN RAISE EXCEPTION 'Invalid medical destination or event'; END IF;
-   INSERT INTO outbox(jid,body,agent,event_id) VALUES(notice->>'jid',notice->>'body',CASE WHEN notice->>'agent' IN('payroll','spirit','marriage','arena') THEN notice->>'agent' ELSE 'medical' END,notice->>'key') ON CONFLICT DO NOTHING;
+   INSERT INTO outbox(jid,body,agent,event_id) VALUES(notice->>'jid',notice->>'body',CASE WHEN notice->>'agent' IN('payroll','spirit','marriage','arena','ceremony') THEN notice->>'agent' ELSE 'medical' END,notice->>'key') ON CONFLICT DO NOTHING;
   END LOOP;
   IF p_state::jsonb IS DISTINCT FROM p_expected::jsonb THEN
    PERFORM rpg_moderation_project(p_state::jsonb);
@@ -694,6 +694,72 @@ BEGIN
 END $$;
 
 BEGIN;
+CREATE TABLE IF NOT EXISTS character_photos(id BIGSERIAL PRIMARY KEY,player_jid TEXT NOT NULL,name TEXT NOT NULL,status TEXT NOT NULL CHECK(status IN('pending','approved','rejected','replaced','removed')),mime TEXT NOT NULL,data TEXT,created_at TIMESTAMPTZ NOT NULL DEFAULT now(),reviewed_at TIMESTAMPTZ,reviewed_by TEXT,reason TEXT);
+CREATE UNIQUE INDEX IF NOT EXISTS character_photos_current ON character_photos(player_jid,status) WHERE status IN('pending','approved');
+CREATE TABLE IF NOT EXISTS character_photo_settings(id INTEGER PRIMARY KEY CHECK(id=1),mode TEXT NOT NULL CHECK(mode IN('off','special','all')));
+INSERT INTO character_photo_settings VALUES(1,'special') ON CONFLICT DO NOTHING;
+CREATE TABLE IF NOT EXISTS character_photo_deliveries(job_id BIGINT PRIMARY KEY,player_jid TEXT NOT NULL,session_id TEXT,kind TEXT NOT NULL,sent_at TIMESTAMPTZ NOT NULL DEFAULT now());
+CREATE INDEX IF NOT EXISTS character_photo_deliveries_player ON character_photo_deliveries(player_jid,sent_at DESC);
+CREATE OR REPLACE FUNCTION rpg_photo_notice(p_key TEXT,p_jid TEXT,p_body TEXT) RETURNS VOID LANGUAGE sql AS $$INSERT INTO outbox(jid,body,agent,event_id) SELECT p_jid,p_body,'admin',p_key WHERE p_jid ~ '@g[.]us$' ON CONFLICT DO NOTHING$$;
+-- Uma única consulta por entrega de texto; sem foto aprovada, nem lê o estado do jogo.
+CREATE OR REPLACE FUNCTION rpg_photo_for(p_uid TEXT,p_job BIGINT,p_event TEXT) RETURNS JSONB LANGUAGE plpgsql STABLE AS $$
+DECLARE m TEXT;s JSONB;owner_id TEXT;f character_photos%ROWTYPE;sess TEXT;
+BEGIN
+ SELECT mode INTO m FROM character_photo_settings WHERE id=1;
+ IF COALESCE(m,'off')='off' OR NOT EXISTS(SELECT 1 FROM character_photos WHERE status='approved') OR EXISTS(SELECT 1 FROM character_photo_deliveries WHERE job_id=p_job) THEN RETURN NULL;END IF;
+ SELECT * INTO f FROM character_photos WHERE player_jid=p_uid AND status='approved';
+ SELECT body::jsonb INTO s FROM state WHERE id=1;
+ IF f.id IS NULL THEN
+  SELECT x.id INTO owner_id FROM jsonb_each(COALESCE(s->'player_identity_aliases','{}'::jsonb)) a CROSS JOIN LATERAL jsonb_array_elements_text(a.value) x(id) WHERE a.value ? p_uid AND s->'chars' ? x.id LIMIT 1;
+  SELECT * INTO f FROM character_photos WHERE player_jid=owner_id AND status='approved';IF f.id IS NULL THEN RETURN NULL;END IF;
+ END IF;
+ SELECT session_id INTO sess FROM campaign_events WHERE event_id=p_event;
+ RETURN jsonb_build_object('uid',f.player_jid,'name',s->'chars'->f.player_jid->>'name','mode',m,'mime',f.mime,'data',f.data,'session',sess,
+  'first',sess IS NOT NULL AND NOT EXISTS(SELECT 1 FROM character_photo_deliveries d WHERE d.player_jid=f.player_jid AND d.session_id=sess),
+  'last_at',(SELECT extract(epoch FROM max(sent_at)) FROM character_photo_deliveries d WHERE d.player_jid=f.player_jid),
+  'strongest',(SELECT b.technique_id FROM character_spellbook b JOIN specialized_spell_catalog c ON c.definition->>'id'=b.technique_id AND c.definition->>'specialization'=b.specialization WHERE b.player_jid=f.player_jid AND c.definition->'program' @> '[{"op":"attack"}]' ORDER BY (c.definition->>'mana')::numeric DESC,b.technique_id LIMIT 1));
+END $$;
+CREATE OR REPLACE FUNCTION rpg_photo_submit(p_uid TEXT,p_name TEXT,p_mime TEXT,p_data TEXT,p_event TEXT,p_jid TEXT) RETURNS TEXT LANGUAGE plpgsql AS $$
+BEGIN
+ INSERT INTO inbox(id,received) VALUES(p_event,extract(epoch FROM now())::bigint) ON CONFLICT DO NOTHING;IF NOT FOUND THEN RETURN 'duplicate';END IF;
+ PERFORM pg_advisory_xact_lock(hashtextextended('rpg-photo:'||p_uid,0));
+ IF (SELECT count(*) FROM character_photos WHERE player_jid=p_uid AND created_at>now()-interval '24 hours')>=5 THEN
+  PERFORM rpg_photo_notice('photo:'||p_event,p_jid,'📸 '||p_name||', você já enviou cinco fotos nas últimas 24 horas. Tente novamente mais tarde.');RETURN 'limited';
+ END IF;
+ UPDATE character_photos SET status='replaced',data=NULL,reviewed_at=now() WHERE player_jid=p_uid AND status='pending';
+ INSERT INTO character_photos(player_jid,name,status,mime,data) VALUES(p_uid,p_name,'pending',p_mime,p_data);
+ PERFORM rpg_photo_notice('photo:'||p_event,p_jid,'📸 Foto de *'||p_name||'* recebida! Ela aguarda a aprovação da administração.'||CASE WHEN EXISTS(SELECT 1 FROM character_photos WHERE player_jid=p_uid AND status='approved') THEN E'\nA foto atual continua valendo até lá.' ELSE '' END);
+ RETURN 'pending';
+END $$;
+CREATE OR REPLACE FUNCTION rpg_photo_remove(p_uid TEXT,p_name TEXT,p_event TEXT,p_jid TEXT) RETURNS TEXT LANGUAGE plpgsql AS $$
+DECLARE n INTEGER;
+BEGIN
+ INSERT INTO inbox(id,received) VALUES(p_event,extract(epoch FROM now())::bigint) ON CONFLICT DO NOTHING;IF NOT FOUND THEN RETURN 'duplicate';END IF;
+ UPDATE character_photos SET status='removed',data=NULL,reviewed_at=now(),reviewed_by='jogador' WHERE player_jid=p_uid AND status IN('pending','approved');GET DIAGNOSTICS n=ROW_COUNT;
+ PERFORM rpg_photo_notice('photo:'||p_event,p_jid,CASE WHEN n>0 THEN '🗑️ Foto de *'||p_name||'* removida. Suas mensagens voltam a sair só em texto.' ELSE p_name||', você não tem foto cadastrada.' END);RETURN 'removed';
+END $$;
+CREATE OR REPLACE FUNCTION rpg_photo_admin(p_action TEXT,p_id BIGINT,p_value TEXT,p_user TEXT,p_request TEXT,p_jid TEXT) RETURNS JSONB LANGUAGE plpgsql AS $$
+DECLARE f character_photos%ROWTYPE;
+BEGIN
+ IF COALESCE(p_user,'')='' OR p_request !~ '^[a-zA-Z0-9-]{16,80}$' THEN RAISE EXCEPTION 'Pedido administrativo inválido';END IF;
+ INSERT INTO admin_audit(event_id,username,action,status,targets) VALUES('photo:'||p_request,p_user,'foto-'||p_action,'accepted',jsonb_build_array(jsonb_build_object('photo_id',p_id,'value',p_value))) ON CONFLICT DO NOTHING;
+ IF NOT FOUND THEN RETURN jsonb_build_object('status','duplicate');END IF;
+ IF p_action='mode' THEN UPDATE character_photo_settings SET mode=p_value WHERE id=1;RETURN jsonb_build_object('status','mode');END IF;
+ SELECT * INTO f FROM character_photos WHERE id=p_id;IF FOUND THEN PERFORM pg_advisory_xact_lock(hashtextextended('rpg-photo:'||f.player_jid,0));SELECT * INTO f FROM character_photos WHERE id=p_id FOR UPDATE;END IF;
+ IF f.id IS NULL OR f.status<>(CASE WHEN p_action='remove' THEN 'approved' ELSE 'pending' END) THEN UPDATE admin_audit SET status='rejected' WHERE event_id='photo:'||p_request;RETURN jsonb_build_object('status','stale');END IF;
+ IF p_action='approve' THEN
+  UPDATE character_photos SET status='replaced',data=NULL WHERE player_jid=f.player_jid AND status='approved';
+  UPDATE character_photos SET status='approved',reviewed_at=now(),reviewed_by=p_user WHERE id=p_id;
+  PERFORM rpg_photo_notice('photo-review:'||p_id,p_jid,'✅ A foto de *'||f.name||'* foi aprovada e já faz parte da sua jornada!');
+ ELSE
+  UPDATE character_photos SET status=CASE WHEN p_action='reject' THEN 'rejected' ELSE 'removed' END,data=NULL,reviewed_at=now(),reviewed_by=p_user,reason=NULLIF(p_value,'') WHERE id=p_id;
+  PERFORM rpg_photo_notice('photo-'||p_action||':'||p_id,p_jid,CASE WHEN p_action='reject' THEN '📸 A foto de *'||f.name||'* não foi aprovada.' ELSE '📸 A foto de *'||f.name||'* foi retirada pela administração.' END||COALESCE(E'\nMotivo: '||NULLIF(p_value,''),'')||E'\nVocê pode enviar outra imagem com a legenda /foto.');
+ END IF;
+ RETURN jsonb_build_object('status',p_action);
+END $$;
+COMMIT;
+
+BEGIN;
 ALTER TABLE outbox ADD COLUMN IF NOT EXISTS actor_jid TEXT;
 ALTER TABLE outbox ADD COLUMN IF NOT EXISTS await_cache_purge BOOLEAN NOT NULL DEFAULT false;
 CREATE TABLE IF NOT EXISTS story_cache_invalidations(digest TEXT PRIMARY KEY,created_at TIMESTAMPTZ NOT NULL DEFAULT now());
@@ -795,6 +861,8 @@ BEGIN
  DELETE FROM squad_members WHERE player_jid=target;
  DELETE FROM character_careers WHERE player_jid=target;
  DELETE FROM command_offices WHERE player_jid=target;
+ DELETE FROM character_photos WHERE player_jid=target;
+ DELETE FROM character_photo_deliveries WHERE player_jid=target;
  DELETE FROM characters WHERE player_jid=target;
  -- Execuções exclusivas são removidas; execuções compartilhadas mantêm resultados coletivos.
  DELETE FROM squad_awards WHERE run_id IN(SELECT id FROM quest_runs WHERE members::jsonb=jsonb_build_array(target));
@@ -1226,6 +1294,7 @@ BEGIN
  IF FOUND THEN IF previous<>p_job THEN RAISE EXCEPTION 'Identificador já usado para outro envio';END IF;RETURN jsonb_build_object('status','duplicate','job_id',p_job);END IF;
  SELECT * INTO j FROM outbox WHERE id=p_job FOR UPDATE;
  IF NOT FOUND THEN RETURN jsonb_build_object('status','not_found');END IF;
+ IF j.sent=2 THEN RETURN jsonb_build_object('status','already_discarded');END IF;
  IF j.sent<>0 THEN RETURN jsonb_build_object('status','already_sent');END IF;
  IF NOT j.jid=ANY(p_destinations) THEN RETURN jsonb_build_object('status','invalid_destination');END IF;
  IF j.lease_until>extract(epoch from now()) OR j.attempts<j.attempt_limit THEN RETURN jsonb_build_object('status','busy');END IF;
@@ -1234,6 +1303,26 @@ BEGIN
  INSERT INTO manual_delivery_requests VALUES(p_request,p_job,p_user,now());
  INSERT INTO admin_audit(event_id,username,action,status,targets) VALUES('manual-delivery:'||p_request,p_user,'enviar-informativo','accepted',jsonb_build_array(jsonb_build_object('job_id',p_job)));
  RETURN jsonb_build_object('status','queued','job_id',p_job);
+END $$;
+CREATE OR REPLACE FUNCTION rpg_discard_delivery(p_job BIGINT,p_user TEXT,p_request TEXT) RETURNS JSONB LANGUAGE plpgsql AS $$
+DECLARE j outbox%ROWTYPE; previous BIGINT;
+BEGIN
+ IF p_user IS NULL OR length(p_user)=0 OR p_request !~ '^[a-zA-Z0-9-]{16,80}$' THEN RAISE EXCEPTION 'Pedido administrativo inválido';END IF;
+ PERFORM pg_advisory_xact_lock(hashtextextended('rpg-manual-delivery:'||p_request,0));
+ SELECT job_id INTO previous FROM manual_delivery_requests WHERE request_id=p_request;
+ IF FOUND THEN IF previous<>p_job THEN RAISE EXCEPTION 'Identificador já usado para outro envio';END IF;RETURN jsonb_build_object('status','duplicate','job_id',p_job);END IF;
+ SELECT * INTO j FROM outbox WHERE id=p_job FOR UPDATE;
+ IF NOT FOUND THEN RETURN jsonb_build_object('status','not_found');END IF;
+ IF j.sent=2 THEN RETURN jsonb_build_object('status','already_discarded');END IF;
+ IF j.sent<>0 THEN RETURN jsonb_build_object('status','already_sent');END IF;
+ IF j.lease_until>extract(epoch from now()) OR j.attempts<j.attempt_limit THEN RETURN jsonb_build_object('status','busy');END IF;
+ -- A abertura da masmorra depende da entrega deste anúncio; descartá-lo travaria o portal.
+ IF j.event_id IS NOT NULL AND EXISTS(SELECT 1 FROM state WHERE id=1 AND body::jsonb->'dungeons'->'portal'->>'announcement_event'=j.event_id AND body::jsonb->'dungeons'->'portal'->>'status' IN('awaiting_announcement','delivery_failed')) THEN RETURN jsonb_build_object('status','required');END IF;
+ -- sent=2: retirado da fila sem entrega; texto, tentativas e última falha permanecem.
+ UPDATE outbox SET sent=2,lease_until=0,last_error=concat_ws(' · ','Descartado pelo administrador',last_error) WHERE id=p_job;
+ INSERT INTO manual_delivery_requests VALUES(p_request,p_job,p_user,now());
+ INSERT INTO admin_audit(event_id,username,action,status,targets) VALUES('manual-delivery:'||p_request,p_user,'descartar-informativo','accepted',jsonb_build_array(jsonb_build_object('job_id',p_job)));
+ RETURN jsonb_build_object('status','discarded','job_id',p_job);
 END $$;
 COMMIT;
 
