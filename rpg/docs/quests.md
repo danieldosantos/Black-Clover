@@ -40,27 +40,42 @@ Os nomes dos nove esquadrões seguem a [ambientação de referência](https://rp
 | Q20 | Crise dos reinos | 80 | 3–8 | dificil | 240 | 160 | 3 | Única |
 | Q21 | Prova de sucessão | 90 | 3–8 | dificil | 270 | 180 | 5 | Única |
 | Q22 | Última defesa de Clover | 100 | 3–8 | dificil | 300 | 200 | 5 | Única |
-| R01 | Patrulha da Fronteira | 1 | 1–8 | normal | 11 | 2 | 1 | Diária |
-| R02 | Escolta de Suprimentos | 5 | 1–8 | normal | 15 | 4 | 1 | Diária |
-| R03 | Ninho de Feras | 10 | 1–8 | normal | 20 | 7 | 1 | Diária |
-| R04 | Estrada Bloqueada | 15 | 1–8 | normal | 25 | 9 | 1 | Diária |
-| R05 | Ruínas do Selo | 20 | 1–8 | dificil | 30 | 12 | 2 | Diária |
-| R06 | Caçada ao Saqueador | 25 | 1–8 | dificil | 35 | 14 | 2 | Diária |
-| R07 | Guarda da Ponte | 30 | 1–8 | dificil | 40 | 17 | 2 | Diária |
-| R08 | Mina Contaminada | 35 | 1–8 | dificil | 45 | 19 | 2 | Diária |
-| R09 | Torre Abandonada | 40 | 2–8 | dificil | 50 | 22 | 2 | Diária |
-| R10 | Confronto na Floresta | 45 | 2–8 | dificil | 55 | 24 | 2 | Diária |
-| R11 | Círculo de Pedras | 50 | 2–8 | dificil | 60 | 27 | 2 | Diária |
-| R12 | Ataque ao Comboio | 55 | 2–8 | dificil | 65 | 29 | 2 | Diária |
-| R13 | Defesa do Vilarejo | 60 | 2–8 | dificil | 70 | 32 | 2 | Diária |
-| R14 | Cripta dos Ecos | 65 | 2–8 | dificil | 75 | 34 | 2 | Diária |
-| R15 | Fenda de Mana | 70 | 2–8 | dificil | 80 | 37 | 2 | Diária |
-| R16 | Cerco à Fortaleza | 75 | 2–8 | dificil | 85 | 39 | 2 | Diária |
-| R17 | Incursão ao Submundo | 80 | 2–8 | dificil | 90 | 42 | 2 | Diária |
-| R18 | Guardiões do Abismo | 85 | 2–8 | dificil | 95 | 44 | 2 | Diária |
-| R19 | Tempestade Arcana | 90 | 2–8 | dificil | 100 | 47 | 2 | Diária |
-| R20 | Portão do Limiar | 95 | 2–8 | dificil | 105 | 49 | 2 | Diária |
-| R21 | Última Patrulha | 100 | 2–8 | dificil | 110 | 52 | 2 | Diária |
+| R01 | Patrulha da Fronteira | 1 | Livre | normal | 11 | 2 | 1 | Diária |
+| R02 | Escolta de Suprimentos | 5 | Livre | normal | 15 | 4 | 1 | Diária |
+| R03 | Ninho de Feras | 10 | Livre | normal | 20 | 7 | 1 | Diária |
+| R04 | Estrada Bloqueada | 15 | Livre | normal | 25 | 9 | 1 | Diária |
+| R05 | Ruínas do Selo | 20 | Livre | dificil | 30 | 12 | 2 | Diária |
+| R06 | Caçada ao Saqueador | 25 | Livre | dificil | 35 | 14 | 2 | Diária |
+| R07 | Guarda da Ponte | 30 | Livre | dificil | 40 | 17 | 2 | Diária |
+| R08 | Mina Contaminada | 35 | Livre | dificil | 45 | 19 | 2 | Diária |
+| R09 | Torre Abandonada | 40 | Livre | dificil | 50 | 22 | 2 | Diária |
+| R10 | Confronto na Floresta | 45 | Livre | dificil | 55 | 24 | 2 | Diária |
+| R11 | Círculo de Pedras | 50 | Livre | dificil | 60 | 27 | 2 | Diária |
+| R12 | Ataque ao Comboio | 55 | Livre | dificil | 65 | 29 | 2 | Diária |
+| R13 | Defesa do Vilarejo | 60 | Livre | dificil | 70 | 32 | 2 | Diária |
+| R14 | Cripta dos Ecos | 65 | Livre | dificil | 75 | 34 | 2 | Diária |
+| R15 | Fenda de Mana | 70 | Livre | dificil | 80 | 37 | 2 | Diária |
+| R16 | Cerco à Fortaleza | 75 | Livre | dificil | 85 | 39 | 2 | Diária |
+| R17 | Incursão ao Submundo | 80 | Livre | dificil | 90 | 42 | 2 | Diária |
+| R18 | Guardiões do Abismo | 85 | Livre | dificil | 95 | 44 | 2 | Diária |
+| R19 | Tempestade Arcana | 90 | Livre | dificil | 100 | 47 | 2 | Diária |
+| R20 | Portão do Limiar | 95 | Livre | dificil | 105 | 49 | 2 | Diária |
+| R21 | Última Patrulha | 100 | Livre | dificil | 110 | 52 | 2 | Diária |
+
+## Diárias com grupo livre
+
+> No jogo desde 25/12/2026.
+
+As 21 diárias (R01–R21) e os quatro Vestígios do Submundo (Q23–Q26) aceitam qualquer número de jogadores. Nível, patente e esquadrão continuam obrigatórios. Missões únicas, masmorras, festivais e encontros livres mantêm suas regras.
+
+- **Quando é calculado:** no `/iniciar`, com quem está confirmado. O valor fica congelado no encontro (`party_scale`); ninguém entra depois.
+- **Inimigos:** um por jogador até 8; entre 8 e 12 jogadores, 8 inimigos; acima disso, dois para cada três jogadores.
+- **Força:** a vida e o dano por golpe variam conforme o tamanho do grupo e o nível. Demônios de elite têm tabela própria, pois já batem mais forte.
+- **Treino:** grupos com atributos abaixo do esperado para o nível recebem menos pressão. Treino além do esperado continua sendo vantagem.
+- **Limite por golpe:** até 50% da vida máxima no golpe comum e 75% no preparado, antes do acréscimo de crítico.
+- **Meta:** cerca de 90% de vitórias no normal e de 65% a 75% no difícil, medida com personagens simulados sem equipamentos, poções ou espíritos. É uma estimativa, não uma garantia.
+
+As tabelas ficam em `OPEN_PARTY`, em `nodered/src/rules.js`; os testes, em `nodered/tests/open-party.test.js`.
 
 ## Participação e recompensas
 
@@ -130,7 +145,7 @@ Ana e Bruno são do Touro Negro; Clara é da Rosa Azul. Os três já têm ingres
 6. Na vitória, os ganhos são salvos automaticamente no PostgreSQL. Cada um que não fugiu recebe 6 méritos pessoais, 1 XP de missão, 50 moedas e 1 Cristal de mana. A meta do nível pode ser atingida e consumir o XP para avançar.
 7. `/ranking` mostra os totais dos esquadrões; `/esquadrao`, `/ficha`, `/inventario` e `/historico` mostram os dados pessoais.
 
-A Q01 permite equipe mista ou individual no nível 1 e concede uma estrela por vitória completa. Não é necessário criar um grupo WhatsApp para cada esquadrão: os participantes usam o grupo de aventuras já configurado. A versão atual suporta uma missão ativa por vez nesse grupo, de 1 a 8 jogadores conforme o contrato.
+A Q01 permite equipe mista ou individual no nível 1 e concede uma estrela por vitória completa. Não é necessário criar um grupo WhatsApp para cada esquadrão: os participantes usam o grupo de aventuras já configurado. A versão atual suporta uma missão ativa por vez nesse grupo, de 1 a 8 jogadores nas missões únicas e sem limite nas diárias.
 
 
 ## Atualização de carreira

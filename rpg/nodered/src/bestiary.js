@@ -26,18 +26,18 @@ function createBestiary(R,D,random=Math.random,clock=()=>new Date()){
   if(n.bestiary_snapshot?.role==='elite'||['demonio_intermediario','demonio_superior','demonio_supremo'].includes(n.bestiary_snapshot?.category))return 'elite';
   return 'common';
  }
- function pressureBand(n,prepared=false){return prepared?[.40,.55]:({common:[.15,.20],elite:[.20,.30],boss:[.25,.40]})[threatClass(n)];}
+ function pressureBand(e,n,prepared=false){const scale=e.party_scale?.damage||1;return (prepared?[.40,.55]:({common:[.15,.20],elite:[.20,.30],boss:[.25,.40]})[threatClass(n)]).map(x=>Math.min(x*scale,Math.max(x,prepared?.75:.50)));}
  function accuracyBonus(e,n){return e.enemy_pressure_version===1?({common:0,elite:1,boss:2})[threatClass(n)]:0;}
  function preparationThreshold(e,n){return e.enemy_pressure_version===1?Math.max(1,Math.ceil(n.max_hp*(threatClass(n)==='common'?.15:.20))):1;}
  function pressureRaw(e,n,c,raw,{prepared=false,pierce=0,scale=1}={}){
   if(e.enemy_pressure_version!==1||raw<=0)return raw;
-  const [minimum,maximum]=pressureBand(n,prepared),armor=R.items.stat(c,'V')*100*(1-pierce),factor=prepared?1:Math.min(1,Math.max(0,scale));
+  const [minimum,maximum]=pressureBand(e,n,prepared),armor=R.items.stat(c,'V')*100*(1-pierce),factor=prepared?1:Math.min(1,Math.max(0,scale));
   const low=Math.floor(c.max_hp*minimum*factor),high=Math.floor(c.max_hp*maximum*factor);
   return Math.floor(armor+Math.min(high,Math.max(low,raw-armor)));
  }
  function capEnemyHit(e,n,c,hit){
   if(e.enemy_pressure_version!==1)return hit;
-  const [,maximum]=pressureBand(n,!!hit.enemy_prepared),armor=R.items.stat(c,'V')*100*(1-(hit.specialization_pierce||0));
+  const [,maximum]=pressureBand(e,n,!!hit.enemy_prepared),armor=R.items.stat(c,'V')*100*(1-(hit.specialization_pierce||0));
   R.criticalState(hit.roll);const critical=hit.roll?.critical_version===1&&hit.roll?.critical_hit;
   const cap=Math.floor(armor+c.max_hp*(maximum+(critical?.10:0)));
   hit.raw=Math.min(hit.raw,critical?Math.floor(cap/1.5):cap);return hit;
@@ -151,6 +151,6 @@ function createBestiary(R,D,random=Math.random,clock=()=>new Date()){
  const observed=(e.attack_log||[]).some(r=>r.target_token==='e:'+n.id&&r.round>=e.round-2&&r.damage>0),threat=targets.some(u=>Math.abs(e.positions['p:'+u]-pos)<=8+2*(R.items.stat(p?.[u],'D')||0)),canFinish=p&&targets.some(u=>Math.abs(e.positions['p:'+u]-pos)<=(n.attack_kind==='magic'&&n.mana>100?20:2)&&expected(e,n,p[u],u,n.attack_kind==='magic'&&n.mana>100?'magic':'physical').raw>=p[u].hp);if((n.ability_ready||0)<=e.round&&n.ability==='guard'&&(!p||!canFinish&&((observed&&n.hp<=n.max_hp*.55)||(threat&&n.hp<=n.max_hp*.35)))){n.bestiary_guard=true;record(e,n,{action:'guard',reason:'ferido e sob ameaça, sem finalização imediata ao alcance'});n.ability_ready=e.round+4;lines.push(`${n.name} assume guarda: metade da perda de HP até seu próximo turno; gastou a ação.`);return {skip:true};}return {};}
  function prepare(e,n,u,lines,p=null){if(tactics.enabled(e)&&n.boss)return false;if(!['charge','surge'].includes(n.ability)||(n.ability_ready||0)>e.round)return false;const kind=n.ability==='charge'?'physical':'magic';if(kind==='magic'&&n.mana<=100)return false;if(p){const distance=Math.abs(e.positions['e:'+n.id]-e.positions['p:'+u]);if(distance>(kind==='physical'?2:20))return false;const normal=expected(e,n,p[u],u,kind),heavy=expected(e,n,p[u],u,kind,1.5);if(normal.raw>=p[u].hp||heavy.raw<=0||(!e.defended?.includes(u)&&!e.wards?.[u]&&heavy.damage<normal.damage*2))return false;}n.prepared={target:u,kind};record(e,n,{target:u,action:'prepare',reason:'golpe pesado supera reduções ou aguarda proteção temporária'});lines.push(`${n.name} prepara ${kind==='physical'?'investida':'descarga'} contra o alvo a${e.members.indexOf(u)+1}: 150% do dano no próximo turno próprio, alcance ${kind==='physical'?2:20} m. Reposicione-se ou prepare defesa. A preparação consome a ação.`);return true;}
  function command(text){const [cmd,...rest]=text.trim().split(/\s+/);if(!['/bestiario','/criatura'].includes(cmd.toLowerCase()))return null;const id=rest.join(' ').toUpperCase();if(cmd.toLowerCase()==='/bestiario')return 'Bestiário adaptado — '+D.BESTIARY.length+' perfis. /criatura B01 consulta a ficha temática; HP/dano são definidos pela formação.\n'+D.BESTIARY.map(b=>`${b.id} ${b.name} | NV${b.min_level}–${b.max_level} | ${b.role_label}`).join('\n');const b=D.BESTIARY.find(b=>b.id===id);if(!b)throw new R.RuleError('Use /criatura B01.');return `${b.id} — ${b.name}\nOrigem: ${{canon:'Canônico',adapted:'Adaptado',original:'Original da campanha'}[b.source_origin]||"Adaptado"}. ${b.origin}${b.lore?"\n"+b.lore:""}\nNV${b.min_level}–${b.max_level}; ${b.category}; ${b.rarity}; habitats: ${b.habitats.join(', ')}.\n${b.behavior}\n${b.ability}\n${b.limits}\n${b.defeat}`;}
- return {tactics,cleanup:tactics.cleanup,formation,assess,riskText,apply,eligibleProfiles,target,turn,prepare,command,decide,record,expected,pressureRaw,capEnemyHit,accuracyBonus,preparationThreshold,barrierCounter,rankTargets,markTurn,noteSupport,provoke,mitigate:(n,value)=>tactics.mitigate(n,n.bestiary_guard?Math.floor(value/2):value)};
+ return {threatClass,tactics,cleanup:tactics.cleanup,formation,assess,riskText,apply,eligibleProfiles,target,turn,prepare,command,decide,record,expected,pressureRaw,capEnemyHit,accuracyBonus,preparationThreshold,barrierCounter,rankTargets,markTurn,noteSupport,provoke,mitigate:(n,value)=>tactics.mitigate(n,n.bestiary_guard?Math.floor(value/2):value)};
 }
 if(typeof module!=='undefined')module.exports={createBestiary};

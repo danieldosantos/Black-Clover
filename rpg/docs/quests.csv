@@ -29,16 +29,16 @@ R05,Ruínas do Selo,20,1,dificil,30,12,2,Neutralize a força hostil de nível 20
 R06,Caçada ao Saqueador,25,1,dificil,35,14,2,Neutralize a força hostil de nível 25 na região designada.,True,12,1
 R07,Guarda da Ponte,30,1,dificil,40,17,2,Neutralize a força hostil de nível 30 na região designada.,True,15,6
 R08,Mina Contaminada,35,1,dificil,45,19,2,Neutralize a força hostil de nível 35 na região designada.,True,17,6
-R09,Torre Abandonada,40,2,dificil,50,22,2,Neutralize a força hostil de nível 40 na região designada.,True,20,6
-R10,Confronto na Floresta,45,2,dificil,55,24,2,Neutralize a força hostil de nível 45 na região designada.,True,22,6
-R11,Círculo de Pedras,50,2,dificil,60,27,2,Neutralize a força hostil de nível 50 na região designada.,True,25,11
-R12,Ataque ao Comboio,55,2,dificil,65,29,2,Neutralize a força hostil de nível 55 na região designada.,True,27,11
-R13,Defesa do Vilarejo,60,2,dificil,70,32,2,Neutralize a força hostil de nível 60 na região designada.,True,30,11
-R14,Cripta dos Ecos,65,2,dificil,75,34,2,Neutralize a força hostil de nível 65 na região designada.,True,32,11
-R15,Fenda de Mana,70,2,dificil,80,37,2,Neutralize a força hostil de nível 70 na região designada.,True,35,11
-R16,Cerco à Fortaleza,75,2,dificil,85,39,2,Neutralize a força hostil de nível 75 na região designada.,True,37,16
-R17,Incursão ao Submundo,80,2,dificil,90,42,2,Neutralize a força hostil de nível 80 na região designada.,True,40,16
-R18,Guardiões do Abismo,85,2,dificil,95,44,2,Neutralize a força hostil de nível 85 na região designada.,True,42,16
-R19,Tempestade Arcana,90,2,dificil,100,47,2,Neutralize a força hostil de nível 90 na região designada.,True,45,16
-R20,Portão do Limiar,95,2,dificil,105,49,2,Neutralize a força hostil de nível 95 na região designada.,True,47,16
-R21,Última Patrulha,100,2,dificil,110,52,2,Neutralize a força hostil de nível 100 na região designada.,True,50,16
+R09,Torre Abandonada,40,1,dificil,50,22,2,Neutralize a força hostil de nível 40 na região designada.,True,20,6
+R10,Confronto na Floresta,45,1,dificil,55,24,2,Neutralize a força hostil de nível 45 na região designada.,True,22,6
+R11,Círculo de Pedras,50,1,dificil,60,27,2,Neutralize a força hostil de nível 50 na região designada.,True,25,11
+R12,Ataque ao Comboio,55,1,dificil,65,29,2,Neutralize a força hostil de nível 55 na região designada.,True,27,11
+R13,Defesa do Vilarejo,60,1,dificil,70,32,2,Neutralize a força hostil de nível 60 na região designada.,True,30,11
+R14,Cripta dos Ecos,65,1,dificil,75,34,2,Neutralize a força hostil de nível 65 na região designada.,True,32,11
+R15,Fenda de Mana,70,1,dificil,80,37,2,Neutralize a força hostil de nível 70 na região designada.,True,35,11
+R16,Cerco à Fortaleza,75,1,dificil,85,39,2,Neutralize a força hostil de nível 75 na região designada.,True,37,16
+R17,Incursão ao Submundo,80,1,dificil,90,42,2,Neutralize a força hostil de nível 80 na região designada.,True,40,16
+R18,Guardiões do Abismo,85,1,dificil,95,44,2,Neutralize a força hostil de nível 85 na região designada.,True,42,16
+R19,Tempestade Arcana,90,1,dificil,100,47,2,Neutralize a força hostil de nível 90 na região designada.,True,45,16
+R20,Portão do Limiar,95,1,dificil,105,49,2,Neutralize a força hostil de nível 95 na região designada.,True,47,16
+R21,Última Patrulha,100,1,dificil,110,52,2,Neutralize a força hostil de nível 100 na região designada.,True,50,16
