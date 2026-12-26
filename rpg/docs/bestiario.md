@@ -1,6 +1,15 @@
 # Bestiário adaptado da campanha
 
-O catálogo contém 61 perfis, incluindo um construto exclusivo de festival e três perfis de cobertura para encontros temáticos: construto de patrulha, saqueador veterano e fera de mana errante. As fichas usam as regras da campanha. A origem de cada perfil aparece em `/criatura ID`. Os dez perfis B48–B57 reaproveitam arquétipos e o orçamento de combate existente. Consulte as [fichas de criaturas](bestiario-fichas.md). Os perfis B58–B62 pertencem às expedições [Q27–Q31](arcos-campanha.md#expedições-de-alto-nível). Espíritos contratáveis, Dríade, Majin e os chefes de raid ficam fora do sorteio comum.
+O catálogo contém 251 perfis, incluindo um construto exclusivo de festival e três perfis de cobertura para encontros temáticos: construto de patrulha, saqueador veterano e fera de mana errante. As fichas usam as regras da campanha. A origem de cada perfil aparece em `/criatura ID`. Os dez perfis B48–B57 reaproveitam arquétipos e o orçamento de combate existente. Consulte as [fichas de criaturas](bestiario-fichas.md). Os perfis B58–B62 pertencem às expedições [Q27–Q31](arcos-campanha.md#expedições-de-alto-nível). Espíritos contratáveis, Dríade, Majin e os chefes de raid ficam fora do sorteio comum.
+Os perfis B63–B102 estão em [40 criaturas adaptadas](proposta-bestiario-40.md) e os B103–B252 em [150 criaturas de D&D](proposta-bestiario-dnd-150.md).
+
+
+## Criaturas novas: mortos-vivos, dragões e plantas
+Cento e noventa criaturas (B63 a B252) ampliam os encontros, todas inspiradas no bestiário de D&D. Missões de ameaça desconhecida também podem revelar mortos-vivos, plantas hostis, dragões e serpes. Doze chefes aparecem somente em masmorras de nível 3: Tartaruga-Dragão, Esfinge do Valor, Kraken das Profundezas, Senhor do Fosso Infernal, Arauto do Sol, Tarrasca e os dragões anciões Vermelho, Branco, Negro, Verde, Azul e Dourado. São desafios, para grupos a partir do NV85. Mortos-vivos são imunes a envenenado, sangrando, inconsciente, enfeitiçado e amedrontado. Voo, veneno, petrificação e regeneração não fazem parte dessas fichas. Encontros já iniciados não mudam.
+
+Consulta: `/bestiario` mostra o resumo; `/bestiario 40` lista as criaturas do nível 40; `/bestiario dragoes` filtra por categoria; acrescente o número da página, como `/bestiario 40 2`. `/criatura` aceita o código ou parte do nome, como `/criatura tarrasca`.
+
+Créditos: nomes e histórias foram adaptados para a campanha. This work includes material from the System Reference Document 5.2 ("SRD 5.2") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
 ## Consulta e formação
 

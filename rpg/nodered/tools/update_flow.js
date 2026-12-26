@@ -38,7 +38,7 @@ async function main(){
   if(index<0)throw Error('Nó anterior foi removido no editor: '+desired.id);
   const current=flows[index];if(desired.type==='tab'){current.env ||= [];for(const v of desired.env||[])if(!current.env.some(x=>x.name===v.name)){current.env.push(v);if(!changes.includes(desired.id))changes.push(desired.id);}continue;}
   // Só altera os campos de execução que mudaram no pacote. Não sobrescreve layout.
-  for(const field of ['func','wires','outputs','scope','once','onceDelay','repeat','format','height','width']){
+  for(const field of ['func','wires','outputs','scope','once','onceDelay','repeat','format','height','width','senderr']){
    if(JSON.stringify(prior[field])===JSON.stringify(desired[field]))continue;
    if(JSON.stringify(current[field])!==JSON.stringify(prior[field]))throw Error('Conflito com edição local em '+current.name+' ('+field+'). Nenhum deploy efetuado.');
    current[field]=desired[field];if(!changes.includes(desired.id))changes.push(desired.id);

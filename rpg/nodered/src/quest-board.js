@@ -21,7 +21,7 @@ function createQuestBoard(R,D,clock=()=>new Date(),random=Math.random){
   return null;
  }
  const ordinary=base=>!base.objective_kind&&!base.refinement_encounter&&!base.devil_relic_tier&&!base.festival&&!base.personal_awakening&&!base.enemy_categories?.length;
- const threatNames={animal:['Animais hostis','Fera selvagem'],humano:['Invasores ou saqueadores','Hostil humano'],besta_magica:['Feras mágicas','Fera de mana'],construto:['Construtos hostis','Construto'],criatura_magica:['Criaturas mágicas','Criatura mágica']};
+ const threatNames={animal:['Animais hostis','Fera selvagem'],humano:['Invasores ou saqueadores','Hostil humano'],besta_magica:['Feras mágicas','Fera de mana'],construto:['Construtos hostis','Construto'],criatura_magica:['Criaturas mágicas','Criatura mágica'],morto_vivo:['Mortos-vivos','Morto-vivo'],planta:['Plantas hostis','Planta desperta'],dragao:['Dragões e serpes','Dragão']};
  const hash=typeof sha256==='function'?sha256:require('./sha256').sha256;
  function editionChoice(base,n,label,list){
   const cycle=Math.floor((n-2)/list.length),index=(n-2)%list.length;

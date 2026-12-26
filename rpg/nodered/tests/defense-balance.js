@@ -6,7 +6,7 @@ for(const size of [1,2,4,8])for(const level of [1,25,65,100])for(const [build,at
  let wins=0,rounds=0,remaining=0,knockouts=0;
  for(let sample=0;sample<samples;sample++){
   let seed=1+sample+level*1000+size*100000;const rng=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};const R=createRules(D,()=>new Date('2026-11-07T15:00:00Z'),rng);
-  const p={};for(let i=0;i<size;i++){const c=R.create('Mago'+i,'Fogo',attrs);while(c.level<level)R.reward(c,'normal',c.level*3);const points=level===1?1:level<65?3:5;for(const a of attrs)c.stats[a]=points;if(attrs.includes('M')){c.max_mana+=(points-1)*100;c.mana=c.max_mana;}p[String(i)]=c;}
+  const p={};for(let i=0;i<size;i++){const c=R.create('Mago'+i,'Fogo',attrs);while(c.level<level)R.reward(c,'normal',R.xpNeed(c.level));const points=level===1?1:level<65?3:5;for(const a of attrs)c.stats[a]=points;if(attrs.includes('M')){c.max_mana+=(points-1)*100;c.mana=c.max_mana;}p[String(i)]=c;}
   const e=R.encounter(Object.values(p),difficulty);R.begin(e,p);
   for(let actions=0;actions<1000&&!e.outcome;actions++){
    if(e.pending){const u=e.pending.target,c=p[u],req=Math.max(0,e.pending.speed-(e.pending.boosted?0:1)),rs=e.av['p:'+u];const kind=rs.D.left&&c.stats.D>=req?'esquiva':rs.I.left&&c.stats.I>=req&&c.mana>200?'barreira':'aceitar';R.react(e,p,u,kind);continue;}

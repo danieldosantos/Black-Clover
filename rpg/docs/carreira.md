@@ -10,7 +10,7 @@ Regras locais da campanha. Referências de ambientação: [Cavaleiros Mágicos](
 
 ## Níveis e benefícios
 
-A exigência para o próximo nível continua sendo nível atual ×3 XP. Encontro livre rende 1 XP. Cada quest rende máximo de 1 ou metade inteira de seu nível mínimo: por exemplo, NV20 rende 10 XP, NV100 rende 50. O comando `/quest ID` mostra o valor antes da partida. Não há XP retroativo para eventos que não o registraram. No nível 100, não há aumento adicional de nível.
+O personagem evolui do nível 1 ao 100, e cada nível exige mais XP que o anterior: 40 XP no nível 1, 270 no 20, 830 no 50, 3.525 no 80 e 6.600 no 99. O custo é descontado e o excedente permanece. Cada missão paga um XP fixo, conforme o nível mínimo dela: a difícil vale 50 + 5 × nível mínimo, a normal 70% disso e a repetível 60%. Missões muito abaixo do seu nível rendem menos: 60% de 11 a 20 níveis de diferença, 30% de 21 a 30 e 10% acima disso. Em grupo, cada companheiro que terminar a missão soma 5%, até 20%. Encontros livres, eventos e masmorras acompanham o nível do personagem. Vitória parcial paga metade. Não há XP retroativo sem registro. O comando `/quest ID` mostra o valor antes da partida. No nível 100, não há aumento adicional de nível.
 
 Cada nível ganho concede 25 HP máximo. Um personagem que evolui do 1 ao 100 passa de 750 a 3225 HP máximo. HP/mana atuais só recebem o acréscimo se já estavam acima de zero; subir de nível não ressuscita um incapacitado. Personagens antigos sem o novo marcador recebem o ajuste de HP pelos níveis já alcançados fora de combate; quem estiver em encontro ativo aguarda o encerramento. Bônus de dano/mana antigos não são duplicados.
 

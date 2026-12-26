@@ -110,7 +110,7 @@ Envie apenas o treino que escolheu, respeitando o total de dois por dia. Os exem
 
 Use **`/perfil`** ou **`/nivel`**: a seção de atributos mostra o valor atual, o XP de treino, o custo e quanto falta para o próximo ponto. `/ficha` também mostra o XP de cada atributo. `/atributos` explica as funções gerais.
 
-Não confunda XP de treino com XP de missão. Uma ficha pode ter XP de missão 1/3 para o próximo nível e, ao mesmo tempo, Poder 1 com treino 4/5 para o próximo ponto de Poder.
+Não confunda XP de treino com XP de missão. Uma ficha pode ter XP de missão 10/40 para o próximo nível e, ao mesmo tempo, Poder 1 com treino 4/5 para o próximo ponto de Poder.
 
 ## Quando não posso treinar?
 

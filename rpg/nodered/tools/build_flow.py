@@ -32,6 +32,7 @@ assert sum(len(x['stages']) for x in CATALOG['MATERIAL_AFFINITIES']['entries']) 
 
 SPECIALIZATION_TACTICS_CODE = (SRC / 'specialization-tactics.js').read_text().split("if(typeof module")[0]
 CEREMONIES_CODE = (SRC / 'ceremonies.js').read_text().split("if(typeof module")[0]
+PROGRESSION_CODE = (SRC / 'progression.js').read_text().split("if(typeof module")[0]
 HOLIDAY_REWARDS_CODE = (SRC / 'holiday-rewards.js').read_text().split("if(typeof module")[0]
 QUEST_SELECTION_CODE = (SRC / 'quest-selection.js').read_text().split("if(typeof module")[0]
 QUEST_BOARD_CODE = (SRC / 'quest-board.js').read_text().split("if(typeof module")[0]
@@ -216,7 +217,7 @@ return events.length?[events]:null;
     pg('read-pg', 'PostgreSQL · ler estado e dedup', 1100, 130, [['route']])
     function('route', 'Rotear função do agente', 1350, 130, SNIPPETS['route'].replace('req:msg.req', 'expeditionQueueSlots:msg.expeditionQueueSlots,req:msg.req'), [['rules-fichas'], ['rules-mestre'], ['rules-quests'], ['rules-carreira'], ['response-gate']])
     common = hash_code + '\n' + MODERATION_CODE + '\n' + PUNISHMENTS_CODE + '\n' + 'const CATALOG=' + json.dumps(CATALOG, ensure_ascii=False, separators=(',', ':')) + ';\n' + HOLIDAY_REWARDS_CODE + '\n' + MEDICAL_CODE + '\n' + DUNGEON_CODE + '\n' + CONTINUITY_CODE + '\n' + STORY_CODE + '\n' + DELETION_CODE + '\n' + PAYROLL_CODE + '\n' + PROFESSIONS_CODE + '\n' + ITEMS_CODE + '\n' + SPIRITS_CODE + '\n' + RELATIONSHIPS_CODE + '\n' + TRADING_CODE + '\n' + CREATURE_TACTICS_CODE + '\n' + BESTIARY_CODE + '\n' + SPECIALIZATIONS_CODE + '\n' + SPECIALIZATION_TACTICS_CODE + '\n' + GUIDANCE_CODE + '\n' + TECHNIQUE_CONDITION_SOURCES_CODE + '\n' + BATTLE_CONDITIONS_CODE + '\n' + TURN_NOTIFICATIONS_CODE + '\n' + ENEMY_VOICES_CODE + '\n' + DEVIL_CONTRACTS_CODE + '\n' + GRIMOIRE_BONUSES_CODE + '\n' + SURPRISE_CODE + '\n' + ENGAGEMENT_CODE + '\n' + COMBAT_NARRATION_CODE + '\n' + PRESENTATION_CODE + '\n' + PROFILE_CODE + '\n' + TRAINING_CODE + '\n' + FESTIVAL_CODE + '\n' + ARENA_CODE + '\n' + OBJECTIVES_CODE + '\n' + OFFICIAL_NPC_CODE + '\n' + KI_CONTROL_CODE + '\n' + NPC_CODE + '\n' + AWAKENINGS_CODE + '\n' + MANA_CONTROL_CODE + '\n' + FAMILIES_CODE + '\n' + COMBINATIONS_CODE + '\n' + QUEST_BOARD_CODE + '\n' + QUEST_SELECTION_CODE + '\n' + BUTTON_MENUS_CODE + '\n' + CHOICE_MENUS_CODE + '\n' + CODE + '\nconst RPG=createRules(CATALOG);\n'
-    common = CEREMONIES_CODE + '\n' + common
+    common = CEREMONIES_CODE + '\n' + PROGRESSION_CODE + '\n' + common
     common = (SRC / 'realm-ranking.js').read_text().split("if(typeof module")[0] + '\n' + common
     common = (SRC / 'mega.js').read_text().split("if(typeof module")[0] + '\n' + common
     common = (SRC / 'alignment.js').read_text().split("if(typeof module")[0] + '\n' + common

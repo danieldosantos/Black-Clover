@@ -17,6 +17,8 @@ function createRules(D, clock = () => new Date(), random = Math.random) {
   const id = () => Array.from({length:32},()=>Math.floor(random()*16).toString(16)).join('');
   const rankOf = c => c.career?.rank || 0;
   const career = c => c.career ||= {rank:0,proofs:{},used_runs:[],stage:9,stage_runs:[],sagas:{},arcane_days:[]};
+  const xpCurve=(typeof createProgression==='function'?createProgression:require('./progression').createProgression)();
+  const xpNeed=xpCurve.need;
   const growth = c => { if(c.growth_version !== 2) {const n = 25*(c.level-1); c.max_hp+=n; if(c.hp>0)c.hp+=n; c.growth_version=2;} };
   function stageBenefits(c){
     const stage=c.career?.stage??9;
@@ -67,7 +69,7 @@ function createRules(D, clock = () => new Date(), random = Math.random) {
     if(name.length<2||name.length>60||!D.ELEMENTS.includes(element))fail('Nome: 2–60 caracteres. Escolha um elemento de /elementos.');
     if(attrs.length!==3||new Set(attrs).size!==3||attrs.some(a=>!D.ATTRS.includes(a)))fail('Escolha três atributos diferentes entre F D V P I M.');
     const stats=Object.fromEntries(D.ATTRS.map(a=>[a,Number(attrs.includes(a))]));
-    return {name,level:1,element,magic_signature:signatures.forElement(element),stats,xp:Object.fromEntries(D.ATTRS.map(a=>[a,0])),hp:750,max_hp:750,mana:850+stats.M*100,max_mana:850+stats.M*100,training:{},history:'',missions:0,mission_xp:0,level_damage:50,coins:0,gold_received:0,gold_spent:0,inventory:{},growth_version:2,initial_attributes:[...attrs],faction:'neutra',reputation:{},trading_history:[]};
+    return {name,level:1,element,magic_signature:signatures.forElement(element),stats,xp:Object.fromEntries(D.ATTRS.map(a=>[a,0])),hp:750,max_hp:750,mana:850+stats.M*100,max_mana:850+stats.M*100,training:{},history:'',missions:0,mission_xp:0,xp_curve:2,level_damage:50,coins:0,gold_received:0,gold_spent:0,inventory:{},growth_version:2,initial_attributes:[...attrs],faction:'neutra',reputation:{},trading_history:[]};
   }
   function spellName(c,t){return c.technique_names?.[t.id]||`${t.name} de ${c.element}`;}
   function grimoire(c,e=null){const available=specializations.known(c,e);return `Grimório de ${c.name}: ${c.grimoire?.leaves||3} folhas. ${available.length} movimentos aprendidos.\n${grimoires.info(c)}\n`+(c.magic_version===2?specializations.help(c)+'\n':'Ficha legada; movimentos automáticos da versão anterior.\n')+available.map(t=>`${t.id} — ${spellName(c,t)} | ${grimoires.technique(null,null,c,t).mana} mana | ${t.version===2?t.role+' | '+(t.action==='movement'?'movimento; preserva ação':'ação principal'):'alcance '+t.reach+' m'} | recarga ${t.cooldown} rodadas`).join('\n')+'\nControle de mana aprendido: '+(Object.keys(c.mana_control?.learned||{}).join(', ')||'nenhum')+'. /controle explica treino e uso.'+'\n/tecnica ID explica; /aprender lista escolhas; /batizar ID | Nome personaliza sem mudar efeitos.';}
@@ -106,7 +108,7 @@ function createRules(D, clock = () => new Date(), random = Math.random) {
   function restStatus(c){const used=c?.rest_usage?.day===day()?c.rest_usage.count:0;return c?`Descansos hoje: ${used}/4 | Restantes: ${Math.max(0,4-used)}; renova à meia-noite de São Paulo.`:'';}
   function sheet(c) {
     const derived=defenses(c);
-    return [`[NV ${String(c.level).padStart(2,'0')}] — ${c.name} | XP ${c.mission_xp||0}/${c.level*3}`,`Grimório: ${c.grimoire?.leaves||3} trevos | ${c.element}`,`Afinidade: ${families.lookup(c)?.profile.name||'sem perfil'} — consulte /afinidade; não ocupa escolha de grimório.`, ...(c.creation_mode?[`Origem da magia: ${c.creation_mode==='chosen-elemental'?'escolha elemental':'sorteio entre as outras magias'}`]:[]), ...(c.magic_variant?[`Manifestação: ${c.magic_variant.title} [${c.magic_variant.id}] — adaptação temática`]:[]),`HP ${c.hp}/${battleConditions.maxHp(c)} | Mana ${c.mana}/${c.max_mana}`, ...(battleConditions.exhaustion(c)?['Exaustão '+battleConditions.exhaustion(c)+'/6; /condicao exaustao.']:[]),`Pacto demoníaco: ${c.devil_pact?(D.DEVIL_CONTRACTS.entities.find(d=>d.id===c.devil_pact.id)?.name||c.devil_pact.id)+' · contrato '+c.devil_pact.level+' · sinc '+c.devil_pact.sync+'/100':c.devil_pending_terms?'proposta aguardando aceite':'nenhum'}; /pacto consulta.`,restStatus(c),
+    return [`[NV ${String(c.level).padStart(2,'0')}] — ${c.name} | XP ${c.level>=100?'máximo':(c.mission_xp||0)+'/'+xpNeed(c.level)}`,`Grimório: ${c.grimoire?.leaves||3} trevos | ${c.element}`,`Afinidade: ${families.lookup(c)?.profile.name||'sem perfil'} — consulte /afinidade; não ocupa escolha de grimório.`, ...(c.creation_mode?[`Origem da magia: ${c.creation_mode==='chosen-elemental'?'escolha elemental':'sorteio entre as outras magias'}`]:[]), ...(c.magic_variant?[`Manifestação: ${c.magic_variant.title} [${c.magic_variant.id}] — adaptação temática`]:[]),`HP ${c.hp}/${battleConditions.maxHp(c)} | Mana ${c.mana}/${c.max_mana}`, ...(battleConditions.exhaustion(c)?['Exaustão '+battleConditions.exhaustion(c)+'/6; /condicao exaustao.']:[]),`Pacto demoníaco: ${c.devil_pact?(D.DEVIL_CONTRACTS.entities.find(d=>d.id===c.devil_pact.id)?.name||c.devil_pact.id)+' · contrato '+c.devil_pact.level+' · sinc '+c.devil_pact.sync+'/100':c.devil_pending_terms?'proposta aguardando aceite':'nenhum'}; /pacto consulta.`,restStatus(c),
       ...D.ATTRS.map(a=>`${a} [${String(c.stats[a]).padStart(2,'0')}]${items.stat(c,a)!==c.stats[a]?' +'+(items.stat(c,a)-c.stats[a])+' joia':''} (${c.xp[a]}/${D.XP[c.stats[a]]??'máximo'})`),
       `Profissão: ${c.profession?.active?c.profession.active+' · NV'+c.profession.records[c.profession.active].level+'/50':'nenhuma; /profissoes'}`,
       `Treinamento: +${derived.training} | Ataque físico: +${derived.physical_attack} | Ataque mágico: +${derived.magic_attack}`,
@@ -127,28 +129,30 @@ function createRules(D, clock = () => new Date(), random = Math.random) {
     if(q?.personal_awakening||q?.refinement_encounter)return 0;
     if(q?.festival)return festivals.experiencePercent(q);
     const template=D.QUESTS[q?.template_id||q?.id];
-    if(template?.repeatable??q?.repeatable)return 50;
-    return (q?.difficulty||difficulty)==='dificil'?120:80;
+    const hard=(q?.difficulty||difficulty)==='dificil';
+    if(!q)return hard?60:40;
+    if(template?.repeatable??q.repeatable)return 60;
+    return hard?100:70;
   }
-  function experienceValue(c,percent){
-    if(!c||c.level>=100||percent===0)return 0;
-    return Math.max(1,Math.round(c.level*3*percent/100));
-  }
+  const experienceValue=xpCurve.value;
+  function questMinimum(q){return q&&!q.festival?q.min_level??D.QUESTS[q.template_id||q.id]?.min_level??null:null;}
   function questXpText(c,q){
     const percent=questExperiencePercent(q);
     if(percent===null)return 'XP '+q.mission_xp;
-    return c?'XP base '+experienceValue(c,percent)+' ('+percent+'% do próximo nível)':'XP base: '+percent+'% do próximo nível';
+    const minimum=questMinimum(q),xp=experienceValue(c||{level:minimum||1},percent,minimum);
+    return 'XP base '+xp+(c&&minimum&&xpCurve.gap(c.level,minimum)<1?' (reduzido: missão abaixo do seu nível)':'');
   }
   function rewardContext(e,s){
     const q=s?.quest_runs?.[e.quest_run]?.rewards,source=e.festival_run?'festival':e.dungeon_run?'dungeon':e.phase==='objective'?'objective':e.quest_run?'quest':'free_encounter';
     const xp_percent=source==='festival'?festivals.experiencePercent(q||e):source==='dungeon'?dungeonExperiencePercent(e.dungeon_tier||s?.dungeons?.runs?.[e.dungeon_run]?.tier,!!e.demonic_dungeon):questExperiencePercent(q,e.difficulty);
-    return {xp_percent,no_rewards:!!e.devil_ritual,kind:e.dungeon_run?'dungeon_reward':'adventure_reward',source,profession_materials:!!e.material_reward_plan||e.professions_loot_version===1&&!e.festival_run,material_plan:e.material_reward_plan||null,activity_id:e.dungeon_run||e.quest_run||e.campaign_id||'legacy-unidentified'};
+    const mission=source==='quest'||source==='objective',companions=mission?(e.members||[]).filter(u=>!(e.escaped||[]).includes(u)&&s?.chars?.[u]?.medical?.status!=='dead').length-1:0;
+    return {xp_percent,xp_minimum:mission?questMinimum(q):null,xp_companions:companions,no_rewards:!!e.devil_ritual,kind:e.dungeon_run?'dungeon_reward':'adventure_reward',source,profession_materials:!!e.material_reward_plan||e.professions_loot_version===1&&!e.festival_run,material_plan:e.material_reward_plan||null,activity_id:e.dungeon_run||e.quest_run||e.campaign_id||'legacy-unidentified'};
   }
   function rewardReceipt(c,coins,context=null){if(!(coins>0))return;c.reward_sequence=(c.reward_sequence||0)+1;const row={sequence:c.reward_sequence,amount:coins,kind:context?.kind||'adventure_reward',source:context?.source||'unscoped_reward',activity_id:context?.activity_id||'legacy-unidentified',at:new Date(clock()).toISOString()};(c.reward_receipts ||= []).push(row);if(c.reward_receipts.length>20)c.reward_receipts.splice(0,c.reward_receipts.length-20);}
   const mapPosition=(e,pos)=>e.map_version===1?Math.max(-30,Math.min(30,pos)):pos;
   function reward(c,difficulty='normal',xp=1,options=null,context=null) {if(context?.no_rewards)return '';
     if(c.medical?.status==='dead')return c.name+': personagem morto, sem recompensas.';
-    if(context?.xp_percent!=null)xp=experienceValue(c,context.xp_percent*(context.partial ? .5 : 1));
+    if(context?.xp_percent!=null)xp=experienceValue(c,context.xp_percent*(context.partial ? .5 : 1),context.xp_minimum,context.xp_companions);
     const holiday=holidayRewards.receipt(),xpEvent=holidayRewards.activityXp();xp*=xpEvent.multiplier;c.last_activity_xp_event=xpEvent;growth(c); const r=rankOf(c), mult=r>=16?2:r>=11?1.5:r>=6?1.25:r>=1?1.1:1;
     const coins=(options?options.coins:Math.floor((difficulty==='dificil'?50:25)*mult))*holiday.multiplier;c.last_reward_event=holiday; c.coins=(c.coins||0)+coins;c.gold_received=(c.gold_received||0)+coins;rewardReceipt(c,coins,context); c.inventory ||= {};if(!options||options.crystal!==false)c.inventory['Cristal de mana']=(c.inventory['Cristal de mana']||0)+1;c.missions++;
     let text=options?.label?`${c.name}: ${options.label}; +${coins} ouro; +${xp} XP de missão.\n`:options?`${c.name}: resultado de festival registrado; sem ouro ou cristal comum duplicados.\n`:`${c.name}: +${coins} moedas e +1 Cristal de mana.\n`;
@@ -157,16 +161,16 @@ function createRules(D, clock = () => new Date(), random = Math.random) {
   }
   function grantExperience(c,xp){
     if(c.level>=100)return 'Nível máximo 100.';
-    growth(c);let text='';
+    growth(c);xpCurve.convert(c);let text='';
     const previousLevel=c.level;
     c.mission_xp=(c.mission_xp||0)+xp;
-    while(c.level<100&&c.mission_xp>=c.level*3){c.mission_xp-=c.level*3;c.level++;c.max_hp+=25;if(c.hp>0)c.hp+=25;const [damage,mana]=D.MILESTONES[c.level]||[0,0];c.level_damage=(c.level_damage??50)+damage;c.max_mana+=mana;if(c.mana>0)c.mana+=mana;if(D.UPGRADES.includes(c.level))c.upgrade_credits=(c.upgrade_credits||0)+1;text+=`${c.name} avançou ao nível ${c.level}!\n`;if([30,60,90].includes(c.level))text+='Um novo despertar pessoal poderá ser preparado a partir do seu histórico. Consulte /despertar.\n';if(c.magic_version===2&&D.MAGIC_CHOICE_LEVELS.includes(c.level))text+=`Escolha de grimório disponível no NV${c.level}. Use /aprender.\n`;for(const t of (c.magic_version===2?[]:D.TECHNIQUES).filter(t=>t.level===c.level))text+=`Grimório liberou ${t.id} ${spellName(c,t)}! Consulte /tecnica ${t.id}.\n`;}
+    while(c.level<100&&c.mission_xp>=xpNeed(c.level)){c.mission_xp-=xpNeed(c.level);c.level++;c.max_hp+=25;if(c.hp>0)c.hp+=25;const [damage,mana]=D.MILESTONES[c.level]||[0,0];c.level_damage=(c.level_damage??50)+damage;c.max_mana+=mana;if(c.mana>0)c.mana+=mana;if(D.UPGRADES.includes(c.level))c.upgrade_credits=(c.upgrade_credits||0)+1;text+=`${c.name} avançou ao nível ${c.level}!\n`;if([30,60,90].includes(c.level))text+='Um novo despertar pessoal poderá ser preparado a partir do seu histórico. Consulte /despertar.\n';if(c.magic_version===2&&D.MAGIC_CHOICE_LEVELS.includes(c.level))text+=`Escolha de grimório disponível no NV${c.level}. Use /aprender.\n`;for(const t of (c.magic_version===2?[]:D.TECHNIQUES).filter(t=>t.level===c.level))text+=`Grimório liberou ${t.id} ${spellName(c,t)}! Consulte /tecnica ${t.id}.\n`;}
     if(c.level>previousLevel&&c.medical?.status!=='hospitalized'){
       if(c.hp===0){delete c.condition;delete c.defeat_intent;}
       c.hp=battleConditions.maxHp(c);c.mana=c.max_mana;
       text+='HP e mana restaurados ao máximo pela evolução de nível.\n';
     }
-    c.hp=Math.min(c.hp,battleConditions.maxHp(c));if(c.level===100)c.mission_xp=0;return text+`XP de missão: +${xp}; saldo ${c.mission_xp}/${c.level*3}.`;
+    c.hp=Math.min(c.hp,battleConditions.maxHp(c));if(c.level===100)c.mission_xp=0;return text+`XP de missão: +${xp}; `+(c.level===100?'nível máximo alcançado.':`saldo ${c.mission_xp}/${xpNeed(c.level)}.`);
   }
   function train(c,a,scene){a=a.toUpperCase();if(!D.ATTRS.includes(a)||scene.trim().length<40)fail('Use /treinar F descrição com pelo menos 40 caracteres.');if(c.stats[a]>=5)fail('Atributo no limite 5.');const d=day(),used=c.training[d]||0;if(used>=2&&!holidayRewards.unlimitedTraining())fail('Você já realizou os dois treinos de hoje.');c.training={[d]:used+1};c.xp[a]+=holidayRewards.factor();if(c.xp[a]>=D.XP[c.stats[a]]){c.xp[a]-=D.XP[c.stats[a]];c.stats[a]++;if(a==='M'){c.max_mana+=100;c.mana+=100;}}return sheet(c);}
 
@@ -608,7 +612,7 @@ for(w of us)s.chars[w].sessions=(s.chars[w].sessions||0)+1;s.lobby=[];}return `M
     result.state.awakening_encounter=result.state.encounter;result.state.encounter=adventure;result.state.lobby=lobby;delete result.state._awakening_other_encounter;
     return result;
   }
-  const api={canAntimagic,grimoireRng,partyLeader,leadership,rest,restStatus,criticalRaw,criticalState,holidayRewards,mapPosition,rewardReceipt,rewardContext,questXpText,dungeonExperiencePercent,spend,reactionAvailable,spendReaction,resetReaction,dodgeRoll,active,own,attackRoll,npcReact,rollText,saveRoll,ended,step,advance,RuleError,applyDamage:damage,create,sheet,info,reward,grantExperience,train,grimoire,techniqueInfo,useTechnique,createRandom,variantAt,ownMagic,magicEntry,magicCatalog,magicInfo,magic,physical,basicPhysical,basicMagic,stageBenefits,stageManaCost,applyStageMana,stageBenefitText,training,defenses,hitChance,usesDice,encounter,rollInitiative,begin,board,act,move,endTurn,react,current,career,ensure,split,questStarAward,dungeonStarAward,participation,questStart,partyText,questFinish,preview,progression,rawCommand,handle,changes,day};
+  const api={xpNeed,experienceValue,canAntimagic,grimoireRng,partyLeader,leadership,rest,restStatus,criticalRaw,criticalState,holidayRewards,mapPosition,rewardReceipt,rewardContext,questXpText,dungeonExperiencePercent,spend,reactionAvailable,spendReaction,resetReaction,dodgeRoll,active,own,attackRoll,npcReact,rollText,saveRoll,ended,step,advance,RuleError,applyDamage:damage,create,sheet,info,reward,grantExperience,train,grimoire,techniqueInfo,useTechnique,createRandom,variantAt,ownMagic,magicEntry,magicCatalog,magicInfo,magic,physical,basicPhysical,basicMagic,stageBenefits,stageManaCost,applyStageMana,stageBenefitText,training,defenses,hitChance,usesDice,encounter,rollInitiative,begin,board,act,move,endTurn,react,current,career,ensure,split,questStarAward,dungeonStarAward,participation,questStart,partyText,questFinish,preview,progression,rawCommand,handle,changes,day};
   const battleConditions=(typeof createBattleConditions==='function'?createBattleConditions:require('./battle-conditions').createBattleConditions)(api,D,clock,random);api.battleConditions=battleConditions;
   const conditions=(typeof createMagicConditions==='function'?createMagicConditions:require('./magic-conditions').createMagicConditions)(api,random,D);api.conditions=conditions;
   const devils=(typeof createDevilContracts==='function'?createDevilContracts:require('./devil-contracts').createDevilContracts)(api,D,clock,random);api.devils=devils;
@@ -697,7 +701,7 @@ for(w of us)s.chars[w].sessions=(s.chars[w].sessions||0)+1;s.lobby=[];}return `M
   }
   const ceremonies=(typeof createCeremonies==='function'?createCeremonies:require('./ceremonies').createCeremonies)();
   const promotionHandle=api.handle;
-  api.handle=(state,u,g,text,cfg,...args)=>ceremonies.appointments(state,applyAutomaticPromotions(state,promotionHandle(state,u,g,text,cfg,...args),cfg,u),cfg,args[1]?.ceremony,clock());
+  api.handle=(input,u,g,text,cfg,...args)=>{const state=xpCurve.migrate(input);return ceremonies.appointments(state,applyAutomaticPromotions(state,promotionHandle(state,u,g,text,cfg,...args),cfg,u),cfg,args[1]?.ceremony,clock());};
   for(const method of ['handleMedicalSystem','handleSystem','handleFestivalSystem','handleTurnClock','handlePayrollSystem']){
     const original=api[method];
     api[method]=(state,cfg,...args)=>applyAutomaticPromotions(state,original(state,cfg,...args),cfg);

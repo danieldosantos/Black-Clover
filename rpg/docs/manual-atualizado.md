@@ -20,7 +20,7 @@ Este manual descreve as adaptações executáveis da campanha pelo WhatsApp. A I
 | Técnicas | 91 técnicas especializadas; aparência e nome personalizados sem alterar seus custos. |
 | Combate | Iniciativa, ação principal, movimento, reações, condições e poções como ação bônus em Aventuras e Masmorras. |
 | Jornadas | Quests, exploração de masmorras, objetivos de missão, Arena e despertares pessoais. |
-| Mundo | 46 perfis de criaturas e 87 personagens oficiais com disponibilidade registrada. |
+| Mundo | 251 perfis de criaturas e 87 personagens oficiais com disponibilidade registrada. |
 | Reino | Nove esquadrões, festivais, relações, casamento, comércio e economia auditável. |
 | Mestre | Painel Clover, continuidade, filas de entrega, consumo de IA, memória e auditoria. |
 
@@ -1903,7 +1903,7 @@ Uma exclusão administrativa pode remover o personagem e permitir uma nova cria�
 Nível, patente, cargo e estágio têm requisitos distintos.
 
 ## Experiência e nível
-O personagem evolui do nível 1 ao 100. O próximo nível exige **nível atual × 3 XP de missão**. O custo é descontado e o excedente permanece. Encontro livre rende 1 XP; o contrato informa seu próprio XP, com base no maior valor entre 1 e a metade inteira do nível mínimo da missão. Não há XP retroativo sem registro.
+O personagem evolui do nível 1 ao 100, e cada nível exige mais XP que o anterior: 40 XP no nível 1, 270 no 20, 830 no 50, 3.525 no 80 e 6.600 no 99. O custo é descontado e o excedente permanece. Cada missão paga um XP fixo, conforme o nível mínimo dela: a difícil vale 50 + 5 × nível mínimo, a normal 70% disso e a repetível 60%. Missões muito abaixo do seu nível rendem menos: 60% de 11 a 20 níveis de diferença, 30% de 21 a 30 e 10% acima disso. Em grupo, cada companheiro que terminar a missão soma 5%, até 20%. Encontros livres, eventos e masmorras acompanham o nível do personagem. Vitória parcial paga metade. Não há XP retroativo sem registro.
 
 Cada nível concede **+25 HP máximo**. Do nível 1 ao 100, o HP base passa de 750 a 3.225. Ao subir de nível, HP e mana são recuperados até seus máximos atuais. A morte permanece definitiva e personagens internados recuperam os recursos na alta clínica.
 
@@ -2034,7 +2034,7 @@ Envie apenas o treino que escolheu, respeitando o total de dois por dia. Os exem
 
 Use **`/perfil`** ou **`/nivel`**: a seção de atributos mostra o valor atual, o XP de treino, o custo e quanto falta para o próximo ponto. `/ficha` também mostra o XP de cada atributo. `/atributos` explica as funções gerais.
 
-Não confunda XP de treino com XP de missão. Uma ficha pode ter XP de missão 1/3 para o próximo nível e, ao mesmo tempo, Poder 1 com treino 4/5 para o próximo ponto de Poder.
+Não confunda XP de treino com XP de missão. Uma ficha pode ter XP de missão 10/40 para o próximo nível e, ao mesmo tempo, Poder 1 com treino 4/5 para o próximo ponto de Poder.
 
 ### Quando não posso treinar?
 
@@ -7681,13 +7681,20 @@ Cristais e tesouros anteriores da campanha continuam no inventário. Sem uma reg
 Perfis, ameaças, respostas e exemplos calculados.
 
 ## Bestiário dos encontros
-O catálogo reúne 46 perfis adaptados, incluindo um construto exclusivo das demonstrações de festival. `/bestiario` lista; `/criatura B01` mostra habitat, faixa de nível, comportamento e habilidade. Consulte em Fichas, Aventuras ou Masmorras. Não são estatísticas oficiais da obra. Entidades únicas, espíritos contratáveis, Majin e demônios supremos ficam fora do sorteio.
+O catálogo reúne 251 perfis adaptados, incluindo um construto exclusivo das demonstrações de festival. `/bestiario` resume e filtra; `/criatura B01` mostra habitat, faixa de nível, comportamento e habilidade. Consulte em Fichas, Aventuras ou Masmorras. Não são estatísticas oficiais da obra. Entidades únicas, espíritos contratáveis, Majin e demônios supremos ficam fora do sorteio.
 
 Novos encontros selecionam pela faixa permitida ao integrante de menor nível, pelo habitat e pela categoria exigida pelo objetivo da quest. Saqueadores usam humanos, construtos usam construtos e feras de mana usam bestas mágicas. Sem opção local, usam outra criatura elegível da categoria exigida. HP e dano consideram o grupo, suas defesas e chances de acerto. A base de planejamento continua quatro rodadas normais ou seis difíceis, sem garantia de vitória ou duração. Diferenças grandes de nível exigem cautela. O plano fica registrado; não se aumenta o HP porque o grupo está vencendo.
 
 Animais sem magia têm mana zero e continuam atacando fisicamente. Humanos e criaturas mágicas usam as mesmas defesas, Vigor, reações e custos do combate. Guarda é escolhida quando a criatura está ferida e sob ameaça, sem uma finalização imediata ao alcance. Consome uma ação e reduz à metade a perda de HP até o próximo turno próprio, com recarga de quatro rodadas. A seleção combina alcance, chance de acerto, Vigor/proteções e dano esperado. Caçadores valorizam alvos isolados; conjuradores mantêm distância quando podem lançar e se aproximam para ataque físico quando falta mana. Golpes preparados são evitados quando um ataque comum é mais eficiente ou pode finalizar o alvo. Av ofensivo é poupado quando a aceleração não impediria uma reação disponível.
 
 Investida e descarga consomem uma ação de preparação com alvo anunciado. No próximo turno próprio, fazem um ataque de 150% do dano; sair do alcance pode evitar a execução. Não há ataque extra; recarga de quatro rodadas após executar. No nível 3 de masmorra, o guardião do núcleo muda para golpes preparados quando chega à metade do HP, sem cura ou ações extras. Os fatores de elite continuam HP ×1,4 e dano ×1,2.
+
+### Criaturas novas: mortos-vivos, dragões e plantas
+Cento e noventa criaturas (B63 a B252) ampliam os encontros, todas inspiradas no bestiário de D&D. Missões de ameaça desconhecida também podem revelar mortos-vivos, plantas hostis, dragões e serpes. Doze chefes aparecem somente em masmorras de nível 3: Tartaruga-Dragão, Esfinge do Valor, Kraken das Profundezas, Senhor do Fosso Infernal, Arauto do Sol, Tarrasca e os dragões anciões Vermelho, Branco, Negro, Verde, Azul e Dourado. São desafios, para grupos a partir do NV85. Mortos-vivos são imunes a envenenado, sangrando, inconsciente, enfeitiçado e amedrontado. Voo, veneno, petrificação e regeneração não fazem parte dessas fichas. Encontros já iniciados não mudam.
+
+Consulta: `/bestiario` mostra o resumo; `/bestiario 40` lista as criaturas do nível 40; `/bestiario dragoes` filtra por categoria; acrescente o número da página, como `/bestiario 40 2`. `/criatura` aceita o código ou parte do nome, como `/criatura tarrasca`.
+
+Créditos: nomes e histórias foram adaptados para a campanha. This work includes material from the System Reference Document 5.2 ("SRD 5.2") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
 ## Pressão e adaptação dos inimigos
 
