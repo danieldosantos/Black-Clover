@@ -10,10 +10,10 @@ O bestiário já tinha oito perfis inferiores/intermediários em faixas NV41–1
 
 | Escalão | Nível mínimo do personagem | Caçada garantida | Grupo da caçada | Preço da invocação |
 |---|---:|---|---:|---:|
-| Inferior | 25 | Q23 | 1–8 | 250 ouros + 100 mana |
-| Intermediário | 50 | Q24 | 2–8 | 500 ouros + 100 mana |
-| Superior | 75 | Q25 | 3–8 | 1.000 ouros + 100 mana |
-| Supremo | 100 | Q26 | 4–8; patente Grande Cavaleiro | 2.000 ouros + 100 mana |
+| Inferior | 25 | Q23 | Livre | 250 ouros + 100 mana |
+| Intermediário | 50 | Q24 | Livre | 500 ouros + 100 mana |
+| Superior | 75 | Q25 | Livre | 1.000 ouros + 100 mana |
+| Supremo | 100 | Q26 | Livre; patente Grande Cavaleiro | 2.000 ouros + 100 mana |
 
 Consulte `/quest Q23` até `/quest Q26` em Aventuras. Essas caçadas usam a fila normal: `/selecionar ID`, `/entrar EXPEDIÇÃO` e início administrativo. Cada vitória com participação elegível concede **uma relíquia vinculada**, de uma das duas linhagens do escalão. As caçadas renovam suas edições, mantendo o tema demoníaco; não têm limite diário de participação.
 

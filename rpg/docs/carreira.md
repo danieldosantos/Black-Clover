@@ -5,7 +5,7 @@ Regras locais da campanha. Referências de ambientação: [Cavaleiros Mágicos](
 ## Três trilhas independentes
 
 - Nível 1–100: adquirido com XP de vitórias.
-- Patente: mérito pessoal, nível mínimo e prova de missão validada. Não sobe automaticamente com o nível.
+- Patente: méritos pessoais, nível mínimo e esquadrão aprovado. Sobe sozinha quando os três são cumpridos.
 - Estágio mágico 9–0: avaliação por domínio demonstrado. Arcano é uma classificação independente, não estágio acima de zero.
 
 ## Níveis e benefícios
@@ -50,7 +50,7 @@ Os marcos NV10,20,30,60,99 concedem um crédito de aprimoramento cada. `/aprimor
 | Cavaleiro Sênior — 1ª classe | 65 | 550 |
 | Grande Cavaleiro Mágico | 71 | 700 |
 
-Méritos são um requisito acumulado, não são gastos na promoção. O jogador precisa estar em esquadrão aprovado. A promoção avança uma classe por vez. O administrador valida uma missão concluída sem fuga por aquele personagem, com nível mínimo do contrato pelo menos igual à metade inteira do nível exigido para a patente (mínimo 1). A missão não pode ter sido usada em outra promoção. Depois da validação, o próprio jogador usa `/promover`.
+Méritos são um requisito acumulado, não são gastos na promoção. O jogador precisa estar em esquadrão aprovado. A promoção é automática ao cumprir nível, méritos e esquadrão, sem prova de missão; `/promover` mostra o que falta. As provas continuam necessárias para estágio mágico, saga e cargos.
 
 Os IDs de até cinco vitórias recentes aparecem em `/carreira`. Apenas missões concluídas após esta atualização registram explicitamente os participantes elegíveis para as novas provas; não inferimos esse dado de missões antigas.
 
@@ -58,7 +58,6 @@ Pagamento de vitórias: aprendiz recebe o valor base; Júnior recebe +10%; Inter
 
 ```text
 /carreira
-/validar-prova Nome do personagem | ID_DA_VITORIA
 /promover
 ```
 

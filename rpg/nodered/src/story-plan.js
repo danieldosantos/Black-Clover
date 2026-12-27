@@ -8,12 +8,18 @@ function validateNpcProposal(x){
  if(/\b(rei mago|capitao|vice-capitao|administrador|admin|imperador|recompensa|bonus|invulneravel|onipotente|concede|moedas|ouro|diamante|nivel|hp|mana infinita)\b/.test(all)||/\d/.test(all))return null;
  return Object.fromEntries(Object.entries(x).map(([k,v])=>[k,v.trim()]));
 }
+// Aproveita o que a IA acertou e devolve só campos conhecidos; o SQL completa evidências e o rival reserva.
 function validateAwakeningProposal(x,context){
- const g=context.awakening_generation;if(!g||!x||typeof x!=='object'||Array.isArray(x)||Object.keys(x).sort().join(',')!=='evidence_ids,kind,personality,premise,title'||!['protection','investigation','escort'].includes(x.kind))return null;
- for(const k of ['title','premise','personality'])if(typeof x[k]!=='string'||x[k].trim().length<10||x[k].length>(k==='title'?100:800)||/[\p{C}\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}<>]/u.test(x[k]))return null;
- if(!Array.isArray(x.evidence_ids)||x.evidence_ids.length<3||x.evidence_ids.length>6||new Set(x.evidence_ids).size!==x.evidence_ids.length)return null;
- const evidence=x.evidence_ids.map(id=>(g.evidence||[]).find(e=>e.id===id));if(evidence.some(e=>!e)||new Set(evidence.map(e=>e.session)).size<3||evidence.filter(e=>e.kind==='mechanical').length<2||!evidence.some(e=>e.kind==='player_intent'))return null;
- if(g.after&&!evidence.some(e=>Date.parse(e.at)>Date.parse(g.after)))return null;return x;
+ const g=context.awakening_generation;if(!g||!x||typeof x!=='object'||Array.isArray(x))return null;
+ const clean=(v,min,max)=>{if(typeof v!=='string')return null;const s=v.replace(/\s+/g,' ').trim();return s.length<min||s.length>max||/[\p{C}\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}<>]/u.test(s)?null:s;};
+ const out={title:clean(x.title,10,100),premise:clean(x.premise,10,800),personality:clean(x.personality,10,800)};if(Object.values(out).some(v=>!v))return null;
+ const known=new Set((g.evidence||[]).map(e=>e.id));out.evidence_ids=[...new Set(Array.isArray(x.evidence_ids)?x.evidence_ids:[])].filter(id=>known.has(id)).slice(0,6);if(!out.evidence_ids.length)return null;
+ const r=x.rival,rival=r&&typeof r==='object'&&!Array.isArray(r)?{name:clean(r.name,3,40),motive:clean(r.motive,10,240),entrance:clean(r.entrance,5,180),final:clean(r.final,5,180)}:null;
+ const plain=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ // Falas e nomes não prometem recompensas nem usam números, comandos ou nomes da obra.
+ const banned=/\b(rei mago|capitao|administrador|admin|recompensa|bonus|xp|hp|moedas|ouro|asta|yuno|yami|noelle|julius|fuegoleon|mereoleona|leopold|lucius|zagred|nacht|luck|vanessa|finral|magna|secre)\b/;
+ const good=rival&&Object.values(rival).every(Boolean)&&!/[\d|/*_]/.test(Object.values(rival).join(' '))&&!banned.test(plain(Object.values(rival).join(' ')))&&plain(rival.name)!==plain(String(g.name||''));
+ out.rival=good?rival:null;return out;
 }
 function parseStoryPlan(text,ctx){
  if(typeof text!=='string'||text.length>20000)return null;let x;try{x=JSON.parse(text.replace(/^```(?:json)?\s*/,'').replace(/\s*```$/,''));}catch{return null;}

@@ -847,7 +847,7 @@ Punições, sessões pausadas, treino, internação, concentração e requisitos
 | Mercado do Reino | Compra e revenda de uma unidade por confirmação, inventário, profissões, trabalhos e propostas de item por ouro. |
 | Igreja | Relações, casamento, pedidos e respostas elegíveis, preservando consentimento e cobrança no aceite. |
 | Arena | Desafios, respostas, consultas, ranking e escolhas do duelo não letal. |
-| Despertar | Consulta, início de missão disponível e escolhas dos objetivos pessoais. |
+| Despertar | Consulta, início da batalha disponível, ações da vez e próxima fase. |
 
 Quando um cadastro ou treino precisar de texto, a lista pede a informação na próxima mensagem. Nas perguntas de texto ou posição, escreva **voltar** para retornar; uma posição 0 continua sendo um destino válido. Também pode usar `/responder texto`. Não é preciso montar o comando inteiro. Criação e escolhas permanentes pedem confirmação; sorteios de criação acontecem somente após confirmar.
 
@@ -2130,7 +2130,7 @@ O próximo uso pessoal fica disponível na rodada de uso +4; o alvo fica protegi
 
 Missões próprias com evidência e validação.
 
-O despertar transforma a trajetória do personagem em uma missão exclusiva. Há três etapas, liberadas nos níveis **30, 60 e 90**, nessa ordem. Chegar ao nível permite a análise: o bônus só é recebido depois de vencer a missão pessoal e escolher a recompensa.
+O despertar transforma a trajetória do personagem em uma batalha exclusiva. Há três etapas, liberadas nos níveis **30, 60 e 90**, nessa ordem. Chegar ao nível permite a análise: o bônus só é recebido depois de vencer a missão pessoal e escolher a recompensa.
 
 ## O que os agentes analisam
 
@@ -2142,9 +2142,9 @@ Nos níveis 60 e 90, é necessário haver também um novo registro elegível pos
 
 ## Geração automática
 
-A cada minuto, o fluxo procura personagens com nível suficiente para a próxima etapa. O agente recebe um recorte de até 60 registros próprios, com ações, cenas e a história da ficha. Ele propõe título, premissa, interpretação da personalidade e modalidade da missão, citando de três a seis evidências de pelo menos três execuções.
+A cada minuto, o fluxo procura personagens com nível suficiente para a próxima etapa. O agente recebe um recorte de até 18 registros próprios, com ações, cenas e a história da ficha. Ele propõe título, premissa, interpretação da personalidade e um rival, citando evidências do próprio personagem.
 
-A proposta passa por validação. O agente não define dano, HP, ouro, XP, patentes, folhas do grimório ou contratos. A missão usa uma modalidade já implementada — proteção, investigação ou resgate/escolta — com regras e limites definidos pelo sistema. A narrativa é pessoal; a resolução usa comandos de objetivos, não poderes criados por texto livre.
+A proposta passa por validação. A IA escreve só a história: situação, rival, motivo e falas. Criaturas, HP, dano e recompensa são definidos pelo sistema. Se duas respostas do dia forem inválidas, o personagem recebe uma batalha padrão para não ficar parado.
 
 Quando aprovada, aparece um aviso em **Clover - Desperta** com o nome do personagem e a missão disponível. Se faltar histórico, API ou proposta válida, a etapa aguarda. Há no máximo duas tentativas de geração por etapa/dia e duas novas gerações por ciclo do fluxo; uma falha aguarda pelo menos uma hora antes de tentar novamente. As APIs configuradas e a alternativa local liberada seguem a prioridade existente.
 
@@ -2153,10 +2153,20 @@ Quando aprovada, aparece um aviso em **Clover - Desperta** com o nome do persona
 1. Em **Clover - Desperta** (ou, para consulta, **Fichas e Esquadrões**), use `/despertar` para ver as três etapas.
 2. Use `/despertar missao` para consultar título, objetivo, interpretação narrativa e referências da próxima missão.
 3. Quando estiver livre e tiver esquadrão aprovado, vá a **Clover - Desperta** e envie `/iniciar-despertar`.
-4. Participe individualmente. Use `/objetivo` para ver a rodada, sua vez, os requisitos de vitória e os comandos disponíveis. `/cena texto` serve para encenar.
-5. Após sucesso completo, permaneça em **Clover - Desperta** e escolha `/despertar refinamento`, `/despertar vitalidade` ou `/despertar mana`.
+4. Lute sozinho com os comandos normais de combate: `/usar`, `/acao`, `/mover`, `/reagir` e `/fim`. O `/menu` mostra o que cabe na sua vez. Depois de vencer uma fase, use `/avancar`. `/cena texto` serve para falar com o rival.
+5. Após vencer a última fase, permaneça em **Clover - Desperta** e escolha `/despertar refinamento`, `/despertar vitalidade` ou `/despertar mana`.
 
-A missão usa uma sessão própria em **Clover - Desperta**, independente de Aventuras e Masmorras. Há uma missão pessoal por vez nesse grupo; os demais aguardam. Aventuras de outros jogadores continuam normalmente, mas o dono do despertar não pode participar de outra atividade ao mesmo tempo. Outros jogadores não entram na missão exclusiva. Treino, enfermaria e atividades simultâneas continuam bloqueando a entrada. Não há cota diária de tentativas da missão aprovada. Fracasso ou sucesso parcial não concedem o despertar; é possível tentar novamente quando o personagem estiver apto e o canal estiver disponível.
+A missão usa uma sessão própria em **Clover - Desperta**, independente de Aventuras e Masmorras. Há uma missão pessoal por vez nesse grupo; os demais aguardam. Aventuras de outros jogadores continuam normalmente, mas o dono do despertar não pode participar de outra atividade ao mesmo tempo. Outros jogadores não entram na missão exclusiva. Treino, enfermaria e atividades simultâneas continuam bloqueando a entrada. Não há cota diária de tentativas da missão aprovada. A derrota não concede o despertar, mas também não mata nem interna: HP e mana voltam ao valor do início. Você pode tentar de novo, e cada derrota na mesma etapa deixa os inimigos 10% menos resistentes, até o limite de 40%.
+
+### As fases
+
+| Fase | Etapas | O que acontece |
+| --- | --- | --- |
+| Provação | 30, 60 e 90 | Duas criaturas atacam primeiro. |
+| Rival | 30, 60 e 90 | Duelo contra o rival. A partir do NV60, ele ataca pela sua defesa mais fraca sempre que possível. |
+| Despertar | 60 e 90 | O rival volta mais forte; no NV90, na forma de um chefe do bestiário. Antes dela, você recupera até 35% do HP e da mana. |
+
+Depois da vitória, `/despertar poupar` ou `/despertar finalizar` registra o desfecho da história. É opcional e não muda o bônus.
 
 ## Recompensas
 
@@ -2176,9 +2186,9 @@ A missão pessoal não distribui XP, ouro, itens, fama, méritos ou estrelas ext
 
 ## Exemplo
 
-Akira chega ao nível 30 depois de proteger aldeões em duas quests e declarar, numa masmorra concluída, que não abandonaria companheiros. Os registros fundamentam a hipótese de que seu ideal de proteção supera seu medo de fracassar. O agente cria **As brasas que protegem a aldeia**, uma missão de proteção que confronta esse compromisso com uma situação nova.
+Akira chega ao nível 30 depois de proteger aldeões em duas quests e declarar, numa masmorra concluída, que não abandonaria companheiros. Os registros fundamentam a hipótese de que seu ideal de proteção supera seu medo de fracassar. O agente cria **As brasas que protegem a aldeia**, uma batalha contra um rival que perdeu a família num ataque que Akira não conseguiu impedir.
 
-A IA não declara que Akira já venceu nem altera sua personalidade. O jogador interpreta a reação e resolve os objetivos. Depois da vitória, pode escolher Vitalidade +100. No nível 60, novas experiências após essa conquista fundamentarão a etapa seguinte.
+A IA não declara que Akira já venceu nem altera sua personalidade. O jogador interpreta a reação e vence a luta. Depois da vitória, pode escolher Vitalidade +100. No nível 60, novas experiências após essa conquista fundamentarão a etapa seguinte.
 
 ## Painel e compatibilidade
 
@@ -2810,7 +2820,7 @@ Portais e inscrição com `/start`. Novas masmorras têm três salas: onda, segu
 Relações e casamento: `/relacao Nome`, `/casamento`, `/casar Nome | ouro` ou `diamante`. O destinatário aceita com `/aceitar-casamento ID`. Exige 500 pontos e pagamento conforme a aliança.
 
 ## Clover - Desperta
-Missões pessoais de despertar NV30, NV60 e NV90, em sessão própria: uma missão individual por vez. `/despertar` consulta as etapas, `/despertar missao` apresenta a missão e `/iniciar-despertar` começa quando você estiver livre. Use `/objetivo` ou `/status` para ver a rodada e as ações; `/cena texto` registra interpretação. Após vitória completa, escolha `/despertar refinamento`, `/despertar vitalidade` ou `/despertar mana`, exclusivamente neste grupo. As consultas de `/despertar` também funcionam em Fichas. Aventuras de outros jogadores continuam; o dono não participa de outra atividade simultânea.
+Batalhas pessoais de despertar NV30, NV60 e NV90, em sessão própria: uma por vez. `/despertar` consulta as etapas, `/despertar missao` apresenta a missão e o rival, e `/iniciar-despertar` começa quando você estiver livre. Lute com os comandos normais de combate ou pelo `/menu`; use `/avancar` entre as fases. A derrota não mata nem interna. Após a vitória, escolha neste grupo refinamento, vitalidade ou mana. Aventuras de outros jogadores continuam normalmente.
 
 ## Arena de Duelos
 PvP consentido, com ficha e recursos reais. `/desafiar Nome` gera um ID; o adversário usa `/aceitar-duelo ID` ou `/recusar-duelo ID` em cinco minutos. `/cancelar-duelo ID` cancela o pedido do desafiante.

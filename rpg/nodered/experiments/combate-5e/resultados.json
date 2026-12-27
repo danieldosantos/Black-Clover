@@ -1,0 +1,4650 @@
+{
+ "amostras_gerais": 100,
+ "amostras_novos": 60,
+ "hashes": {
+  "rules.js": "c7756fb34cd018221e1901ef2dee6796a7b47265ffc37419a9456c444eb53417",
+  "bestiary.js": "24656a3e8069233682ef0efc7b0f8eec70962a7a5473093668577177b3a2496e",
+  "battle-conditions.js": "5f188d328305e3d35a0ac2561543c2af14ea78aac493f9dd3eba1bbc0ceff2ca",
+  "catalog.json": "6fa47f93460eb288753fe4064b94a45981cfad074933f78dbea1196b6b96d939"
+ },
+ "perfis": "f2230a4b604b88575f1970860b64ee96bec3ce12c84c5b93a8bce510f8cef26c",
+ "linhas": [
+  {
+   "grupo": "geral",
+   "nome": "NV1 x1 destruicao",
+   "niveis": [
+    1
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 97,
+    "presos": 0,
+    "rodadas": 6.3,
+    "quedas": 3,
+    "mortes": 0,
+    "hp_final": 74.4,
+    "mana_final": 43.4,
+    "acerto_jogador": 43.9,
+    "acerto_inimigo": 39.7,
+    "golpe_pct_hp": 18.3,
+    "inimigo_hp": 705,
+    "inimigo_dano": 139,
+    "erros": {}
+   },
+   "atual": {
+    "vitoria": 96,
+    "presos": 0,
+    "rodadas": 8.5,
+    "quedas": 4,
+    "mortes": 0,
+    "hp_final": 67.8,
+    "mana_final": 40.5,
+    "acerto_jogador": 32.6,
+    "acerto_inimigo": 29.8,
+    "golpe_pct_hp": 15.7,
+    "inimigo_hp": 720,
+    "inimigo_dano": 205,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV1 x1 fisico",
+   "niveis": [
+    1
+   ],
+   "perfil": "fisico",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 99,
+    "presos": 0,
+    "rodadas": 7.9,
+    "quedas": 1,
+    "mortes": 0,
+    "hp_final": 64.2,
+    "mana_final": 99.3,
+    "acerto_jogador": 42,
+    "acerto_inimigo": 31,
+    "golpe_pct_hp": 19,
+    "inimigo_hp": 718,
+    "inimigo_dano": 140,
+    "erros": {}
+   },
+   "atual": {
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 8.3,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 70.8,
+    "mana_final": 100,
+    "acerto_jogador": 35.2,
+    "acerto_inimigo": 29.1,
+    "golpe_pct_hp": 15.2,
+    "inimigo_hp": 600,
+    "inimigo_dano": 305,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV1 x1 destruicao",
+   "niveis": [
+    1
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 78,
+    "presos": 0,
+    "rodadas": 8,
+    "quedas": 22,
+    "mortes": 0,
+    "hp_final": 50.3,
+    "mana_final": 32.1,
+    "acerto_jogador": 42,
+    "acerto_inimigo": 38.2,
+    "golpe_pct_hp": 23.2,
+    "inimigo_hp": 929,
+    "inimigo_dano": 177,
+    "erros": {}
+   },
+   "atual": {
+    "vitoria": 90,
+    "presos": 0,
+    "rodadas": 13.4,
+    "quedas": 10,
+    "mortes": 0,
+    "hp_final": 54.2,
+    "mana_final": 16.7,
+    "acerto_jogador": 31.6,
+    "acerto_inimigo": 30.3,
+    "golpe_pct_hp": 13.2,
+    "inimigo_hp": 1014,
+    "inimigo_dano": 273,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV1 x1 fisico",
+   "niveis": [
+    1
+   ],
+   "perfil": "fisico",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 87,
+    "presos": 0,
+    "rodadas": 8.4,
+    "quedas": 13,
+    "mortes": 0,
+    "hp_final": 45.5,
+    "mana_final": 99.9,
+    "acerto_jogador": 43.9,
+    "acerto_inimigo": 35.8,
+    "golpe_pct_hp": 22.9,
+    "inimigo_hp": 865,
+    "inimigo_dano": 184,
+    "erros": {}
+   },
+   "atual": {
+    "vitoria": 93,
+    "presos": 0,
+    "rodadas": 12.3,
+    "quedas": 7,
+    "mortes": 0,
+    "hp_final": 54.7,
+    "mana_final": 100,
+    "acerto_jogador": 30.7,
+    "acerto_inimigo": 30.8,
+    "golpe_pct_hp": 13.9,
+    "inimigo_hp": 825,
+    "inimigo_dano": 373,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV1 x4 misto",
+   "niveis": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 6.4,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 74.4,
+    "mana_final": 55.4,
+    "acerto_jogador": 49.9,
+    "acerto_inimigo": 45.2,
+    "golpe_pct_hp": 18.1,
+    "inimigo_hp": 683,
+    "inimigo_dano": 136,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 30
+    }
+   },
+   "atual": {
+    "vitoria": 94,
+    "presos": 0,
+    "rodadas": 8.8,
+    "quedas": 11.3,
+    "mortes": 0,
+    "hp_final": 51,
+    "mana_final": 44.2,
+    "acerto_jogador": 43.5,
+    "acerto_inimigo": 34,
+    "golpe_pct_hp": 27.6,
+    "inimigo_hp": 794,
+    "inimigo_dano": 209,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 207
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV1 x4 misto",
+   "niveis": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 98,
+    "presos": 0,
+    "rodadas": 8.1,
+    "quedas": 4.3,
+    "mortes": 0,
+    "hp_final": 58.8,
+    "mana_final": 43.9,
+    "acerto_jogador": 51.4,
+    "acerto_inimigo": 42.4,
+    "golpe_pct_hp": 23.6,
+    "inimigo_hp": 891,
+    "inimigo_dano": 177,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 85,
+     "Movimento máximo 8 m de orçamento dentro de -30 a 30 m; lent": 2
+    }
+   },
+   "atual": {
+    "vitoria": 83,
+    "presos": 0,
+    "rodadas": 12.8,
+    "quedas": 27.3,
+    "mortes": 0,
+    "hp_final": 36.2,
+    "mana_final": 33.7,
+    "acerto_jogador": 41.9,
+    "acerto_inimigo": 31.7,
+    "golpe_pct_hp": 23.8,
+    "inimigo_hp": 1134,
+    "inimigo_dano": 278,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 108
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV1 x8 misto",
+   "niveis": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 6,
+    "quedas": 1,
+    "mortes": 0,
+    "hp_final": 75,
+    "mana_final": 58.9,
+    "acerto_jogador": 52,
+    "acerto_inimigo": 46.4,
+    "golpe_pct_hp": 18.4,
+    "inimigo_hp": 686,
+    "inimigo_dano": 137,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 35,
+     "Movimento máximo 8 m de orçamento dentro de -30 a 30 m; lent": 2
+    }
+   },
+   "atual": {
+    "vitoria": 99,
+    "presos": 0,
+    "rodadas": 9.2,
+    "quedas": 10.5,
+    "mortes": 0,
+    "hp_final": 46.9,
+    "mana_final": 44.3,
+    "acerto_jogador": 45.8,
+    "acerto_inimigo": 32.2,
+    "golpe_pct_hp": 27.2,
+    "inimigo_hp": 863,
+    "inimigo_dano": 208,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 304
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV1 x8 misto",
+   "niveis": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 7.7,
+    "quedas": 3.3,
+    "mortes": 0,
+    "hp_final": 58,
+    "mana_final": 45.4,
+    "acerto_jogador": 53.3,
+    "acerto_inimigo": 44.1,
+    "golpe_pct_hp": 23.6,
+    "inimigo_hp": 915,
+    "inimigo_dano": 178,
+    "erros": {
+     "Movimento máximo 8 m de orçamento dentro de -30 a 30 m; lent": 2,
+     "Limite compartilhado de recuperação desta expedição atingido": 141,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 9
+    }
+   },
+   "atual": {
+    "vitoria": 96,
+    "presos": 0,
+    "rodadas": 12.5,
+    "quedas": 18.1,
+    "mortes": 0,
+    "hp_final": 39.5,
+    "mana_final": 33.3,
+    "acerto_jogador": 44.3,
+    "acerto_inimigo": 32.2,
+    "golpe_pct_hp": 22.6,
+    "inimigo_hp": 1173,
+    "inimigo_dano": 277,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 150,
+     "Movimento máximo 8 m de orçamento dentro de -30 a 30 m; lent": 2
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV20 x1 destruicao",
+   "niveis": [
+    20
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 97,
+    "presos": 0,
+    "rodadas": 5.5,
+    "quedas": 3,
+    "mortes": 0,
+    "hp_final": 69.4,
+    "mana_final": 52.4,
+    "acerto_jogador": 59.4,
+    "acerto_inimigo": 59.4,
+    "golpe_pct_hp": 22.5,
+    "inimigo_hp": 2536,
+    "inimigo_dano": 340,
+    "erros": {}
+   },
+   "atual": {
+    "vitoria": 79,
+    "presos": 0,
+    "rodadas": 10.8,
+    "quedas": 21,
+    "mortes": 0,
+    "hp_final": 52.9,
+    "mana_final": 50.4,
+    "acerto_jogador": 59.8,
+    "acerto_inimigo": 32.8,
+    "golpe_pct_hp": 20.1,
+    "inimigo_hp": 2071,
+    "inimigo_dano": 335,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV20 x1 fisico",
+   "niveis": [
+    20
+   ],
+   "perfil": "fisico",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 97,
+    "presos": 0,
+    "rodadas": 6.3,
+    "quedas": 3,
+    "mortes": 0,
+    "hp_final": 64.4,
+    "mana_final": 100,
+    "acerto_jogador": 59.7,
+    "acerto_inimigo": 31.9,
+    "golpe_pct_hp": 23.9,
+    "inimigo_hp": 2539,
+    "inimigo_dano": 336,
+    "erros": {}
+   },
+   "atual": {
+    "vitoria": 89,
+    "presos": 0,
+    "rodadas": 8.1,
+    "quedas": 11,
+    "mortes": 0,
+    "hp_final": 55.8,
+    "mana_final": 100,
+    "acerto_jogador": 35.4,
+    "acerto_inimigo": 31.7,
+    "golpe_pct_hp": 20.6,
+    "inimigo_hp": 1800,
+    "inimigo_dano": 635,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV20 x1 destruicao",
+   "niveis": [
+    20
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 78,
+    "presos": 0,
+    "rodadas": 6.5,
+    "quedas": 22,
+    "mortes": 0,
+    "hp_final": 46.1,
+    "mana_final": 44.5,
+    "acerto_jogador": 59.7,
+    "acerto_inimigo": 55.5,
+    "golpe_pct_hp": 19.7,
+    "inimigo_hp": 3275,
+    "inimigo_dano": 446,
+    "erros": {}
+   },
+   "atual": {
+    "vitoria": 63,
+    "presos": 0,
+    "rodadas": 7.9,
+    "quedas": 37,
+    "mortes": 0,
+    "hp_final": 37.6,
+    "mana_final": 46.7,
+    "acerto_jogador": 53.9,
+    "acerto_inimigo": 32.3,
+    "golpe_pct_hp": 28.9,
+    "inimigo_hp": 2890,
+    "inimigo_dano": 446,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV20 x1 fisico",
+   "niveis": [
+    20
+   ],
+   "perfil": "fisico",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 83,
+    "presos": 0,
+    "rodadas": 7.5,
+    "quedas": 17,
+    "mortes": 0,
+    "hp_final": 41.7,
+    "mana_final": 100,
+    "acerto_jogador": 59.7,
+    "acerto_inimigo": 35.1,
+    "golpe_pct_hp": 28.6,
+    "inimigo_hp": 3292,
+    "inimigo_dano": 424,
+    "erros": {}
+   },
+   "atual": {
+    "vitoria": 44,
+    "presos": 0,
+    "rodadas": 9.8,
+    "quedas": 56,
+    "mortes": 0,
+    "hp_final": 21.5,
+    "mana_final": 100,
+    "acerto_jogador": 29.8,
+    "acerto_inimigo": 28.8,
+    "golpe_pct_hp": 33,
+    "inimigo_hp": 2476,
+    "inimigo_dano": 746,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV20 x4 misto",
+   "niveis": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 99,
+    "presos": 0,
+    "rodadas": 6.8,
+    "quedas": 2.3,
+    "mortes": 0,
+    "hp_final": 66.1,
+    "mana_final": 65.2,
+    "acerto_jogador": 64.1,
+    "acerto_inimigo": 47.2,
+    "golpe_pct_hp": 24.9,
+    "inimigo_hp": 2475,
+    "inimigo_dano": 336,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 295,
+     "A mana do aliado já está completa.": 38,
+     "Escolha outro aliado consciente com aN; esta função de equip": 15,
+     "Limite desta técnica na expedição atingido.": 3
+    }
+   },
+   "atual": {
+    "vitoria": 90,
+    "presos": 0,
+    "rodadas": 9.7,
+    "quedas": 20,
+    "mortes": 0,
+    "hp_final": 48.5,
+    "mana_final": 60.3,
+    "acerto_jogador": 64.9,
+    "acerto_inimigo": 30.9,
+    "golpe_pct_hp": 30.2,
+    "inimigo_hp": 2471,
+    "inimigo_dano": 354,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 650,
+     "A mana do aliado já está completa.": 42,
+     "Limite desta técnica na expedição atingido.": 31,
+     "Escolha outro aliado consciente com aN; esta função de equip": 26
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV20 x4 misto",
+   "niveis": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 72,
+    "presos": 0,
+    "rodadas": 9.8,
+    "quedas": 36.8,
+    "mortes": 0,
+    "hp_final": 29.1,
+    "mana_final": 50.5,
+    "acerto_jogador": 62.6,
+    "acerto_inimigo": 46.9,
+    "golpe_pct_hp": 24.1,
+    "inimigo_hp": 3254,
+    "inimigo_dano": 438,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 769,
+     "A mana do aliado já está completa.": 56,
+     "Limite desta técnica na expedição atingido.": 34,
+     "Escolha outro aliado consciente com aN; esta função de equip": 31,
+     "Movimento máximo 12 m de orçamento dentro de -30 a 30 m; len": 1
+    }
+   },
+   "atual": {
+    "vitoria": 48,
+    "presos": 0,
+    "rodadas": 12.9,
+    "quedas": 61.3,
+    "mortes": 0,
+    "hp_final": 19.8,
+    "mana_final": 47.1,
+    "acerto_jogador": 63.6,
+    "acerto_inimigo": 31,
+    "golpe_pct_hp": 29.8,
+    "inimigo_hp": 3870,
+    "inimigo_dano": 470,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 988,
+     "A mana do aliado já está completa.": 37,
+     "Escolha outro aliado consciente com aN; esta função de equip": 62,
+     "Limite desta técnica na expedição atingido.": 48
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV20 x8 misto",
+   "niveis": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 6.3,
+    "quedas": 3,
+    "mortes": 0,
+    "hp_final": 65,
+    "mana_final": 67.8,
+    "acerto_jogador": 62.7,
+    "acerto_inimigo": 50.3,
+    "golpe_pct_hp": 24,
+    "inimigo_hp": 2465,
+    "inimigo_dano": 336,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 344,
+     "A mana do aliado já está completa.": 47,
+     "Escolha outro aliado consciente com aN; esta função de equip": 8,
+     "Limite desta técnica na expedição atingido.": 1
+    }
+   },
+   "atual": {
+    "vitoria": 98,
+    "presos": 0,
+    "rodadas": 9,
+    "quedas": 16.5,
+    "mortes": 0,
+    "hp_final": 47.1,
+    "mana_final": 62.7,
+    "acerto_jogador": 64.1,
+    "acerto_inimigo": 33.4,
+    "golpe_pct_hp": 30,
+    "inimigo_hp": 2631,
+    "inimigo_dano": 347,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 744,
+     "Limite desta técnica na expedição atingido.": 37,
+     "A mana do aliado já está completa.": 58,
+     "Escolha outro aliado consciente com aN; esta função de equip": 10,
+     "Movimento máximo 12 m de orçamento dentro de -30 a 30 m; len": 1
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV20 x8 misto",
+   "niveis": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 85,
+    "presos": 0,
+    "rodadas": 9,
+    "quedas": 32.4,
+    "mortes": 0,
+    "hp_final": 33.4,
+    "mana_final": 55.3,
+    "acerto_jogador": 63.2,
+    "acerto_inimigo": 51.5,
+    "golpe_pct_hp": 23.5,
+    "inimigo_hp": 3264,
+    "inimigo_dano": 439,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 854,
+     "Limite desta técnica na expedição atingido.": 34,
+     "A mana do aliado já está completa.": 60,
+     "Escolha outro aliado consciente com aN; esta função de equip": 16
+    }
+   },
+   "atual": {
+    "vitoria": 44,
+    "presos": 0,
+    "rodadas": 12.8,
+    "quedas": 69.6,
+    "mortes": 0,
+    "hp_final": 12.3,
+    "mana_final": 49,
+    "acerto_jogador": 59.8,
+    "acerto_inimigo": 34.1,
+    "golpe_pct_hp": 28,
+    "inimigo_hp": 4022,
+    "inimigo_dano": 462,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1171,
+     "Limite desta técnica na expedição atingido.": 88,
+     "A mana do aliado já está completa.": 48,
+     "Escolha outro aliado consciente com aN; esta função de equip": 25
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV50 x1 destruicao",
+   "niveis": [
+    50
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 99,
+    "presos": 0,
+    "rodadas": 4.4,
+    "quedas": 1,
+    "mortes": 0,
+    "hp_final": 78.7,
+    "mana_final": 76.7,
+    "acerto_jogador": 69.4,
+    "acerto_inimigo": 51.8,
+    "golpe_pct_hp": 16.2,
+    "inimigo_hp": 5231,
+    "inimigo_dano": 570,
+    "erros": {}
+   },
+   "atual": {
+    "vitoria": 95,
+    "presos": 0,
+    "rodadas": 6.7,
+    "quedas": 5,
+    "mortes": 0,
+    "hp_final": 68.1,
+    "mana_final": 73.5,
+    "acerto_jogador": 60.6,
+    "acerto_inimigo": 33.5,
+    "golpe_pct_hp": 22.5,
+    "inimigo_hp": 4331,
+    "inimigo_dano": 539,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV50 x1 fisico",
+   "niveis": [
+    50
+   ],
+   "perfil": "fisico",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 5,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 74.4,
+    "mana_final": 100,
+    "acerto_jogador": 68.8,
+    "acerto_inimigo": 31.8,
+    "golpe_pct_hp": 23,
+    "inimigo_hp": 5274,
+    "inimigo_dano": 560,
+    "erros": {}
+   },
+   "atual": {
+    "vitoria": 87,
+    "presos": 0,
+    "rodadas": 7.8,
+    "quedas": 13,
+    "mortes": 0,
+    "hp_final": 50.5,
+    "mana_final": 100,
+    "acerto_jogador": 36.3,
+    "acerto_inimigo": 30.6,
+    "golpe_pct_hp": 24.4,
+    "inimigo_hp": 3960,
+    "inimigo_dano": 1039,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV50 x1 destruicao",
+   "niveis": [
+    50
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 87,
+    "presos": 0,
+    "rodadas": 5,
+    "quedas": 13,
+    "mortes": 0,
+    "hp_final": 50.6,
+    "mana_final": 71.8,
+    "acerto_jogador": 73.6,
+    "acerto_inimigo": 60,
+    "golpe_pct_hp": 23.2,
+    "inimigo_hp": 6849,
+    "inimigo_dano": 730,
+    "erros": {}
+   },
+   "atual": {
+    "vitoria": 63,
+    "presos": 0,
+    "rodadas": 7.1,
+    "quedas": 37,
+    "mortes": 0,
+    "hp_final": 35.3,
+    "mana_final": 70.2,
+    "acerto_jogador": 56.3,
+    "acerto_inimigo": 36,
+    "golpe_pct_hp": 30.4,
+    "inimigo_hp": 6284,
+    "inimigo_dano": 719,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV50 x1 fisico",
+   "niveis": [
+    50
+   ],
+   "perfil": "fisico",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 86,
+    "presos": 0,
+    "rodadas": 5.2,
+    "quedas": 14,
+    "mortes": 0,
+    "hp_final": 54.2,
+    "mana_final": 100,
+    "acerto_jogador": 69.8,
+    "acerto_inimigo": 42.3,
+    "golpe_pct_hp": 32,
+    "inimigo_hp": 6779,
+    "inimigo_dano": 775,
+    "erros": {}
+   },
+   "atual": {
+    "vitoria": 44,
+    "presos": 0,
+    "rodadas": 9.1,
+    "quedas": 56,
+    "mortes": 0,
+    "hp_final": 23.5,
+    "mana_final": 100,
+    "acerto_jogador": 31.9,
+    "acerto_inimigo": 28.6,
+    "golpe_pct_hp": 33.8,
+    "inimigo_hp": 5446,
+    "inimigo_dano": 1219,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV50 x4 misto",
+   "niveis": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 5.5,
+    "quedas": 1.8,
+    "mortes": 0,
+    "hp_final": 70.9,
+    "mana_final": 80.9,
+    "acerto_jogador": 72.6,
+    "acerto_inimigo": 58.6,
+    "golpe_pct_hp": 19.6,
+    "inimigo_hp": 5206,
+    "inimigo_dano": 583,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 165,
+     "Limite desta técnica na expedição atingido.": 1,
+     "A mana do aliado já está completa.": 14,
+     "Escolha outro aliado consciente com aN; esta função de equip": 3
+    }
+   },
+   "atual": {
+    "vitoria": 93,
+    "presos": 0,
+    "rodadas": 7.8,
+    "quedas": 12.5,
+    "mortes": 0,
+    "hp_final": 56.1,
+    "mana_final": 76.4,
+    "acerto_jogador": 70.5,
+    "acerto_inimigo": 37.1,
+    "golpe_pct_hp": 29.3,
+    "inimigo_hp": 5546,
+    "inimigo_dano": 571,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 680,
+     "A mana do aliado já está completa.": 30,
+     "Escolha outro aliado consciente com aN; esta função de equip": 22,
+     "Limite desta técnica na expedição atingido.": 6
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV50 x4 misto",
+   "niveis": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 80,
+    "presos": 0,
+    "rodadas": 8.1,
+    "quedas": 27.3,
+    "mortes": 0,
+    "hp_final": 38.6,
+    "mana_final": 70.5,
+    "acerto_jogador": 72.7,
+    "acerto_inimigo": 58.3,
+    "golpe_pct_hp": 22.7,
+    "inimigo_hp": 6706,
+    "inimigo_dano": 764,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1078,
+     "Escolha outro aliado consciente com aN; esta função de equip": 31,
+     "A mana do aliado já está completa.": 44,
+     "Limite desta técnica na expedição atingido.": 14
+    }
+   },
+   "atual": {
+    "vitoria": 59,
+    "presos": 0,
+    "rodadas": 12.3,
+    "quedas": 52,
+    "mortes": 0,
+    "hp_final": 22.7,
+    "mana_final": 64,
+    "acerto_jogador": 67.5,
+    "acerto_inimigo": 35.1,
+    "golpe_pct_hp": 27.4,
+    "inimigo_hp": 8648,
+    "inimigo_dano": 764,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1672,
+     "A mana do aliado já está completa.": 34,
+     "Limite desta técnica na expedição atingido.": 40,
+     "Escolha outro aliado consciente com aN; esta função de equip": 53
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV50 x8 misto",
+   "niveis": [
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 5.2,
+    "quedas": 3.1,
+    "mortes": 0,
+    "hp_final": 68.3,
+    "mana_final": 82.8,
+    "acerto_jogador": 70.2,
+    "acerto_inimigo": 57.6,
+    "golpe_pct_hp": 21.6,
+    "inimigo_hp": 5209,
+    "inimigo_dano": 578,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 150,
+     "A mana do aliado já está completa.": 9,
+     "Escolha outro aliado consciente com aN; esta função de equip": 4
+    }
+   },
+   "atual": {
+    "vitoria": 91,
+    "presos": 0,
+    "rodadas": 8.2,
+    "quedas": 22.9,
+    "mortes": 0,
+    "hp_final": 41.3,
+    "mana_final": 76.2,
+    "acerto_jogador": 66.3,
+    "acerto_inimigo": 37.2,
+    "golpe_pct_hp": 32.3,
+    "inimigo_hp": 5793,
+    "inimigo_dano": 561,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 941,
+     "A mana do aliado já está completa.": 26,
+     "Limite desta técnica na expedição atingido.": 11,
+     "Escolha outro aliado consciente com aN; esta função de equip": 16
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV50 x8 misto",
+   "niveis": [
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 79,
+    "presos": 0,
+    "rodadas": 8,
+    "quedas": 38.5,
+    "mortes": 0,
+    "hp_final": 27.6,
+    "mana_final": 74.1,
+    "acerto_jogador": 69.3,
+    "acerto_inimigo": 57.2,
+    "golpe_pct_hp": 24.6,
+    "inimigo_hp": 6934,
+    "inimigo_dano": 722,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1063,
+     "A mana do aliado já está completa.": 39,
+     "Escolha outro aliado consciente com aN; esta função de equip": 15,
+     "Limite desta técnica na expedição atingido.": 9
+    }
+   },
+   "atual": {
+    "vitoria": 47,
+    "presos": 0,
+    "rodadas": 12.4,
+    "quedas": 66.8,
+    "mortes": 0,
+    "hp_final": 14.3,
+    "mana_final": 64.9,
+    "acerto_jogador": 61.6,
+    "acerto_inimigo": 36.9,
+    "golpe_pct_hp": 27.3,
+    "inimigo_hp": 8750,
+    "inimigo_dano": 742,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 2267,
+     "A mana do aliado já está completa.": 70,
+     "Limite desta técnica na expedição atingido.": 73,
+     "Escolha outro aliado consciente com aN; esta função de equip": 26
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV100 x1 destruicao",
+   "niveis": [
+    100
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 97,
+    "presos": 0,
+    "rodadas": 4.3,
+    "quedas": 3,
+    "mortes": 0,
+    "hp_final": 68.1,
+    "mana_final": 74.4,
+    "acerto_jogador": 67.2,
+    "acerto_inimigo": 63.6,
+    "golpe_pct_hp": 15.9,
+    "inimigo_hp": 8804,
+    "inimigo_dano": 704,
+    "erros": {}
+   },
+   "atual": {
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 4.9,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 76.7,
+    "mana_final": 75.3,
+    "acerto_jogador": 60.9,
+    "acerto_inimigo": 42.3,
+    "golpe_pct_hp": 15.9,
+    "inimigo_hp": 7140,
+    "inimigo_dano": 880,
+    "erros": {
+     "Limite desta técnica na expedição atingido.": 7
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV100 x1 fisico",
+   "niveis": [
+    100
+   ],
+   "perfil": "fisico",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 4.6,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 77.1,
+    "mana_final": 100,
+    "acerto_jogador": 63.2,
+    "acerto_inimigo": 46.9,
+    "golpe_pct_hp": 14.3,
+    "inimigo_hp": 7736,
+    "inimigo_dano": 698,
+    "erros": {}
+   },
+   "atual": {
+    "vitoria": 86,
+    "presos": 0,
+    "rodadas": 6.8,
+    "quedas": 14,
+    "mortes": 0,
+    "hp_final": 49.9,
+    "mana_final": 87,
+    "acerto_jogador": 37.1,
+    "acerto_inimigo": 35.3,
+    "golpe_pct_hp": 26.2,
+    "inimigo_hp": 6720,
+    "inimigo_dano": 1380,
+    "erros": {
+     "Limite desta técnica na expedição atingido.": 68
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV100 x1 destruicao",
+   "niveis": [
+    100
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 98,
+    "presos": 0,
+    "rodadas": 4.7,
+    "quedas": 2,
+    "mortes": 0,
+    "hp_final": 62.5,
+    "mana_final": 70.7,
+    "acerto_jogador": 64.9,
+    "acerto_inimigo": 65,
+    "golpe_pct_hp": 16,
+    "inimigo_hp": 10161,
+    "inimigo_dano": 903,
+    "erros": {
+     "Limite desta técnica na expedição atingido.": 2
+    }
+   },
+   "atual": {
+    "vitoria": 84,
+    "presos": 0,
+    "rodadas": 7,
+    "quedas": 16,
+    "mortes": 0,
+    "hp_final": 45.6,
+    "mana_final": 68.7,
+    "acerto_jogador": 46.3,
+    "acerto_inimigo": 41.3,
+    "golpe_pct_hp": 25.2,
+    "inimigo_hp": 9818,
+    "inimigo_dano": 1173,
+    "erros": {
+     "Limite desta técnica na expedição atingido.": 15
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV100 x1 fisico",
+   "niveis": [
+    100
+   ],
+   "perfil": "fisico",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 89,
+    "presos": 0,
+    "rodadas": 5.3,
+    "quedas": 11,
+    "mortes": 0,
+    "hp_final": 52.7,
+    "mana_final": 100,
+    "acerto_jogador": 68.2,
+    "acerto_inimigo": 50,
+    "golpe_pct_hp": 25.3,
+    "inimigo_hp": 10971,
+    "inimigo_dano": 1041,
+    "erros": {}
+   },
+   "atual": {
+    "vitoria": 58,
+    "presos": 0,
+    "rodadas": 8.6,
+    "quedas": 42,
+    "mortes": 0,
+    "hp_final": 30.5,
+    "mana_final": 63.8,
+    "acerto_jogador": 31.5,
+    "acerto_inimigo": 33.3,
+    "golpe_pct_hp": 28.8,
+    "inimigo_hp": 9241,
+    "inimigo_dano": 1673,
+    "erros": {
+     "Limite desta técnica na expedição atingido.": 99
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV100 x4 misto",
+   "niveis": [
+    100,
+    100,
+    100,
+    100
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 5.9,
+    "quedas": 1.3,
+    "mortes": 0,
+    "hp_final": 64.1,
+    "mana_final": 82.2,
+    "acerto_jogador": 66.4,
+    "acerto_inimigo": 68.8,
+    "golpe_pct_hp": 15.9,
+    "inimigo_hp": 8048,
+    "inimigo_dano": 803,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 266,
+     "A mana do aliado já está completa.": 32,
+     "Escolha outro aliado consciente com aN; esta função de equip": 8,
+     "Limite desta técnica na expedição atingido.": 1
+    }
+   },
+   "atual": {
+    "vitoria": 74,
+    "presos": 0,
+    "rodadas": 8.2,
+    "quedas": 32.5,
+    "mortes": 0,
+    "hp_final": 35.2,
+    "mana_final": 79.4,
+    "acerto_jogador": 68.8,
+    "acerto_inimigo": 39.7,
+    "golpe_pct_hp": 29.9,
+    "inimigo_hp": 8735,
+    "inimigo_dano": 918,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 757,
+     "Escolha outro aliado consciente com aN; esta função de equip": 33,
+     "A mana do aliado já está completa.": 36,
+     "Limite desta técnica na expedição atingido.": 20
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV100 x4 misto",
+   "niveis": [
+    100,
+    100,
+    100,
+    100
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 69,
+    "presos": 0,
+    "rodadas": 8.5,
+    "quedas": 41.5,
+    "mortes": 0,
+    "hp_final": 24.5,
+    "mana_final": 74.7,
+    "acerto_jogador": 68,
+    "acerto_inimigo": 65.9,
+    "golpe_pct_hp": 20.9,
+    "inimigo_hp": 10617,
+    "inimigo_dano": 1036,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1059,
+     "A mana do aliado já está completa.": 60,
+     "Limite desta técnica na expedição atingido.": 43,
+     "Escolha outro aliado consciente com aN; esta função de equip": 49
+    }
+   },
+   "atual": {
+    "vitoria": 71,
+    "presos": 0,
+    "rodadas": 12,
+    "quedas": 38.3,
+    "mortes": 0,
+    "hp_final": 28.2,
+    "mana_final": 70.3,
+    "acerto_jogador": 64.5,
+    "acerto_inimigo": 38,
+    "golpe_pct_hp": 23.3,
+    "inimigo_hp": 13405,
+    "inimigo_dano": 1234,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1936,
+     "A mana do aliado já está completa.": 87,
+     "Limite desta técnica na expedição atingido.": 298,
+     "Escolha outro aliado consciente com aN; esta função de equip": 89
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV100 x8 misto",
+   "niveis": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 5.4,
+    "quedas": 1.3,
+    "mortes": 0,
+    "hp_final": 63.4,
+    "mana_final": 84.3,
+    "acerto_jogador": 65.3,
+    "acerto_inimigo": 68.2,
+    "golpe_pct_hp": 16.4,
+    "inimigo_hp": 8195,
+    "inimigo_dano": 804,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 164,
+     "A mana do aliado já está completa.": 14,
+     "Escolha outro aliado consciente com aN; esta função de equip": 2
+    }
+   },
+   "atual": {
+    "vitoria": 72,
+    "presos": 0,
+    "rodadas": 8.3,
+    "quedas": 46.4,
+    "mortes": 0,
+    "hp_final": 25.1,
+    "mana_final": 80.7,
+    "acerto_jogador": 65.5,
+    "acerto_inimigo": 41.5,
+    "golpe_pct_hp": 32.5,
+    "inimigo_hp": 9494,
+    "inimigo_dano": 896,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1029,
+     "Limite desta técnica na expedição atingido.": 26,
+     "Escolha outro aliado consciente com aN; esta função de equip": 37,
+     "A mana do aliado já está completa.": 41
+    }
+   }
+  },
+  {
+   "grupo": "geral",
+   "nome": "NV100 x8 misto",
+   "niveis": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 72,
+    "presos": 0,
+    "rodadas": 8.2,
+    "quedas": 43.6,
+    "mortes": 0,
+    "hp_final": 22.2,
+    "mana_final": 79,
+    "acerto_jogador": 64.1,
+    "acerto_inimigo": 62.9,
+    "golpe_pct_hp": 21.6,
+    "inimigo_hp": 11397,
+    "inimigo_dano": 919,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1059,
+     "Limite desta técnica na expedição atingido.": 37,
+     "A mana do aliado já está completa.": 61,
+     "Escolha outro aliado consciente com aN; esta função de equip": 19
+    }
+   },
+   "atual": {
+    "vitoria": 28,
+    "presos": 0,
+    "rodadas": 10.7,
+    "quedas": 82.4,
+    "mortes": 0,
+    "hp_final": 6.8,
+    "mana_final": 73.5,
+    "acerto_jogador": 61.9,
+    "acerto_inimigo": 46.5,
+    "golpe_pct_hp": 26.2,
+    "inimigo_hp": 14478,
+    "inimigo_dano": 1168,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1985,
+     "A mana do aliado já está completa.": 80,
+     "Limite desta técnica na expedição atingido.": 681,
+     "Escolha outro aliado consciente com aN; esta função de equip": 39
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV20 x4 V0",
+   "niveis": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 2,
+    "V": 0,
+    "P": 3,
+    "I": 2,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 97,
+    "presos": 0,
+    "rodadas": 7.9,
+    "quedas": 6.5,
+    "mortes": 0,
+    "hp_final": 59.4,
+    "mana_final": 60.5,
+    "acerto_jogador": 56.3,
+    "acerto_inimigo": 33.9,
+    "golpe_pct_hp": 29,
+    "inimigo_hp": 2527,
+    "inimigo_dano": 339,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 494,
+     "Escolha outro aliado consciente com aN; esta função de equip": 32,
+     "Limite desta técnica na expedição atingido.": 26
+    }
+   },
+   "atual": {
+    "vitoria": 83,
+    "presos": 0,
+    "rodadas": 9.4,
+    "quedas": 27.3,
+    "mortes": 0,
+    "hp_final": 34.6,
+    "mana_final": 53.9,
+    "acerto_jogador": 49.7,
+    "acerto_inimigo": 38.1,
+    "golpe_pct_hp": 29.4,
+    "inimigo_hp": 2558,
+    "inimigo_dano": 307,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 740,
+     "Limite desta técnica na expedição atingido.": 52,
+     "Escolha outro aliado consciente com aN; esta função de equip": 22
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV20 x4 V3",
+   "niveis": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 2,
+    "V": 3,
+    "P": 3,
+    "I": 2,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 7.9,
+    "quedas": 2.3,
+    "mortes": 0,
+    "hp_final": 61.8,
+    "mana_final": 60.1,
+    "acerto_jogador": 57.4,
+    "acerto_inimigo": 36.4,
+    "golpe_pct_hp": 25.1,
+    "inimigo_hp": 2573,
+    "inimigo_dano": 341,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 492,
+     "Limite desta técnica na expedição atingido.": 26,
+     "Escolha outro aliado consciente com aN; esta função de equip": 13
+    }
+   },
+   "atual": {
+    "vitoria": 58,
+    "presos": 0,
+    "rodadas": 9.7,
+    "quedas": 53.8,
+    "mortes": 0,
+    "hp_final": 23.1,
+    "mana_final": 53.3,
+    "acerto_jogador": 48.3,
+    "acerto_inimigo": 39.4,
+    "golpe_pct_hp": 30.1,
+    "inimigo_hp": 2553,
+    "inimigo_dano": 607,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 642,
+     "Escolha outro aliado consciente com aN; esta função de equip": 19,
+     "Limite desta técnica na expedição atingido.": 33
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV20 x4 V5",
+   "niveis": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 2,
+    "V": 5,
+    "P": 3,
+    "I": 2,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 7,
+    "quedas": 1.8,
+    "mortes": 0,
+    "hp_final": 68.4,
+    "mana_final": 65,
+    "acerto_jogador": 56.7,
+    "acerto_inimigo": 36.7,
+    "golpe_pct_hp": 22.4,
+    "inimigo_hp": 2559,
+    "inimigo_dano": 344,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 244,
+     "Escolha outro aliado consciente com aN; esta função de equip": 9,
+     "Limite desta técnica na expedição atingido.": 14
+    }
+   },
+   "atual": {
+    "vitoria": 76,
+    "presos": 0,
+    "rodadas": 9.9,
+    "quedas": 38.3,
+    "mortes": 0,
+    "hp_final": 30.8,
+    "mana_final": 52.2,
+    "acerto_jogador": 49.4,
+    "acerto_inimigo": 36.2,
+    "golpe_pct_hp": 30.7,
+    "inimigo_hp": 2561,
+    "inimigo_dano": 807,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 770,
+     "Escolha outro aliado consciente com aN; esta função de equip": 40,
+     "Limite desta técnica na expedição atingido.": 45
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV20 x4 D0 I0",
+   "niveis": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 0,
+    "V": 1,
+    "P": 3,
+    "I": 0,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 91,
+    "presos": 0,
+    "rodadas": 8.5,
+    "quedas": 15.3,
+    "mortes": 0,
+    "hp_final": 49.9,
+    "mana_final": 56.4,
+    "acerto_jogador": 51,
+    "acerto_inimigo": 39.7,
+    "golpe_pct_hp": 28.4,
+    "inimigo_hp": 2539,
+    "inimigo_dano": 329,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 683,
+     "Escolha outro aliado consciente com aN; esta função de equip": 22,
+     "Limite desta técnica na expedição atingido.": 51,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 11
+    }
+   },
+   "atual": {
+    "vitoria": 50,
+    "presos": 0,
+    "rodadas": 9.4,
+    "quedas": 60.3,
+    "mortes": 0,
+    "hp_final": 13.1,
+    "mana_final": 51.7,
+    "acerto_jogador": 54.9,
+    "acerto_inimigo": 49.4,
+    "golpe_pct_hp": 26.5,
+    "inimigo_hp": 2737,
+    "inimigo_dano": 363,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 879,
+     "Limite desta técnica na expedição atingido.": 54,
+     "Escolha outro aliado consciente com aN; esta função de equip": 27,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 18
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV20 x4 D3 I3",
+   "niveis": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 3,
+    "V": 1,
+    "P": 3,
+    "I": 3,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 6,
+    "quedas": 0.5,
+    "mortes": 0,
+    "hp_final": 73.8,
+    "mana_final": 72.4,
+    "acerto_jogador": 64.5,
+    "acerto_inimigo": 34.8,
+    "golpe_pct_hp": 26.8,
+    "inimigo_hp": 2467,
+    "inimigo_dano": 333,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 172,
+     "Escolha outro aliado consciente com aN; esta função de equip": 5,
+     "Limite desta técnica na expedição atingido.": 5
+    }
+   },
+   "atual": {
+    "vitoria": 74,
+    "presos": 0,
+    "rodadas": 9.9,
+    "quedas": 36.5,
+    "mortes": 0,
+    "hp_final": 36.1,
+    "mana_final": 50.7,
+    "acerto_jogador": 44.1,
+    "acerto_inimigo": 32.6,
+    "golpe_pct_hp": 31.1,
+    "inimigo_hp": 2425,
+    "inimigo_dano": 435,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 727,
+     "Limite desta técnica na expedição atingido.": 49,
+     "Escolha outro aliado consciente com aN; esta função de equip": 31
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV20 x4 D5 I5",
+   "niveis": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 5,
+    "V": 1,
+    "P": 3,
+    "I": 5,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 5.4,
+    "quedas": 0.5,
+    "mortes": 0,
+    "hp_final": 83.2,
+    "mana_final": 73.6,
+    "acerto_jogador": 66.5,
+    "acerto_inimigo": 25.7,
+    "golpe_pct_hp": 26.4,
+    "inimigo_hp": 2514,
+    "inimigo_dano": 332,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 103,
+     "Limite desta técnica na expedição atingido.": 3,
+     "Escolha outro aliado consciente com aN; esta função de equip": 6
+    }
+   },
+   "atual": {
+    "vitoria": 86,
+    "presos": 0,
+    "rodadas": 11.2,
+    "quedas": 22,
+    "mortes": 0,
+    "hp_final": 51.5,
+    "mana_final": 46.9,
+    "acerto_jogador": 33.1,
+    "acerto_inimigo": 21.3,
+    "golpe_pct_hp": 33.6,
+    "inimigo_hp": 2061,
+    "inimigo_dano": 509,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 776,
+     "Escolha outro aliado consciente com aN; esta função de equip": 46,
+     "Limite desta técnica na expedição atingido.": 62
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV50 x4 V0",
+   "niveis": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 2,
+    "V": 0,
+    "P": 3,
+    "I": 2,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 58,
+    "presos": 0,
+    "rodadas": 9.6,
+    "quedas": 49,
+    "mortes": 0,
+    "hp_final": 27.6,
+    "mana_final": 70.9,
+    "acerto_jogador": 50.5,
+    "acerto_inimigo": 44.1,
+    "golpe_pct_hp": 28.2,
+    "inimigo_hp": 5192,
+    "inimigo_dano": 587,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1257,
+     "Limite desta técnica na expedição atingido.": 35,
+     "Escolha outro aliado consciente com aN; esta função de equip": 30,
+     "Movimento máximo 10 m de orçamento dentro de -30 a 30 m; len": 8
+    }
+   },
+   "atual": {
+    "vitoria": 86,
+    "presos": 0,
+    "rodadas": 9.3,
+    "quedas": 22,
+    "mortes": 0,
+    "hp_final": 43.6,
+    "mana_final": 67.3,
+    "acerto_jogador": 49,
+    "acerto_inimigo": 38.6,
+    "golpe_pct_hp": 26.5,
+    "inimigo_hp": 4755,
+    "inimigo_dano": 494,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1172,
+     "Limite desta técnica na expedição atingido.": 38,
+     "Escolha outro aliado consciente com aN; esta função de equip": 20
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV50 x4 V3",
+   "niveis": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 2,
+    "V": 3,
+    "P": 3,
+    "I": 2,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 81,
+    "presos": 0,
+    "rodadas": 10.1,
+    "quedas": 24.3,
+    "mortes": 0,
+    "hp_final": 40.4,
+    "mana_final": 65.1,
+    "acerto_jogador": 53.9,
+    "acerto_inimigo": 43.9,
+    "golpe_pct_hp": 21.2,
+    "inimigo_hp": 5444,
+    "inimigo_dano": 554,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1247,
+     "Escolha outro aliado consciente com aN; esta função de equip": 14,
+     "Limite desta técnica na expedição atingido.": 41
+    }
+   },
+   "atual": {
+    "vitoria": 81,
+    "presos": 0,
+    "rodadas": 9,
+    "quedas": 27,
+    "mortes": 0,
+    "hp_final": 42,
+    "mana_final": 68.7,
+    "acerto_jogador": 49.9,
+    "acerto_inimigo": 40,
+    "golpe_pct_hp": 27.5,
+    "inimigo_hp": 4720,
+    "inimigo_dano": 794,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1060,
+     "Limite desta técnica na expedição atingido.": 28,
+     "Escolha outro aliado consciente com aN; esta função de equip": 16
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV50 x4 V5",
+   "niveis": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 2,
+    "V": 5,
+    "P": 3,
+    "I": 2,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 93,
+    "presos": 0,
+    "rodadas": 9.5,
+    "quedas": 10,
+    "mortes": 0,
+    "hp_final": 50.6,
+    "mana_final": 67.8,
+    "acerto_jogador": 52.9,
+    "acerto_inimigo": 43.8,
+    "golpe_pct_hp": 19.5,
+    "inimigo_hp": 5446,
+    "inimigo_dano": 559,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1004,
+     "Limite desta técnica na expedição atingido.": 34,
+     "Escolha outro aliado consciente com aN; esta função de equip": 12
+    }
+   },
+   "atual": {
+    "vitoria": 69,
+    "presos": 0,
+    "rodadas": 10.1,
+    "quedas": 42.3,
+    "mortes": 0,
+    "hp_final": 26.1,
+    "mana_final": 64.5,
+    "acerto_jogador": 46.2,
+    "acerto_inimigo": 39.2,
+    "golpe_pct_hp": 29.4,
+    "inimigo_hp": 4725,
+    "inimigo_dano": 994,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1317,
+     "Limite desta técnica na expedição atingido.": 30,
+     "Escolha outro aliado consciente com aN; esta função de equip": 28
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV50 x4 D0 I0",
+   "niveis": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 0,
+    "V": 1,
+    "P": 3,
+    "I": 0,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 23,
+    "presos": 0,
+    "rodadas": 9.8,
+    "quedas": 80.3,
+    "mortes": 0,
+    "hp_final": 7.9,
+    "mana_final": 67.1,
+    "acerto_jogador": 49.7,
+    "acerto_inimigo": 54.5,
+    "golpe_pct_hp": 24.3,
+    "inimigo_hp": 5256,
+    "inimigo_dano": 565,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1313,
+     "Escolha outro aliado consciente com aN; esta função de equip": 29,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 34,
+     "Limite desta técnica na expedição atingido.": 29
+    }
+   },
+   "atual": {
+    "vitoria": 61,
+    "presos": 0,
+    "rodadas": 9.5,
+    "quedas": 48.3,
+    "mortes": 0,
+    "hp_final": 20.8,
+    "mana_final": 65.8,
+    "acerto_jogador": 56.5,
+    "acerto_inimigo": 52.6,
+    "golpe_pct_hp": 25,
+    "inimigo_hp": 5072,
+    "inimigo_dano": 524,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1415,
+     "Escolha outro aliado consciente com aN; esta função de equip": 28,
+     "Limite desta técnica na expedição atingido.": 35,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 15
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV50 x4 D3 I3",
+   "niveis": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 3,
+    "V": 1,
+    "P": 3,
+    "I": 3,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 88,
+    "presos": 0,
+    "rodadas": 8.3,
+    "quedas": 16.5,
+    "mortes": 0,
+    "hp_final": 47.3,
+    "mana_final": 71.9,
+    "acerto_jogador": 58.2,
+    "acerto_inimigo": 43.2,
+    "golpe_pct_hp": 25.1,
+    "inimigo_hp": 5225,
+    "inimigo_dano": 565,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 981,
+     "Limite desta técnica na expedição atingido.": 24,
+     "Escolha outro aliado consciente com aN; esta função de equip": 22,
+     "Movimento máximo 12 m de orçamento dentro de -30 a 30 m; len": 1
+    }
+   },
+   "atual": {
+    "vitoria": 81,
+    "presos": 0,
+    "rodadas": 9.1,
+    "quedas": 24.8,
+    "mortes": 0,
+    "hp_final": 46.4,
+    "mana_final": 68,
+    "acerto_jogador": 46.2,
+    "acerto_inimigo": 35.2,
+    "golpe_pct_hp": 28.1,
+    "inimigo_hp": 4427,
+    "inimigo_dano": 639,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1023,
+     "Escolha outro aliado consciente com aN; esta função de equip": 18,
+     "Limite desta técnica na expedição atingido.": 29
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV50 x4 D5 I5",
+   "niveis": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 5,
+    "V": 1,
+    "P": 3,
+    "I": 5,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 6.7,
+    "quedas": 4.5,
+    "mortes": 0,
+    "hp_final": 67.1,
+    "mana_final": 81.8,
+    "acerto_jogador": 63,
+    "acerto_inimigo": 35.7,
+    "golpe_pct_hp": 27.9,
+    "inimigo_hp": 5157,
+    "inimigo_dano": 581,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 379,
+     "Escolha outro aliado consciente com aN; esta função de equip": 13,
+     "Limite desta técnica na expedição atingido.": 5
+    }
+   },
+   "atual": {
+    "vitoria": 85,
+    "presos": 0,
+    "rodadas": 11.5,
+    "quedas": 22.8,
+    "mortes": 0,
+    "hp_final": 51.2,
+    "mana_final": 62.3,
+    "acerto_jogador": 34,
+    "acerto_inimigo": 20.9,
+    "golpe_pct_hp": 34.4,
+    "inimigo_hp": 3899,
+    "inimigo_dano": 759,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1317,
+     "Limite desta técnica na expedição atingido.": 62,
+     "Escolha outro aliado consciente com aN; esta função de equip": 27
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV100 x4 V0",
+   "niveis": [
+    100,
+    100,
+    100,
+    100
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 2,
+    "V": 0,
+    "P": 3,
+    "I": 2,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 39,
+    "presos": 0,
+    "rodadas": 8.9,
+    "quedas": 67,
+    "mortes": 0,
+    "hp_final": 15.7,
+    "mana_final": 73.4,
+    "acerto_jogador": 43.8,
+    "acerto_inimigo": 59.6,
+    "golpe_pct_hp": 24.3,
+    "inimigo_hp": 8350,
+    "inimigo_dano": 806,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 861,
+     "Limite desta técnica na expedição atingido.": 127,
+     "Escolha outro aliado consciente com aN; esta função de equip": 68
+    }
+   },
+   "atual": {
+    "vitoria": 73,
+    "presos": 0,
+    "rodadas": 9.5,
+    "quedas": 35,
+    "mortes": 0,
+    "hp_final": 35,
+    "mana_final": 70.3,
+    "acerto_jogador": 49.6,
+    "acerto_inimigo": 38.4,
+    "golpe_pct_hp": 27,
+    "inimigo_hp": 8298,
+    "inimigo_dano": 807,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1386,
+     "Limite desta técnica na expedição atingido.": 143,
+     "Escolha outro aliado consciente com aN; esta função de equip": 72
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV100 x4 V3",
+   "niveis": [
+    100,
+    100,
+    100,
+    100
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 2,
+    "V": 3,
+    "P": 3,
+    "I": 2,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 74,
+    "presos": 0,
+    "rodadas": 8.7,
+    "quedas": 29.8,
+    "mortes": 0,
+    "hp_final": 35.3,
+    "mana_final": 73.9,
+    "acerto_jogador": 44,
+    "acerto_inimigo": 59.6,
+    "golpe_pct_hp": 19.9,
+    "inimigo_hp": 8199,
+    "inimigo_dano": 804,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 892,
+     "Limite desta técnica na expedição atingido.": 133,
+     "Escolha outro aliado consciente com aN; esta função de equip": 35
+    }
+   },
+   "atual": {
+    "vitoria": 73,
+    "presos": 0,
+    "rodadas": 9.9,
+    "quedas": 37.3,
+    "mortes": 0,
+    "hp_final": 30.5,
+    "mana_final": 68.8,
+    "acerto_jogador": 47.5,
+    "acerto_inimigo": 38,
+    "golpe_pct_hp": 26,
+    "inimigo_hp": 8298,
+    "inimigo_dano": 1107,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1517,
+     "Limite desta técnica na expedição atingido.": 222,
+     "Escolha outro aliado consciente com aN; esta função de equip": 52
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV100 x4 V5",
+   "niveis": [
+    100,
+    100,
+    100,
+    100
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 2,
+    "V": 5,
+    "P": 3,
+    "I": 2,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 85,
+    "presos": 0,
+    "rodadas": 8.8,
+    "quedas": 19.8,
+    "mortes": 0,
+    "hp_final": 42.6,
+    "mana_final": 74.1,
+    "acerto_jogador": 44.6,
+    "acerto_inimigo": 58.8,
+    "golpe_pct_hp": 17.8,
+    "inimigo_hp": 8363,
+    "inimigo_dano": 807,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1056,
+     "Limite desta técnica na expedição atingido.": 146,
+     "Escolha outro aliado consciente com aN; esta função de equip": 50
+    }
+   },
+   "atual": {
+    "vitoria": 61,
+    "presos": 0,
+    "rodadas": 9.9,
+    "quedas": 50.2,
+    "mortes": 0,
+    "hp_final": 24.3,
+    "mana_final": 68.7,
+    "acerto_jogador": 46.8,
+    "acerto_inimigo": 36.5,
+    "golpe_pct_hp": 29.4,
+    "inimigo_hp": 8298,
+    "inimigo_dano": 1307,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1410,
+     "Limite desta técnica na expedição atingido.": 199,
+     "Escolha outro aliado consciente com aN; esta função de equip": 58
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV100 x4 D0 I0",
+   "niveis": [
+    100,
+    100,
+    100,
+    100
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 0,
+    "V": 1,
+    "P": 3,
+    "I": 0,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 40,
+    "presos": 0,
+    "rodadas": 10.2,
+    "quedas": 65,
+    "mortes": 0,
+    "hp_final": 14.7,
+    "mana_final": 65.6,
+    "acerto_jogador": 39.2,
+    "acerto_inimigo": 59.2,
+    "golpe_pct_hp": 20.3,
+    "inimigo_hp": 8697,
+    "inimigo_dano": 706,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1317,
+     "Limite desta técnica na expedição atingido.": 375,
+     "Escolha outro aliado consciente com aN; esta função de equip": 59
+    }
+   },
+   "atual": {
+    "vitoria": 42,
+    "presos": 0,
+    "rodadas": 8.2,
+    "quedas": 66.3,
+    "mortes": 0,
+    "hp_final": 15.8,
+    "mana_final": 73.2,
+    "acerto_jogador": 55.9,
+    "acerto_inimigo": 54.5,
+    "golpe_pct_hp": 28,
+    "inimigo_hp": 8936,
+    "inimigo_dano": 792,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 862,
+     "Escolha outro aliado consciente com aN; esta função de equip": 62,
+     "Limite desta técnica na expedição atingido.": 52
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV100 x4 D3 I3",
+   "niveis": [
+    100,
+    100,
+    100,
+    100
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 3,
+    "V": 1,
+    "P": 3,
+    "I": 3,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 89,
+    "presos": 0,
+    "rodadas": 8.4,
+    "quedas": 15,
+    "mortes": 0,
+    "hp_final": 48.2,
+    "mana_final": 72.1,
+    "acerto_jogador": 51.9,
+    "acerto_inimigo": 48.1,
+    "golpe_pct_hp": 21.2,
+    "inimigo_hp": 8719,
+    "inimigo_dano": 704,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 858,
+     "Escolha outro aliado consciente com aN; esta função de equip": 28,
+     "Limite desta técnica na expedição atingido.": 141
+    }
+   },
+   "atual": {
+    "vitoria": 70,
+    "presos": 0,
+    "rodadas": 9.3,
+    "quedas": 39,
+    "mortes": 0,
+    "hp_final": 37.6,
+    "mana_final": 71,
+    "acerto_jogador": 43.5,
+    "acerto_inimigo": 33.5,
+    "golpe_pct_hp": 31.4,
+    "inimigo_hp": 7652,
+    "inimigo_dano": 980,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1166,
+     "Limite desta técnica na expedição atingido.": 177,
+     "Escolha outro aliado consciente com aN; esta função de equip": 67
+    }
+   }
+  },
+  {
+   "grupo": "atributo",
+   "nome": "NV100 x4 D5 I5",
+   "niveis": [
+    100,
+    100,
+    100,
+    100
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "stats": {
+    "F": 3,
+    "D": 5,
+    "V": 1,
+    "P": 3,
+    "I": 5,
+    "M": 2
+   },
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 5.5,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 74.9,
+    "mana_final": 82.5,
+    "acerto_jogador": 56.3,
+    "acerto_inimigo": 40.6,
+    "golpe_pct_hp": 19.3,
+    "inimigo_hp": 7733,
+    "inimigo_dano": 700,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 79,
+     "Escolha outro aliado consciente com aN; esta função de equip": 12
+    }
+   },
+   "atual": {
+    "vitoria": 67,
+    "presos": 0,
+    "rodadas": 10.7,
+    "quedas": 40.5,
+    "mortes": 0,
+    "hp_final": 37,
+    "mana_final": 69.9,
+    "acerto_jogador": 32.2,
+    "acerto_inimigo": 23.8,
+    "golpe_pct_hp": 36.9,
+    "inimigo_hp": 6383,
+    "inimigo_dano": 1175,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1161,
+     "Escolha outro aliado consciente com aN; esta função de equip": 65,
+     "Limite desta técnica na expedição atingido.": 122
+    }
+   }
+  },
+  {
+   "grupo": "equipamento",
+   "nome": "NV50 x4 sem proteção",
+   "niveis": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "itens": [],
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 5.6,
+    "quedas": 1.5,
+    "mortes": 0,
+    "hp_final": 68.5,
+    "mana_final": 81.2,
+    "acerto_jogador": 72.1,
+    "acerto_inimigo": 54.9,
+    "golpe_pct_hp": 22.7,
+    "inimigo_hp": 5262,
+    "inimigo_dano": 564,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 175,
+     "A mana do aliado já está completa.": 8,
+     "Escolha outro aliado consciente com aN; esta função de equip": 1
+    }
+   },
+   "atual": {
+    "vitoria": 90,
+    "presos": 0,
+    "rodadas": 8.9,
+    "quedas": 18,
+    "mortes": 0,
+    "hp_final": 47.3,
+    "mana_final": 73.5,
+    "acerto_jogador": 67.4,
+    "acerto_inimigo": 38.3,
+    "golpe_pct_hp": 29.4,
+    "inimigo_hp": 5294,
+    "inimigo_dano": 557,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 977,
+     "A mana do aliado já está completa.": 21,
+     "Limite desta técnica na expedição atingido.": 23,
+     "Escolha outro aliado consciente com aN; esta função de equip": 27
+    }
+   }
+  },
+  {
+   "grupo": "equipamento",
+   "nome": "NV50 x4 com C25 (+2/+2)",
+   "niveis": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "itens": [
+    "C25"
+   ],
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 5.4,
+    "quedas": 0.5,
+    "mortes": 0,
+    "hp_final": 75.2,
+    "mana_final": 82.5,
+    "acerto_jogador": 70.5,
+    "acerto_inimigo": 44.1,
+    "golpe_pct_hp": 21.8,
+    "inimigo_hp": 5208,
+    "inimigo_dano": 571,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 144,
+     "Escolha outro aliado consciente com aN; esta função de equip": 3,
+     "A mana do aliado já está completa.": 7
+    }
+   },
+   "atual": {
+    "vitoria": 99,
+    "presos": 0,
+    "rodadas": 8,
+    "quedas": 6.5,
+    "mortes": 0,
+    "hp_final": 66.1,
+    "mana_final": 76.9,
+    "acerto_jogador": 68.8,
+    "acerto_inimigo": 27.4,
+    "golpe_pct_hp": 30.8,
+    "inimigo_hp": 5457,
+    "inimigo_dano": 701,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 656,
+     "Escolha outro aliado consciente com aN; esta função de equip": 7,
+     "A mana do aliado já está completa.": 22,
+     "Limite desta técnica na expedição atingido.": 14
+    }
+   }
+  },
+  {
+   "grupo": "desigual",
+   "nome": "Níveis 1, 20, 20, 20",
+   "niveis": [
+    1,
+    20,
+    20,
+    20
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 78,
+    "presos": 0,
+    "rodadas": 9.9,
+    "quedas": 30.5,
+    "mortes": 0,
+    "hp_final": 35.6,
+    "mana_final": 45.6,
+    "acerto_jogador": 55.7,
+    "acerto_inimigo": 51.1,
+    "golpe_pct_hp": 26,
+    "inimigo_hp": 2464,
+    "inimigo_dano": 337,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 653,
+     "Limite desta técnica na expedição atingido.": 27,
+     "A mana do aliado já está completa.": 31,
+     "Escolha outro aliado consciente com aN; esta função de equip": 24
+    }
+   },
+   "atual": {
+    "vitoria": 95,
+    "presos": 0,
+    "rodadas": 7.6,
+    "quedas": 10.3,
+    "mortes": 0,
+    "hp_final": 57.5,
+    "mana_final": 61.2,
+    "acerto_jogador": 59.2,
+    "acerto_inimigo": 33,
+    "golpe_pct_hp": 33.3,
+    "inimigo_hp": 2092,
+    "inimigo_dano": 319,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 451,
+     "Limite desta técnica na expedição atingido.": 18,
+     "A mana do aliado já está completa.": 28,
+     "Escolha outro aliado consciente com aN; esta função de equip": 25
+    }
+   }
+  },
+  {
+   "grupo": "desigual",
+   "nome": "Níveis 20, 50, 50, 50",
+   "niveis": [
+    20,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 4.5,
+    "quedas": 0.8,
+    "mortes": 0,
+    "hp_final": 83.1,
+    "mana_final": 83.9,
+    "acerto_jogador": 72.1,
+    "acerto_inimigo": 48.5,
+    "golpe_pct_hp": 23.4,
+    "inimigo_hp": 3561,
+    "inimigo_dano": 430,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 87,
+     "A mana do aliado já está completa.": 3,
+     "Limite desta técnica na expedição atingido.": 1,
+     "Escolha outro aliado consciente com aN; esta função de equip": 3
+    }
+   },
+   "atual": {
+    "vitoria": 95,
+    "presos": 0,
+    "rodadas": 7.7,
+    "quedas": 11.8,
+    "mortes": 0,
+    "hp_final": 56.5,
+    "mana_final": 72.8,
+    "acerto_jogador": 66.5,
+    "acerto_inimigo": 30.5,
+    "golpe_pct_hp": 35.7,
+    "inimigo_hp": 4807,
+    "inimigo_dano": 514,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 792,
+     "Limite desta técnica na expedição atingido.": 16,
+     "A mana do aliado já está completa.": 14,
+     "Escolha outro aliado consciente com aN; esta função de equip": 22
+    }
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 1 NV20 x1",
+   "masmorra": 1,
+   "niveis": [
+    20
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 83.3,
+    "presos": 0,
+    "rodadas": 14.7,
+    "quedas": 16.7,
+    "mortes": 0,
+    "hp_final": 48.3,
+    "mana_final": 26.6,
+    "acerto_jogador": 60.1,
+    "acerto_inimigo": 57.2,
+    "sala": 3,
+    "golpe_pct_hp": 19.6,
+    "inimigo_hp": 1589,
+    "inimigo_dano": 194,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 8.3,
+    "presos": 0,
+    "rodadas": 23.9,
+    "quedas": 91.7,
+    "mortes": 0,
+    "hp_final": 5,
+    "mana_final": 43.6,
+    "acerto_jogador": 60.3,
+    "acerto_inimigo": 37.5,
+    "sala": 2.4,
+    "golpe_pct_hp": 19.8,
+    "inimigo_hp": 1530,
+    "inimigo_dano": 268,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 1 NV20 x4",
+   "masmorra": 1,
+   "niveis": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 85,
+    "presos": 0,
+    "rodadas": 18.1,
+    "quedas": 21.3,
+    "mortes": 0,
+    "hp_final": 37.1,
+    "mana_final": 41.9,
+    "acerto_jogador": 62.9,
+    "acerto_inimigo": 52.2,
+    "sala": 3,
+    "golpe_pct_hp": 17.6,
+    "inimigo_hp": 1581,
+    "inimigo_dano": 189,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 470,
+     "Escolha outro aliado consciente com aN; esta função de equip": 11,
+     "Limite desta técnica na expedição atingido.": 14,
+     "A mana do aliado já está completa.": 41
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 90,
+    "presos": 0,
+    "rodadas": 23.4,
+    "quedas": 15.4,
+    "mortes": 0,
+    "hp_final": 42.8,
+    "mana_final": 48.4,
+    "acerto_jogador": 63.5,
+    "acerto_inimigo": 33.9,
+    "sala": 3,
+    "golpe_pct_hp": 20.6,
+    "inimigo_hp": 1587,
+    "inimigo_dano": 279,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 800,
+     "A mana do aliado já está completa.": 45,
+     "Limite desta técnica na expedição atingido.": 57,
+     "Escolha outro aliado consciente com aN; esta função de equip": 24,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 1
+    }
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 1 NV20 x8",
+   "masmorra": 1,
+   "niveis": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 96.7,
+    "presos": 0,
+    "rodadas": 15.8,
+    "quedas": 10.2,
+    "mortes": 0,
+    "hp_final": 49,
+    "mana_final": 50.4,
+    "acerto_jogador": 62.6,
+    "acerto_inimigo": 52.8,
+    "sala": 3,
+    "golpe_pct_hp": 17.2,
+    "inimigo_hp": 1590,
+    "inimigo_dano": 190,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 546,
+     "A mana do aliado já está completa.": 59,
+     "Escolha outro aliado consciente com aN; esta função de equip": 12,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 3,
+     "Limite desta técnica na expedição atingido.": 15
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 20.3,
+    "quedas": 2.5,
+    "mortes": 0,
+    "hp_final": 57.1,
+    "mana_final": 57.1,
+    "acerto_jogador": 63.4,
+    "acerto_inimigo": 34.4,
+    "sala": 3,
+    "golpe_pct_hp": 19.9,
+    "inimigo_hp": 1582,
+    "inimigo_dano": 280,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 835,
+     "A mana do aliado já está completa.": 39,
+     "Escolha outro aliado consciente com aN; esta função de equip": 10,
+     "Limite desta técnica na expedição atingido.": 64,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 10
+    }
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 1 NV50 x1",
+   "masmorra": 1,
+   "niveis": [
+    50
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 91.7,
+    "presos": 0,
+    "rodadas": 11.1,
+    "quedas": 8.3,
+    "mortes": 0,
+    "hp_final": 58.1,
+    "mana_final": 43,
+    "acerto_jogador": 69.4,
+    "acerto_inimigo": 61.5,
+    "sala": 3,
+    "golpe_pct_hp": 17.6,
+    "inimigo_hp": 3351,
+    "inimigo_dano": 319,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 43.3,
+    "presos": 0,
+    "rodadas": 17.2,
+    "quedas": 56.7,
+    "mortes": 0,
+    "hp_final": 16.2,
+    "mana_final": 41.4,
+    "acerto_jogador": 60.4,
+    "acerto_inimigo": 39.8,
+    "sala": 3,
+    "golpe_pct_hp": 20,
+    "inimigo_hp": 3355,
+    "inimigo_dano": 432,
+    "erros": {
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 1
+    }
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 1 NV50 x4",
+   "masmorra": 1,
+   "niveis": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 95,
+    "presos": 0,
+    "rodadas": 14.3,
+    "quedas": 8.8,
+    "mortes": 0,
+    "hp_final": 50.1,
+    "mana_final": 52.4,
+    "acerto_jogador": 71.7,
+    "acerto_inimigo": 57.5,
+    "sala": 3,
+    "golpe_pct_hp": 17.2,
+    "inimigo_hp": 3312,
+    "inimigo_dano": 316,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 641,
+     "A mana do aliado já está completa.": 24,
+     "Escolha outro aliado consciente com aN; esta função de equip": 5,
+     "Limite desta técnica na expedição atingido.": 9
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 96.7,
+    "presos": 0,
+    "rodadas": 19.4,
+    "quedas": 10,
+    "mortes": 0,
+    "hp_final": 48.8,
+    "mana_final": 52.3,
+    "acerto_jogador": 68.4,
+    "acerto_inimigo": 37.1,
+    "sala": 3,
+    "golpe_pct_hp": 21.2,
+    "inimigo_hp": 3553,
+    "inimigo_dano": 459,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1117,
+     "Escolha outro aliado consciente com aN; esta função de equip": 19,
+     "Limite desta técnica na expedição atingido.": 39,
+     "A mana do aliado já está completa.": 37
+    }
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 1 NV50 x8",
+   "masmorra": 1,
+   "niveis": [
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 12.4,
+    "quedas": 1.9,
+    "mortes": 0,
+    "hp_final": 57,
+    "mana_final": 60.8,
+    "acerto_jogador": 70,
+    "acerto_inimigo": 57.6,
+    "sala": 3,
+    "golpe_pct_hp": 16.9,
+    "inimigo_hp": 3307,
+    "inimigo_dano": 322,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 552,
+     "A mana do aliado já está completa.": 31,
+     "Limite desta técnica na expedição atingido.": 2,
+     "Escolha outro aliado consciente com aN; esta função de equip": 5
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 17.4,
+    "quedas": 2.3,
+    "mortes": 0,
+    "hp_final": 60.5,
+    "mana_final": 62.4,
+    "acerto_jogador": 67.1,
+    "acerto_inimigo": 38.3,
+    "sala": 3,
+    "golpe_pct_hp": 20.4,
+    "inimigo_hp": 3425,
+    "inimigo_dano": 446,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1223,
+     "A mana do aliado já está completa.": 44,
+     "Escolha outro aliado consciente com aN; esta função de equip": 9,
+     "Limite desta técnica na expedição atingido.": 38,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 2
+    }
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 2 NV50 x1",
+   "masmorra": 2,
+   "niveis": [
+    50
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 75,
+    "presos": 0,
+    "rodadas": 12.8,
+    "quedas": 25,
+    "mortes": 0,
+    "hp_final": 50.8,
+    "mana_final": 37,
+    "acerto_jogador": 66.8,
+    "acerto_inimigo": 65.1,
+    "sala": 3,
+    "golpe_pct_hp": 19.6,
+    "inimigo_hp": 3798,
+    "inimigo_dano": 348,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 20,
+    "presos": 0,
+    "rodadas": 21.5,
+    "quedas": 80,
+    "mortes": 0,
+    "hp_final": 7.5,
+    "mana_final": 45.6,
+    "acerto_jogador": 50.7,
+    "acerto_inimigo": 37.4,
+    "sala": 2.8,
+    "golpe_pct_hp": 20.8,
+    "inimigo_hp": 4527,
+    "inimigo_dano": 576,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 2 NV50 x4",
+   "masmorra": 2,
+   "niveis": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 76.7,
+    "presos": 0,
+    "rodadas": 16.6,
+    "quedas": 28.8,
+    "mortes": 0,
+    "hp_final": 33.2,
+    "mana_final": 48.7,
+    "acerto_jogador": 70.4,
+    "acerto_inimigo": 58.9,
+    "sala": 3,
+    "golpe_pct_hp": 17.8,
+    "inimigo_hp": 3748,
+    "inimigo_dano": 334,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1041,
+     "Escolha outro aliado consciente com aN; esta função de equip": 27,
+     "Limite desta técnica na expedição atingido.": 23,
+     "A mana do aliado já está completa.": 38
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 63.3,
+    "presos": 0,
+    "rodadas": 27.7,
+    "quedas": 48.3,
+    "mortes": 0,
+    "hp_final": 21.7,
+    "mana_final": 49.7,
+    "acerto_jogador": 63.8,
+    "acerto_inimigo": 38.2,
+    "sala": 3,
+    "golpe_pct_hp": 20.9,
+    "inimigo_hp": 4868,
+    "inimigo_dano": 604,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 2396,
+     "A mana do aliado já está completa.": 44,
+     "Escolha outro aliado consciente com aN; esta função de equip": 29,
+     "Limite desta técnica na expedição atingido.": 138,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 6
+    }
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 2 NV50 x8",
+   "masmorra": 2,
+   "niveis": [
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 98.3,
+    "presos": 0,
+    "rodadas": 14.1,
+    "quedas": 7.1,
+    "mortes": 0,
+    "hp_final": 50.5,
+    "mana_final": 57,
+    "acerto_jogador": 70.9,
+    "acerto_inimigo": 58.7,
+    "sala": 3,
+    "golpe_pct_hp": 17.4,
+    "inimigo_hp": 3759,
+    "inimigo_dano": 339,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 905,
+     "A mana do aliado já está completa.": 55,
+     "Limite desta técnica na expedição atingido.": 2,
+     "Escolha outro aliado consciente com aN; esta função de equip": 9
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 90,
+    "presos": 0,
+    "rodadas": 24.8,
+    "quedas": 22.3,
+    "mortes": 0,
+    "hp_final": 37.4,
+    "mana_final": 57.7,
+    "acerto_jogador": 62.6,
+    "acerto_inimigo": 37,
+    "sala": 3,
+    "golpe_pct_hp": 20.7,
+    "inimigo_hp": 4859,
+    "inimigo_dano": 595,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 2642,
+     "A mana do aliado já está completa.": 51,
+     "Limite desta técnica na expedição atingido.": 146,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 22,
+     "Escolha outro aliado consciente com aN; esta função de equip": 16
+    }
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 2 NV75 x1",
+   "masmorra": 2,
+   "niveis": [
+    75
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 86.7,
+    "presos": 0,
+    "rodadas": 13.3,
+    "quedas": 13.3,
+    "mortes": 0,
+    "hp_final": 49.9,
+    "mana_final": 40.8,
+    "acerto_jogador": 68.3,
+    "acerto_inimigo": 61.5,
+    "sala": 3,
+    "golpe_pct_hp": 13.2,
+    "inimigo_hp": 5008,
+    "inimigo_dano": 389,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 26.7,
+    "presos": 0,
+    "rodadas": 20,
+    "quedas": 73.3,
+    "mortes": 0,
+    "hp_final": 7.7,
+    "mana_final": 52.7,
+    "acerto_jogador": 50.1,
+    "acerto_inimigo": 46.8,
+    "sala": 2.9,
+    "golpe_pct_hp": 16.6,
+    "inimigo_hp": 5693,
+    "inimigo_dano": 757,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 2 NV75 x4",
+   "masmorra": 2,
+   "niveis": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 76.7,
+    "presos": 0,
+    "rodadas": 17.4,
+    "quedas": 31.7,
+    "mortes": 0,
+    "hp_final": 27,
+    "mana_final": 53.5,
+    "acerto_jogador": 70.1,
+    "acerto_inimigo": 61.3,
+    "sala": 3,
+    "golpe_pct_hp": 15.5,
+    "inimigo_hp": 5002,
+    "inimigo_dano": 388,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1340,
+     "A mana do aliado já está completa.": 144,
+     "Escolha outro aliado consciente com aN; esta função de equip": 33,
+     "Limite desta técnica na expedição atingido.": 41
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 55,
+    "presos": 0,
+    "rodadas": 26.5,
+    "quedas": 55.8,
+    "mortes": 0,
+    "hp_final": 20.7,
+    "mana_final": 57.7,
+    "acerto_jogador": 62.2,
+    "acerto_inimigo": 43.7,
+    "sala": 3,
+    "golpe_pct_hp": 18.5,
+    "inimigo_hp": 6205,
+    "inimigo_dano": 791,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 2292,
+     "Limite desta técnica na expedição atingido.": 200,
+     "A mana do aliado já está completa.": 112,
+     "Escolha outro aliado consciente com aN; esta função de equip": 80,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 6
+    }
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 2 NV75 x8",
+   "masmorra": 2,
+   "niveis": [
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 14.4,
+    "quedas": 6,
+    "mortes": 0,
+    "hp_final": 47.4,
+    "mana_final": 61.7,
+    "acerto_jogador": 69.7,
+    "acerto_inimigo": 61.1,
+    "sala": 3,
+    "golpe_pct_hp": 15.6,
+    "inimigo_hp": 4711,
+    "inimigo_dano": 427,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1258,
+     "Limite desta técnica na expedição atingido.": 14,
+     "A mana do aliado já está completa.": 171,
+     "Escolha outro aliado consciente com aN; esta função de equip": 7
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 68.3,
+    "presos": 0,
+    "rodadas": 24.3,
+    "quedas": 42.7,
+    "mortes": 0,
+    "hp_final": 26.5,
+    "mana_final": 61.4,
+    "acerto_jogador": 60.8,
+    "acerto_inimigo": 43.9,
+    "sala": 3,
+    "golpe_pct_hp": 19.5,
+    "inimigo_hp": 6205,
+    "inimigo_dano": 745,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 3173,
+     "Limite desta técnica na expedição atingido.": 237,
+     "A mana do aliado já está completa.": 246,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 27,
+     "Escolha outro aliado consciente com aN; esta função de equip": 33
+    }
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 3 NV75 x1",
+   "masmorra": 3,
+   "niveis": [
+    75
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 61.7,
+    "presos": 0,
+    "rodadas": 13.9,
+    "quedas": 38.3,
+    "mortes": 0,
+    "hp_final": 34.9,
+    "mana_final": 49.2,
+    "acerto_jogador": 65.7,
+    "acerto_inimigo": 63,
+    "sala": 3,
+    "golpe_pct_hp": 15.4,
+    "inimigo_hp": 5144,
+    "inimigo_dano": 486,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 5,
+    "presos": 0,
+    "rodadas": 22.3,
+    "quedas": 95,
+    "mortes": 0,
+    "hp_final": 2.3,
+    "mana_final": 51.9,
+    "acerto_jogador": 51.8,
+    "acerto_inimigo": 45.9,
+    "sala": 2.7,
+    "golpe_pct_hp": 16.8,
+    "inimigo_hp": 7970,
+    "inimigo_dano": 909,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 3 NV75 x4",
+   "masmorra": 3,
+   "niveis": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 50,
+    "presos": 0,
+    "rodadas": 18.6,
+    "quedas": 55.8,
+    "mortes": 0,
+    "hp_final": 15.5,
+    "mana_final": 55.4,
+    "acerto_jogador": 70,
+    "acerto_inimigo": 60,
+    "sala": 3,
+    "golpe_pct_hp": 16.4,
+    "inimigo_hp": 5692,
+    "inimigo_dano": 508,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1564,
+     "A mana do aliado já está completa.": 131,
+     "Escolha outro aliado consciente com aN; esta função de equip": 49,
+     "Limite desta técnica na expedição atingido.": 53
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 8.3,
+    "presos": 0,
+    "rodadas": 32.1,
+    "quedas": 91.7,
+    "mortes": 0,
+    "hp_final": 2.7,
+    "mana_final": 56.4,
+    "acerto_jogador": 62.1,
+    "acerto_inimigo": 44.6,
+    "sala": 2.9,
+    "golpe_pct_hp": 18.9,
+    "inimigo_hp": 8688,
+    "inimigo_dano": 910,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 3528,
+     "Limite desta técnica na expedição atingido.": 283,
+     "A mana do aliado já está completa.": 222,
+     "Escolha outro aliado consciente com aN; esta função de equip": 95,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 13
+    }
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 3 NV75 x8",
+   "masmorra": 3,
+   "niveis": [
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 88.3,
+    "presos": 0,
+    "rodadas": 16.2,
+    "quedas": 22.9,
+    "mortes": 0,
+    "hp_final": 33.8,
+    "mana_final": 61.6,
+    "acerto_jogador": 69.6,
+    "acerto_inimigo": 60.8,
+    "sala": 3,
+    "golpe_pct_hp": 16.7,
+    "inimigo_hp": 5664,
+    "inimigo_dano": 507,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1658,
+     "A mana do aliado já está completa.": 183,
+     "Limite desta técnica na expedição atingido.": 32,
+     "Escolha outro aliado consciente com aN; esta função de equip": 21
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 11.7,
+    "presos": 0,
+    "rodadas": 28.8,
+    "quedas": 92.7,
+    "mortes": 0,
+    "hp_final": 2.7,
+    "mana_final": 61,
+    "acerto_jogador": 61.8,
+    "acerto_inimigo": 44.7,
+    "sala": 2.9,
+    "golpe_pct_hp": 19.5,
+    "inimigo_hp": 8688,
+    "inimigo_dano": 901,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 3507,
+     "A mana do aliado já está completa.": 219,
+     "Escolha outro aliado consciente com aN; esta função de equip": 52,
+     "Limite desta técnica na expedição atingido.": 326,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 54
+    }
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 3 NV100 x1",
+   "masmorra": 3,
+   "niveis": [
+    100
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 73.3,
+    "presos": 0,
+    "rodadas": 14.2,
+    "quedas": 26.7,
+    "mortes": 0,
+    "hp_final": 36.5,
+    "mana_final": 44.5,
+    "acerto_jogador": 62.2,
+    "acerto_inimigo": 66,
+    "sala": 3,
+    "golpe_pct_hp": 12.8,
+    "inimigo_hp": 5971,
+    "inimigo_dano": 535,
+    "erros": {
+     "Limite desta técnica na expedição atingido.": 304
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 13.3,
+    "presos": 0,
+    "rodadas": 19.7,
+    "quedas": 86.7,
+    "mortes": 0,
+    "hp_final": 4.2,
+    "mana_final": 50,
+    "acerto_jogador": 48.4,
+    "acerto_inimigo": 44.7,
+    "sala": 2.6,
+    "golpe_pct_hp": 16.1,
+    "inimigo_hp": 10310,
+    "inimigo_dano": 1127,
+    "erros": {
+     "Limite desta técnica na expedição atingido.": 751
+    }
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 3 NV100 x4",
+   "masmorra": 3,
+   "niveis": [
+    100,
+    100,
+    100,
+    100
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 70,
+    "presos": 0,
+    "rodadas": 19,
+    "quedas": 37.9,
+    "mortes": 0,
+    "hp_final": 23.2,
+    "mana_final": 62.3,
+    "acerto_jogador": 65.1,
+    "acerto_inimigo": 66.6,
+    "sala": 3,
+    "golpe_pct_hp": 13,
+    "inimigo_hp": 6377,
+    "inimigo_dano": 527,
+    "erros": {
+     "Limite desta técnica na expedição atingido.": 1125,
+     "Limite compartilhado de recuperação desta expedição atingido": 1936,
+     "A mana do aliado já está completa.": 137,
+     "Escolha outro aliado consciente com aN; esta função de equip": 40
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 1.7,
+    "presos": 0,
+    "rodadas": 26.2,
+    "quedas": 98.3,
+    "mortes": 0,
+    "hp_final": 0.8,
+    "mana_final": 61.4,
+    "acerto_jogador": 64.3,
+    "acerto_inimigo": 45.5,
+    "sala": 2.6,
+    "golpe_pct_hp": 17.1,
+    "inimigo_hp": 11261,
+    "inimigo_dano": 1101,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 3782,
+     "Limite desta técnica na expedição atingido.": 2221,
+     "Escolha outro aliado consciente com aN; esta função de equip": 82,
+     "A mana do aliado já está completa.": 180,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 2
+    }
+   }
+  },
+  {
+   "grupo": "masmorra",
+   "nome": "Portal 3 NV100 x8",
+   "masmorra": 3,
+   "niveis": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 86.7,
+    "presos": 0,
+    "rodadas": 16.3,
+    "quedas": 21,
+    "mortes": 0,
+    "hp_final": 35.6,
+    "mana_final": 67.5,
+    "acerto_jogador": 64.9,
+    "acerto_inimigo": 65.6,
+    "sala": 3,
+    "golpe_pct_hp": 13.1,
+    "inimigo_hp": 6829,
+    "inimigo_dano": 471,
+    "erros": {
+     "Limite desta técnica na expedição atingido.": 2680,
+     "Limite compartilhado de recuperação desta expedição atingido": 1702,
+     "A mana do aliado já está completa.": 141,
+     "Escolha outro aliado consciente com aN; esta função de equip": 13
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 5,
+    "presos": 0,
+    "rodadas": 27.1,
+    "quedas": 97.5,
+    "mortes": 0,
+    "hp_final": 0.7,
+    "mana_final": 71.3,
+    "acerto_jogador": 61.6,
+    "acerto_inimigo": 43.7,
+    "sala": 2.8,
+    "golpe_pct_hp": 17.1,
+    "inimigo_hp": 11261,
+    "inimigo_dano": 1162,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 4111,
+     "Limite desta técnica na expedição atingido.": 9645,
+     "A mana do aliado já está completa.": 218,
+     "Escolha outro aliado consciente com aN; esta função de equip": 39
+    }
+   }
+  },
+  {
+   "grupo": "demoniaca",
+   "nome": "Demoníaca NV50 x4",
+   "masmorra": 2,
+   "demoniaca": true,
+   "niveis": [
+    50,
+    50,
+    50,
+    50
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 80,
+    "presos": 0,
+    "rodadas": 18.5,
+    "quedas": 25,
+    "mortes": 0,
+    "hp_final": 75,
+    "mana_final": 85,
+    "acerto_jogador": 69,
+    "acerto_inimigo": 64,
+    "sala": 3,
+    "golpe_pct_hp": 16.2,
+    "inimigo_hp": 4004,
+    "inimigo_dano": 332,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1210,
+     "A mana do aliado já está completa.": 105,
+     "Limite desta técnica na expedição atingido.": 11,
+     "Escolha outro aliado consciente com aN; esta função de equip": 18,
+     "Alvo a 10 m; alcance 8 m. Use /mover.": 9,
+     "Um alvo está fora do alcance.": 17,
+     "Amedrontado: não pode se aproximar da fonte do medo.": 6,
+     "Alvo a 10 m; alcance 6 m. Use /mover.": 2,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 2,
+     "Condição impede deslocamento voluntário.": 20
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 38.3,
+    "presos": 0,
+    "rodadas": 31.4,
+    "quedas": 66.7,
+    "mortes": 0,
+    "hp_final": 33.3,
+    "mana_final": 63.4,
+    "acerto_jogador": 62.5,
+    "acerto_inimigo": 52.9,
+    "sala": 2.9,
+    "golpe_pct_hp": 19.6,
+    "inimigo_hp": 5168,
+    "inimigo_dano": 619,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 3449,
+     "A mana do aliado já está completa.": 242,
+     "Limite desta técnica na expedição atingido.": 68,
+     "Escolha outro aliado consciente com aN; esta função de equip": 30,
+     "Um alvo está fora do alcance.": 23,
+     "Alvo a 10 m; alcance 8 m. Use /mover.": 11,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 1
+    }
+   }
+  },
+  {
+   "grupo": "demoniaca",
+   "nome": "Demoníaca NV100 x4",
+   "masmorra": 2,
+   "demoniaca": true,
+   "niveis": [
+    100,
+    100,
+    100,
+    100
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 85,
+    "presos": 0,
+    "rodadas": 17.7,
+    "quedas": 18.8,
+    "mortes": 0,
+    "hp_final": 50.3,
+    "mana_final": 56,
+    "acerto_jogador": 63.9,
+    "acerto_inimigo": 72.3,
+    "sala": 3,
+    "golpe_pct_hp": 11.7,
+    "inimigo_hp": 5859,
+    "inimigo_dano": 424,
+    "erros": {
+     "Limite desta técnica na expedição atingido.": 1035,
+     "Limite compartilhado de recuperação desta expedição atingido": 1184,
+     "A mana do aliado já está completa.": 108,
+     "Condição impede deslocamento voluntário.": 38,
+     "Alvo a 10 m; alcance 8 m. Use /mover.": 10,
+     "Um alvo está fora do alcance.": 30,
+     "Escolha outro aliado consciente com aN; esta função de equip": 26,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 2,
+     "Alvo a 12 m; alcance 8 m. Use /mover.": 1,
+     "Alvo a 10 m; alcance 6 m. Use /mover.": 1,
+     "Alvo a 8 m; alcance 6 m. Use /mover.": 1
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 18.3,
+    "presos": 0,
+    "rodadas": 28.5,
+    "quedas": 85.4,
+    "mortes": 0,
+    "hp_final": 6.6,
+    "mana_final": 52.4,
+    "acerto_jogador": 60.8,
+    "acerto_inimigo": 56,
+    "sala": 3,
+    "golpe_pct_hp": 13.8,
+    "inimigo_hp": 8311,
+    "inimigo_dano": 1021,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 4005,
+     "Limite desta técnica na expedição atingido.": 2760,
+     "A mana do aliado já está completa.": 424,
+     "Escolha outro aliado consciente com aN; esta função de equip": 63,
+     "Um alvo está fora do alcance.": 7,
+     "Condição impede deslocamento voluntário.": 58,
+     "Movimento máximo 6 m de orçamento dentro de -30 a 30 m; lent": 5,
+     "Alvo a 10 m; alcance 6 m. Use /mover.": 1
+    }
+   }
+  },
+  {
+   "grupo": "arena",
+   "nome": "NV1 destruicao × destruicao",
+   "duelo": true,
+   "niveis": [
+    1,
+    1
+   ],
+   "perfis": [
+    "destruicao",
+    "destruicao"
+   ],
+   "dificuldade": "duelo",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 41.7,
+    "presos": 0,
+    "rodadas": 8.2,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 39.6,
+    "acerto_inimigo": 41,
+    "primeiro": 56.7,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 50,
+    "presos": 0,
+    "rodadas": 7.6,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 30.1,
+    "acerto_inimigo": 27.5,
+    "primeiro": 61.7,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "arena",
+   "nome": "NV1 fisico × fisico",
+   "duelo": true,
+   "niveis": [
+    1,
+    1
+   ],
+   "perfis": [
+    "fisico",
+    "fisico"
+   ],
+   "dificuldade": "duelo",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 45,
+    "presos": 0,
+    "rodadas": 10.1,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 34.9,
+    "acerto_inimigo": 35.2,
+    "primeiro": 55,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 46.7,
+    "presos": 0,
+    "rodadas": 12.9,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 31.6,
+    "acerto_inimigo": 30.4,
+    "primeiro": 53.3,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "arena",
+   "nome": "NV1 destruicao × fisico",
+   "duelo": true,
+   "niveis": [
+    1,
+    1
+   ],
+   "perfis": [
+    "destruicao",
+    "fisico"
+   ],
+   "dificuldade": "duelo",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 56.7,
+    "presos": 0,
+    "rodadas": 7.7,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 48.5,
+    "acerto_inimigo": 39.1,
+    "primeiro": 41.7,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 21.7,
+    "presos": 0,
+    "rodadas": 8.3,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 35.1,
+    "acerto_inimigo": 32.4,
+    "primeiro": 78.3,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "arena",
+   "nome": "NV20 destruicao × destruicao",
+   "duelo": true,
+   "niveis": [
+    20,
+    20
+   ],
+   "perfis": [
+    "destruicao",
+    "destruicao"
+   ],
+   "dificuldade": "duelo",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 58.3,
+    "presos": 0,
+    "rodadas": 10.7,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 67.7,
+    "acerto_inimigo": 60.7,
+    "primeiro": 55,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 53.3,
+    "presos": 0,
+    "rodadas": 4.6,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 45.3,
+    "acerto_inimigo": 47.1,
+    "primeiro": 56.7,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "arena",
+   "nome": "NV20 fisico × fisico",
+   "duelo": true,
+   "niveis": [
+    20,
+    20
+   ],
+   "perfis": [
+    "fisico",
+    "fisico"
+   ],
+   "dificuldade": "duelo",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 48.3,
+    "presos": 0,
+    "rodadas": 6.4,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 32.6,
+    "acerto_inimigo": 33.3,
+    "primeiro": 60,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 41.7,
+    "presos": 0,
+    "rodadas": 7.1,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 28.9,
+    "acerto_inimigo": 33.5,
+    "primeiro": 53.3,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "arena",
+   "nome": "NV20 destruicao × fisico",
+   "duelo": true,
+   "niveis": [
+    20,
+    20
+   ],
+   "perfis": [
+    "destruicao",
+    "fisico"
+   ],
+   "dificuldade": "duelo",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 60,
+    "presos": 0,
+    "rodadas": 4.7,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 54.4,
+    "acerto_inimigo": 71.5,
+    "primeiro": 60,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 80,
+    "presos": 0,
+    "rodadas": 3.2,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 61.2,
+    "acerto_inimigo": 70.3,
+    "primeiro": 66.7,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "arena",
+   "nome": "NV50 destruicao × destruicao",
+   "duelo": true,
+   "niveis": [
+    50,
+    50
+   ],
+   "perfis": [
+    "destruicao",
+    "destruicao"
+   ],
+   "dificuldade": "duelo",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 50,
+    "presos": 0,
+    "rodadas": 18.6,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 72.2,
+    "acerto_inimigo": 68.5,
+    "primeiro": 51.7,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 50,
+    "presos": 0,
+    "rodadas": 2.9,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 45.2,
+    "acerto_inimigo": 45.2,
+    "primeiro": 46.7,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "arena",
+   "nome": "NV50 fisico × fisico",
+   "duelo": true,
+   "niveis": [
+    50,
+    50
+   ],
+   "perfis": [
+    "fisico",
+    "fisico"
+   ],
+   "dificuldade": "duelo",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 46.7,
+    "presos": 0,
+    "rodadas": 3.2,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 44.4,
+    "acerto_inimigo": 47.1,
+    "primeiro": 61.7,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 43.3,
+    "presos": 0,
+    "rodadas": 4.8,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 27.4,
+    "acerto_inimigo": 30.1,
+    "primeiro": 56.7,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "arena",
+   "nome": "NV50 destruicao × fisico",
+   "duelo": true,
+   "niveis": [
+    50,
+    50
+   ],
+   "perfis": [
+    "destruicao",
+    "fisico"
+   ],
+   "dificuldade": "duelo",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 46.7,
+    "presos": 0,
+    "rodadas": 3.1,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 84.5,
+    "acerto_inimigo": 77.5,
+    "primeiro": 70,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 28.3,
+    "presos": 0,
+    "rodadas": 2.1,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 73.9,
+    "acerto_inimigo": 84.2,
+    "primeiro": 73.3,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "arena",
+   "nome": "NV100 destruicao × destruicao",
+   "duelo": true,
+   "niveis": [
+    100,
+    100
+   ],
+   "perfis": [
+    "destruicao",
+    "destruicao"
+   ],
+   "dificuldade": "duelo",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 38.3,
+    "presos": 0,
+    "rodadas": 4.6,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 68.4,
+    "acerto_inimigo": 71.5,
+    "primeiro": 60,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 61.7,
+    "presos": 0,
+    "rodadas": 2.8,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 51.7,
+    "acerto_inimigo": 38.8,
+    "primeiro": 43.3,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "arena",
+   "nome": "NV100 fisico × fisico",
+   "duelo": true,
+   "niveis": [
+    100,
+    100
+   ],
+   "perfis": [
+    "fisico",
+    "fisico"
+   ],
+   "dificuldade": "duelo",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 40,
+    "presos": 0,
+    "rodadas": 3.6,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 40.7,
+    "acerto_inimigo": 42.5,
+    "primeiro": 60,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 28.3,
+    "presos": 0,
+    "rodadas": 4.4,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 25.8,
+    "acerto_inimigo": 36,
+    "primeiro": 70,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "arena",
+   "nome": "NV100 destruicao × fisico",
+   "duelo": true,
+   "niveis": [
+    100,
+    100
+   ],
+   "perfis": [
+    "destruicao",
+    "fisico"
+   ],
+   "dificuldade": "duelo",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 75,
+    "presos": 0,
+    "rodadas": 2,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 84.3,
+    "acerto_inimigo": 85.9,
+    "primeiro": 75,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 63.3,
+    "presos": 0,
+    "rodadas": 1.7,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 76.8,
+    "acerto_inimigo": 87.3,
+    "primeiro": 60,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "arena",
+   "nome": "NV20 × NV25 destruicao",
+   "duelo": true,
+   "niveis": [
+    20,
+    25
+   ],
+   "perfis": [
+    "destruicao",
+    "destruicao"
+   ],
+   "dificuldade": "duelo",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 3.3,
+    "presos": 0,
+    "rodadas": 9.6,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 58.3,
+    "acerto_inimigo": 70.6,
+    "primeiro": 20,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 25,
+    "presos": 0,
+    "rodadas": 3.3,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 42.1,
+    "acerto_inimigo": 50.3,
+    "primeiro": 35,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "arena",
+   "nome": "NV50 × NV60 destruicao",
+   "duelo": true,
+   "niveis": [
+    50,
+    60
+   ],
+   "perfis": [
+    "destruicao",
+    "destruicao"
+   ],
+   "dificuldade": "duelo",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 35,
+    "presos": 0,
+    "rodadas": 18.3,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 69,
+    "acerto_inimigo": 71.6,
+    "primeiro": 58.3,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 45,
+    "presos": 0,
+    "rodadas": 2.9,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 40.6,
+    "acerto_inimigo": 48.1,
+    "primeiro": 53.3,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "arena",
+   "nome": "NV20 × NV50 destruicao",
+   "duelo": true,
+   "niveis": [
+    20,
+    50
+   ],
+   "perfis": [
+    "destruicao",
+    "destruicao"
+   ],
+   "dificuldade": "duelo",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 0,
+    "presos": 0,
+    "rodadas": 1.3,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 52.1,
+    "acerto_inimigo": 80,
+    "primeiro": 45,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 0,
+    "presos": 0,
+    "rodadas": 1.3,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 0,
+    "mana_final": 0,
+    "acerto_jogador": 30.8,
+    "acerto_inimigo": 80,
+    "primeiro": 60,
+    "golpe_pct_hp": 0,
+    "inimigo_hp": 0,
+    "inimigo_dano": 0,
+    "erros": {}
+   }
+  }
+ ]
+}

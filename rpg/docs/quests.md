@@ -106,7 +106,7 @@ O mês segue o horário de São Paulo e encerra à meia-noite do dia 1º seguint
 | Individual 2º–3º | B75 | 5% | 15% | 25% | 35% | 20% |
 | Individual 4º–10º | B76 | 2% | 10% | 23% | 40% | 25% |
 
-Cada prêmio entrega um baú pessoal ao inventário. Use /abrir-bau ID em Fichas ou Mercado. O sorteio concede uma recompensa: equipamento de masmorra da raridade sorteada, cinco poções de HP ou mana, ou ouro (B71: 3.000, B72: 2.000, B73: 1.000, B74: 5.000, B75: 3.000, B76: 1.500). Se faltar espaço, o resultado fica reservado até o jogador liberar a mochila. O baú é consumido uma vez na entrega. Os recibos de premiação já entregues continuam no histórico. O fechamento mensal registra a classificação e os baús uma única vez, com histórico no Dashboard e resultado no Boletim do Reino. O Festival das Estrelas conserva a classificação acumulada da campanha.
+Cada prêmio entrega um baú pessoal ao inventário. Use /abrir-bau ID em Fichas ou Mercado. O sorteio concede uma recompensa: equipamento de masmorra da raridade sorteada, cinco poções de HP ou mana, ou ouro (B71: 3.000, B72: 2.000, B73: 1.000, B74: 5.000, B75: 3.000, B76: 1.500). Se faltar espaço, o resultado fica reservado até o jogador liberar a mochila. O baú é consumido uma vez na entrega. Os recibos de premiação já entregues continuam no histórico. O fechamento mensal registra a classificação e os baús uma única vez, com histórico guardado e resultado no Boletim do Reino. O Festival das Estrelas conserva a classificação acumulada da campanha.
 
 ## Comandos
 

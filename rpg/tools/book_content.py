@@ -361,7 +361,7 @@ Inimigos também podem esquivar ou criar barreiras com reservas finitas. Gastos,
 ## Formando um grupo
 No grupo **Aventuras e Quests**, use `/quests`, consulte `/quest 1` e escolha `/selecionar 1`. Isso cria sua expedição e confirma você. Os demais participantes usam `/entrar E001`, substituindo E001 pelo código recebido. `/fila` mostra o encontro ativo e os próximos grupos. Antes do início, `/sair` deixa sua expedição; o próximo integrante assume se o líder sair. Quem propôs a expedição pode usar `/iniciar CÓDIGO` quando ela estiver em primeiro lugar, o canal estiver livre e os requisitos forem atendidos. Contratos despachados por um NPC usam a formação separada de `/entrar tradicional`, com início administrativo. Há um encontro ativo nesse grupo; a masmorra possui seu próprio encontro, mas o mesmo jogador não pode participar de ambos ao mesmo tempo.
 
-Encontros aceitam de um a oito jogadores, conforme os requisitos. O desafio considera fichas reais; HP, dano e inimigos são fixados ao iniciar. A dificuldade é uma estimativa, não uma garantia de vitória ou duração.
+As missões R01–R21 e Q01–Q28 aceitam qualquer número de jogadores, e o desafio se ajusta ao grupo no `/iniciar`; os demais encontros aceitam de um a oito, conforme os requisitos. O desafio considera fichas reais; HP, dano e inimigos são fixados ao iniciar. A dificuldade é uma estimativa, não uma garantia de vitória ou duração.
 
 ## Contratos e operações
 `/quests` mostra até cinco opções compatíveis com seus requisitos individuais; `/quests proxima` mostra outra página; `/quests diarias` mostra operações diárias. `/quests bloqueadas` explica requisitos e `/quests todas` mantém o mural completo. `/quest 1` consulta a opção da sua própria página, que vale por quinze minutos. `/quests historico` mostra os resultados anteriores. `/quest ID` apresenta requisitos e recompensa da edição indicada no mural. Há 22 modelos de combate, três de objetivos e 21 modelos diários. Todos precisam cumprir nível e patente e possuir esquadrão aprovado para um contrato de esquadrão.
@@ -371,12 +371,28 @@ Cada edição concluída ou parcialmente concluída é encerrada e uma nova edi�
 ## Sua expedição na fila
 Jogadores livres podem organizar a próxima expedição enquanto outro grupo está em missão. Cada jogador participa de uma única expedição na fila e só confirma a si mesmo. Quem propôs a primeira expedição ou um administrador pode usar `/iniciar` quando o canal estiver livre. Todos os requisitos são conferidos novamente; a fila não reserva HP, mana ou recursos. Não há início automático nem passagem automática à frente de um grupo com pendências.
 
-Líder ou administrador pode cancelar com `/cancelar-expedicao E001`. Uma edição finalizada não é trocada por outra silenciosamente: consulte a nova oferta e forme uma nova expedição. A formação tradicional por `/entrar` e `/iniciar-quest ID` continua disponível sem fila. Reiniciar o serviço não apaga a ordem dos grupos.
+O líder pode cancelar com `/cancelar-expedicao E001`. Uma edição finalizada não é trocada por outra silenciosamente: consulte a nova oferta e forme uma nova expedição. Reiniciar o serviço não apaga a ordem dos grupos.
+
+O administrador também pode cancelar a expedição ou iniciar uma formação sem fila com `/iniciar-quest ID`.
 
 ## Natal em Dobro — anual
 De **24 de dezembro às 00h até 25 de dezembro às 18h**, horário de São Paulo, a partir de 2026, os ganhos de XP de missão e treino, fama, méritos pessoais/coletivos e moedas de recompensa/salário são duplicados. O bônus é automático e não exige inscrição. Consulte `/evento natal` em Fichas ou Aventuras; `/eventos` inclui o calendário.
 
 Vale o horário de conclusão da atividade ou pagamento do salário. Treinos usam o término previsto, mesmo que o processamento ocorra após um reinício. Pagamentos pendentes de festivais preservam o valor apurado na conclusão e continuam sujeitos ao saldo do Tesouro. Estrelas, itens, custos, compras, vendas e transferências não são multiplicados. As mesmas regras de elegibilidade e limites diários continuam valendo.
+
+## Caixas de Natal — anual
+De **24 de dezembro às 00h até 31 de dezembro às 23h59**, horário de São Paulo, cada vitória em missão ou masmorra rende uma Caixa de Natal a cada participante elegível, **sem limite diário**. Fuga, derrota e vitória parcial não rendem caixa. As caixas podem ser abertas até **7 de janeiro às 23h59**.
+
+| Prêmio | Missão até NV14 | Missão NV15+ | Masmorra |
+|---|---|---|---|
+| Consumível | 60% | 45% | 30% |
+| Comum | 25% | 22% | 20% |
+| Incomum | 12% | 20% | 25% |
+| Raro | 3% | 10% | 18% |
+| Épico | — | 2,5% | 5% |
+| Lendário | — | 0,5% | 2% |
+
+Em Fichas ou Aventuras: `/caixas` mostra as guardadas, `/abrir-caixa` abre uma e `/abrir-caixa todas` abre até dez. O sorteio acontece na abertura e prefere itens que o personagem já pode usar. Itens reservados à campanha e baús do ranking não entram. `/evento natal` mostra regras e chances.
 
 ## Virada dos Portais — anual
 De **31 de dezembro às 00h até 2 de janeiro às 00h**, cobrindo os dias 31 e 1º por inteiro, horário de São Paulo, a partir da virada 2026/2027:
@@ -421,7 +437,7 @@ Depois de limpar cada sala intermediária, o primeiro participante consciente qu
 Não é possível pular uma sala. HP, mana, itens consumidos, condições e recargas continuam, sem recuperação automática. Entre salas, participantes conscientes podem usar /usar-item ID para poções e tratamentos de condições. /acao-bonus ID também funciona para poções. Cada uso consome uma unidade e não gasta um turno. Na nova sala, o grupo é posicionado na entrada e a iniciativa é organizada. O tesouro só é revelado e distribuído depois de derrotar todos os inimigos da última sala, incluindo o boss. Masmorras já iniciadas na versão anterior mantêm as regras antigas.
 
 ## Vitória, tesouro e saída
-A recompensa só é entregue na vitória. O XP considera o nível médio da formação: no nível 1, o maior valor entre 3 e a média × 0,5; no nível 2, entre 8 e a média; no nível 3, entre 30 e a média × 2. Arredonde o resultado para cima. Além do pagamento normal do combate, há um bônus fixo:
+A recompensa só é entregue na vitória. Cada participante recebe XP conforme o próprio nível: 150% de uma missão difícil desse nível na masmorra 1, 200% na 2 e 250% na 3. Quem está no nível 40, por exemplo, tem base 250 e recebe 375, 500 ou 625 de XP, antes do bônus de grupo. Além do pagamento normal do combate, há um bônus fixo:
 
 '''+table(['Masmorra','Ouro extra','Méritos pessoais'],[(i+1,t['coins'],t['merits']) for i,t in enumerate(cat['DUNGEONS']['tiers'])])+r'''
 
@@ -478,9 +494,9 @@ Uma exclusão administrativa pode remover o personagem e permitir uma nova cria�
         damage_sum+=damage_gain;mana_sum+=mana_gain;milestones.append((level,f'+{damage_gain}',f'+{damage_sum}',f'+{mana_gain}'))
     add('Evolução e carreira','Da primeira missão às responsabilidades do reino.',r'''
 ## Experiência e nível
-O personagem evolui do nível 1 ao 100. O próximo nível exige **nível atual × 3 XP de missão**. O custo é descontado e o excedente permanece. Encontro livre rende 1 XP; o contrato informa seu próprio XP, com base no maior valor entre 1 e a metade inteira do nível mínimo da missão. Não há XP retroativo sem registro.
+O personagem evolui do nível 1 ao 100, e cada nível exige mais XP que o anterior: 40 XP no nível 1, 270 no 20, 830 no 50, 3.525 no 80 e 6.600 no 99. O custo é descontado e o excedente permanece. Cada missão paga um XP fixo, conforme o nível mínimo dela: a difícil vale 50 + 5 × nível mínimo, a normal 70% disso e a repetível 60%. Missões muito abaixo do seu nível rendem menos: 60% de 11 a 20 níveis de diferença, 30% de 21 a 30 e 10% acima disso. Em grupo, cada companheiro que terminar a missão soma 5%, até 20%. Encontros livres, eventos e masmorras acompanham o nível do personagem. Vitória parcial paga metade. Não há XP retroativo sem registro.
 
-Cada nível concede **+25 HP máximo**. Do nível 1 ao 100, o HP base passa de 750 a 3.225. O acréscimo atual só ocorre se o recurso já estiver acima de zero; subir não ressuscita ou desperta um incapacitado.
+Cada nível concede **+25 HP máximo**. Do nível 1 ao 100, o HP base passa de 750 a 3.225. Ao subir de nível, HP e mana são recuperados até seus máximos atuais. A morte permanece definitiva e personagens internados recuperam os recursos na alta clínica.
 
 ## Marcos de poder
 Os valores de cada marco são **ganhos adicionais naquele nível**, e não substituições do que já foi conquistado. A tabela distingue o ganho de dano do seu acumulado. A mana também soma cada ganho ao máximo anterior.
@@ -492,11 +508,11 @@ O dano acumulado acima é o acréscimo dos marcos, além da fórmula inicial. N�
 '''+(Path(__file__).resolve().parents[1]/'docs/treinamento.md').read_text().replace('\n## ', '\n### ').replace('# Treinamento: onde fazer e para que serve','## Treinamento: onde fazer e para que serve',1)+r'''
 
 ## Patente não é nível
-A promoção exige nível, méritos pessoais acumulados, esquadrão aprovado e prova de missão validada pelo administrador. Méritos não são gastos. Você avança uma classe por vez usando `/promover`, após a validação.
+A promoção é **automática**: ela acontece quando você cumpre o nível, os méritos pessoais acumulados e tem esquadrão aprovado. Méritos não são gastos e não é preciso apresentar prova de missão. `/promover` mostra o que falta para a próxima patente.
 
 '''+table(['Patente','NV mínimo','Méritos'],[(r[0].removeprefix('Cavaleiro '),r[1],r[2]) for r in cat['RANKS']])+r'''
 
-A missão usada como prova precisa ter nível mínimo de pelo menos a metade inteira do nível exigido para a patente, com mínimo 1. Cada prova exige vitória elegível, sem fuga, e não pode ter sido usada em outra promoção. Consulte os IDs recentes em `/carreira`.
+As provas de missão continuam valendo para estágio mágico, saga e cargos. Cada uma exige vitória elegível, sem fuga, e só pode ser usada uma vez. Consulte os IDs recentes em `/carreira`.
 
 Operações de nível mínimo 10 exigem Júnior 5ª; 30, Intermediário 5ª; 50, Sênior 5ª; 75, Grande Cavaleiro. Cumprir o nível sozinho não ignora a patente.
 
@@ -575,7 +591,7 @@ O mês segue o horário de São Paulo e encerra à meia-noite do dia 1º seguint
 | Individual 2º–3º | B75 | 5% | 15% | 25% | 35% | 20% |
 | Individual 4º–10º | B76 | 2% | 10% | 23% | 40% | 25% |
 
-Cada prêmio entrega um baú pessoal ao inventário. Use /abrir-bau ID em Fichas ou Mercado. O sorteio concede uma recompensa: equipamento de masmorra da raridade sorteada, cinco poções de HP ou mana, ou ouro (B71: 3.000, B72: 2.000, B73: 1.000, B74: 5.000, B75: 3.000, B76: 1.500). Se faltar espaço, o resultado fica reservado até o jogador liberar a mochila. O baú é consumido uma vez na entrega. Os recibos de premiação já entregues continuam no histórico. O fechamento mensal registra a classificação e os baús uma única vez, com histórico no Dashboard e resultado no Boletim do Reino. O Festival das Estrelas conserva a classificação acumulada da campanha.
+Cada prêmio entrega um baú pessoal ao inventário. Use /abrir-bau ID em Fichas ou Mercado. O sorteio concede uma recompensa: equipamento de masmorra da raridade sorteada, cinco poções de HP ou mana, ou ouro (B71: 3.000, B72: 2.000, B73: 1.000, B74: 5.000, B75: 3.000, B76: 1.500). Se faltar espaço, o resultado fica reservado até o jogador liberar a mochila. O baú é consumido uma vez na entrega. Os recibos de premiação já entregues continuam no histórico. O fechamento mensal registra a classificação e os baús uma única vez, com histórico guardado e resultado no Boletim do Reino. O Festival das Estrelas conserva a classificação acumulada da campanha.
 
 
 A janela habitual dos feitos vai de domingo às 10h até domingo às 10h. O MVP usa outra janela, explicitada abaixo. Salários e óbitos também são publicados no Boletim, em avisos próprios.
@@ -638,7 +654,7 @@ Criação, história, treinos, descanso, carreira, solicitação de esquadrão e
 /equipar I02
 ```
 
-Outras consultas úteis neste grupo são `/elementos`, `/atributos`, `/modelos`, `/inventario` e `/historico`. Quando elegível, `/redistribuir P I M` corrige os pontos iniciais uma vez. `/promover` assume a próxima patente validada; `/aprimorar` usa um crédito disponível.
+Outras consultas úteis neste grupo são `/elementos`, `/atributos`, `/modelos`, `/inventario` e `/historico`. Quando elegível, `/redistribuir P I M` corrige os pontos iniciais uma vez. `/promover` mostra o que falta para a próxima patente, que é concedida automaticamente; `/aprimorar` usa um crédito disponível.
 
 Vice-capitães, capitães e Rei Mago podem registrar `/ordem` seguido de um texto de 10 a 1.000 caracteres. `/ordens` consulta as ordens do reino e do próprio esquadrão. São orientações narrativas: não obrigam ações de outros jogadores nem modificam números.
 
@@ -673,7 +689,9 @@ Os níveis não são igualados. Cada turno tem uma ação e um movimento. Equipa
 
 **Nunca há morte na arena**, nem por intenção letal ou dano massivo. Queda a zero HP causa 24 horas de internação; são 48 horas quando o golpe causa dano efetivo de pelo menos 75% do HP máximo ou excesso de pelo menos 25% além do HP restante. Vigor e proteções são descontados antes. O sistema anuncia entrada, diagnóstico e alta na Enfermaria; cura não antecipa a alta e comandos permanecem bloqueados.
 
-Mana zero não encerra a participação; o duelista continua podendo atacar fisicamente, mover e defender. Magias e barreiras exigem mana suficiente. `/desistir-duelo` permite desistir sem ataque pendente. Recursos gastos permanecem gastos. Não há XP, ouro, méritos, fama, estrelas ou pontos de relação. `/duelos` mostra os últimos resultados. Após 30 minutos sem ação, o duelo é cancelado sem novo dano. O administrador pode usar `/encerrar-duelo`.
+Mana zero não encerra a participação; o duelista continua podendo atacar fisicamente, mover e defender. Magias e barreiras exigem mana suficiente. `/desistir-duelo` permite desistir sem ataque pendente. Recursos gastos permanecem gastos. Não há XP, ouro, méritos, fama, estrelas ou pontos de relação. `/duelos` mostra os últimos resultados. Após 30 minutos sem ação, o duelo é cancelado sem novo dano.
+
+O administrador pode usar `/encerrar-duelo`.
 
 ### Resultado da Arena no Boletim
 Ao concluir um duelo com vencedor, o Boletim do Reino anuncia quem venceu e qual foi o adversário. O resumo informa rodadas, acertos, dano ao HP, mana gasta e motivo do fim; quando registrado, identifica a técnica que retirou os últimos HP. Mostra a alteração do ranking ou o motivo de não pontuar, e eventual internação.
@@ -683,7 +701,9 @@ Desistência antes de qualquer ataque é comunicada sem inventar troca de golpes
 ### Taxa e ranking da Arena
 O desafiante precisa de 25 ouros. A cobrança acontece apenas no aceite do adversário e transfere o valor para o Tesouro do Reino, com recibo no painel de Economia. O desafiado não paga. Recusas e expirações não cobram; após o início não há reembolso por desistência, cancelamento ou inatividade. Pedidos antigos preservam a oferta anterior. A taxa não é prêmio do vencedor.
 
-`/rank-arena` mostra os dez primeiros; `/rank-arena 2` abre a página seguinte. `/arena-perfil` consulta seu desempenho, ou acrescente o nome exato de outro personagem. `/duelo ID` detalha um resultado concluído. A aba Arena do painel administrativo apresenta classificação, histórico por participante e rolagens.
+`/rank-arena` mostra os dez primeiros; `/rank-arena 2` abre a página seguinte. `/arena-perfil` consulta seu desempenho, ou acrescente o nome exato de outro personagem. `/duelo ID` detalha um resultado concluído.
+
+A aba Arena do painel administrativo apresenta classificação, histórico por participante e rolagens.
 
 Cada jogador começa com 1.000 pontos Elo, fator 32. Entre pontuações iguais, a vitória altera +16/−16. Vencer um adversário com mais pontos vale mais; vencer alguém com menos pontos vale menos. Empates usam resultado 0,5. A ordem considera pontos, vitórias, percentual de vitórias e nome. Níveis não são igualados.
 
@@ -760,7 +780,6 @@ No grupo de fichas:
 
 ```text
 /aprovar-esquadrao Nome
-/validar-prova Nome | ID_DA_EXECUCAO
 /avaliar-magia Nome | ID_DA_EXECUCAO
 /validar-saga Nome | descoberta | ID
 /validar-saga Nome | treinamento | ID
@@ -771,7 +790,7 @@ No grupo de fichas:
 /nomear Nome | rei-mago | ID
 ```
 
-`Q01` identifica um contrato; não substitui o ID de execução usado como prova. Os requisitos do capítulo 9 continuam valendo. Validar não promove automaticamente: o jogador usa `/promover`. Nomes ambíguos impedem uma escolha segura de personagem.
+`Q01` identifica um contrato; não substitui o ID de execução usado como prova. Os requisitos do capítulo 9 continuam valendo. As patentes são automáticas e não usam prova; a validação vale para estágio, saga e cargos. Nomes ambíguos impedem uma escolha segura de personagem.
 
 ## Memória de ambientação
 `/fato` registra um fato público de 10 a 500 caracteres no grupo de aventura ou masmorra. Não use para segredos. O texto não concede cargo, item, bônus ou vitória. Rumores são separados dos fatos confirmados.
@@ -912,7 +931,14 @@ Na Economia, impostos de trocas e presentes entram no tesouro, com categoria, pe
     title,subtitle,body=C[index('Aventuras e masmorras')];C[index('Aventuras e masmorras')]=(title,subtitle,body+"""
 
 ## Bestiário dos encontros
-O catálogo reúne 25 perfis adaptados, incluindo um construto exclusivo das demonstrações de festival. `/bestiario` lista; `/criatura B01` mostra habitat, faixa de nível, comportamento e habilidade. Consulte em Fichas, Aventuras ou Masmorras. Não são estatísticas oficiais da obra. Entidades únicas, espíritos contratáveis, Majin e demônios supremos ficam fora do sorteio.
+O catálogo reúne 25 perfis adaptados, incluindo um construto exclusivo das demonstrações de festival. `/bestiario` resume e filtra; `/criatura B01` mostra habitat, faixa de nível, comportamento e habilidade. Consulte em Fichas, Aventuras ou Masmorras. Não são estatísticas oficiais da obra. Entidades únicas, espíritos contratáveis, Majin e demônios supremos ficam fora do sorteio.
+
+### Criaturas novas: mortos-vivos, dragões e plantas
+Cento e noventa criaturas (B63 a B252) ampliam os encontros, todas inspiradas no bestiário de D&D. Missões de ameaça desconhecida também podem revelar mortos-vivos, plantas hostis, dragões e serpes. Doze chefes aparecem somente em masmorras de nível 3: Tartaruga-Dragão, Esfinge do Valor, Kraken das Profundezas, Senhor do Fosso Infernal, Arauto do Sol, Tarrasca e os dragões anciões Vermelho, Branco, Negro, Verde, Azul e Dourado. São desafios, para grupos a partir do NV85. Mortos-vivos são imunes a envenenado, sangrando, inconsciente, enfeitiçado e amedrontado. Voo, veneno, petrificação e regeneração não fazem parte dessas fichas. Encontros já iniciados não mudam.
+
+Consulta: `/bestiario` mostra o resumo; `/bestiario 40` lista as criaturas do nível 40; `/bestiario dragoes` filtra por categoria; acrescente o número da página, como `/bestiario 40 2`. `/criatura` aceita o código ou parte do nome, como `/criatura tarrasca`.
+
+Créditos: nomes e histórias foram adaptados para a campanha. This work includes material from the System Reference Document 5.2 ("SRD 5.2") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
 Novos encontros selecionam pela faixa permitida ao integrante de menor nível, pelo habitat e pela categoria exigida pelo objetivo da quest. Saqueadores usam humanos, construtos usam construtos e feras de mana usam bestas mágicas. Sem opção local, usam outra criatura elegível da categoria exigida. HP e dano consideram o grupo, suas defesas e chances de acerto. A base de planejamento continua quatro rodadas normais ou seis difíceis, sem garantia de vitória ou duração. Diferenças grandes de nível exigem cautela. O plano fica registrado; não se aumenta o HP porque o grupo está vencendo.
 
@@ -959,6 +985,15 @@ HP considera o dano esperado do grupo, suas chances de acerto e a duração-base
 
 Os exemplos assumem quatro personagens iguais no nível mínimo permitido à espécie, atributos P I M sem treinos extras e crescimento normal de HP/mana/dano por nível. Não incluem casamento, equipamentos ou fatores de elite. O menor nível do grupo limita a escolha da espécie; não é o nível do oponente em formações mistas. A masmorra 3 aplica HP ×1,4 e dano ×1,2; seu guardião entra em segunda fase na metade do HP.
 
+### Regras que valem para todas as fichas
+- **Exemplo calculado:** encontro normal com quatro personagens no nível indicado, atributos P I M sem treinos extras, HP e mana completos e sem equipamentos, contra quatro oponentes da mesma espécie.
+- **Magia:** quem usa magia gasta 100 mana por ataque mágico e precisa de reserva para isso. Ficar sem mana impede novos lançamentos, mas não derrota a criatura.
+- **Reações:** cada criatura tem uma reação por turno próprio, para esquivar ou criar barreira quando seus atributos e sua mana permitem.
+- **Derrota:** incapacitação ou derrota conforme a intenção registrada. O abate não dá XP, ouro ou saque extra; valem as recompensas da atividade.
+- **Limites:** nenhuma criatura tem voo mecânico, veneno, petrificação, regeneração ou invulnerabilidade, salvo o que a ficha declarar. Nome e descrição não concedem outros poderes.
+- **Diálogo:** com as que falam, cite o nome ou o alvo em `/cena`. A resposta é narrativa, sem ação ou recompensa automática.
+- **Consulta no jogo:** `/criatura` seguido do código ou do nome.
+
 {{BESTIARY_CARDS}}
 """)
     title,subtitle,body=C[index('Ferramentas do organizador')];C[index('Ferramentas do organizador')]=(title,subtitle,body+"""
@@ -966,7 +1001,7 @@ Os exemplos assumem quatro personagens iguais no nível mínimo permitido à esp
 ## Central do Mestre
 O dashboard abre uma central operacional com seis áreas: Sessões ao vivo, Pendências, Saúde, Consumo de IA, Agenda e Auditoria. As consultas não enviam mensagens; ações continuam exigindo revisão, confirmação e validação das permissões.
 
-Sessões mostram participantes, rodada, vez, reação pendente, HP/mana e última alteração observada. Pendências apresentam ingressos e requisitos comprovados de patente/estágio, sem concessão automática. O jogador continua responsável por usar /promover após a prova validada.
+Sessões mostram participantes, rodada, vez, reação pendente, HP/mana e última alteração observada. Pendências apresentam ingressos e requisitos comprovados de patente/estágio, sem concessão automática. As patentes são concedidas automaticamente.
 
 Saúde consulta PostgreSQL, Evolution e Redis, com verificações de leitura das duas últimas a cada sessenta segundos. Observações antigas não confirmam conexão atual. Mostra último webhook processado, última entrega, fila e falhas recentes. Não confunda ausência de mensagens com desconexão.
 

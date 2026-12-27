@@ -1,8 +1,8 @@
 # Comandos por grupo
 
-Tudo o que aparece em `/menu` → **📚 Todos os comandos**, na mesma ordem. O que está entre chaves é perguntado pelo menu, um campo por vez. Seções “Admin” só aparecem para administradores cadastrados. Durante um encontro, o `/menu` abre primeiro nas ações da vez (atacar, técnicas, mover, reagir, tratar condições, encerrar o turno), com alvo, custo e alcance conferidos.
+Tudo o que aparece em `/menu` → **📚 Todos os comandos**, na mesma ordem. O que está entre chaves é perguntado pelo menu, um campo por vez. Seções “Admin” só aparecem para administradores cadastrados.
 
-O teste `nodered/tests/menu-coverage.test.js` falha se um comando aceito por um grupo ficar fora do menu.
+Arquivo gerado por `node rpg/tools/build_command_catalog.js`; não edite à mão. O teste `nodered/tests/menu-coverage.test.js` falha se um comando aceito por um grupo ficar fora do menu.
 
 ## 🍀 Fichas e Esquadrões
 
@@ -603,12 +603,20 @@ O teste `nodered/tests/menu-coverage.test.js` falha se um comando aceito por um 
 - Iniciar despertar: `/iniciar-despertar`
 - Escolher bônus da etapa: `/despertar {bonus}`
 
-**Missão em andamento**
+**Batalha em andamento**
 
-- Objetivo e ações da vez: `/objetivo`
-- Situação da missão: `/status`
+- Situação da batalha: `/status`
+- Avançar à próxima fase: `/avancar`
 - Falar ou narrar na cena: `/cena {cena}`
-- Passar a vez: `/passar`
+- Encerrar a vez: `/fim`
+- Poupar o rival: `/despertar poupar`
+- Finalizar o rival: `/despertar finalizar`
+- Ameaças especiais: `/ameacas`
+- Zonas do mapa: `/zonas`
+- Terreno da cena: `/mapa`
+- Desativar núcleo do chefe: `/interagir nucleo {alvo}`
+- Desfazer foco de controle: `/interagir foco {alvo}`
+- Risco da batalha: `/risco`
 - Memória pública: `/memoria`
 - Situação e política da sessão: `/sessao`
 - Resumo da sessão: `/sessao resumo`
@@ -625,6 +633,13 @@ O teste `nodered/tests/menu-coverage.test.js` falha se um comando aceito por um 
 - Meu grimório: `/grimorio`
 - Detalhes de uma técnica: `/tecnica {tecnica}`
 - Meu atributo mágico: `/magia`
+- Afinidade do atributo: `/afinidade`
+- Controle de mana: `/controle`
+- Ki e Zetten: `/ki`
+- Tipos de ataque: `/ataques`
+- Meu pacto: `/pacto`
+- Lista de condições: `/condicoes`
+- Detalhes de uma condição: `/condicao {condicao}`
 
 **Ajuda e guias**
 

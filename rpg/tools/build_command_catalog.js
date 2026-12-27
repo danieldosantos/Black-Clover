@@ -1,0 +1,7 @@
+/* Gera docs/grupos/comandos-por-grupo.md a partir do /menu real. Sem rede, banco ou credenciais. */
+const fs=require('fs'),path=require('path'),src=path.join(__dirname,'../nodered/src'),D=require(src+'/catalog.json'),{createRules}=require(src+'/rules'),{createChoiceMenus}=require(src+'/choice-menus');
+const {catalogs}=createChoiceMenus(createRules(D),D),out=path.join(__dirname,'../docs/grupos/comandos-por-grupo.md');
+const names={SHEETS:'🍀 Fichas e Esquadrões',GRIMOIRE:'📜 Páginas do Grimório',ADVENTURE:'⚔️ Aventuras e Quests',DUNGEON:'🗝️ Portões da Masmorra',SHOP:'🛒 Mercado do Reino',CHURCH:'⛪ Igreja',ARENA:'⚔️ Arena de Duelos',AWAKENING:'✨ Clover - Despertar',BANK:'🏦 Clover - Banco'};
+let t='# Comandos por grupo\n\nTudo o que aparece em `/menu` → **📚 Todos os comandos**, na mesma ordem. O que está entre chaves é perguntado pelo menu, um campo por vez. Seções “Admin” só aparecem para administradores cadastrados.\n\nArquivo gerado por `node rpg/tools/build_command_catalog.js`; não edite à mão. O teste `nodered/tests/menu-coverage.test.js` falha se um comando aceito por um grupo ficar fora do menu.\n';
+for(const [k,sections]of Object.entries(catalogs)){if(!names[k])throw Error('Grupo sem nome: '+k);t+=`\n## ${names[k]}\n`;for(const [label,entries]of sections)t+=`\n**${label}**\n\n`+entries.map(e=>`- ${e[0]}: \`${e[1]}\``).join('\n')+'\n';}
+fs.writeFileSync(out,t);console.log('Comandos por grupo atualizados.');

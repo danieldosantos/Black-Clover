@@ -130,7 +130,7 @@ Em Aventuras ou Masmorras, consulte `/npcs`, `/npc N01` e `/dialogar N01`. As qu
 
 ## Seu arco pessoal
 
-Consulte `/despertar` em Fichas e Esquadrões. Nos níveis 30, 60 e 90, os agentes analisam ações e cenas de quests e masmorras concluídas para criar uma missão exclusiva. Use `/despertar missao` para consultá-la e `/iniciar-despertar` em **Clover - Desperta** quando estiver livre. A vitória completa libera uma escolha de bônus daquela etapa. [Guia dos despertares pessoais](despertares-pessoais.md).
+Consulte `/despertar` em Fichas e Esquadrões. Nos níveis 30, 60 e 90, os agentes analisam ações e cenas de quests e masmorras concluídas para criar uma batalha exclusiva contra um rival ligado à sua história. Use `/despertar missao` para consultá-la e `/iniciar-despertar` em **Clover - Desperta** quando estiver livre. A vitória completa libera uma escolha de bônus daquela etapa. [Guia dos despertares pessoais](despertares-pessoais.md).
 
 ## Afinidade do atributo
 

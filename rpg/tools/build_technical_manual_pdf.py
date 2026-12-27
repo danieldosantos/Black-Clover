@@ -106,7 +106,7 @@ def variable_appendix():
 def build():
  text=(ROOT/'rpg/docs/manual-tecnico.md').read_text();chapters=re.split(r'(?m)(?=^# )',text)[2:]
  organizer=next(body for title,_,body in common.chapters(common.CAT) if title=='Ferramentas do organizador')
- organizer=re.sub(r'(?ms)^## Grupos e configurações\n.*?(?=^## |\Z)','## Grupos e configurações\n\nConfigure os 11 destinos da campanha na tela Grupos, usando IDs diferentes e completos. Arcos pessoais e análises privadas continuam exclusivos do painel; consulte as regras de autorização nos capítulos anteriores.\n\n',organizer)
+ organizer=re.sub(r'(?ms)^## Grupos e configurações\n.*?(?=^## |\Z)','## Grupos e configurações\n\nConfigure os 12 destinos da campanha na tela Grupos, usando IDs diferentes e completos. Arcos pessoais e análises privadas continuam exclusivos do painel; consulte as regras de autorização nos capítulos anteriores.\n\n',organizer)
  organizer=organizer.replace('Clover - Desperta','Clover - Despertar').replace('Clover - Despertarr','Clover - Despertar')
  chapters.append('# Apêndice — Referência administrativa da campanha\n\nAs operações abaixo são do organizador. Não substituem os requisitos do sistema nem autorizam editar a ficha livremente.\n\n'+organizer)
  chapters.append(variable_appendix())

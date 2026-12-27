@@ -26,8 +26,8 @@ Administração, testes, backups e atualização conservadora.
 
 
 
-EDIÇÃO 21/12/2026 • ARQUIVOS PÚBLICOS E MARCADORES DE CONFIGURAÇÃO
-CLOVER / MANUAL TÉCNICO                                                                    EDIÇÃO 21/12/2026
+EDIÇÃO 26/12/2026 • ARQUIVOS PÚBLICOS E MARCADORES DE CONFIGURAÇÃO
+CLOVER / MANUAL TÉCNICO                                                                    EDIÇÃO 26/12/2026
 
 
 
@@ -45,7 +45,7 @@ serviços em execução.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                      1
-CLOVER / MANUAL TÉCNICO                                                                                             EDIÇÃO 21/12/2026
+CLOVER / MANUAL TÉCNICO                                                                                             EDIÇÃO 26/12/2026
 
 
 
@@ -132,7 +132,7 @@ Como usar este manual                                                           
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                                                2
-CLOVER / MANUAL TÉCNICO                                                                                             EDIÇÃO 21/12/2026
+CLOVER / MANUAL TÉCNICO                                                                                             EDIÇÃO 26/12/2026
 
 
 
@@ -201,59 +201,80 @@ INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                  
 
   Referências de infraestrutura . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
 
-  Alcance da validação desta revisão . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+  Alcance da validação desta revisão . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
 
 
 
-Apêndice — Referência administrativa da campanha                                                                                  19
-  Autoridade e limites . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+13 — Recursos da campanha em operação                                                                                             20
+  Despertares pessoais em batalha . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
 
-  Preparar e encerrar sessões      . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+  Promoções e cerimônias de posse        . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
 
-  Ingresso e provas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+  Fotos dos personagens . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
 
-  Memória de ambientação . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+  Envios pendentes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
 
 
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                                                3
-CLOVER / MANUAL TÉCNICO                                                                                           EDIÇÃO 21/12/2026
+CLOVER / MANUAL TÉCNICO                                                                                           EDIÇÃO 26/12/2026
 
 
 
 
-  Exclusão com confirmação . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+  Queda da conexão do WhatsApp . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
 
-  Grupos e configurações . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+  Eventos de fim de ano    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
 
-  Evolução e MVP no painel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+  Bestiário e curva de XP . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
 
-  Administração dos vínculos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+  Avisos de atualização . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
 
-  Configurar a igreja   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
-
-  Painel de economia do Reino . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
-
-  Casamentos no dashboard . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
-
-  Bestiário no painel   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
-
-  Central do Mestre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
-
-  DeepSeek local de reserva . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
-
-  Ligar e liberar o DeepSeek pelo painel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+  Descrições dos grupos    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
 
 
 
-Apêndice — Inventário público de variáveis                                                                                      23
+Apêndice — Referência administrativa da campanha                                                                                23
+  Autoridade e limites . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+
+  Preparar e encerrar sessões    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+
+  Ingresso e provas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+
+  Memória de ambientação . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+
+  Exclusão com confirmação . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+
+  Grupos e configurações . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+
+  Evolução e MVP no painel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+
+  Administração dos vínculos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+
+  Configurar a igreja   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+
+  Painel de economia do Reino . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+
+  Casamentos no dashboard . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+
+  Bestiário no painel   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+
+  Central do Mestre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+
+  DeepSeek local de reserva . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+
+  Ligar e liberar o DeepSeek pelo painel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+
+
+
+Apêndice — Inventário público de variáveis                                                                                      27
 
 
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                                              4
-CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 21/12/2026
+CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 26/12/2026
 
 
 
@@ -298,7 +319,7 @@ credenciais da instalação atual.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                           5
-CLOVER / MANUAL TÉCNICO                                                                                    EDIÇÃO 21/12/2026
+CLOVER / MANUAL TÉCNICO                                                                                    EDIÇÃO 26/12/2026
 
 
 
@@ -366,7 +387,7 @@ privada do contexto de construção.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                                      6
-CLOVER / MANUAL TÉCNICO                                                                       EDIÇÃO 21/12/2026
+CLOVER / MANUAL TÉCNICO                                                                       EDIÇÃO 26/12/2026
 
 
 
@@ -431,7 +452,7 @@ coordenada, com backup e atualização das conexões.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                          7
-CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 21/12/2026
+CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 26/12/2026
 
 
 
@@ -477,7 +498,7 @@ independente.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            8
-CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 21/12/2026
+CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 26/12/2026
 
 
 
@@ -527,7 +548,7 @@ históricos ou credenciais em logs públicos.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            9
-CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 21/12/2026
+CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 26/12/2026
 
 
 
@@ -595,7 +616,7 @@ também o webhook global desabilitado (WEBHOOK_GLOBAL_ENABLED=false); ele não e
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                           10
-CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 21/12/2026
+CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 26/12/2026
 
 
 
@@ -621,9 +642,11 @@ com os comandos básicos e o aviso de espera. A mensagem privada abre a conversa
 envio obedece SEND_ENABLED.
 
 Grupos e identidade
-Crie os 11 grupos e adicione o número da Evolution. Informe IDs completos terminados em @g.us; nomes
-parecidos não substituem o ID configurado. O dashboard Grupos é a fonte persistida usada depois de salvar;
-as variáveis da aba são os valores de base.
+Crie os 12 grupos (Fichas, Grimório, Aventuras, Masmorras, Mercado, Igreja, Arena, Despertar, Banco,
+Boletim, Enfermaria e Punições) e adicione o número da Evolution. O grupo de conversa livre
+(OFFTOPIC_GROUP_JID) é opcional. Informe IDs completos terminados em @g.us; nomes parecidos não substituem
+o ID configurado. O dashboard Grupos é a fonte persistida usada depois de salvar; as variáveis da aba são os
+valores de base.
 
 Para administrar descrição, nome, foto, remoção de participantes ou exclusão de mensagens, o número
 precisa das permissões correspondentes no grupo. Administração dos grupos e da comunidade são
@@ -657,7 +680,7 @@ fornecido aponta para a imagem de base, não inclui automaticamente essa modific
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                          11
-CLOVER / MANUAL TÉCNICO                                                                   EDIÇÃO 21/12/2026
+CLOVER / MANUAL TÉCNICO                                                                   EDIÇÃO 26/12/2026
 
 
 
@@ -671,7 +694,7 @@ campanha. Uma instância conectada não comprova que webhook, fila e permissões
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                    12
-CLOVER / MANUAL TÉCNICO                                                                              EDIÇÃO 21/12/2026
+CLOVER / MANUAL TÉCNICO                                                                              EDIÇÃO 26/12/2026
 
 
 
@@ -719,7 +742,7 @@ nos grupos.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                               13
-CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 21/12/2026
+CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 26/12/2026
 
 
 
@@ -766,7 +789,7 @@ necessárias no WhatsApp.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                         14
-CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 21/12/2026
+CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 26/12/2026
 
 
 
@@ -821,7 +844,7 @@ volumes como forma de “corrigir” conexão: isso apaga o estado persistente.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                           15
-CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 21/12/2026
+CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 26/12/2026
 
 
 
@@ -843,7 +866,19 @@ tools/update_flow.js compara os campos de execução com a revisão atual, recus
 existentes e salva backup em /data/rpg-backups. Ele deve ser executado dentro do Node-RED com o patch
 disponível. Não use ferramentas de deploy forçado como procedimento normal.
 
+O fluxo em produção pode ter diferenças em relação ao pacote do repositório. Publique apenas a sua
+mudança sobre o fluxo ativo: baixe o fluxo, aplique nele a diferença entre o pacote anterior e o novo e use o
+fluxo baixado como baseline. Enviar o pacote inteiro pode desfazer ajustes feitos no servidor.
+
+O patch também exige announcement com key e body, ou announcement_exemption com o motivo, quando o
+responsável dispensar o aviso. O script confere o destino antes do deploy e coloca o aviso na fila depois da
+publicação. Veja Avisos de atualização, no capítulo 13.
+
 Banco e verificação após atualizar
+Depois de cada deploy, confirme no PostgreSQL que as funções novas existem no schema public. O SQL de
+preparação roda ao fim da publicação; se ele não concluir, execute-o pelo nó Inicializar PostgreSQL antes de
+liberar o recurso. Bancos usados em testes podem conter cópias das mesmas funções em outros schemas.
+
 O bootstrap da nova imagem é aplicado na inicialização quando sua revisão muda. Em atualizações de uma
 instalação existente, confira a migração SQL e os catálogos explicitamente. Habilitar um novo comando no
 flow sem atualizar sua função ou tabela no banco pode deixar a interface disponível e a operação
@@ -873,8 +908,8 @@ comprova permissões ou exibição em todos os clientes WhatsApp.
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                         16
-CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 21/12/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                           16
+CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 26/12/2026
 
 
 
@@ -919,7 +954,7 @@ confirmação da API e o estado final.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                         17
-CLOVER / MANUAL TÉCNICO                                                                     EDIÇÃO 21/12/2026
+CLOVER / MANUAL TÉCNICO                                                                           EDIÇÃO 26/12/2026
 
 
 
@@ -938,11 +973,26 @@ fonts-freefont-ttf e fonts-dejavu-core; Poppler é poppler-utils.
 
 python3 -m venv .venv-docs
 .venv-docs/bin/pip install reportlab
-RPG_BOOK_DATE=2026-11-15 .venv-docs/bin/python \
+RPG_BOOK_DATE=2026-12-26 .venv-docs/bin/python \
   rpg/tools/build_player_book_pdf.py
-RPG_BOOK_DATE=2026-11-15 .venv-docs/bin/python \
+RPG_BOOK_DATE=2026-12-26 .venv-docs/bin/python \
   rpg/tools/build_technical_manual_pdf.py
 
+
+Antes de gerar o livro, atualize as duas fontes calculadas a partir do código:
+
+node rpg/tools/manual_bestiary_reference.js \
+  > rpg/docs/bestiario-referencias.json
+node rpg/tools/build_command_catalog.js
+
+
+A primeira recalcula os exemplos das criaturas; sem ela, uma criatura nova interrompe a geração do livro. A
+segunda recria a lista de comandos por canal a partir do /menu.
+
+O arquivo rpg/docs/livro-jogador.md é gerado: edições feitas nele se perdem na geração seguinte. Altere
+rpg/tools/book_content.py, book_revision.py, player_book_content.py ou o guia correspondente em rpg/docs. O filtro
+do livro retira a linha inteira quando ela cita um comando administrativo; mantenha regras de jogador e de
+administrador em linhas separadas.
 
 O parser Markdown usado pelos geradores é fornecido na pasta de ferramentas. Ajuste a data editorial ao
 publicar outra revisão. A fonte do jogador é selecionada por player_book_content.py; a técnica está em
@@ -950,6 +1000,8 @@ rpg/docs/manual-tecnico.md, com o inventário público de variáveis anexado na 
 
 
 Conferir e distribuir
+Execute python3 rpg/tools/check_split_documents.py depois de gerar os dois PDFs.
+
 Valide texto pesquisável, sumário, links, números de página, presença dos catálogos e ausência de trechos
 de infraestrutura no livro. Confira comandos longos, caixas e tabelas por renderização. Arquive a edição
 anterior antes de substituir os dois PDFs principais.
@@ -964,6 +1016,15 @@ Instalação oficial do Docker
 Documentação do Docker Compose
 
 Node-RED em Docker
+
+
+
+
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            18
+CLOVER / MANUAL TÉCNICO                                                                    EDIÇÃO 26/12/2026
+
+
+
 
 Documentação oficial da Evolution API
 
@@ -980,8 +1041,160 @@ WhatsApp, o QR e a entrega real dependem do operador e não são realizados ao g
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                        18
-CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 21/12/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                     19
+CLOVER / MANUAL TÉCNICO                                                                                        EDIÇÃO 26/12/2026
+
+
+
+
+13 — Recursos da campanha em operação
+Despertares pessoais em batalha
+src/awakenings.js cria e conduz as batalhas dos níveis 30, 60 e 90; src/awakening-generation.sql prepara as
+missões. A cada 60 segundos, rpg_awakening_tick procura fichas elegíveis e coloca um pedido na outbox com
+agent='awakening'.
+
+
+ Etapa                                   Função
+
+ Escolher registros                      rpg_awakening_evidence reúne ações e cenas de missões concluídas.
+
+ Resumir                                 rpg_awakening_digest envia até 6 falas e 12 ações, com identificadores curtos.
+
+ Validar a resposta                      validateAwakeningProposal, em src/story-plan.js, e
+                                         rpg_story_cache_awakenings.
+
+ Lutar                                   startBattle, nextPhase e finishBattle, em src/awakenings.js.
+
+
+A IA escreve somente título, premissa, leitura do personagem e rival. Criaturas, HP, dano e prêmio são
+definidos pelo motor. São no máximo duas gerações por personagem ao dia. Depois de duas respostas
+inválidas no mesmo dia, o sistema entrega uma batalha padrão.
+
+Os identificadores da geração incluem o dia e o número da tentativa. Ao liberar uma nova tentativa
+manualmente, não reutilize um número já gasto: o pedido repetido é ignorado e a etapa fica presa em
+generating.
+
+node rpg/nodered/tools/evaluate_awakenings.js simula as lutas. Testes: awakening-battle, awakenings,
+awakening-channel e awakening-generation (este com banco exclusivo de teste).
+
+
+Promoções e cerimônias de posse
+As patentes são concedidas automaticamente por nível, méritos e esquadrão aprovado. Vice-capitão, capitão
+e Rei Mago dependem de nomeação. A aba Promoções mostra requisitos, vagas e histórico, permite revisar o
+texto da cerimônia e envia a nomeação.
+
+src/ceremonies.js detecta a mudança de cargo na gravação e cria um único aviso com chave ceremony: no
+Boletim. Pelo painel sai o texto revisado. Pelo WhatsApp, o aviso espera a redação por IA por até 180
+segundos; se ela falhar, sai a versão pronta.
+
+Fotos dos personagens
+O jogador envia a imagem em Fichas com a legenda /foto: JPG, PNG ou WebP de até 2 MB, cinco por dia. A
+imagem fica em character_photos e só é usada depois de aprovada na aba Fotos. A exclusão da ficha apaga a
+foto.
+
+ Modo                                    Quando a foto aparece
+
+ off                                     Nunca.
+
+ special                                 Primeira ação do combate, crítico, técnica mais forte, vitória, perfil, subida de
+                                         patente e cerimônia.
+
+ all                                     Em todas as ações, exceto menus.
+
+
+Falha na consulta ou no envio da imagem não impede a entrega do texto.
+
+
+
+
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                                         20
+CLOVER / MANUAL TÉCNICO                                                                              EDIÇÃO 26/12/2026
+
+
+
+
+Envios pendentes
+Cada mensagem tem no máximo duas tentativas automáticas. Depois disso, aparece em Envios como
+pendência manual. Enviar autoriza mais uma tentativa. Descartar retira da lista sem entregar e grava sent=2,
+nunca sent=1. O anúncio de que um portal ainda depende não pode ser descartado.
+
+ Valor de sent                            Significado
+
+ 0                                        Na fila ou em pendência manual.
+
+ 1                                        Aceita pela Evolution; não confirma leitura.
+
+ 2                                        Descartada pelo administrador.
+
+
+
+
+Queda da conexão do WhatsApp
+src/whatsapp-connection.js consulta a sessão a cada 10 segundos. Depois de duas leituras close seguidas, pede
+a reconexão com espera crescente de até 5 minutos. Se a Evolution devolver QR Code, a reconexão
+automática para e espera o pareamento manual. Sem leitura open nos últimos 35 segundos, os prazos de
+turno ficam parados e recomeçam com 3 minutos na volta.
+
+Eventos de fim de ano
+ Evento                                            Período em São           Fonte
+                                                   Paulo
+
+ Natal em Dobro                                    24/12 às 00h até         src/holiday-rewards.js
+                                                   25/12 às 18h
+
+ Caixas de Natal                                   Ganhas de 24 a           src/holiday-rewards.js
+                                                   31/12; abertas até
+                                                   07/01
+
+ Virada dos Portais                                31/12 às 00h até         src/holiday-rewards.js
+                                                   02/01 às 00h
+
+ Mega da Virada                                    Vendas de 15/12 até      src/mega.js
+                                                   31/12 às 21h
+
+
+A Mega exige BANK_GROUP_JID e 25.000 moedas disponíveis no Tesouro. A reserva, os bilhetes e o prêmio
+passam pelo livro econômico, em src/economy.sql. Sem bilhete elegível no sorteio, o valor retorna ao Tesouro.
+
+Bestiário e curva de XP
+As criaturas ficam em BESTIARY, no src/catalog.json. Depois de alterar o catálogo, sincronize a tabela do painel
+com tools/update_bestiary_db.js, usando DATABASE_URL, e recalcule as referências do livro. Criaturas com
+dungeon_boss_only só aparecem como chefes de masmorra de nível 3 ou na última fase do despertar NV90.
+Mantenha a atribuição ao SRD 5.2 (CC-BY-4.0) em qualquer publicação do bestiário.
+
+src/progression.js concentra a exigência de cada nível e o XP por missão. Fichas da regra antiga são
+convertidas uma única vez, preservando o nível e a porcentagem de avanço; o marcador é xp_curve=2.
+
+Avisos de atualização
+Toda atualização validada é anunciada no grupo de ANNOUNCEMENT_GROUP_JID. Deploys levam o aviso no próprio
+patch. Para documento ou recurso sem deploy, use dentro do contêiner Node-RED:
+
+node announce_update.js /tmp/aviso.json
+
+
+O JSON tem key e body. A chave é única por atualização: a mesma chave com outro texto é recusada e não
+gera um segundo envio. Só considere o aviso enviado quando a outbox mostrar sent=1 para project-update:
+seguido da chave.
+
+
+
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                               21
+CLOVER / MANUAL TÉCNICO                                                                      EDIÇÃO 26/12/2026
+
+
+
+
+Descrições dos grupos
+Os textos ficam em rpg/docs/grupos/descricoes-whatsapp.json, com até 2.048 caracteres cada.
+tools/sync_group_descriptions.cjs recebe um JSON com os grupos a alterar, guarda as descrições anteriores em
+/data/rpg-backups, aplica as mudanças e confere o resultado na Evolution. Envie somente os grupos que
+deseja mudar.
+
+
+
+
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                       22
+CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 26/12/2026
 
 
 
@@ -1008,7 +1221,6 @@ Ingresso e provas
 No grupo de fichas:
 
 /aprovar-esquadrao Nome
-/validar-prova Nome | ID_DA_EXECUCAO
 /avaliar-magia Nome | ID_DA_EXECUCAO
 /validar-saga Nome | descoberta | ID
 /validar-saga Nome | treinamento | ID
@@ -1020,9 +1232,8 @@ No grupo de fichas:
 
 
 Q01 identifica um contrato; não substitui o ID de execução usado como prova. Os requisitos da seção
-Ferimentos e consequências continuam valendo. Validar não promove automaticamente: o jogador usa
-/promover. Nomes ambíguos impedem uma escolha segura de personagem.
-
+Ferimentos e consequências continuam valendo. As patentes são automáticas e não usam prova; a validação
+vale para estágio, saga e cargos. Nomes ambíguos impedem uma escolha segura de personagem.
 
 Memória de ambientação
 /fato registra um fato público de 10 a 500 caracteres no grupo de aventura ou masmorra. Não use para
@@ -1043,8 +1254,10 @@ Mensagens já enviadas no WhatsApp, exportações e backups antigos não são ap
 desfazer. A permissão administrativa do número permanece. O administrador pode usar /delete mesmo sob
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                         19
-CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 21/12/2026
+
+
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                         23
+CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 26/12/2026
 
 
 
@@ -1052,7 +1265,7 @@ INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                  
 bloqueio clínico; os demais comandos seguem a regra de internação.
 
 Grupos e configurações
-Configure os 11 destinos da campanha na tela Grupos, usando IDs diferentes e completos. Arcos pessoais e
+Configure os 12 destinos da campanha na tela Grupos, usando IDs diferentes e completos. Arcos pessoais e
 análises privadas continuam exclusivos do painel; consulte as regras de autorização nos capítulos anteriores.
 
 Evolução e MVP no painel
@@ -1107,8 +1320,8 @@ falecimento aparecem ao desmarcar o filtro, com duração encerrada na data do �
 acompanha o painel, aproximadamente a cada dez segundos.
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            20
-CLOVER / MANUAL TÉCNICO                                                                       EDIÇÃO 21/12/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            24
+CLOVER / MANUAL TÉCNICO                                                                       EDIÇÃO 26/12/2026
 
 
 
@@ -1130,7 +1343,7 @@ e validação das permissões.
 
 Sessões mostram participantes, rodada, vez, reação pendente, HP/mana e última alteração observada.
 Pendências apresentam ingressos e requisitos comprovados de patente/estágio, sem concessão automática.
-O jogador continua responsável por usar /promover após a prova validada.
+As patentes são concedidas automaticamente.
 
 Saúde consulta PostgreSQL, Evolution e Redis, com verificações de leitura das duas últimas a cada sessenta
 segundos. Observações antigas não confirmam conexão atual. Mostra último webhook processado, última
@@ -1169,8 +1382,8 @@ reserva de envio de cinco minutos para evitar concorrência na mesma entrega.
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                        21
-CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 21/12/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                        25
+CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 26/12/2026
 
 
 
@@ -1193,14 +1406,14 @@ alteram a campanha, e seus tokens locais aparecem como agente local-admin.
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            22
-CLOVER / MANUAL TÉCNICO                                                                  EDIÇÃO 21/12/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            26
+CLOVER / MANUAL TÉCNICO                                                                  EDIÇÃO 26/12/2026
 
 
 
 
 Apêndice — Inventário público de variáveis
-O pacote desta revisão contém 217 nós. Os valores abaixo são os padrões do gerador público, não uma
+O pacote desta revisão contém 261 nós. Os valores abaixo são os padrões do gerador público, não uma
 exportação da campanha em execução. A instalação independente adota outros padrões iniciais para manter
 serviços opcionais desligados até a configuração.
 
@@ -1269,8 +1482,8 @@ serviços opcionais desligados até a configuração.
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                   23
-CLOVER / MANUAL TÉCNICO                                              EDIÇÃO 21/12/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                   27
+CLOVER / MANUAL TÉCNICO                                              EDIÇÃO 26/12/2026
 
 
 
@@ -1332,5 +1545,5 @@ INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                  
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                               24
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                               28
 

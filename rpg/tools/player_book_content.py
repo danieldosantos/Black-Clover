@@ -106,7 +106,7 @@ A dificuldade fica oculta. A expedição tem três salas, com chefe na última, 
 
 Ao cair, o personagem deixa uma cópia demoníaca como receptáculo inimigo. Em futuras masmorras demoníacas, um receptáculo pode aparecer na sala final ao lado do chefe. Ele pode usar técnicas do antigo grimório e poderes do demônio que o possuiu. Sua fala combina traços da ficha original e da entidade.
 
-A vitória final concede 4 a 6 vezes o XP e os ouros da base, além de tesouros como equipamentos e consumíveis. Há uma rolagem de relíquia para a expedição. Quando cai, ela é vinculada a um sobrevivente elegível sorteado.
+A vitória final concede 300% do XP de uma missão difícil do seu nível e 4 a 6 vezes os ouros da base, além de tesouros como equipamentos e consumíveis. Há uma rolagem de relíquia para a expedição. Quando cai, ela é vinculada a um sobrevivente elegível sorteado.
 
 | Resultado | Chance |
 |---|---:|
@@ -122,6 +122,21 @@ A vitória final concede 4 a 6 vezes o XP e os ouros da base, além de tesouros 
 ## Banco do Reino
 No grupo Banco, use /depositar VALOR para guardar ouro da carteira e /sacar VALOR para devolvê-lo à carteira. /saldo-banco mostra o saldo e /extrato-banco mostra as movimentações. O rendimento é de 1% por período completo de 24 horas da base remunerada, em moedas inteiras e condicionado à reserva do Tesouro.
 
+## Mega da Virada Clover
+Um sorteio por ano, no grupo Banco. Os bilhetes são vendidos de 15 de dezembro até 31 de dezembro às 21h, horário de São Paulo, quando acontece o sorteio.
+
+| Regra | Valor |
+|---|---|
+| Preço do bilhete | 250 moedas, pagas da carteira |
+| Limite | 5 bilhetes por ficha em cada edição |
+| Prêmio | 25.000 moedas do Tesouro mais toda a arrecadação |
+| Ganhador | Um único bilhete, entre os que foram vendidos |
+
+`/mega` mostra a edição e o prêmio atual. `/comprar-bilhete` compra um bilhete e `/comprar-bilhete 3` compra três. `/meus-bilhetes` mostra seus números. O prêmio cai na carteira do ganhador. A edição só abre quando o Tesouro tem as 25.000 moedas da reserva.
+
+## Tesouro e carteira
+`/tesouro` mostra o saldo do Tesouro do Reino. `/gastos` mostra o saldo da sua carteira.
+
 ## Joias do baú final
 A vitória final em uma masmorra dá a cada jogador elegível uma rolagem individual de joia. Em Fichas e Esquadrões, use /equipar ID e /desequipar joia. Há um espaço de joia, e seus bônus aparecem separados dos atributos treinados em /ficha.
 
@@ -133,6 +148,42 @@ Uma incomum dá +1 em um atributo. Uma rara dá +2 em um ou +1 em cada um de doi
 | NV2 | 30% | 8% | 0% | 62% |
 | NV3 | 30% | 15% | 3% | 52% |
 """
+  if title=='Aventuras e masmorras':
+   body+='''
+
+## Consultas antes e durante o encontro
+| Comando | O que mostra |
+|---|---|
+| /risco | A formação antes do início; depois, o risco de cada personagem, calculado na abertura do encontro. |
+| /ataques | Os tipos de ataque, com alcance e custo de mana. |
+| /mapa | O terreno da cena, em combates que usam mapa. |
+| /zonas e /ameacas | As zonas do encontro e os golpes que os inimigos estão preparando. |
+
+/risco é uma estimativa: não prevê cura, esquiva ou barreira e não garante o resultado. Consultar não gasta turno nem recursos.
+'''
+  if title=='Criação do personagem':
+   body+='''
+
+## Foto do personagem
+Em Fichas e Esquadrões, envie uma imagem com a legenda /foto. São aceitos JPG, PNG e WebP de até 2 MB, com limite de cinco envios por dia. A foto só aparece depois de aprovada pelo organizador. /foto remover apaga a imagem.
+
+A foto pode acompanhar momentos do jogo, como críticos, vitórias, o /perfil e a subida de patente, conforme a configuração da campanha.
+
+## Alinhamento
+/alinhamento mostra a tendência do seu personagem em dois eixos: ordem e moral. Ela é formada pelas escolhas registradas em jogo, e não por uma opção marcada na ficha. Enquanto houver poucos registros, aparece como em formação.
+'''
+  if title=='Treinamento, evolução e carreira':
+   body+='''
+
+## Cerimônia de posse
+Quando um jogador assume como vice-capitão, capitão ou Rei Mago, o Boletim do Reino publica uma cerimônia escrita para aquele personagem, com sua magia, seu esquadrão e sua história.
+'''
+  if title=='NPCs, diálogo e mentores':
+   body+='''
+
+## Mentores e aprendizado
+/npcs-oficiais lista o elenco e a disponibilidade; acrescente o esquadrão para filtrar. /formacao BC_ID mostra os cursos. /treinar-com BC_ID CURSO | descrição registra um treino com o mentor escolhido e /aprender-com BC_ID G02 aprende uma técnica da escola que ele ensina, usando sua escolha daquele nível. /missao-npc BC_ID mostra a missão ligada a ele.
+'''
   # Explicações operacionais não pertencem ao público jogador.
   body=body.replace('Encontros anteriores sem `mana_control_version: 1` preservam suas regras.','Encontros anteriores podem preservar as regras com que foram iniciados.')
   body=re.sub(r'(?im)^.*(?:painel administrativo|configurar dez destinos|variáveis de ambiente|teste de regressão|projeç[ãõ]es no banco).*$','',body)

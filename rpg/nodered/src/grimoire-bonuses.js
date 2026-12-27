@@ -3,7 +3,7 @@ function createGrimoireBonuses(R,D,clock=()=>new Date(),random=Math.random){
  const clone=x=>JSON.parse(JSON.stringify(x)),hash=typeof sha256==='function'?sha256:require('./sha256').sha256,fail=m=>{throw new R.RuleError(m);};
  class LuckDecision extends Error{constructor(roll,stage){super('Decisão de sorte');this.roll=clone(roll);this.stage=stage;}}
  let context=null;
- const selected=(s,g,cfg)=>g&&g===cfg.ADVENTURE_GROUP_JID?s.encounter:g&&g===cfg.DUNGEON_GROUP_JID?s.dungeons?.encounter:g&&g===cfg.ARENA_GROUP_JID?s.arena?.encounter:null;
+ const selected=(s,g,cfg)=>g&&g===cfg.ADVENTURE_GROUP_JID?s.encounter:g&&g===cfg.DUNGEON_GROUP_JID?s.dungeons?.encounter:g&&g===cfg.ARENA_GROUP_JID?s.arena?.encounter:g&&g===cfg.AWAKENING_GROUP_JID?s.awakening_encounter:null;
  const enabled=e=>e?.grimoire_bonuses_version===1;
  function user(e,u,c){if(!enabled(e))return null;const store=e.grimoire_bonuses ||= {users:{}};return store.users[u] ||= {leaves:[4,5].includes(c.grimoire?.leaves)?c.grimoire.leaves:3,luck_used:false,transgression_used:false,armed:false};}
  function snapshot(e,p){if(enabled(e))for(const u of e.members||[])if(p[u])user(e,u,p[u]);}

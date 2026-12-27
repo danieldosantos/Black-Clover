@@ -206,7 +206,7 @@ Mensagens de grupo no WhatsApp são cifradas por participante. Quem acabou de en
 Para reduzir o impacto, mantenha `GROUP_PARTICIPANTS_UPDATE` entre os eventos do webhook dedicado. Ao receber a entrada de um participante em um dos canais do RPG, o fluxo consulta o grupo na Evolution, converte o LID em telefone e enfileira uma única mensagem privada de boas-vindas (`event_id` `welcome:...`), com os comandos básicos e o aviso de espera. A mensagem privada abre a conversa com o novo jogador; o envio obedece `SEND_ENABLED`.
 
 ## Grupos e identidade
-Crie os 11 grupos e adicione o número da Evolution. Informe IDs completos terminados em `@g.us`; nomes parecidos não substituem o ID configurado. O dashboard Grupos é a fonte persistida usada depois de salvar; as variáveis da aba são os valores de base.
+Crie os 12 grupos (Fichas, Grimório, Aventuras, Masmorras, Mercado, Igreja, Arena, Despertar, Banco, Boletim, Enfermaria e Punições) e adicione o número da Evolution. O grupo de conversa livre (`OFFTOPIC_GROUP_JID`) é opcional. Informe IDs completos terminados em `@g.us`; nomes parecidos não substituem o ID configurado. O dashboard Grupos é a fonte persistida usada depois de salvar; as variáveis da aba são os valores de base.
 
 Para administrar descrição, nome, foto, remoção de participantes ou exclusão de mensagens, o número precisa das permissões correspondentes no grupo. Administração dos grupos e da comunidade são permissões distintas. O administrador da campanha é identificado por `ADMIN_JIDS`; ser administrador no WhatsApp, sozinho, não concede acesso aos comandos do RPG.
 
@@ -328,7 +328,13 @@ python3 rpg/nodered/tools/build_flow.py
 
 `tools/update_flow.js` compara os campos de execução com a revisão atual, recusa conflitos, preserva variáveis existentes e salva backup em `/data/rpg-backups`. Ele deve ser executado dentro do Node-RED com o patch disponível. Não use ferramentas de deploy forçado como procedimento normal.
 
+O fluxo em produção pode ter diferenças em relação ao pacote do repositório. Publique apenas a sua mudança sobre o fluxo ativo: baixe o fluxo, aplique nele a diferença entre o pacote anterior e o novo e use o fluxo baixado como `baseline`. Enviar o pacote inteiro pode desfazer ajustes feitos no servidor.
+
+O patch também exige `announcement` com `key` e `body`, ou `announcement_exemption` com o motivo, quando o responsável dispensar o aviso. O script confere o destino antes do deploy e coloca o aviso na fila depois da publicação. Veja Avisos de atualização, no capítulo 13.
+
 ## Banco e verificação após atualizar
+Depois de cada deploy, confirme no PostgreSQL que as funções novas existem no schema `public`. O SQL de preparação roda ao fim da publicação; se ele não concluir, execute-o pelo nó Inicializar PostgreSQL antes de liberar o recurso. Bancos usados em testes podem conter cópias das mesmas funções em outros schemas.
+
 O bootstrap da nova imagem é aplicado na inicialização quando sua revisão muda. Em atualizações de uma instalação existente, confira a migração SQL e os catálogos explicitamente. Habilitar um novo comando no flow sem atualizar sua função ou tabela no banco pode deixar a interface disponível e a operação indisponível.
 
 Encontros podem conservar uma versão de regras e cópias de catálogos. Uma atualização de código não deve migrar silenciosamente um combate que já começou. Comprove em testes a preservação da versão anterior.
@@ -380,15 +386,29 @@ Instale ReportLab no ambiente de documentação e as fontes FreeSerif/DejaVu. Po
 ```text
 python3 -m venv .venv-docs
 .venv-docs/bin/pip install reportlab
-RPG_BOOK_DATE=2026-11-15 .venv-docs/bin/python \
+RPG_BOOK_DATE=2026-12-26 .venv-docs/bin/python \
   rpg/tools/build_player_book_pdf.py
-RPG_BOOK_DATE=2026-11-15 .venv-docs/bin/python \
+RPG_BOOK_DATE=2026-12-26 .venv-docs/bin/python \
   rpg/tools/build_technical_manual_pdf.py
 ```
+
+Antes de gerar o livro, atualize as duas fontes calculadas a partir do código:
+
+```text
+node rpg/tools/manual_bestiary_reference.js \
+  > rpg/docs/bestiario-referencias.json
+node rpg/tools/build_command_catalog.js
+```
+
+A primeira recalcula os exemplos das criaturas; sem ela, uma criatura nova interrompe a geração do livro. A segunda recria a lista de comandos por canal a partir do `/menu`.
+
+O arquivo `rpg/docs/livro-jogador.md` é gerado: edições feitas nele se perdem na geração seguinte. Altere `rpg/tools/book_content.py`, `book_revision.py`, `player_book_content.py` ou o guia correspondente em `rpg/docs`. O filtro do livro retira a linha inteira quando ela cita um comando administrativo; mantenha regras de jogador e de administrador em linhas separadas.
 
 O parser Markdown usado pelos geradores é fornecido na pasta de ferramentas. Ajuste a data editorial ao publicar outra revisão. A fonte do jogador é selecionada por `player_book_content.py`; a técnica está em `rpg/docs/manual-tecnico.md`, com o inventário público de variáveis anexado na geração.
 
 ## Conferir e distribuir
+Execute `python3 rpg/tools/check_split_documents.py` depois de gerar os dois PDFs.
+
 Valide texto pesquisável, sumário, links, números de página, presença dos catálogos e ausência de trechos de infraestrutura no livro. Confira comandos longos, caixas e tabelas por renderização. Arquive a edição anterior antes de substituir os dois PDFs principais.
 
 Não distribua `.env`, exportações privadas, flows de execução ou backups junto dos PDFs. As imagens e prompts próprios estão em `rpg/assets/player-book`; a geração dos documentos não precisa de chaves de IA nem lê os segredos da instalação.
@@ -408,3 +428,76 @@ Não distribua `.env`, exportações privadas, flows de execução ou backups ju
 
 ## Alcance da validação desta revisão
 O ambiente existente foi usado como referência de versões e estrutura. O pacote independente foi acrescentado como roteiro de implantação separado; sua configuração Compose, a sintaxe dos scripts e o bootstrap são conferidos sem substituir a campanha em execução. A conexão de um novo número do WhatsApp, o QR e a entrega real dependem do operador e não são realizados ao gerar este manual.
+
+# 13 — Recursos da campanha em operação
+
+## Despertares pessoais em batalha
+`src/awakenings.js` cria e conduz as batalhas dos níveis 30, 60 e 90; `src/awakening-generation.sql` prepara as missões. A cada 60 segundos, `rpg_awakening_tick` procura fichas elegíveis e coloca um pedido na outbox com `agent='awakening'`.
+
+| Etapa | Função |
+|---|---|
+| Escolher registros | `rpg_awakening_evidence` reúne ações e cenas de missões concluídas. |
+| Resumir | `rpg_awakening_digest` envia até 6 falas e 12 ações, com identificadores curtos. |
+| Validar a resposta | `validateAwakeningProposal`, em `src/story-plan.js`, e `rpg_story_cache_awakenings`. |
+| Lutar | `startBattle`, `nextPhase` e `finishBattle`, em `src/awakenings.js`. |
+
+A IA escreve somente título, premissa, leitura do personagem e rival. Criaturas, HP, dano e prêmio são definidos pelo motor. São no máximo duas gerações por personagem ao dia. Depois de duas respostas inválidas no mesmo dia, o sistema entrega uma batalha padrão.
+
+Os identificadores da geração incluem o dia e o número da tentativa. Ao liberar uma nova tentativa manualmente, não reutilize um número já gasto: o pedido repetido é ignorado e a etapa fica presa em `generating`.
+
+`node rpg/nodered/tools/evaluate_awakenings.js` simula as lutas. Testes: `awakening-battle`, `awakenings`, `awakening-channel` e `awakening-generation` (este com banco exclusivo de teste).
+
+## Promoções e cerimônias de posse
+As patentes são concedidas automaticamente por nível, méritos e esquadrão aprovado. Vice-capitão, capitão e Rei Mago dependem de nomeação. A aba **Promoções** mostra requisitos, vagas e histórico, permite revisar o texto da cerimônia e envia a nomeação.
+
+`src/ceremonies.js` detecta a mudança de cargo na gravação e cria um único aviso com chave `ceremony:` no Boletim. Pelo painel sai o texto revisado. Pelo WhatsApp, o aviso espera a redação por IA por até 180 segundos; se ela falhar, sai a versão pronta.
+
+## Fotos dos personagens
+O jogador envia a imagem em Fichas com a legenda `/foto`: JPG, PNG ou WebP de até 2 MB, cinco por dia. A imagem fica em `character_photos` e só é usada depois de aprovada na aba **Fotos**. A exclusão da ficha apaga a foto.
+
+| Modo | Quando a foto aparece |
+|---|---|
+| off | Nunca. |
+| special | Primeira ação do combate, crítico, técnica mais forte, vitória, perfil, subida de patente e cerimônia. |
+| all | Em todas as ações, exceto menus. |
+
+Falha na consulta ou no envio da imagem não impede a entrega do texto.
+
+## Envios pendentes
+Cada mensagem tem no máximo duas tentativas automáticas. Depois disso, aparece em **Envios** como pendência manual. **Enviar** autoriza mais uma tentativa. **Descartar** retira da lista sem entregar e grava `sent=2`, nunca `sent=1`. O anúncio de que um portal ainda depende não pode ser descartado.
+
+| Valor de sent | Significado |
+|---|---|
+| 0 | Na fila ou em pendência manual. |
+| 1 | Aceita pela Evolution; não confirma leitura. |
+| 2 | Descartada pelo administrador. |
+
+## Queda da conexão do WhatsApp
+`src/whatsapp-connection.js` consulta a sessão a cada 10 segundos. Depois de duas leituras `close` seguidas, pede a reconexão com espera crescente de até 5 minutos. Se a Evolution devolver QR Code, a reconexão automática para e espera o pareamento manual. Sem leitura `open` nos últimos 35 segundos, os prazos de turno ficam parados e recomeçam com 3 minutos na volta.
+
+## Eventos de fim de ano
+| Evento | Período em São Paulo | Fonte |
+|---|---|---|
+| Natal em Dobro | 24/12 às 00h até 25/12 às 18h | `src/holiday-rewards.js` |
+| Caixas de Natal | Ganhas de 24 a 31/12; abertas até 07/01 | `src/holiday-rewards.js` |
+| Virada dos Portais | 31/12 às 00h até 02/01 às 00h | `src/holiday-rewards.js` |
+| Mega da Virada | Vendas de 15/12 até 31/12 às 21h | `src/mega.js` |
+
+A Mega exige `BANK_GROUP_JID` e 25.000 moedas disponíveis no Tesouro. A reserva, os bilhetes e o prêmio passam pelo livro econômico, em `src/economy.sql`. Sem bilhete elegível no sorteio, o valor retorna ao Tesouro.
+
+## Bestiário e curva de XP
+As criaturas ficam em `BESTIARY`, no `src/catalog.json`. Depois de alterar o catálogo, sincronize a tabela do painel com `tools/update_bestiary_db.js`, usando `DATABASE_URL`, e recalcule as referências do livro. Criaturas com `dungeon_boss_only` só aparecem como chefes de masmorra de nível 3 ou na última fase do despertar NV90. Mantenha a atribuição ao SRD 5.2 (CC-BY-4.0) em qualquer publicação do bestiário.
+
+`src/progression.js` concentra a exigência de cada nível e o XP por missão. Fichas da regra antiga são convertidas uma única vez, preservando o nível e a porcentagem de avanço; o marcador é `xp_curve=2`.
+
+## Avisos de atualização
+Toda atualização validada é anunciada no grupo de `ANNOUNCEMENT_GROUP_JID`. Deploys levam o aviso no próprio patch. Para documento ou recurso sem deploy, use dentro do contêiner Node-RED:
+
+```text
+node announce_update.js /tmp/aviso.json
+```
+
+O JSON tem `key` e `body`. A chave é única por atualização: a mesma chave com outro texto é recusada e não gera um segundo envio. Só considere o aviso enviado quando a outbox mostrar `sent=1` para `project-update:` seguido da chave.
+
+## Descrições dos grupos
+Os textos ficam em `rpg/docs/grupos/descricoes-whatsapp.json`, com até 2.048 caracteres cada. `tools/sync_group_descriptions.cjs` recebe um JSON com os grupos a alterar, guarda as descrições anteriores em `/data/rpg-backups`, aplica as mudanças e confere o resultado na Evolution. Envie somente os grupos que deseja mudar.

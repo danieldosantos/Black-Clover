@@ -33,7 +33,7 @@ def revised_chapters(legacy,cat):
 ## Como usar este manual
 Consulte o [mundo de Clover](mundo-clover.md) e os [arcos da campanha](arcos-campanha.md).
 
-Leia Criação, Grimório e Combate para jogar sua primeira sessão. Use o índice lateral ou o sumário clicável para consultar um assunto. Os catálogos completos ficam no final: atributos, técnicas, equipamentos, criaturas e elenco oficial.
+Leia Criação, Grimório e Combate para jogar sua primeira sessão. Use o índice lateral ou o sumário clicável para consultar um assunto. Os catálogos completos ficam no final: atributos, técnicas, equipamentos, criaturas, elenco oficial e todos os comandos por canal.
 
 Este manual descreve as adaptações executáveis da campanha pelo WhatsApp. A IA narra resultados confirmados; o motor valida turnos, rolagens, recursos e recompensas. Nome de magia, folhas raras e descrição de cena não concedem poderes adicionais aos explicitamente registrados.
 
@@ -218,6 +218,10 @@ Os testes de regressão verificam execução; não certificam equilíbrio para t
             courses=', '.join(n['attributes']+n['schools']+n['advanced']) or 'Nenhum curso registrado'
             text+=f"\n### {n['name']} — {n['id']}\n\n**Cargo de referência:** {n['canonical_role']}. **Disponibilidade:** {n['status']}.\n\n**Função na campanha:** {n['campaign_role']}.\n\n**Local:** {n['location']}.\n\n**Cursos:** {courses}. **Missão:** {n['mission_template'] or 'Nenhuma missão registrada'}.\n\n{n['adaptation']}\n"
     add('Elenco oficial e serviços','87 personagens por facção e disponibilidade.',text,'CATÁLOGOS',True)
+    # Lista completa do /menu, sem as seções de administrador.
+    commands=re.sub(r'(?ms)^\*\*Admin[^\n]*\*\*\n.*?(?=^\*\*|^## |\Z)','',read('grupos/comandos-por-grupo.md'))
+    commands=commands[commands.index('## '):]
+    add('Todos os comandos por canal','A lista completa do /menu, por assunto.','Tudo o que você encontra em `/menu` → **Todos os comandos**, na mesma ordem. O menu pergunta um campo por vez o que aparece entre chaves; quem preferir digitar substitui a chave pelo valor.\n\n'+commands,'CATÁLOGOS',True)
     # Referências numéricas antigas ficaram inválidas após a reorganização.
     original_titles={i:t for i,(t,_,_) in enumerate(legacy,1)}
     def refs(match):

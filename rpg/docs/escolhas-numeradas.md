@@ -47,7 +47,7 @@ Punições, sessões pausadas, treino, internação, concentração e requisitos
 | Mercado do Reino | Compra e revenda de uma unidade por confirmação, inventário, profissões, trabalhos e propostas de item por ouro. |
 | Igreja | Relações, casamento, pedidos e respostas elegíveis, preservando consentimento e cobrança no aceite. |
 | Arena | Desafios, respostas, consultas, ranking e escolhas do duelo não letal. |
-| Despertar | Consulta, início de missão disponível e escolhas dos objetivos pessoais. |
+| Despertar | Consulta, início da batalha disponível, ações da vez e próxima fase. |
 | Banco | Saldo, extrato, depósito e saque com valor informado e confirmação. |
 
 Quando um cadastro ou treino precisar de texto, envie `/responder texto`. O botão **Voltar** permite retornar à etapa anterior. Não é preciso montar o comando inteiro. Criação e escolhas permanentes pedem confirmação; sorteios de criação acontecem somente após confirmar.
