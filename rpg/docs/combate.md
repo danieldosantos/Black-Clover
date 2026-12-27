@@ -1,5 +1,7 @@
 # Combate da campanha — versão 2
 
+> Trajes, Vigor, resistências e fichas das criaturas: [Combate no estilo D&D 5e](combate-5e.md).
+
 Estas regras são adaptações autorizadas da campanha, inspiradas nos atributos e no conceito de Av/Desc do site e do PDF. Não são a tabela oficial completa. Novos encontros usam a versão 2; encontros ativos anteriores continuam na versão 1 até o encerramento. As fichas, esquadrões e recompensas anteriores permanecem válidos.
 
 ## Iniciativa
@@ -41,12 +43,12 @@ Cada jogador dispõe de **uma reação, renovada no início do próprio turno**,
 | Resposta | Custo | Efeito |
 |---|---|---|
 | `/reagir esquiva` | 1 reação | Rola outro d20 para o ataque e usa o pior resultado; evita dano se ele errar a defesa |
-| `/reagir barreira` | 1 reação e 100 mana | Absorve 100 + 100 × P de dano, além da redução por Vigor |
-| `/reagir aceitar` | Nenhum recurso de reação | Recebe o ataque; Vigor e defesa principal continuam valendo |
+| `/reagir barreira` | 1 reação e 100 mana | Absorve 100 + 100 × P de dano |
+| `/reagir aceitar` | Nenhum recurso de reação | Recebe o ataque; a defesa principal continua valendo |
 
 Defesa por velocidade: contra ataque acelerado, o atributo da reação precisa ser igual ou superior ao atributo de velocidade anunciado. Sem Av no ataque, a reação admite até um nível inferior. Uma reação impossível é recusada sem gasto; o jogador pode tentar outra opção ou aceitar. Se faltar velocidade, mana para a única opção ou a reação já tiver sido usada, o mestre aplica o dano automaticamente.
 
-Ordem do dano: máximo de zero entre dano bruto menos Vigor (100 × V) menos barreira, e depois metade se o personagem estiver defendendo, arredondada para baixo. Não existe dano negativo ou cura por excesso de defesa. Uma barreira que gaste a última mana pode impedir o golpe, mas deixa o personagem inconsciente. Ao aceitar um ataque, a reação não é gasta; isso não concede uma segunda reação caso já tenha usado uma antes.
+Ordem do dano: máximo de zero entre dano bruto menos barreira, e depois metade se o personagem estiver defendendo, arredondada para baixo. Não existe dano negativo ou cura por excesso de defesa. Uma barreira que gaste a última mana pode impedir o golpe, mas deixa o personagem inconsciente. Ao aceitar um ataque, a reação não é gasta; isso não concede uma segunda reação caso já tenha usado uma antes.
 
 Uma reação pendente tem **3 minutos** para ser escolhida. Ao vencer o prazo, o jogo resolve o ataque como `/reagir aceitar`, sem gastar recursos de esquiva ou barreira, e avisa o grupo. Uma sessão pausada suspende o relógio. O administrador pode cancelar o encontro com `/encerrar`, sem recompensas.
 

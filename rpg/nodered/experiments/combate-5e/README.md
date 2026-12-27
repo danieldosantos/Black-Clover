@@ -1,6 +1,13 @@
 # Combate 5e — versão de teste (regras, trajes, Arena e masmorras)
 
-**Estado: protótipo. Não publicado, não anunciado e sem efeito no jogo.** Nada em `src/` foi alterado: `montar.js` copia o motor para uma pasta temporária e aplica as regras de teste. Se `src/` mudar nos trechos usados, a montagem falha.
+**Estado: publicado e ligado em 27/12/2026 (`COMBAT_5E_ENABLED='true'` na aba do fluxo). Regras para jogadores em `rpg/docs/combate-5e.md`.**
+
+- `src/combat-5e.js` guarda números e fórmulas; os outros módulos perguntam a ele qual regra vale. Sem a variável, valem as regras anteriores.
+- A regra só troca quando não há luta aberta em nenhum canal. O estado registra `combat_5e=1`; o HP de Vigor fica em `vigor_hp` e sai por inteiro se a chave for desligada.
+- Para voltar: mude a variável para `false` e publique a aba. As fichas revertem no próximo comando ou tarefa automática, depois que as lutas abertas terminarem.
+- Depois do protótipo: alívio para lutas solo e rituais (`SOLO`, `RITUAL`) e dano perfurante. As tabelas abaixo são anteriores a esses ajustes.
+- A visão SQL `character_combat_stats` ainda usa a fórmula antiga de defesa; nenhum módulo do jogo a consulta.
+- `montar.js` copia o motor para uma pasta temporária com a chave ligada, para testes e simulação.
 
 ## Regras testadas
 
@@ -16,12 +23,14 @@
 | CD | 8 + atributo + treino (antes, base 10) |
 | Resistências | Treino em só duas: Destruição V/I, Proteção F/V, Controle D/I, Mobilidade D/F, Recuperação I/V. Sem 20 e 1 automáticos |
 | Vigor | Cada ponto soma 10% ao HP de nível; não reduz mais o golpe |
-| Criaturas | CA, HP, dano, atributos e resistências vêm de nível, função e ameaça (`perfis.js`). O nível é a mediana do grupo, limitada à faixa da criatura |
+| Criaturas | CA, HP, dano, atributos e resistências vêm de nível, função e ameaça (`src/combat-5e.js`). O nível é a mediana do grupo, limitada à faixa da criatura |
 | Tamanho do grupo | Muda só a quantidade de criaturas |
 | Difícil | HP ×1,3 e dano ×1,3 |
 | Golpe preparado | Dano ×1,5 a mais, porque a criatura gasta um turno preparando |
 | Masmorra | HP e dano das criaturas por portal: 1 ×0,85/×0,7; 2 ×0,75/×0,56; 3 ×0,8/×0,64. Chefe do núcleo mantém HP ×1,5 e dano ×1,15 |
 | Masmorra sozinho | A última sala tem só o chefe |
+| Despertar | Luta sempre no nível da etapa (30, 60 ou 90), mesmo para quem chega depois. Força fixa por fase; HP menor contra Proteção (×0,62) e Recuperação (×0,8). Cada derrota ainda alivia 10% do HP, até 40% |
+| Expedições Q27 a Q31 | HP/dano: Q27 ×1/×1; Q28 ×0,85/×0,82; Q29 ×1/×0,95; Q30 ×0,95/×0,92; Q31 ×0,95/×0,87. Líder com peso de chefe, menos na Q27 |
 | Arena | Dano físico ×0,9 e mágico ×0,7. O mago tem técnicas mais fortes e barreira |
 
 O traje é escolha do jogador (`c.traje`). Sem escolha, vale o de maior soma de CA permitido pela Força. Ainda não existe comando para escolher: isso fica para a versão definitiva.
@@ -133,6 +142,95 @@ O robô descansa entre salas quando está abaixo de 70% de HP ou 50% de mana, at
 | NV20 × NV50 destruicao | 0 → 0 | 1.3 → 1.3 | 30.8 → 52.1 | 80 → 80 | 60 → 45 |
 <!-- /arena -->
 
+### Despertares e expedições
+
+60 combates por cenário em cada versão, com sementes fora da calibração.
+
+<!-- extra -->
+| Conteúdo | Vitórias atual | Vitórias teste | Faixa atual | Faixa teste |
+|---|---|---|---|---|
+| Despertar 30 no NV30 | 56,4% | 70,8% | 35–70% | 53.3–86.7% |
+| Despertar 30 no NV42 | 58,6% | 83,0% | 48.3–78.3% | 75–88.3% |
+| Despertar 60 no NV60 | 31,9% | 70,8% | 13.3–76.7% | 61.7–81.7% |
+| Despertar 60 no NV72 | 28,1% | 96,9% | 10–71.7% | 91.7–100% |
+| Despertar 90 no NV90 | 50,0% | 72,2% | 23.3–80% | 56.7–83.3% |
+| Despertar 90 no NV97 | 50,0% | 79,5% | 33.3–85% | 61.7–95% |
+| Q27 | 44,7% | 86,9% | 28.3–68.3% | 68.3–98.3% |
+| Q28 | 59,7% | 78,8% | 38.3–83.3% | 33.3–100% |
+| Q29 | 37,2% | 75,0% | 23.3–46.7% | 58.3–93.3% |
+| Q30 | 56,1% | 82,8% | 51.7–61.7% | 81.7–83.3% |
+| Q31 | 52,2% | 60,6% | 40–68.3% | 55–70% |
+<!-- /extra -->
+
+<!-- despertar -->
+| Cenário | Vitórias atual → teste | Rodadas | Acerto do jogador | Acerto do inimigo |
+|---|---|---|---|---|
+| Despertar 30 NV30 destruicao | 48.3 → 68.3 | 9.7 → 10.1 | 62.6 → 62.2 | 40.8 → 60.2 |
+| Despertar 30 NV30 fisico | 68.3 → 53.3 | 10.2 → 11.2 | 38.7 → 56.7 | 39.5 → 43.7 |
+| Despertar 30 NV30 recuperacao | 70 → 80 | 8.2 → 11.4 | 66.7 → 63.1 | 50.6 → 60.8 |
+| Despertar 30 NV30 protecao | 61.7 → 86.7 | 11 → 9.2 | 58.3 → 63.6 | 47.6 → 62.5 |
+| Despertar 30 NV30 controle | 55 → 65 | 9.8 → 11 | 59 → 58.7 | 45.8 → 60.3 |
+| Despertar 30 NV30 mobilidade | 35 → 71.7 | 10.4 → 10.8 | 54.9 → 61.4 | 40.4 → 59.5 |
+| Despertar 30 NV42 destruicao | 50 → 85 | 10.7 → 11 | 55.4 → 57.6 | 40.6 → 56.1 |
+| Despertar 30 NV42 fisico | 48.3 → 85 | 11.5 → 11.9 | 32.3 → 62.1 | 39.1 → 40.7 |
+| Despertar 30 NV42 recuperacao | 78.3 → 83.3 | 10.2 → 11.3 | 55.9 → 64.6 | 41.3 → 57 |
+| Despertar 30 NV42 protecao | 70 → 88.3 | 9.7 → 9.8 | 65.7 → 65.1 | 43.9 → 55.5 |
+| Despertar 30 NV42 controle | 53.3 → 81.7 | 10.9 → 10.7 | 62.2 → 64.1 | 45.5 → 63.5 |
+| Despertar 30 NV42 mobilidade | 51.7 → 75 | 10.4 → 10.6 | 60.5 → 65.2 | 42.1 → 62.8 |
+| Despertar 60 NV60 destruicao | 18.3 → 81.7 | 12.1 → 12.6 | 63.9 → 68 | 41.8 → 60.5 |
+| Despertar 60 NV60 fisico | 76.7 → 75 | 16.2 → 10.2 | 35.1 → 72.2 | 33.6 → 55.7 |
+| Despertar 60 NV60 recuperacao | 33.3 → 76.7 | 14.3 → 13.8 | 64.2 → 70.1 | 37.5 → 64 |
+| Despertar 60 NV60 protecao | 13.3 → 68.3 | 18.7 → 11.6 | 62.8 → 69.9 | 37.5 → 62.7 |
+| Despertar 60 NV60 controle | 28.3 → 61.7 | 14.5 → 13.3 | 61.8 → 70.2 | 38.3 → 61.7 |
+| Despertar 60 NV60 mobilidade | 21.7 → 61.7 | 12.3 → 13.5 | 67.2 → 66.1 | 41.1 → 60.9 |
+| Despertar 60 NV72 destruicao | 15 → 100 | 12.3 → 11.3 | 59.9 → 71.3 | 43.2 → 52.5 |
+| Despertar 60 NV72 fisico | 71.7 → 98.3 | 16.7 → 8.9 | 33.8 → 79.2 | 34.9 → 54.7 |
+| Despertar 60 NV72 recuperacao | 43.3 → 98.3 | 16.3 → 11 | 61.1 → 69.4 | 43.4 → 52.4 |
+| Despertar 60 NV72 protecao | 16.7 → 91.7 | 17.3 → 9.6 | 58.3 → 71.9 | 35.9 → 43.4 |
+| Despertar 60 NV72 controle | 11.7 → 98.3 | 12.7 → 12.3 | 59.7 → 69.8 | 44.4 → 47.2 |
+| Despertar 60 NV72 mobilidade | 10 → 95 | 12.3 → 12.3 | 58.7 → 70.5 | 43.6 → 53.7 |
+| Despertar 90 NV90 destruicao | 50 → 75 | 13.8 → 11.5 | 58.5 → 65.9 | 42.4 → 60.6 |
+| Despertar 90 NV90 fisico | 75 → 83.3 | 14.8 → 9.2 | 38.9 → 69.5 | 36.3 → 63.1 |
+| Despertar 90 NV90 recuperacao | 80 → 70 | 14.1 → 13.3 | 62.5 → 65.7 | 39.6 → 63.1 |
+| Despertar 90 NV90 protecao | 46.7 → 56.7 | 14.8 → 13.7 | 60.5 → 68.6 | 36 → 49.7 |
+| Despertar 90 NV90 controle | 25 → 66.7 | 13.4 → 13.2 | 59.6 → 62.7 | 44.2 → 59.8 |
+| Despertar 90 NV90 mobilidade | 23.3 → 81.7 | 14.5 → 13 | 58 → 66.8 | 40.3 → 61 |
+| Despertar 90 NV97 destruicao | 35 → 81.7 | 12.8 → 12 | 57.6 → 65.1 | 41 → 62 |
+| Despertar 90 NV97 fisico | 85 → 95 | 16.1 → 10.6 | 36.8 → 69.2 | 34.7 → 55.4 |
+| Despertar 90 NV97 recuperacao | 73.3 → 68.3 | 16.2 → 12.9 | 56.9 → 69.1 | 38 → 63.8 |
+| Despertar 90 NV97 protecao | 38.3 → 61.7 | 15 → 14.5 | 64.4 → 66.7 | 36.7 → 51.8 |
+| Despertar 90 NV97 controle | 33.3 → 86.7 | 14.2 → 11.9 | 60.7 → 68.8 | 34.1 → 61.4 |
+| Despertar 90 NV97 mobilidade | 35 → 83.3 | 15.3 → 12.1 | 59.4 → 68.5 | 34.9 → 57.8 |
+<!-- /despertar -->
+
+<!-- expedicao -->
+| Cenário | Vitórias atual → teste | Quedas atual → teste | Rodadas | Acerto do jogador | Acerto do inimigo |
+|---|---|---|---|---|---|
+| Q27 NV60 x1 | 43.3 → 68.3 | 56.7 → 31.7 | 8.2 → 6.1 | 49.1 → 71.2 | 30.1 → 50 |
+| Q27 NV60 x4 | 38.3 → 83.3 | 73.3 → 26.3 | 14.8 → 10.8 | 64.5 → 68.1 | 24.5 → 45 |
+| Q27 NV60 x8 | 33.3 → 95 | 81.5 → 23.1 | 14.4 → 10 | 64.8 → 67.1 | 24.2 → 45.2 |
+| Q27 NV80 x1 | 68.3 → 71.7 | 31.7 → 28.3 | 7.3 → 5.7 | 49.5 → 67.3 | 27.8 → 51.3 |
+| Q27 NV80 x4 | 51.7 → 98.3 | 60 → 10.4 | 14.8 → 10.4 | 61.7 → 66.8 | 23.3 → 44.8 |
+| Q27 NV80 x8 | 50 → 98.3 | 74 → 7.7 | 15.1 → 9.2 | 62.8 → 65.9 | 23.5 → 42.5 |
+| Q28 NV70 x1 | 78.3 → 66.7 | 21.7 → 33.3 | 8.8 → 7.1 | 48.9 → 63 | 67.7 → 75.2 |
+| Q28 NV70 x4 | 58.3 → 76.7 | 52.1 → 32.5 | 13 → 9.6 | 61.8 → 70.6 | 34.2 → 54.7 |
+| Q28 NV70 x8 | 48.3 → 96.7 | 70.4 → 8.3 | 13.6 → 8.2 | 61.2 → 67.9 | 28.1 → 51.8 |
+| Q28 NV90 x1 | 83.3 → 80 | 16.7 → 20 | 7.2 → 5.7 | 48.5 → 66.9 | 64.1 → 80.9 |
+| Q28 NV90 x4 | 56.7 → 98.3 | 50 → 4.6 | 12.3 → 6.2 | 62.2 → 69.2 | 38.9 → 66.2 |
+| Q28 NV90 x8 | 55 → 100 | 66.3 → 2.1 | 13.2 → 5.8 | 61.7 → 69.9 | 28.6 → 60.5 |
+| Q29 NV75 x3 | 41.7 → 58.3 | 62.2 → 53.9 | 8.6 → 8.4 | 63.6 → 71.8 | 33.8 → 60 |
+| Q29 NV75 x5 | 23.3 → 73.3 | 88.7 → 38 | 11.4 → 9.2 | 64 → 71.7 | 33 → 61 |
+| Q29 NV75 x8 | 46.7 → 93.3 | 76 → 14 | 12.6 → 7.9 | 63.1 → 71.8 | 27 → 59.9 |
+| Q30 NV85 x3 | 61.7 → 83.3 | 54.4 → 30 | 9.9 → 6.7 | 62.3 → 69.6 | 63.8 → 68.6 |
+| Q30 NV85 x5 | 55 → 81.7 | 55.3 → 36.3 | 11.3 → 8 | 59.8 → 66.9 | 63.2 → 68.1 |
+| Q30 NV85 x8 | 51.7 → 83.3 | 67.5 → 41.9 | 11.1 → 7.7 | 62.1 → 65.4 | 61.3 → 67.5 |
+| Q31 NV95 x4 | 68.3 → 55 | 45.8 → 57.1 | 11.5 → 9.7 | 63.4 → 62 | 64.7 → 71.2 |
+| Q31 NV95 x6 | 48.3 → 56.7 | 60.8 → 58.3 | 11.1 → 9.2 | 58.8 → 62.2 | 62.7 → 73.2 |
+| Q31 NV95 x8 | 40 → 70 | 73.3 → 49.4 | 10.5 → 8.5 | 61.1 → 62.6 | 63 → 73.1 |
+| Q27 NV60 x1 fisico | 28.3 → 93.3 | 71.7 → 6.7 | 9.2 → 9.5 | 29.5 → 60.4 | 31.3 → 29.6 |
+| Q28 NV70 x1 fisico | 38.3 → 33.3 | 61.7 → 66.7 | 7.9 → 5 | 33 → 79.4 | 42.8 → 87.4 |
+<!-- /expedicao -->
+
 ### Efeito dos atributos (grupo de 4, normal)
 
 Todos os outros atributos ficam fixos: F3 D2 V1 P3 I2 M2. No NV50 e NV100 isso é treino abaixo do esperado, de propósito.
@@ -180,13 +278,14 @@ Dois erros paravam o turno dos demônios em `src/specialization-tactics.js` (esc
 - Margem aproximada de ±10 pontos nas aventuras e ±13 nas masmorras e na Arena. O robô não usa toda a tática humana, nem poções, espíritos ou combinações.
 - D e I zerados em nível alto continuam muito arriscados, mesmo com traje.
 - Duelo no NV50 e NV100 entre mago e físico ainda acaba em 2 ou 3 rodadas; quem começa leva vantagem.
+- Q28 sozinho com personagem físico vence 33%: o líder é conjurador e acerta quase sempre a defesa mágica baixa. Em grupo a missão fica entre 77% e 100%.
+- Despertar 60 fica fácil (cerca de 97%) para quem espera até o NV72.
 - Portal 3 com quatro personagens de NV75 vence 50%; é o cenário mais apertado das masmorras.
-- **Não calibrados:** missões de despertar e expedições Q27/Q28, que têm multiplicadores próprios.
 - A versão definitiva precisa de comando de traje, marcador por encontro para preservar lutas em andamento, migração do HP das fichas e revisão dos textos de ajuda e de risco.
 
 ## Testes
 
-`regras.test.js`: 14 de 14. Dos 38 arquivos de teste de combate existentes, 16 já falham no motor atual e continuam falhando na cópia. Outros 7 passam a falhar só na cópia: `basic-attacks`, `bestiary`, `defense`, `enemy-pressure`, `mana-control`, `medical` e `open-party`. Eles verificam as regras trocadas; em `mana-control` a diferença é o ajuste de dano da Arena. Todos teriam de ser reescritos na versão definitiva.
+`regras.test.js`: 17 de 17. Dos 38 arquivos de teste de combate existentes, 16 já falham no motor atual e continuam falhando na cópia. Outros 7 passam a falhar só na cópia: `basic-attacks`, `bestiary`, `defense`, `enemy-pressure`, `mana-control`, `medical` e `open-party`. Eles verificam as regras trocadas; em `mana-control` a diferença é o ajuste de dano da Arena. Todos teriam de ser reescritos na versão definitiva.
 
 ## Reproduzir
 
@@ -195,5 +294,7 @@ node --test regras.test.js
 node simular.js 100 gerais.json geral,atributo,equipamento,desigual
 node simular.js 60 novos.json arena,masmorra,demoniaca
 node relatorio.js gerais.json novos.json gerais.json novos.json
+node simular.js 60 extra.json despertar,expedicao
+node relatorio-extra.js extra.json extra.json
 SO_TESTE=1 node simular.js 40 "" geral   # calibração rápida
 ```

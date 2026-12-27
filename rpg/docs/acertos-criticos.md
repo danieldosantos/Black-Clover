@@ -1,5 +1,7 @@
 # Acerto crítico e falha crítica
 
+> Trajes, Vigor, resistências e fichas das criaturas: [Combate no estilo D&D 5e](combate-5e.md).
+
 ## Rolagens de ataque
 
 Nos novos combates com esta regra, vale o **dado considerado**, antes dos bônus:
@@ -12,9 +14,9 @@ Nos novos combates com esta regra, vale o **dado considerado**, antes dos bônus
 
 Crítico não significa que o total da jogada chegou a 20. Por exemplo, um dado 17 com +3 é um acerto comum se superar a defesa. O 20 natural é um evento do dado, não da soma.
 
-O aumento ocorre depois de formar o dano bruto do ataque, incluindo seus modificadores válidos e o dado da arma quando houver, **antes de Vigor, barreira, escudos, guarda e demais proteções**. Não rola outro ataque nem outra quantidade de dados da arma. Aplica o aumento uma vez, sem acumular ao consultar ou retomar a reação.
+O aumento ocorre depois de formar o dano bruto do ataque, incluindo seus modificadores válidos e o dado da arma quando houver, **antes de barreira, escudos, guarda e demais proteções**. Não rola outro ataque nem outra quantidade de dados da arma. Aplica o aumento uma vez, sem acumular ao consultar ou retomar a reação.
 
-Exemplo: um ataque com 300 de dano bruto passa para **450** no crítico. Contra Vigor 1, ficam **350** antes das outras proteções. Sem crítico, seriam 200. O HP perdido continua limitado ao HP que o alvo possui.
+Exemplo: um ataque com 300 de dano bruto passa para **450** no crítico. As proteções são descontadas depois. O HP perdido continua limitado ao HP que o alvo possui.
 
 ## Reações e persistência
 

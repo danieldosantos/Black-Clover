@@ -88,7 +88,7 @@ No grupo do encontro, no próprio turno:
 
 Uma ativação de combate ocupa a ação principal. Falhar no ataque consome ação, mana e tentativa. Uma poção por encontro, compartilhada entre HP e mana; uma absorção por encontro, compartilhada entre urna e sifão; uma tentativa de faca, uma barreira de ferramenta e uma fumaça por encontro. Poções e fumaça consomem uma unidade. Ferramentas precisam estar equipadas. Não revive, não acorda personagem com mana zero nem encurta internação. As poções só são usadas por seu próprio portador consciente em combate.
 
-A faca usa o ataque físico normal; ao acertar, a resistência do alvo é `d20 + Vigor + treinamento` contra `10 + Poder + treinamento do atacante`. Natural 20 resiste, natural 1 falha. Falha impede apenas o movimento do próximo turno do alvo. Ação e reação continuam disponíveis; a imunidade a nova aplicação dura até a rodada atual +3.
+A faca usa o ataque físico normal; ao acertar, a resistência do alvo é `d20 + Vigor + treinamento` (se for da especialização) contra `8 + Poder + treinamento do atacante`. 20 e 1 naturais não decidem sozinhos. Falha impede apenas o movimento do próximo turno do alvo. Ação e reação continuam disponíveis; a imunidade a nova aplicação dura até a rodada atual +3.
 
 Durante a exploração estruturada de masmorras:
 

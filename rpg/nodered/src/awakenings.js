@@ -13,6 +13,8 @@ function createAwakenings(R,D,clock=()=>new Date(),random=Math.random){
  const balance={loss:{30:.7,60:.8,90:.8},absorb:1,magic:.4,step:.19,support:.8,physical:.95,low:.4,high:2.2},turns={30:[2.5,4.5],60:[2,3.5,4.5],90:[2,3.5,4.5]};
  function ranged(c){return R.items.damage(c,'magic',R.magic(c))>=R.items.damage(c,'physical',R.physical(c));}
  function measure(c,level,phase,enemies,attempts){
+  // Regra 5e: força fixa por etapa e fase, em vez de calculada pela ficha do jogador.
+  if(R.combat5e.on&&enemies[0]?.ficha_5e){const f=R.combat5e.DESPERTAR[level][phase-1];for(const n of enemies){const b=R.combat5e.fichaDespertar(n.bestiary_snapshot,level);n.ficha_5e=b;n.level=b.nivel;n.stats={...b.stats};n.hp=n.max_hp=b.hp;n.damage=b.dano;}return {hp:f.hp*(R.combat5e.DESPERTAR.apoio[c.specialization]||1)*Math.max(.6,1-.1*attempts),dano:f.dano,threat:1};}
   const top=phase===phaseCount(level),base=top?.325:.175,d=R.defenses(c),rounds=turns[level][phase-1],share=rounds/turns[level].reduce((a,b)=>a+b,0);
   // Barreira protege só enquanto houver mana para mantê-la junto dos ataques.
   const upkeep=Math.min(1,c.max_mana/(turns[level].reduce((a,b)=>a+b,0)*250)),block=(100+100*R.items.stat(c,'P'))/c.max_hp*balance.absorb*upkeep;let chances=0,covered=0;
@@ -36,11 +38,11 @@ function createAwakenings(R,D,clock=()=>new Date(),random=Math.random){
   const room=R.encounter([{...c,hp:c.max_hp,mana:Math.max(1,c.mana)}],'normal',null,2,'defense-d20-v1',0,{...ctx,title:mission.title+' '+mission.premise,recent_enemy_ids:recent,...(ids?.length?{creature_ids:ids}:{}),...(phase===1?{extra_enemy:true}:{})});
   for(const n of room.enemies){n.intent='nao-letal';if(n.bestiary_id)recent.push(n.bestiary_id);
    if(phase>1){const form=n.bestiary_snapshot?.name;n.name=phase===2?rival:level===90&&form?rival+' — '+form:rival+' — poder liberado';if(level>30&&phase===2&&!n.nonmagical)n.attack_kind=weaker(c);n.awakening_rival=true;}}
-  const m=measure(c,level,phase,room.enemies,attempts);for(const n of room.enemies)n.hp=n.max_hp=Math.max(1,Math.ceil(n.max_hp*m.hp));
+  const m=measure(c,level,phase,room.enemies,attempts);for(const n of room.enemies){n.hp=n.max_hp=Math.max(1,Math.ceil(n.max_hp*m.hp));if(m.dano)n.damage=Math.max(1,Math.ceil(n.damage*m.dano));}
   return {phase,title:titles[phase-1],threat:m.threat,enemies:room.enemies,biome:room.plan?.bestiary?.biome||null,room};
  }
  function startBattle(s,u,g,level,stage,cfg){
-  const c=s.chars[u],m=stage.mission,day=R.day(),on=k=>cfg[k]==='true';
+  const c=R.vigorHp(s.chars[u]),m=stage.mission,day=R.day(),on=k=>cfg[k]==='true';
   const ctx={enabled:true,source:'quest',devil_contracts:on('DEVIL_CONTRACTS_ENABLED'),grimoire_bonuses:on('GRIMOIRE_BONUSES_ENABLED'),critical_hits:on('CRITICAL_HITS_ENABLED')};
   if(c.hp<=c.max_hp*.35||c.mana<=0)fail('Recupere-se antes do despertar: HP acima de 35% e mana positiva.');
   const losses=(stage.history||[]).filter(h=>h.source==='personal_mission_result'&&h.result==='failed'&&h.battle).length,recent=[],phases=Array.from({length:phaseCount(level)},(_,i)=>foes(c,level,i+1,m,ctx,recent,losses));

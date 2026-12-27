@@ -21,6 +21,8 @@ Arquivo gerado por `node rpg/tools/build_command_catalog.js`; não edite à mão
 - Equipamentos: `/equipamentos`
 - Equipar item: `/equipar {equipavel}`
 - Desequipar item: `/desequipar {espaco}`
+- Ver traje e defesas: `/traje`
+- Escolher traje: `/traje {traje}`
 - Abrir baú de premiação: `/abrir-bau {bau}`
 - Minhas caixas de Natal: `/caixas`
 - Abrir caixa de Natal: `/abrir-caixa`

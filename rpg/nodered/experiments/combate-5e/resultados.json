@@ -4645,6 +4645,2840 @@
     "inimigo_dano": 0,
     "erros": {}
    }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 30 NV30 destruicao",
+   "despertar": 30,
+   "niveis": [
+    30
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 68.3,
+    "presos": 0,
+    "rodadas": 10.1,
+    "quedas": 31.7,
+    "mortes": 0,
+    "hp_final": 66.6,
+    "mana_final": 51.8,
+    "acerto_jogador": 62.2,
+    "acerto_inimigo": 60.2,
+    "sala": 2,
+    "golpe_pct_hp": 17.3,
+    "inimigo_hp": 1965,
+    "inimigo_dano": 216,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 48.3,
+    "presos": 0,
+    "rodadas": 9.7,
+    "quedas": 51.7,
+    "mortes": 0,
+    "hp_final": 71.6,
+    "mana_final": 74.3,
+    "acerto_jogador": 62.6,
+    "acerto_inimigo": 40.8,
+    "sala": 1.9,
+    "golpe_pct_hp": 21.1,
+    "inimigo_hp": 855,
+    "inimigo_dano": 202,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 30 NV30 fisico",
+   "despertar": 30,
+   "niveis": [
+    30
+   ],
+   "perfil": "fisico",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 53.3,
+    "presos": 0,
+    "rodadas": 11.2,
+    "quedas": 46.7,
+    "mortes": 0,
+    "hp_final": 68.6,
+    "mana_final": 100,
+    "acerto_jogador": 56.7,
+    "acerto_inimigo": 43.7,
+    "sala": 1.9,
+    "golpe_pct_hp": 14.6,
+    "inimigo_hp": 1877,
+    "inimigo_dano": 220,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 68.3,
+    "presos": 0,
+    "rodadas": 10.2,
+    "quedas": 31.7,
+    "mortes": 0,
+    "hp_final": 64.9,
+    "mana_final": 100,
+    "acerto_jogador": 38.7,
+    "acerto_inimigo": 39.5,
+    "sala": 2,
+    "golpe_pct_hp": 17.4,
+    "inimigo_hp": 749,
+    "inimigo_dano": 502,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 30 NV30 recuperacao",
+   "despertar": 30,
+   "niveis": [
+    30
+   ],
+   "perfil": "recuperacao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 80,
+    "presos": 0,
+    "rodadas": 11.4,
+    "quedas": 20,
+    "mortes": 0,
+    "hp_final": 61.2,
+    "mana_final": 46.9,
+    "acerto_jogador": 63.1,
+    "acerto_inimigo": 60.8,
+    "sala": 2,
+    "golpe_pct_hp": 16.8,
+    "inimigo_hp": 1600,
+    "inimigo_dano": 218,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 272,
+     "Escolha outro aliado consciente com aN; esta função de equip": 75
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 70,
+    "presos": 0,
+    "rodadas": 8.2,
+    "quedas": 30,
+    "mortes": 0,
+    "hp_final": 76.2,
+    "mana_final": 68.3,
+    "acerto_jogador": 66.7,
+    "acerto_inimigo": 50.6,
+    "sala": 2,
+    "golpe_pct_hp": 20.4,
+    "inimigo_hp": 684,
+    "inimigo_dano": 202,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 194,
+     "Escolha outro aliado consciente com aN; esta função de equip": 52
+    }
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 30 NV30 protecao",
+   "despertar": 30,
+   "niveis": [
+    30
+   ],
+   "perfil": "protecao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 86.7,
+    "presos": 0,
+    "rodadas": 9.2,
+    "quedas": 13.3,
+    "mortes": 0,
+    "hp_final": 70,
+    "mana_final": 51.8,
+    "acerto_jogador": 63.6,
+    "acerto_inimigo": 62.5,
+    "sala": 2,
+    "golpe_pct_hp": 17.1,
+    "inimigo_hp": 1173,
+    "inimigo_dano": 218,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 61.7,
+    "presos": 0,
+    "rodadas": 11,
+    "quedas": 38.3,
+    "mortes": 0,
+    "hp_final": 76.2,
+    "mana_final": 67.8,
+    "acerto_jogador": 58.3,
+    "acerto_inimigo": 47.6,
+    "sala": 2,
+    "golpe_pct_hp": 17.3,
+    "inimigo_hp": 684,
+    "inimigo_dano": 202,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 30 NV30 controle",
+   "despertar": 30,
+   "niveis": [
+    30
+   ],
+   "perfil": "controle",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 65,
+    "presos": 0,
+    "rodadas": 11,
+    "quedas": 35,
+    "mortes": 0,
+    "hp_final": 65.2,
+    "mana_final": 53.3,
+    "acerto_jogador": 58.7,
+    "acerto_inimigo": 60.3,
+    "sala": 2,
+    "golpe_pct_hp": 16.9,
+    "inimigo_hp": 1958,
+    "inimigo_dano": 220,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 55,
+    "presos": 0,
+    "rodadas": 9.8,
+    "quedas": 45,
+    "mortes": 0,
+    "hp_final": 70.8,
+    "mana_final": 70.7,
+    "acerto_jogador": 59,
+    "acerto_inimigo": 45.8,
+    "sala": 1.9,
+    "golpe_pct_hp": 20.2,
+    "inimigo_hp": 855,
+    "inimigo_dano": 202,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 30 NV30 mobilidade",
+   "despertar": 30,
+   "niveis": [
+    30
+   ],
+   "perfil": "mobilidade",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 71.7,
+    "presos": 0,
+    "rodadas": 10.8,
+    "quedas": 28.3,
+    "mortes": 0,
+    "hp_final": 62.6,
+    "mana_final": 51.9,
+    "acerto_jogador": 61.4,
+    "acerto_inimigo": 59.5,
+    "sala": 2,
+    "golpe_pct_hp": 16.3,
+    "inimigo_hp": 1936,
+    "inimigo_dano": 218,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 35,
+    "presos": 0,
+    "rodadas": 10.4,
+    "quedas": 65,
+    "mortes": 0,
+    "hp_final": 76.8,
+    "mana_final": 80.2,
+    "acerto_jogador": 54.9,
+    "acerto_inimigo": 40.4,
+    "sala": 1.8,
+    "golpe_pct_hp": 20.4,
+    "inimigo_hp": 855,
+    "inimigo_dano": 202,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 30 NV42 destruicao",
+   "despertar": 30,
+   "niveis": [
+    42
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 85,
+    "presos": 0,
+    "rodadas": 11,
+    "quedas": 15,
+    "mortes": 0,
+    "hp_final": 58.2,
+    "mana_final": 35.4,
+    "acerto_jogador": 57.6,
+    "acerto_inimigo": 56.1,
+    "sala": 2,
+    "golpe_pct_hp": 14.7,
+    "inimigo_hp": 1873,
+    "inimigo_dano": 213,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 50,
+    "presos": 0,
+    "rodadas": 10.7,
+    "quedas": 50,
+    "mortes": 0,
+    "hp_final": 64.7,
+    "mana_final": 68.8,
+    "acerto_jogador": 55.4,
+    "acerto_inimigo": 40.6,
+    "sala": 1.9,
+    "golpe_pct_hp": 19.8,
+    "inimigo_hp": 869,
+    "inimigo_dano": 243,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 30 NV42 fisico",
+   "despertar": 30,
+   "niveis": [
+    42
+   ],
+   "perfil": "fisico",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 85,
+    "presos": 0,
+    "rodadas": 11.9,
+    "quedas": 15,
+    "mortes": 0,
+    "hp_final": 46.4,
+    "mana_final": 100,
+    "acerto_jogador": 62.1,
+    "acerto_inimigo": 40.7,
+    "sala": 2,
+    "golpe_pct_hp": 12,
+    "inimigo_hp": 1911,
+    "inimigo_dano": 210,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 48.3,
+    "presos": 0,
+    "rodadas": 11.5,
+    "quedas": 51.7,
+    "mortes": 0,
+    "hp_final": 75.7,
+    "mana_final": 100,
+    "acerto_jogador": 32.3,
+    "acerto_inimigo": 39.1,
+    "sala": 2,
+    "golpe_pct_hp": 16.1,
+    "inimigo_hp": 749,
+    "inimigo_dano": 543,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 30 NV42 recuperacao",
+   "despertar": 30,
+   "niveis": [
+    42
+   ],
+   "perfil": "recuperacao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 83.3,
+    "presos": 0,
+    "rodadas": 11.3,
+    "quedas": 16.7,
+    "mortes": 0,
+    "hp_final": 67.2,
+    "mana_final": 46,
+    "acerto_jogador": 64.6,
+    "acerto_inimigo": 57,
+    "sala": 2,
+    "golpe_pct_hp": 14.6,
+    "inimigo_hp": 1520,
+    "inimigo_dano": 212,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 132,
+     "Escolha outro aliado consciente com aN; esta função de equip": 27
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 78.3,
+    "presos": 0,
+    "rodadas": 10.2,
+    "quedas": 21.7,
+    "mortes": 0,
+    "hp_final": 70,
+    "mana_final": 56.9,
+    "acerto_jogador": 55.9,
+    "acerto_inimigo": 41.3,
+    "sala": 2,
+    "golpe_pct_hp": 18,
+    "inimigo_hp": 696,
+    "inimigo_dano": 243,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 219,
+     "Escolha outro aliado consciente com aN; esta função de equip": 40
+    }
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 30 NV42 protecao",
+   "despertar": 30,
+   "niveis": [
+    42
+   ],
+   "perfil": "protecao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 88.3,
+    "presos": 0,
+    "rodadas": 9.8,
+    "quedas": 11.7,
+    "mortes": 0,
+    "hp_final": 70.1,
+    "mana_final": 51.1,
+    "acerto_jogador": 65.1,
+    "acerto_inimigo": 55.5,
+    "sala": 2,
+    "golpe_pct_hp": 15,
+    "inimigo_hp": 1167,
+    "inimigo_dano": 213,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 70,
+    "presos": 0,
+    "rodadas": 9.7,
+    "quedas": 30,
+    "mortes": 0,
+    "hp_final": 73.9,
+    "mana_final": 65.1,
+    "acerto_jogador": 65.7,
+    "acerto_inimigo": 43.9,
+    "sala": 2,
+    "golpe_pct_hp": 17.2,
+    "inimigo_hp": 697,
+    "inimigo_dano": 243,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 30 NV42 controle",
+   "despertar": 30,
+   "niveis": [
+    42
+   ],
+   "perfil": "controle",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 81.7,
+    "presos": 0,
+    "rodadas": 10.7,
+    "quedas": 18.3,
+    "mortes": 0,
+    "hp_final": 57.3,
+    "mana_final": 43.7,
+    "acerto_jogador": 64.1,
+    "acerto_inimigo": 63.5,
+    "sala": 2,
+    "golpe_pct_hp": 15.1,
+    "inimigo_hp": 1861,
+    "inimigo_dano": 214,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 53.3,
+    "presos": 0,
+    "rodadas": 10.9,
+    "quedas": 46.7,
+    "mortes": 0,
+    "hp_final": 68.9,
+    "mana_final": 73.2,
+    "acerto_jogador": 62.2,
+    "acerto_inimigo": 45.5,
+    "sala": 1.9,
+    "golpe_pct_hp": 17.5,
+    "inimigo_hp": 868,
+    "inimigo_dano": 243,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 30 NV42 mobilidade",
+   "despertar": 30,
+   "niveis": [
+    42
+   ],
+   "perfil": "mobilidade",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 75,
+    "presos": 0,
+    "rodadas": 10.6,
+    "quedas": 25,
+    "mortes": 0,
+    "hp_final": 65.2,
+    "mana_final": 48.2,
+    "acerto_jogador": 65.2,
+    "acerto_inimigo": 62.8,
+    "sala": 2,
+    "golpe_pct_hp": 15.3,
+    "inimigo_hp": 1872,
+    "inimigo_dano": 214,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 51.7,
+    "presos": 0,
+    "rodadas": 10.4,
+    "quedas": 48.3,
+    "mortes": 0,
+    "hp_final": 69.4,
+    "mana_final": 72.1,
+    "acerto_jogador": 60.5,
+    "acerto_inimigo": 42.1,
+    "sala": 1.9,
+    "golpe_pct_hp": 19.6,
+    "inimigo_hp": 871,
+    "inimigo_dano": 243,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 60 NV60 destruicao",
+   "despertar": 60,
+   "niveis": [
+    60
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 81.7,
+    "presos": 0,
+    "rodadas": 12.6,
+    "quedas": 18.3,
+    "mortes": 0,
+    "hp_final": 68.8,
+    "mana_final": 61.2,
+    "acerto_jogador": 68,
+    "acerto_inimigo": 60.5,
+    "sala": 2.9,
+    "golpe_pct_hp": 14.5,
+    "inimigo_hp": 3166,
+    "inimigo_dano": 314,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 18.3,
+    "presos": 0,
+    "rodadas": 12.1,
+    "quedas": 81.7,
+    "mortes": 0,
+    "hp_final": 86.8,
+    "mana_final": 92,
+    "acerto_jogador": 63.9,
+    "acerto_inimigo": 41.8,
+    "sala": 2.1,
+    "golpe_pct_hp": 23,
+    "inimigo_hp": 1515,
+    "inimigo_dano": 304,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 60 NV60 fisico",
+   "despertar": 60,
+   "niveis": [
+    60
+   ],
+   "perfil": "fisico",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 75,
+    "presos": 0,
+    "rodadas": 10.2,
+    "quedas": 25,
+    "mortes": 0,
+    "hp_final": 62.7,
+    "mana_final": 100,
+    "acerto_jogador": 72.2,
+    "acerto_inimigo": 55.7,
+    "sala": 2.9,
+    "golpe_pct_hp": 16.4,
+    "inimigo_hp": 3226,
+    "inimigo_dano": 318,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 76.7,
+    "presos": 0,
+    "rodadas": 16.2,
+    "quedas": 23.3,
+    "mortes": 0,
+    "hp_final": 55.6,
+    "mana_final": 100,
+    "acerto_jogador": 35.1,
+    "acerto_inimigo": 33.6,
+    "sala": 2.9,
+    "golpe_pct_hp": 16.7,
+    "inimigo_hp": 941,
+    "inimigo_dano": 804,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 60 NV60 recuperacao",
+   "despertar": 60,
+   "niveis": [
+    60
+   ],
+   "perfil": "recuperacao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 76.7,
+    "presos": 0,
+    "rodadas": 13.8,
+    "quedas": 23.3,
+    "mortes": 0,
+    "hp_final": 76.4,
+    "mana_final": 68.2,
+    "acerto_jogador": 70.1,
+    "acerto_inimigo": 64,
+    "sala": 2.8,
+    "golpe_pct_hp": 14.4,
+    "inimigo_hp": 2500,
+    "inimigo_dano": 316,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 568,
+     "Escolha outro aliado consciente com aN; esta função de equip": 78
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 33.3,
+    "presos": 0,
+    "rodadas": 14.3,
+    "quedas": 66.7,
+    "mortes": 0,
+    "hp_final": 86.1,
+    "mana_final": 91,
+    "acerto_jogador": 64.2,
+    "acerto_inimigo": 37.5,
+    "sala": 2.6,
+    "golpe_pct_hp": 26.3,
+    "inimigo_hp": 1206,
+    "inimigo_dano": 304,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 813,
+     "Escolha outro aliado consciente com aN; esta função de equip": 103
+    }
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 60 NV60 protecao",
+   "despertar": 60,
+   "niveis": [
+    60
+   ],
+   "perfil": "protecao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 68.3,
+    "presos": 0,
+    "rodadas": 11.6,
+    "quedas": 31.7,
+    "mortes": 0,
+    "hp_final": 86.9,
+    "mana_final": 83.9,
+    "acerto_jogador": 69.9,
+    "acerto_inimigo": 62.7,
+    "sala": 2.7,
+    "golpe_pct_hp": 14.3,
+    "inimigo_hp": 1992,
+    "inimigo_dano": 317,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 13.3,
+    "presos": 0,
+    "rodadas": 18.7,
+    "quedas": 86.7,
+    "mortes": 0,
+    "hp_final": 94.3,
+    "mana_final": 92.3,
+    "acerto_jogador": 62.8,
+    "acerto_inimigo": 37.5,
+    "sala": 2.3,
+    "golpe_pct_hp": 17.8,
+    "inimigo_hp": 1209,
+    "inimigo_dano": 304,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 60 NV60 controle",
+   "despertar": 60,
+   "niveis": [
+    60
+   ],
+   "perfil": "controle",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 61.7,
+    "presos": 0,
+    "rodadas": 13.3,
+    "quedas": 38.3,
+    "mortes": 0,
+    "hp_final": 66,
+    "mana_final": 70.7,
+    "acerto_jogador": 70.2,
+    "acerto_inimigo": 61.7,
+    "sala": 2.8,
+    "golpe_pct_hp": 15,
+    "inimigo_hp": 3183,
+    "inimigo_dano": 316,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 28.3,
+    "presos": 0,
+    "rodadas": 14.5,
+    "quedas": 71.7,
+    "mortes": 0,
+    "hp_final": 82.4,
+    "mana_final": 91,
+    "acerto_jogador": 61.8,
+    "acerto_inimigo": 38.3,
+    "sala": 2.2,
+    "golpe_pct_hp": 23.5,
+    "inimigo_hp": 1515,
+    "inimigo_dano": 304,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 60 NV60 mobilidade",
+   "despertar": 60,
+   "niveis": [
+    60
+   ],
+   "perfil": "mobilidade",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 61.7,
+    "presos": 0,
+    "rodadas": 13.5,
+    "quedas": 38.3,
+    "mortes": 0,
+    "hp_final": 73.9,
+    "mana_final": 69.5,
+    "acerto_jogador": 66.1,
+    "acerto_inimigo": 60.9,
+    "sala": 2.6,
+    "golpe_pct_hp": 13.5,
+    "inimigo_hp": 3180,
+    "inimigo_dano": 316,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 21.7,
+    "presos": 0,
+    "rodadas": 12.3,
+    "quedas": 78.3,
+    "mortes": 0,
+    "hp_final": 86,
+    "mana_final": 93.4,
+    "acerto_jogador": 67.2,
+    "acerto_inimigo": 41.1,
+    "sala": 2.1,
+    "golpe_pct_hp": 23.6,
+    "inimigo_hp": 1519,
+    "inimigo_dano": 304,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 60 NV72 destruicao",
+   "despertar": 60,
+   "niveis": [
+    72
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 11.3,
+    "quedas": 0,
+    "mortes": 0,
+    "hp_final": 75.4,
+    "mana_final": 60.1,
+    "acerto_jogador": 71.3,
+    "acerto_inimigo": 52.5,
+    "sala": 3,
+    "golpe_pct_hp": 13.4,
+    "inimigo_hp": 2995,
+    "inimigo_dano": 311,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 15,
+    "presos": 0,
+    "rodadas": 12.3,
+    "quedas": 85,
+    "mortes": 0,
+    "hp_final": 90.7,
+    "mana_final": 91.4,
+    "acerto_jogador": 59.9,
+    "acerto_inimigo": 43.2,
+    "sala": 1.9,
+    "golpe_pct_hp": 18.2,
+    "inimigo_hp": 1458,
+    "inimigo_dano": 345,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 60 NV72 fisico",
+   "despertar": 60,
+   "niveis": [
+    72
+   ],
+   "perfil": "fisico",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 98.3,
+    "presos": 0,
+    "rodadas": 8.9,
+    "quedas": 1.7,
+    "mortes": 0,
+    "hp_final": 60.5,
+    "mana_final": 100,
+    "acerto_jogador": 79.2,
+    "acerto_inimigo": 54.7,
+    "sala": 3,
+    "golpe_pct_hp": 15.9,
+    "inimigo_hp": 2981,
+    "inimigo_dano": 312,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 71.7,
+    "presos": 0,
+    "rodadas": 16.7,
+    "quedas": 28.3,
+    "mortes": 0,
+    "hp_final": 57.9,
+    "mana_final": 100,
+    "acerto_jogador": 33.8,
+    "acerto_inimigo": 34.9,
+    "sala": 2.9,
+    "golpe_pct_hp": 15.8,
+    "inimigo_hp": 941,
+    "inimigo_dano": 845,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 60 NV72 recuperacao",
+   "despertar": 60,
+   "niveis": [
+    72
+   ],
+   "perfil": "recuperacao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 98.3,
+    "presos": 0,
+    "rodadas": 11,
+    "quedas": 1.7,
+    "mortes": 0,
+    "hp_final": 86.5,
+    "mana_final": 75.2,
+    "acerto_jogador": 69.4,
+    "acerto_inimigo": 52.4,
+    "sala": 3,
+    "golpe_pct_hp": 11.8,
+    "inimigo_hp": 2404,
+    "inimigo_dano": 310,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 124,
+     "Escolha outro aliado consciente com aN; esta função de equip": 36
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 43.3,
+    "presos": 0,
+    "rodadas": 16.3,
+    "quedas": 56.7,
+    "mortes": 0,
+    "hp_final": 81.3,
+    "mana_final": 77.3,
+    "acerto_jogador": 61.1,
+    "acerto_inimigo": 43.4,
+    "sala": 2.6,
+    "golpe_pct_hp": 18.7,
+    "inimigo_hp": 1167,
+    "inimigo_dano": 345,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1063,
+     "Escolha outro aliado consciente com aN; esta função de equip": 288
+    }
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 60 NV72 protecao",
+   "despertar": 60,
+   "niveis": [
+    72
+   ],
+   "perfil": "protecao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 91.7,
+    "presos": 0,
+    "rodadas": 9.6,
+    "quedas": 8.3,
+    "mortes": 0,
+    "hp_final": 91.4,
+    "mana_final": 86.2,
+    "acerto_jogador": 71.9,
+    "acerto_inimigo": 43.4,
+    "sala": 3,
+    "golpe_pct_hp": 15.4,
+    "inimigo_hp": 1847,
+    "inimigo_dano": 312,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 16.7,
+    "presos": 0,
+    "rodadas": 17.3,
+    "quedas": 83.3,
+    "mortes": 0,
+    "hp_final": 92.9,
+    "mana_final": 91.1,
+    "acerto_jogador": 58.3,
+    "acerto_inimigo": 35.9,
+    "sala": 2.2,
+    "golpe_pct_hp": 17.6,
+    "inimigo_hp": 1167,
+    "inimigo_dano": 345,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 60 NV72 controle",
+   "despertar": 60,
+   "niveis": [
+    72
+   ],
+   "perfil": "controle",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 98.3,
+    "presos": 0,
+    "rodadas": 12.3,
+    "quedas": 1.7,
+    "mortes": 0,
+    "hp_final": 78.6,
+    "mana_final": 66.6,
+    "acerto_jogador": 69.8,
+    "acerto_inimigo": 47.2,
+    "sala": 3,
+    "golpe_pct_hp": 11.6,
+    "inimigo_hp": 3002,
+    "inimigo_dano": 310,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 11.7,
+    "presos": 0,
+    "rodadas": 12.7,
+    "quedas": 88.3,
+    "mortes": 0,
+    "hp_final": 91.3,
+    "mana_final": 93.3,
+    "acerto_jogador": 59.7,
+    "acerto_inimigo": 44.4,
+    "sala": 1.9,
+    "golpe_pct_hp": 18.1,
+    "inimigo_hp": 1458,
+    "inimigo_dano": 345,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 60 NV72 mobilidade",
+   "despertar": 60,
+   "niveis": [
+    72
+   ],
+   "perfil": "mobilidade",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 95,
+    "presos": 0,
+    "rodadas": 12.3,
+    "quedas": 5,
+    "mortes": 0,
+    "hp_final": 73.8,
+    "mana_final": 66.8,
+    "acerto_jogador": 70.5,
+    "acerto_inimigo": 53.7,
+    "sala": 3,
+    "golpe_pct_hp": 12.2,
+    "inimigo_hp": 2993,
+    "inimigo_dano": 310,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 10,
+    "presos": 0,
+    "rodadas": 12.3,
+    "quedas": 90,
+    "mortes": 0,
+    "hp_final": 92.8,
+    "mana_final": 94,
+    "acerto_jogador": 58.7,
+    "acerto_inimigo": 43.6,
+    "sala": 1.9,
+    "golpe_pct_hp": 18.5,
+    "inimigo_hp": 1458,
+    "inimigo_dano": 345,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 90 NV90 destruicao",
+   "despertar": 90,
+   "niveis": [
+    90
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 75,
+    "presos": 0,
+    "rodadas": 11.5,
+    "quedas": 25,
+    "mortes": 0,
+    "hp_final": 63,
+    "mana_final": 82,
+    "acerto_jogador": 65.9,
+    "acerto_inimigo": 60.6,
+    "sala": 2.9,
+    "golpe_pct_hp": 15.5,
+    "inimigo_hp": 4294,
+    "inimigo_dano": 389,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 50,
+    "presos": 0,
+    "rodadas": 13.8,
+    "quedas": 50,
+    "mortes": 0,
+    "hp_final": 70.6,
+    "mana_final": 83.5,
+    "acerto_jogador": 58.5,
+    "acerto_inimigo": 42.4,
+    "sala": 2.6,
+    "golpe_pct_hp": 18,
+    "inimigo_hp": 2390,
+    "inimigo_dano": 406,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 90 NV90 fisico",
+   "despertar": 90,
+   "niveis": [
+    90
+   ],
+   "perfil": "fisico",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 83.3,
+    "presos": 0,
+    "rodadas": 9.2,
+    "quedas": 16.7,
+    "mortes": 0,
+    "hp_final": 57.7,
+    "mana_final": 100,
+    "acerto_jogador": 69.5,
+    "acerto_inimigo": 63.1,
+    "sala": 2.9,
+    "golpe_pct_hp": 15.2,
+    "inimigo_hp": 4292,
+    "inimigo_dano": 389,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 75,
+    "presos": 0,
+    "rodadas": 14.8,
+    "quedas": 25,
+    "mortes": 0,
+    "hp_final": 62,
+    "mana_final": 100,
+    "acerto_jogador": 38.9,
+    "acerto_inimigo": 36.3,
+    "sala": 2.9,
+    "golpe_pct_hp": 15.6,
+    "inimigo_hp": 1596,
+    "inimigo_dano": 906,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 90 NV90 recuperacao",
+   "despertar": 90,
+   "niveis": [
+    90
+   ],
+   "perfil": "recuperacao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 70,
+    "presos": 0,
+    "rodadas": 13.3,
+    "quedas": 30,
+    "mortes": 0,
+    "hp_final": 81.4,
+    "mana_final": 88.5,
+    "acerto_jogador": 65.7,
+    "acerto_inimigo": 63.1,
+    "sala": 2.9,
+    "golpe_pct_hp": 14.4,
+    "inimigo_hp": 3411,
+    "inimigo_dano": 392,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 542,
+     "Escolha outro aliado consciente com aN; esta função de equip": 116
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 80,
+    "presos": 0,
+    "rodadas": 14.1,
+    "quedas": 20,
+    "mortes": 0,
+    "hp_final": 70.5,
+    "mana_final": 79.8,
+    "acerto_jogador": 62.5,
+    "acerto_inimigo": 39.6,
+    "sala": 2.9,
+    "golpe_pct_hp": 19.2,
+    "inimigo_hp": 1912,
+    "inimigo_dano": 406,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 702,
+     "Escolha outro aliado consciente com aN; esta função de equip": 148
+    }
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 90 NV90 protecao",
+   "despertar": 90,
+   "niveis": [
+    90
+   ],
+   "perfil": "protecao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 56.7,
+    "presos": 0,
+    "rodadas": 13.7,
+    "quedas": 43.3,
+    "mortes": 0,
+    "hp_final": 93,
+    "mana_final": 94.3,
+    "acerto_jogador": 68.6,
+    "acerto_inimigo": 49.7,
+    "sala": 2.7,
+    "golpe_pct_hp": 13.3,
+    "inimigo_hp": 2667,
+    "inimigo_dano": 389,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 46.7,
+    "presos": 0,
+    "rodadas": 14.8,
+    "quedas": 53.3,
+    "mortes": 0,
+    "hp_final": 87.3,
+    "mana_final": 90,
+    "acerto_jogador": 60.5,
+    "acerto_inimigo": 36,
+    "sala": 2.5,
+    "golpe_pct_hp": 17.2,
+    "inimigo_hp": 1912,
+    "inimigo_dano": 406,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 90 NV90 controle",
+   "despertar": 90,
+   "niveis": [
+    90
+   ],
+   "perfil": "controle",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 66.7,
+    "presos": 0,
+    "rodadas": 13.2,
+    "quedas": 33.3,
+    "mortes": 0,
+    "hp_final": 64.8,
+    "mana_final": 88.3,
+    "acerto_jogador": 62.7,
+    "acerto_inimigo": 59.8,
+    "sala": 2.8,
+    "golpe_pct_hp": 15.1,
+    "inimigo_hp": 4281,
+    "inimigo_dano": 390,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 25,
+    "presos": 0,
+    "rodadas": 13.4,
+    "quedas": 75,
+    "mortes": 0,
+    "hp_final": 85,
+    "mana_final": 93.6,
+    "acerto_jogador": 59.6,
+    "acerto_inimigo": 44.2,
+    "sala": 2.4,
+    "golpe_pct_hp": 18.8,
+    "inimigo_hp": 2390,
+    "inimigo_dano": 406,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 90 NV90 mobilidade",
+   "despertar": 90,
+   "niveis": [
+    90
+   ],
+   "perfil": "mobilidade",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 81.7,
+    "presos": 0,
+    "rodadas": 13,
+    "quedas": 18.3,
+    "mortes": 0,
+    "hp_final": 56.4,
+    "mana_final": 87.2,
+    "acerto_jogador": 66.8,
+    "acerto_inimigo": 61,
+    "sala": 2.9,
+    "golpe_pct_hp": 15,
+    "inimigo_hp": 4285,
+    "inimigo_dano": 390,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 23.3,
+    "presos": 0,
+    "rodadas": 14.5,
+    "quedas": 76.7,
+    "mortes": 0,
+    "hp_final": 87.4,
+    "mana_final": 94.4,
+    "acerto_jogador": 58,
+    "acerto_inimigo": 40.3,
+    "sala": 2.4,
+    "golpe_pct_hp": 18.8,
+    "inimigo_hp": 2390,
+    "inimigo_dano": 406,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 90 NV97 destruicao",
+   "despertar": 90,
+   "niveis": [
+    97
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 81.7,
+    "presos": 0,
+    "rodadas": 12,
+    "quedas": 18.3,
+    "mortes": 0,
+    "hp_final": 65.4,
+    "mana_final": 80.5,
+    "acerto_jogador": 65.1,
+    "acerto_inimigo": 62,
+    "sala": 2.9,
+    "golpe_pct_hp": 13.2,
+    "inimigo_hp": 4674,
+    "inimigo_dano": 362,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 35,
+    "presos": 0,
+    "rodadas": 12.8,
+    "quedas": 65,
+    "mortes": 0,
+    "hp_final": 79.1,
+    "mana_final": 86.3,
+    "acerto_jogador": 57.6,
+    "acerto_inimigo": 41,
+    "sala": 2.4,
+    "golpe_pct_hp": 17,
+    "inimigo_hp": 2390,
+    "inimigo_dano": 430,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 90 NV97 fisico",
+   "despertar": 90,
+   "niveis": [
+    97
+   ],
+   "perfil": "fisico",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 95,
+    "presos": 0,
+    "rodadas": 10.6,
+    "quedas": 5,
+    "mortes": 0,
+    "hp_final": 55.1,
+    "mana_final": 100,
+    "acerto_jogador": 69.2,
+    "acerto_inimigo": 55.4,
+    "sala": 3,
+    "golpe_pct_hp": 12.7,
+    "inimigo_hp": 4674,
+    "inimigo_dano": 362,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 85,
+    "presos": 0,
+    "rodadas": 16.1,
+    "quedas": 15,
+    "mortes": 0,
+    "hp_final": 57.1,
+    "mana_final": 100,
+    "acerto_jogador": 36.8,
+    "acerto_inimigo": 34.7,
+    "sala": 3,
+    "golpe_pct_hp": 15.4,
+    "inimigo_hp": 1596,
+    "inimigo_dano": 930,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 90 NV97 recuperacao",
+   "despertar": 90,
+   "niveis": [
+    97
+   ],
+   "perfil": "recuperacao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 68.3,
+    "presos": 0,
+    "rodadas": 12.9,
+    "quedas": 31.7,
+    "mortes": 0,
+    "hp_final": 82.2,
+    "mana_final": 90.4,
+    "acerto_jogador": 69.1,
+    "acerto_inimigo": 63.8,
+    "sala": 3,
+    "golpe_pct_hp": 13.7,
+    "inimigo_hp": 3740,
+    "inimigo_dano": 362,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 616,
+     "Escolha outro aliado consciente com aN; esta função de equip": 136
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 73.3,
+    "presos": 0,
+    "rodadas": 16.2,
+    "quedas": 26.7,
+    "mortes": 0,
+    "hp_final": 66.1,
+    "mana_final": 78.8,
+    "acerto_jogador": 56.9,
+    "acerto_inimigo": 38,
+    "sala": 2.9,
+    "golpe_pct_hp": 19,
+    "inimigo_hp": 1912,
+    "inimigo_dano": 430,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 990,
+     "Escolha outro aliado consciente com aN; esta função de equip": 210
+    }
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 90 NV97 protecao",
+   "despertar": 90,
+   "niveis": [
+    97
+   ],
+   "perfil": "protecao",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 61.7,
+    "presos": 0,
+    "rodadas": 14.5,
+    "quedas": 38.3,
+    "mortes": 0,
+    "hp_final": 86.8,
+    "mana_final": 88.7,
+    "acerto_jogador": 66.7,
+    "acerto_inimigo": 51.8,
+    "sala": 2.6,
+    "golpe_pct_hp": 12,
+    "inimigo_hp": 2898,
+    "inimigo_dano": 362,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 38.3,
+    "presos": 0,
+    "rodadas": 15,
+    "quedas": 61.7,
+    "mortes": 0,
+    "hp_final": 88.4,
+    "mana_final": 91.5,
+    "acerto_jogador": 64.4,
+    "acerto_inimigo": 36.7,
+    "sala": 2.6,
+    "golpe_pct_hp": 16.5,
+    "inimigo_hp": 1912,
+    "inimigo_dano": 430,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 90 NV97 controle",
+   "despertar": 90,
+   "niveis": [
+    97
+   ],
+   "perfil": "controle",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 86.7,
+    "presos": 0,
+    "rodadas": 11.9,
+    "quedas": 13.3,
+    "mortes": 0,
+    "hp_final": 61.1,
+    "mana_final": 87.6,
+    "acerto_jogador": 68.8,
+    "acerto_inimigo": 61.4,
+    "sala": 2.9,
+    "golpe_pct_hp": 13.9,
+    "inimigo_hp": 4674,
+    "inimigo_dano": 362,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 33.3,
+    "presos": 0,
+    "rodadas": 14.2,
+    "quedas": 66.7,
+    "mortes": 0,
+    "hp_final": 80.6,
+    "mana_final": 92.4,
+    "acerto_jogador": 60.7,
+    "acerto_inimigo": 34.1,
+    "sala": 2.5,
+    "golpe_pct_hp": 18.3,
+    "inimigo_hp": 2390,
+    "inimigo_dano": 430,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "despertar",
+   "nome": "Despertar 90 NV97 mobilidade",
+   "despertar": 90,
+   "niveis": [
+    97
+   ],
+   "perfil": "mobilidade",
+   "dificuldade": "normal",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 83.3,
+    "presos": 0,
+    "rodadas": 12.1,
+    "quedas": 16.7,
+    "mortes": 0,
+    "hp_final": 64.2,
+    "mana_final": 87.8,
+    "acerto_jogador": 68.5,
+    "acerto_inimigo": 57.8,
+    "sala": 3,
+    "golpe_pct_hp": 14.1,
+    "inimigo_hp": 4674,
+    "inimigo_dano": 362,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 35,
+    "presos": 0,
+    "rodadas": 15.3,
+    "quedas": 65,
+    "mortes": 0,
+    "hp_final": 77.7,
+    "mana_final": 91.4,
+    "acerto_jogador": 59.4,
+    "acerto_inimigo": 34.9,
+    "sala": 2.5,
+    "golpe_pct_hp": 17.8,
+    "inimigo_hp": 2390,
+    "inimigo_dano": 430,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q27 NV60 x1",
+   "expedicao": "Q27",
+   "niveis": [
+    60
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 68.3,
+    "presos": 0,
+    "rodadas": 6.1,
+    "quedas": 31.7,
+    "mortes": 0,
+    "hp_final": 25,
+    "mana_final": 71.5,
+    "acerto_jogador": 71.2,
+    "acerto_inimigo": 50,
+    "golpe_pct_hp": 27.6,
+    "inimigo_hp": 8551,
+    "inimigo_dano": 665,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 43.3,
+    "presos": 0,
+    "rodadas": 8.2,
+    "quedas": 56.7,
+    "mortes": 0,
+    "hp_final": 21.4,
+    "mana_final": 70.2,
+    "acerto_jogador": 49.1,
+    "acerto_inimigo": 30.1,
+    "golpe_pct_hp": 34.2,
+    "inimigo_hp": 5941,
+    "inimigo_dano": 810,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q27 NV60 x4",
+   "expedicao": "Q27",
+   "niveis": [
+    60,
+    60,
+    60,
+    60
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 83.3,
+    "presos": 0,
+    "rodadas": 10.8,
+    "quedas": 26.3,
+    "mortes": 0,
+    "hp_final": 33.2,
+    "mana_final": 69.1,
+    "acerto_jogador": 68.1,
+    "acerto_inimigo": 45,
+    "golpe_pct_hp": 23.4,
+    "inimigo_hp": 8551,
+    "inimigo_dano": 665,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 669,
+     "Limite desta técnica na expedição atingido.": 8,
+     "Escolha outro aliado consciente com aN; esta função de equip": 13,
+     "A mana do aliado já está completa.": 2
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 38.3,
+    "presos": 0,
+    "rodadas": 14.8,
+    "quedas": 73.3,
+    "mortes": 0,
+    "hp_final": 11.4,
+    "mana_final": 61.2,
+    "acerto_jogador": 64.5,
+    "acerto_inimigo": 24.5,
+    "golpe_pct_hp": 34.7,
+    "inimigo_hp": 9653,
+    "inimigo_dano": 913,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 844,
+     "Limite desta técnica na expedição atingido.": 16,
+     "A mana do aliado já está completa.": 8,
+     "Escolha outro aliado consciente com aN; esta função de equip": 23
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q27 NV60 x8",
+   "expedicao": "Q27",
+   "niveis": [
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 95,
+    "presos": 0,
+    "rodadas": 10,
+    "quedas": 23.1,
+    "mortes": 0,
+    "hp_final": 33.7,
+    "mana_final": 71.9,
+    "acerto_jogador": 67.1,
+    "acerto_inimigo": 45.2,
+    "golpe_pct_hp": 25,
+    "inimigo_hp": 8551,
+    "inimigo_dano": 665,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 882,
+     "Limite desta técnica na expedição atingido.": 17,
+     "Escolha outro aliado consciente com aN; esta função de equip": 4,
+     "A mana do aliado já está completa.": 3
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 33.3,
+    "presos": 0,
+    "rodadas": 14.4,
+    "quedas": 81.5,
+    "mortes": 0,
+    "hp_final": 6.5,
+    "mana_final": 66.8,
+    "acerto_jogador": 64.8,
+    "acerto_inimigo": 24.2,
+    "golpe_pct_hp": 36.3,
+    "inimigo_hp": 10618,
+    "inimigo_dano": 913,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 848,
+     "Limite desta técnica na expedição atingido.": 27,
+     "A mana do aliado já está completa.": 13,
+     "Escolha outro aliado consciente com aN; esta função de equip": 11
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q27 NV80 x1",
+   "expedicao": "Q27",
+   "niveis": [
+    80
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 71.7,
+    "presos": 0,
+    "rodadas": 5.7,
+    "quedas": 28.3,
+    "mortes": 0,
+    "hp_final": 31,
+    "mana_final": 69.2,
+    "acerto_jogador": 67.3,
+    "acerto_inimigo": 51.3,
+    "golpe_pct_hp": 26.7,
+    "inimigo_hp": 10296,
+    "inimigo_dano": 756,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 68.3,
+    "presos": 0,
+    "rodadas": 7.3,
+    "quedas": 31.7,
+    "mortes": 0,
+    "hp_final": 34.7,
+    "mana_final": 68.6,
+    "acerto_jogador": 49.5,
+    "acerto_inimigo": 27.8,
+    "golpe_pct_hp": 34.6,
+    "inimigo_hp": 7590,
+    "inimigo_dano": 991,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q27 NV80 x4",
+   "expedicao": "Q27",
+   "niveis": [
+    80,
+    80,
+    80,
+    80
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 98.3,
+    "presos": 0,
+    "rodadas": 10.4,
+    "quedas": 10.4,
+    "mortes": 0,
+    "hp_final": 42.2,
+    "mana_final": 70.7,
+    "acerto_jogador": 66.8,
+    "acerto_inimigo": 44.8,
+    "golpe_pct_hp": 23.1,
+    "inimigo_hp": 10296,
+    "inimigo_dano": 756,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 759,
+     "Escolha outro aliado consciente com aN; esta função de equip": 36,
+     "Limite desta técnica na expedição atingido.": 12,
+     "A mana do aliado já está completa.": 1
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 51.7,
+    "presos": 0,
+    "rodadas": 14.8,
+    "quedas": 60,
+    "mortes": 0,
+    "hp_final": 18.4,
+    "mana_final": 63.1,
+    "acerto_jogador": 61.7,
+    "acerto_inimigo": 23.3,
+    "golpe_pct_hp": 34.9,
+    "inimigo_hp": 12410,
+    "inimigo_dano": 1118,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 849,
+     "Limite desta técnica na expedição atingido.": 19,
+     "Escolha outro aliado consciente com aN; esta função de equip": 66,
+     "A mana do aliado já está completa.": 11
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q27 NV80 x8",
+   "expedicao": "Q27",
+   "niveis": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 98.3,
+    "presos": 0,
+    "rodadas": 9.2,
+    "quedas": 7.7,
+    "mortes": 0,
+    "hp_final": 48.6,
+    "mana_final": 74.9,
+    "acerto_jogador": 65.9,
+    "acerto_inimigo": 42.5,
+    "golpe_pct_hp": 24.3,
+    "inimigo_hp": 10296,
+    "inimigo_dano": 756,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 623,
+     "Escolha outro aliado consciente com aN; esta função de equip": 6,
+     "Limite desta técnica na expedição atingido.": 4,
+     "A mana do aliado já está completa.": 6
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 50,
+    "presos": 0,
+    "rodadas": 15.1,
+    "quedas": 74,
+    "mortes": 0,
+    "hp_final": 10.9,
+    "mana_final": 67.2,
+    "acerto_jogador": 62.8,
+    "acerto_inimigo": 23.5,
+    "golpe_pct_hp": 35.9,
+    "inimigo_hp": 13651,
+    "inimigo_dano": 1118,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1013,
+     "Escolha outro aliado consciente com aN; esta função de equip": 20,
+     "A mana do aliado já está completa.": 26,
+     "Limite desta técnica na expedição atingido.": 28
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q28 NV70 x1",
+   "expedicao": "Q28",
+   "niveis": [
+    70
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 66.7,
+    "presos": 0,
+    "rodadas": 7.1,
+    "quedas": 33.3,
+    "mortes": 0,
+    "hp_final": 23.2,
+    "mana_final": 50.4,
+    "acerto_jogador": 63,
+    "acerto_inimigo": 75.2,
+    "golpe_pct_hp": 18.8,
+    "inimigo_hp": 9384,
+    "inimigo_dano": 998,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 78.3,
+    "presos": 0,
+    "rodadas": 8.8,
+    "quedas": 21.7,
+    "mortes": 0,
+    "hp_final": 34.4,
+    "mana_final": 49.1,
+    "acerto_jogador": 48.9,
+    "acerto_inimigo": 67.7,
+    "golpe_pct_hp": 14.9,
+    "inimigo_hp": 5941,
+    "inimigo_dano": 900,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q28 NV70 x4",
+   "expedicao": "Q28",
+   "niveis": [
+    70,
+    70,
+    70,
+    70
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 76.7,
+    "presos": 0,
+    "rodadas": 9.6,
+    "quedas": 32.5,
+    "mortes": 0,
+    "hp_final": 31.9,
+    "mana_final": 69.6,
+    "acerto_jogador": 70.6,
+    "acerto_inimigo": 54.7,
+    "golpe_pct_hp": 23.4,
+    "inimigo_hp": 8418,
+    "inimigo_dano": 694,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 643,
+     "Escolha outro aliado consciente com aN; esta função de equip": 32,
+     "A mana do aliado já está completa.": 29,
+     "Limite desta técnica na expedição atingido.": 9
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 58.3,
+    "presos": 0,
+    "rodadas": 13,
+    "quedas": 52.1,
+    "mortes": 0,
+    "hp_final": 23.7,
+    "mana_final": 60.7,
+    "acerto_jogador": 61.8,
+    "acerto_inimigo": 34.2,
+    "golpe_pct_hp": 27.9,
+    "inimigo_hp": 8044,
+    "inimigo_dano": 964,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1130,
+     "Limite desta técnica na expedição atingido.": 42,
+     "Escolha outro aliado consciente com aN; esta função de equip": 57,
+     "A mana do aliado já está completa.": 32
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q28 NV70 x8",
+   "expedicao": "Q28",
+   "niveis": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 96.7,
+    "presos": 0,
+    "rodadas": 8.2,
+    "quedas": 8.3,
+    "mortes": 0,
+    "hp_final": 47.2,
+    "mana_final": 75.8,
+    "acerto_jogador": 67.9,
+    "acerto_inimigo": 51.8,
+    "golpe_pct_hp": 23.8,
+    "inimigo_hp": 8257,
+    "inimigo_dano": 644,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 481,
+     "A mana do aliado já está completa.": 42,
+     "Escolha outro aliado consciente com aN; esta função de equip": 14,
+     "Limite desta técnica na expedição atingido.": 1
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 48.3,
+    "presos": 0,
+    "rodadas": 13.6,
+    "quedas": 70.4,
+    "mortes": 0,
+    "hp_final": 13.1,
+    "mana_final": 65.2,
+    "acerto_jogador": 61.2,
+    "acerto_inimigo": 28.1,
+    "golpe_pct_hp": 34.1,
+    "inimigo_hp": 9331,
+    "inimigo_dano": 990,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1211,
+     "Limite desta técnica na expedição atingido.": 48,
+     "A mana do aliado já está completa.": 36,
+     "Escolha outro aliado consciente com aN; esta função de equip": 32
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q28 NV90 x1",
+   "expedicao": "Q28",
+   "niveis": [
+    90
+   ],
+   "perfil": "destruicao",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 80,
+    "presos": 0,
+    "rodadas": 5.7,
+    "quedas": 20,
+    "mortes": 0,
+    "hp_final": 39.5,
+    "mana_final": 70,
+    "acerto_jogador": 66.9,
+    "acerto_inimigo": 80.9,
+    "golpe_pct_hp": 19.5,
+    "inimigo_hp": 10708,
+    "inimigo_dano": 1055,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 83.3,
+    "presos": 0,
+    "rodadas": 7.2,
+    "quedas": 16.7,
+    "mortes": 0,
+    "hp_final": 39.3,
+    "mana_final": 65.7,
+    "acerto_jogador": 48.5,
+    "acerto_inimigo": 64.1,
+    "golpe_pct_hp": 18.7,
+    "inimigo_hp": 9736,
+    "inimigo_dano": 1082,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q28 NV90 x4",
+   "expedicao": "Q28",
+   "niveis": [
+    90,
+    90,
+    90,
+    90
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 98.3,
+    "presos": 0,
+    "rodadas": 6.2,
+    "quedas": 4.6,
+    "mortes": 0,
+    "hp_final": 59.9,
+    "mana_final": 85.5,
+    "acerto_jogador": 69.2,
+    "acerto_inimigo": 66.2,
+    "golpe_pct_hp": 20.3,
+    "inimigo_hp": 9606,
+    "inimigo_dano": 735,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 135,
+     "Escolha outro aliado consciente com aN; esta função de equip": 6,
+     "A mana do aliado já está completa.": 10
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 56.7,
+    "presos": 0,
+    "rodadas": 12.3,
+    "quedas": 50,
+    "mortes": 0,
+    "hp_final": 23.7,
+    "mana_final": 71.2,
+    "acerto_jogador": 62.2,
+    "acerto_inimigo": 38.9,
+    "golpe_pct_hp": 27.2,
+    "inimigo_hp": 13328,
+    "inimigo_dano": 1159,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1066,
+     "Escolha outro aliado consciente com aN; esta função de equip": 73,
+     "Limite desta técnica na expedição atingido.": 17,
+     "A mana do aliado já está completa.": 27
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q28 NV90 x8",
+   "expedicao": "Q28",
+   "niveis": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 100,
+    "presos": 0,
+    "rodadas": 5.8,
+    "quedas": 2.1,
+    "mortes": 0,
+    "hp_final": 64.7,
+    "mana_final": 87.8,
+    "acerto_jogador": 69.9,
+    "acerto_inimigo": 60.5,
+    "golpe_pct_hp": 21.7,
+    "inimigo_hp": 9422,
+    "inimigo_dano": 681,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 49,
+     "A mana do aliado já está completa.": 4
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 55,
+    "presos": 0,
+    "rodadas": 13.2,
+    "quedas": 66.3,
+    "mortes": 0,
+    "hp_final": 15.8,
+    "mana_final": 75.3,
+    "acerto_jogador": 61.7,
+    "acerto_inimigo": 28.6,
+    "golpe_pct_hp": 35.4,
+    "inimigo_hp": 15460,
+    "inimigo_dano": 1190,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1115,
+     "Limite desta técnica na expedição atingido.": 28,
+     "Escolha outro aliado consciente com aN; esta função de equip": 31,
+     "A mana do aliado já está completa.": 11
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q29 NV75 x3",
+   "expedicao": "Q29",
+   "niveis": [
+    75,
+    75,
+    75
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 58.3,
+    "presos": 0,
+    "rodadas": 8.4,
+    "quedas": 53.9,
+    "mortes": 0,
+    "hp_final": 21.4,
+    "mana_final": 76.7,
+    "acerto_jogador": 71.8,
+    "acerto_inimigo": 60,
+    "golpe_pct_hp": 22.4,
+    "inimigo_hp": 10996,
+    "inimigo_dano": 988,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 461,
+     "Limite desta técnica na expedição atingido.": 5,
+     "A mana do aliado já está completa.": 36,
+     "Escolha outro aliado consciente com aN; esta função de equip": 36
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 41.7,
+    "presos": 0,
+    "rodadas": 8.6,
+    "quedas": 62.2,
+    "mortes": 0,
+    "hp_final": 21.3,
+    "mana_final": 81.9,
+    "acerto_jogador": 63.6,
+    "acerto_inimigo": 33.8,
+    "golpe_pct_hp": 37.3,
+    "inimigo_hp": 9989,
+    "inimigo_dano": 1017,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 249,
+     "Escolha outro aliado consciente com aN; esta função de equip": 31,
+     "A mana do aliado já está completa.": 8
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q29 NV75 x5",
+   "expedicao": "Q29",
+   "niveis": [
+    75,
+    75,
+    75,
+    75,
+    75
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 73.3,
+    "presos": 0,
+    "rodadas": 9.2,
+    "quedas": 38,
+    "mortes": 0,
+    "hp_final": 26.3,
+    "mana_final": 68,
+    "acerto_jogador": 71.7,
+    "acerto_inimigo": 61,
+    "golpe_pct_hp": 19.5,
+    "inimigo_hp": 10055,
+    "inimigo_dano": 946,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 775,
+     "Escolha outro aliado consciente com aN; esta função de equip": 25,
+     "A mana do aliado já está completa.": 48,
+     "Limite desta técnica na expedição atingido.": 9
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 23.3,
+    "presos": 0,
+    "rodadas": 11.4,
+    "quedas": 88.7,
+    "mortes": 0,
+    "hp_final": 4.3,
+    "mana_final": 74.3,
+    "acerto_jogador": 64,
+    "acerto_inimigo": 33,
+    "golpe_pct_hp": 32.7,
+    "inimigo_hp": 10374,
+    "inimigo_dano": 1005,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 865,
+     "Escolha outro aliado consciente com aN; esta função de equip": 55,
+     "Limite desta técnica na expedição atingido.": 33,
+     "A mana do aliado já está completa.": 16
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q29 NV75 x8",
+   "expedicao": "Q29",
+   "niveis": [
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75,
+    75
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 93.3,
+    "presos": 0,
+    "rodadas": 7.9,
+    "quedas": 14,
+    "mortes": 0,
+    "hp_final": 39.9,
+    "mana_final": 73.2,
+    "acerto_jogador": 71.8,
+    "acerto_inimigo": 59.9,
+    "golpe_pct_hp": 18.7,
+    "inimigo_hp": 9527,
+    "inimigo_dano": 922,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 669,
+     "A mana do aliado já está completa.": 46,
+     "Limite desta técnica na expedição atingido.": 5,
+     "Escolha outro aliado consciente com aN; esta função de equip": 9
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 46.7,
+    "presos": 0,
+    "rodadas": 12.6,
+    "quedas": 76,
+    "mortes": 0,
+    "hp_final": 10,
+    "mana_final": 75.6,
+    "acerto_jogador": 63.1,
+    "acerto_inimigo": 27,
+    "golpe_pct_hp": 33.7,
+    "inimigo_hp": 11169,
+    "inimigo_dano": 1040,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1031,
+     "Escolha outro aliado consciente com aN; esta função de equip": 25,
+     "Limite desta técnica na expedição atingido.": 29,
+     "A mana do aliado já está completa.": 45
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q30 NV85 x3",
+   "expedicao": "Q30",
+   "niveis": [
+    85,
+    85,
+    85
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 83.3,
+    "presos": 0,
+    "rodadas": 6.7,
+    "quedas": 30,
+    "mortes": 0,
+    "hp_final": 33.7,
+    "mana_final": 81.2,
+    "acerto_jogador": 69.6,
+    "acerto_inimigo": 68.6,
+    "golpe_pct_hp": 24,
+    "inimigo_hp": 10358,
+    "inimigo_dano": 1117,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 284,
+     "A mana do aliado já está completa.": 11,
+     "Escolha outro aliado consciente com aN; esta função de equip": 23
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 61.7,
+    "presos": 0,
+    "rodadas": 9.9,
+    "quedas": 54.4,
+    "mortes": 0,
+    "hp_final": 20.8,
+    "mana_final": 72.6,
+    "acerto_jogador": 62.3,
+    "acerto_inimigo": 63.8,
+    "golpe_pct_hp": 20.8,
+    "inimigo_hp": 11793,
+    "inimigo_dano": 900,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 845,
+     "A mana do aliado já está completa.": 15,
+     "Escolha outro aliado consciente com aN; esta função de equip": 50,
+     "Limite desta técnica na expedição atingido.": 19
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q30 NV85 x5",
+   "expedicao": "Q30",
+   "niveis": [
+    85,
+    85,
+    85,
+    85,
+    85
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 81.7,
+    "presos": 0,
+    "rodadas": 8,
+    "quedas": 36.3,
+    "mortes": 0,
+    "hp_final": 24,
+    "mana_final": 75.1,
+    "acerto_jogador": 66.9,
+    "acerto_inimigo": 68.1,
+    "golpe_pct_hp": 21.8,
+    "inimigo_hp": 10099,
+    "inimigo_dano": 1105,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 656,
+     "Escolha outro aliado consciente com aN; esta função de equip": 31,
+     "Limite desta técnica na expedição atingido.": 6,
+     "A mana do aliado já está completa.": 35
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 55,
+    "presos": 0,
+    "rodadas": 11.3,
+    "quedas": 55.3,
+    "mortes": 0,
+    "hp_final": 15.5,
+    "mana_final": 65.3,
+    "acerto_jogador": 59.8,
+    "acerto_inimigo": 63.2,
+    "golpe_pct_hp": 17.7,
+    "inimigo_hp": 11922,
+    "inimigo_dano": 950,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1529,
+     "A mana do aliado já está completa.": 85,
+     "Limite desta técnica na expedição atingido.": 31,
+     "Escolha outro aliado consciente com aN; esta função de equip": 28
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q30 NV85 x8",
+   "expedicao": "Q30",
+   "niveis": [
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 83.3,
+    "presos": 0,
+    "rodadas": 7.7,
+    "quedas": 41.9,
+    "mortes": 0.2,
+    "hp_final": 21.8,
+    "mana_final": 78.6,
+    "acerto_jogador": 65.4,
+    "acerto_inimigo": 67.5,
+    "golpe_pct_hp": 22.7,
+    "inimigo_hp": 9953,
+    "inimigo_dano": 1098,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 668,
+     "A mana do aliado já está completa.": 44,
+     "Escolha outro aliado consciente com aN; esta função de equip": 6,
+     "Limite desta técnica na expedição atingido.": 1
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 51.7,
+    "presos": 0,
+    "rodadas": 11.1,
+    "quedas": 67.5,
+    "mortes": 0,
+    "hp_final": 12,
+    "mana_final": 69.6,
+    "acerto_jogador": 62.1,
+    "acerto_inimigo": 61.3,
+    "golpe_pct_hp": 18.8,
+    "inimigo_hp": 13328,
+    "inimigo_dano": 931,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1579,
+     "A mana do aliado já está completa.": 91,
+     "Limite desta técnica na expedição atingido.": 38,
+     "Escolha outro aliado consciente com aN; esta função de equip": 24
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q31 NV95 x4",
+   "expedicao": "Q31",
+   "niveis": [
+    95,
+    95,
+    95,
+    95
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 55,
+    "presos": 0,
+    "rodadas": 9.7,
+    "quedas": 57.1,
+    "mortes": 0,
+    "hp_final": 15.9,
+    "mana_final": 69.9,
+    "acerto_jogador": 62,
+    "acerto_inimigo": 71.2,
+    "golpe_pct_hp": 19,
+    "inimigo_hp": 10748,
+    "inimigo_dano": 1061,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 811,
+     "A mana do aliado já está completa.": 69,
+     "Escolha outro aliado consciente com aN; esta função de equip": 38,
+     "Limite desta técnica na expedição atingido.": 7
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 68.3,
+    "presos": 0,
+    "rodadas": 11.5,
+    "quedas": 45.8,
+    "mortes": 0,
+    "hp_final": 20.9,
+    "mana_final": 66.4,
+    "acerto_jogador": 63.4,
+    "acerto_inimigo": 64.7,
+    "golpe_pct_hp": 17.8,
+    "inimigo_hp": 11729,
+    "inimigo_dano": 1013,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1341,
+     "A mana do aliado já está completa.": 113,
+     "Escolha outro aliado consciente com aN; esta função de equip": 48,
+     "Limite desta técnica na expedição atingido.": 24
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q31 NV95 x6",
+   "expedicao": "Q31",
+   "niveis": [
+    95,
+    95,
+    95,
+    95,
+    95,
+    95
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 56.7,
+    "presos": 0,
+    "rodadas": 9.2,
+    "quedas": 58.3,
+    "mortes": 0,
+    "hp_final": 13.6,
+    "mana_final": 70.9,
+    "acerto_jogador": 62.2,
+    "acerto_inimigo": 73.2,
+    "golpe_pct_hp": 19.1,
+    "inimigo_hp": 10577,
+    "inimigo_dano": 1054,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 694,
+     "A mana do aliado já está completa.": 39,
+     "Escolha outro aliado consciente com aN; esta função de equip": 19,
+     "Limite desta técnica na expedição atingido.": 5
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 48.3,
+    "presos": 0,
+    "rodadas": 11.1,
+    "quedas": 60.8,
+    "mortes": 0,
+    "hp_final": 12.8,
+    "mana_final": 66.3,
+    "acerto_jogador": 58.8,
+    "acerto_inimigo": 62.7,
+    "golpe_pct_hp": 18.5,
+    "inimigo_hp": 12165,
+    "inimigo_dano": 1048,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1261,
+     "Escolha outro aliado consciente com aN; esta função de equip": 22,
+     "A mana do aliado já está completa.": 67,
+     "Limite desta técnica na expedição atingido.": 22
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q31 NV95 x8",
+   "expedicao": "Q31",
+   "niveis": [
+    95,
+    95,
+    95,
+    95,
+    95,
+    95,
+    95,
+    95
+   ],
+   "perfil": "misto",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 70,
+    "presos": 0,
+    "rodadas": 8.5,
+    "quedas": 49.4,
+    "mortes": 0,
+    "hp_final": 18.5,
+    "mana_final": 75.4,
+    "acerto_jogador": 62.6,
+    "acerto_inimigo": 73.1,
+    "golpe_pct_hp": 19.7,
+    "inimigo_hp": 10492,
+    "inimigo_dano": 1050,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 743,
+     "A mana do aliado já está completa.": 41,
+     "Escolha outro aliado consciente com aN; esta função de equip": 10,
+     "Limite desta técnica na expedição atingido.": 4
+    }
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 40,
+    "presos": 0,
+    "rodadas": 10.5,
+    "quedas": 73.3,
+    "mortes": 0,
+    "hp_final": 10.2,
+    "mana_final": 69.7,
+    "acerto_jogador": 61.1,
+    "acerto_inimigo": 63,
+    "golpe_pct_hp": 18.6,
+    "inimigo_hp": 13328,
+    "inimigo_dano": 1013,
+    "erros": {
+     "Limite compartilhado de recuperação desta expedição atingido": 1262,
+     "A mana do aliado já está completa.": 81,
+     "Limite desta técnica na expedição atingido.": 23,
+     "Escolha outro aliado consciente com aN; esta função de equip": 17
+    }
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q27 NV60 x1 fisico",
+   "expedicao": "Q27",
+   "niveis": [
+    60
+   ],
+   "perfil": "fisico",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 93.3,
+    "presos": 0,
+    "rodadas": 9.5,
+    "quedas": 6.7,
+    "mortes": 0,
+    "hp_final": 49.2,
+    "mana_final": 100,
+    "acerto_jogador": 60.4,
+    "acerto_inimigo": 29.6,
+    "golpe_pct_hp": 19.4,
+    "inimigo_hp": 8551,
+    "inimigo_dano": 665,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 28.3,
+    "presos": 0,
+    "rodadas": 9.2,
+    "quedas": 71.7,
+    "mortes": 0,
+    "hp_final": 13.9,
+    "mana_final": 100,
+    "acerto_jogador": 29.5,
+    "acerto_inimigo": 31.3,
+    "golpe_pct_hp": 31.9,
+    "inimigo_hp": 5446,
+    "inimigo_dano": 1310,
+    "erros": {}
+   }
+  },
+  {
+   "grupo": "expedicao",
+   "nome": "Q28 NV70 x1 fisico",
+   "expedicao": "Q28",
+   "niveis": [
+    70
+   ],
+   "perfil": "fisico",
+   "dificuldade": "dificil",
+   "teste": {
+    "falhas": 0,
+    "vitoria": 33.3,
+    "presos": 0,
+    "rodadas": 5,
+    "quedas": 66.7,
+    "mortes": 0,
+    "hp_final": 9.5,
+    "mana_final": 100,
+    "acerto_jogador": 79.4,
+    "acerto_inimigo": 87.4,
+    "golpe_pct_hp": 32.5,
+    "inimigo_hp": 9384,
+    "inimigo_dano": 998,
+    "erros": {}
+   },
+   "atual": {
+    "falhas": 0,
+    "vitoria": 38.3,
+    "presos": 0,
+    "rodadas": 7.9,
+    "quedas": 61.7,
+    "mortes": 0,
+    "hp_final": 9.7,
+    "mana_final": 100,
+    "acerto_jogador": 33,
+    "acerto_inimigo": 42.8,
+    "golpe_pct_hp": 34.3,
+    "inimigo_hp": 5446,
+    "inimigo_dano": 1400,
+    "erros": {}
+   }
   }
- ]
+ ],
+ "amostras_extra": 60,
+ "perfis_extra": "beb63572e31d06f86e471e94f90fb94b44fd5dd4881ee06ce735d696f714fea3"
 }

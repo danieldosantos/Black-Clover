@@ -16,7 +16,7 @@ Custo de mana: 100. Recarga: 3 rodada(s), individual por técnica.
 Conjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.
 Duração: Instantânea.
 Efeito:
-Ataque: 110% do dano mágico comum; ignora 20% da redução de Vigor.
+Ataque: 110% do dano mágico comum; +5% de dano perfurante.
 Dissipa até 100 pontos de escudo, sem remover guarda.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
@@ -90,8 +90,8 @@ Custo de mana: 150. Recarga: 3 rodada(s), individual por técnica.
 Conjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
-Reduz próximo dano bruto em 20%; 1 ataque(s). Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
-Limita alcance mágico a 8 m. Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Reduz próximo dano bruto em 20%; 1 ataque(s). Resistência d20 + V + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Limita alcance mágico a 8 m. Resistência d20 + V + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar-demonio D01 1
@@ -107,8 +107,8 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
 Ataque: 110% do dano mágico comum.
--2 no acerto, máximo -2; 1 tentativa(s). Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
-Reduz movimento em 4 m, máximo combinado 4 m. Resistência d20 + D + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+-2 no acerto, máximo -2; 1 tentativa(s). Resistência d20 + I + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Reduz movimento em 4 m, máximo combinado 4 m. Resistência d20 + D + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar-demonio D02 1
@@ -167,7 +167,7 @@ Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazo
 Efeito:
 Ataque: 125% do dano mágico comum.
 interrupt
-Contém movimento, sem retirar ataque. Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Contém movimento, sem retirar ataque. Resistência d20 + V + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar-demonio D01 1
@@ -182,8 +182,8 @@ Custo de mana: 300. Recarga: 3 rodada(s), individual por técnica.
 Conjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
-Limita alcance mágico a 6 m. Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
-Reduz próximo dano bruto em 30%; 1 ataque(s). Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Limita alcance mágico a 6 m. Resistência d20 + I + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Reduz próximo dano bruto em 30%; 1 ataque(s). Resistência d20 + V + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar-demonio D02 1
@@ -256,7 +256,7 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
 Ataque: 150% do dano mágico comum.
-Puxa até 6 m, mantendo pelo menos 2 m do conjurador. Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Puxa até 6 m, mantendo pelo menos 2 m do conjurador. Resistência d20 + V + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Nos combates com engajamento, os deslocamentos desta técnica não provocam ataques de oportunidade; custos e limites de movimento continuam valendo. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar-demonio D02 1
@@ -265,7 +265,7 @@ Preço por técnica: 10% do HP máximo em subjugação; 6% em igualdade, que acr
 ### DV08 — Vezrah, a Ruptura Rubra
 
 DV08 — Vezrah, a Ruptura Rubra | Supremo | NV100+
-Rompe escudos e parte da redução de Vigor; não anula toda magia.
+Rompe escudos e parte das defesas, com dano perfurante; não anula toda magia.
 D01 — Ruptura rubra, contrato 1
 Especialização: demonica. Marco: inicial, NV1.
 Função: Ruptura rubra.
@@ -276,7 +276,7 @@ Custo de mana: 400. Recarga: 5 rodada(s), individual por técnica.
 Conjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.
 Duração: Instantânea.
 Efeito:
-Ataque: 150% do dano mágico comum; ignora 50% da redução de Vigor.
+Ataque: 150% do dano mágico comum; +13% de dano perfurante.
 Dissipa até 300 pontos de escudo, sem remover guarda.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.

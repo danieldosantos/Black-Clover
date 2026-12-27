@@ -10,7 +10,7 @@ Cada ativação informa custo, alvo, gatilho e consequência próprios. Uma ativ
 
 Há três economias: ação principal, ativação auxiliar (preserva ação principal e a ação bônus de poções) e movimento normal. Movimento não é uma segunda deslocação: respeita orçamento, terreno, impedimentos e limites do mapa. Só as regras que declaram retirada segura evitam oportunidade. Trocas de posição e movimentos forçados respeitam âncoras.
 
-Efeitos hostis permitem d20 + atributo indicado + treinamento contra 10 + Poder + treinamento do autor; condições podem alterar o teste. Natural 20 resiste e 1 falha. Parcela própria de programa misto pode funcionar mesmo se o inimigo resistir às parcelas hostis. O resultado é registrado no histórico mecânico.
+Efeitos hostis permitem d20 + atributo indicado + treinamento (se for da especialização) contra 8 + Poder + treinamento do autor; condições podem alterar o teste. 20 e 1 naturais não decidem sozinhos. Parcela própria de programa misto pode funcionar mesmo se o inimigo resistir às parcelas hostis. O resultado é registrado no histórico mecânico.
 
 Os escudos citados neste catálogo são proteções automáticas deste módulo; escudos de equipamento, técnicas e a ação defender são fontes independentes e não são consumidos por conversões. Transferências e divisões conservam o valor restante. Só o escudo aplicável mais forte absorve cada golpe, até 100 nos novos encontros; benefícios não acumulam indefinidamente. Cobertura total com equipamento mantém o teto +2. Precisão automática mantém teto ±2; dano bruto preparado, 150 por ataque. Calor de Fogo é separado, até 75, baseado no custo efetivamente pago. Recursos e Av respeitam os limites da ficha; não há criação de itens permanentes ou ações extras.
 

@@ -22,7 +22,7 @@ A contribuição de cada pessoa é seu dano mágico comum, incluindo o bônus v�
 
 O parceiro não paga nem perde sua ação por ser convidado. Seu consentimento acontece na aceitação. Não é possível aceitar fora da sua vez ou durante uma reação pendente. Os dois precisam estar no mesmo encontro; o alvo deve estar no alcance da receita em relação **a ambos**.
 
-Exemplo: Akira, de Fogo, prepara C01 com Breno, de Vento. Com contribuições de 300 cada, o ataque terá **480 de dano bruto**, não 600 nem dano multiplicado sem limite. Akira paga sua preparação; Breno executa na vez dele. Uma jogada do executor verifica o acerto, e o inimigo pode usar sua reação normal. Vigor, barreira, guarda e mitigação continuam funcionando.
+Exemplo: Akira, de Fogo, prepara C01 com Breno, de Vento. Com contribuições de 300 cada, o ataque terá **480 de dano bruto**, não 600 nem dano multiplicado sem limite. Akira paga sua preparação; Breno executa na vez dele. Uma jogada do executor verifica o acerto, e o inimigo pode usar sua reação normal. Barreira, guarda e mitigação continuam funcionando.
 
 ## Ordem, concentração e interrupção
 

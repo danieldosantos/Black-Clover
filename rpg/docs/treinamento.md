@@ -1,5 +1,7 @@
 # Treinamento: onde fazer e para que serve
 
+> Trajes, Vigor, resistências e fichas das criaturas: [Combate no estilo D&D 5e](combate-5e.md).
+
 ## Onde usar o comando
 
 Treine no grupo **Clover — Fichas e Esquadrões**, usando o mesmo WhatsApp que criou o personagem. Treinamento é uma atividade de preparação fora de encontros; não é uma ação que você usa para ganhar atributo no meio de uma luta.
@@ -67,7 +69,7 @@ Nesse exemplo, Trevor não sobe de nível de personagem por treinar. Ele aumento
 |---|---|---|
 | F | Força | Bônus de acerto e dano dos ataques físicos. |
 | D | Destreza | Defesa física, iniciativa, movimento e recursos ligados à esquiva. |
-| V | Vigor | Redução de dano recebido e resistências que usam Vigor. Não aumenta HP máximo diretamente. |
+| V | Vigor | +10% de HP máximo por ponto e resistências que usam Vigor. |
 | P | Poder mágico | Bônus de acerto e dano mágico; também entra nas fórmulas de certas proteções, curas e controles aprendidos. Não libera essas técnicas sozinho. |
 | I | Inteligência | Defesa mágica, investigação na exploração e recursos ligados à barreira. Também é requisito do despertar arcano. |
 | M | Mana | Reserva de mana: cada ponto de M acrescenta 100 à mana máxima e atual. Não aumenta o dano diretamente. |

@@ -9,7 +9,7 @@ Adaptação local da campanha. Executada nos nós de regras do flow Node-RED, di
 | `atacar` / `atacar-av` | golpe físico integral | 0 | 2 m |
 | `magia` / `magia-av` | projétil integral, incluindo aprimoramentos | 100 | 20 m |
 
-Todos usam uma ação principal e os mesmos testes de acerto, defesas e reações. Básicos não gastam Av para acelerar; o defensor pode reagir normalmente. Vigor e barreira podem absorver todo o dano. Mana é paga mesmo quando erra. O básico mágico usa o elemento da própria ficha e não concede efeitos novos. Os ataques básicos coexistem com as técnicas liberadas por nível e com o Selo Arcano. Batizar uma técnica altera apenas seu nome, sem criar efeitos livres.
+Todos usam uma ação principal e os mesmos testes de acerto, defesas e reações. Básicos não gastam Av para acelerar; o defensor pode reagir normalmente. A barreira pode absorver todo o dano. Mana é paga mesmo quando erra. O básico mágico usa o elemento da própria ficha e não concede efeitos novos. Os ataques básicos coexistem com as técnicas liberadas por nível e com o Selo Arcano. Batizar uma técnica altera apenas seu nome, sem criar efeitos livres.
 
 No nível 1, com F1/P1: básico físico causa 125 e mágico 150, antes das reduções. Aprimorar o feitiço aumenta o projétil comum, sem aumentar o básico. Nível e atributos continuam atualizando ambos conforme suas fórmulas. `/ficha` exibe danos e custos; `/ataques` apresenta as instruções.
 

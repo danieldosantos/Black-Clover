@@ -8,7 +8,7 @@ Nos novos combates de Aventuras, Masmorras e Arena, adversários vivos a até **
 
 Ao usar `/mover POSIÇÃO` e sair da faixa de 2 m de um adversário, ele executa automaticamente **um ataque físico comum de oportunidade**, caso ainda tenha sua reação disponível. Isso também vale para os inimigos quando andam e para atravessar a faixa de um adversário, entrando por um lado e saindo pelo outro. Entrar na faixa e permanecer nela não provoca.
 
-O golpe ocorre na borda do alcance, antes de concluir o deslocamento. Usa d20 contra Defesa Física, dano físico normal, bônus e dado da arma equipada quando aplicáveis, Vigor e proteções existentes. Na Arena é sempre não letal. Se incapacitar quem se move, o deslocamento para na borda. Não há dano garantido nem golpe mágico gratuito.
+O golpe ocorre na borda do alcance, antes de concluir o deslocamento. Usa d20 contra Defesa Física, dano físico normal, bônus e dado da arma equipada quando aplicáveis e proteções existentes. Na Arena é sempre não letal. Se incapacitar quem se move, o deslocamento para na borda. Não há dano garantido nem golpe mágico gratuito.
 
 O ataque gasta **a reação disponível**, compartilhada com esquiva e barreira, mesmo se errar. Não gasta Av, mana, ação principal ou movimento de quem reage. Quem já reagiu, está incapacitado, sob Selo ou concentrando uma combinação não faz esse golpe. Cada adversário próximo pode ter sua própria reação; não há limite de um atacante por deslocamento. A reação volta na rodada seguinte.
 

@@ -4,24 +4,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 0,
+      "V": 1,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 720,
+    "hp": 828,
     "mana": 0,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 10,
+      "magic_defense": 10
     },
     "av": {
       "D": [
@@ -39,29 +39,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 0,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 720,
+    "hp": 684,
     "mana": 0,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 142,
+    "prepared_damage": 213,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 11,
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -74,24 +74,24 @@
     "reference_level": 5,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 0,
+      "V": 1,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 960,
+    "hp": 1150,
     "mana": 0,
-    "damage": 155,
-    "prepared_damage": 232,
+    "damage": 193,
+    "prepared_damage": 289,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 11,
+      "magic_defense": 11
     },
     "av": {
       "D": [
@@ -109,29 +109,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 0,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 0,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 135,
+    "prepared_damage": 202,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -144,24 +144,24 @@
     "reference_level": 8,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 0,
+      "V": 1,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 960,
+    "hp": 1461,
     "mana": 0,
-    "damage": 169,
-    "prepared_damage": 253,
+    "damage": 227,
+    "prepared_damage": 340,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 11,
+      "magic_defense": 11
     },
     "av": {
       "D": [
@@ -179,29 +179,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 0,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 0,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 135,
+    "prepared_damage": 202,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -217,20 +217,20 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
-      "physical_defense": 12,
+      "physical_defense": 10,
       "magic_defense": 12
     },
     "av": {
@@ -239,8 +239,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -249,24 +249,24 @@
     "reference_level": 10,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 960,
+    "hp": 1595,
     "mana": 650,
-    "damage": 178,
-    "prepared_damage": 267,
+    "damage": 193,
+    "prepared_damage": 289,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 15,
+      "magic_defense": 13
     },
     "av": {
       "D": [
@@ -285,32 +285,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 2,
+      "P": 2,
+      "M": 2
     },
-    "hp": 1440,
+    "hp": 2261,
     "mana": 800,
-    "damage": 228,
-    "prepared_damage": 342,
-    "movement": 6,
+    "damage": 376,
+    "prepared_damage": 564,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 5,
+      "physical_defense": 12,
+      "magic_defense": 14
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        1,
+        5
       ]
     }
   },
@@ -319,29 +319,29 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1805,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
-    "movement": 6,
+    "damage": 294,
+    "prepared_damage": 441,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 13
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -354,29 +354,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 684,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 142,
+    "prepared_damage": 213,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 11,
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -389,24 +389,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 792,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 115,
+    "prepared_damage": 172,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 11
     },
     "av": {
       "D": [
@@ -424,29 +424,29 @@
     "reference_level": 25,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 2,
+      "D": 1,
+      "V": 2,
       "I": 0,
-      "M": 1
+      "P": 2,
+      "M": 2
     },
-    "hp": 2160,
+    "hp": 3565,
     "mana": 1000,
-    "damage": 246,
-    "prepared_damage": 369,
-    "movement": 6,
+    "damage": 429,
+    "prepared_damage": 643,
+    "movement": 8,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
+      "physical_attack": 5,
+      "magic_attack": 5,
       "physical_defense": 13,
       "magic_defense": 13
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -462,21 +462,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -484,8 +484,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -497,20 +497,20 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
-      "physical_defense": 12,
+      "physical_defense": 10,
       "magic_defense": 12
     },
     "av": {
@@ -519,8 +519,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -529,29 +529,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 135,
+    "prepared_damage": 202,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -564,23 +564,23 @@
     "reference_level": 21,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 2,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 2,
+      "I": 1,
+      "P": 2,
+      "M": 2
     },
-    "hp": 1440,
+    "hp": 2926,
     "mana": 800,
-    "damage": 228,
-    "prepared_damage": 342,
+    "damage": 291,
+    "prepared_damage": 436,
     "movement": 6,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
+      "physical_attack": 5,
+      "magic_attack": 5,
+      "physical_defense": 15,
       "magic_defense": 13
     },
     "av": {
@@ -589,8 +589,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -600,32 +600,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3315,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -635,32 +635,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 2,
+      "P": 2,
+      "M": 2
     },
-    "hp": 2160,
+    "hp": 2635,
     "mana": 1000,
-    "damage": 246,
-    "prepared_damage": 369,
-    "movement": 6,
+    "damage": 429,
+    "prepared_damage": 643,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
+      "magic_attack": 5,
       "physical_defense": 13,
-      "magic_defense": 13
+      "magic_defense": 15
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        1,
+        5
       ]
     }
   },
@@ -669,24 +669,24 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4290,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
+    "damage": 378,
+    "prepared_damage": 567,
     "movement": 6,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 17,
+      "magic_defense": 15
     },
     "av": {
       "D": [
@@ -694,8 +694,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -704,33 +704,33 @@
     "reference_level": 41,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "F": 3,
+      "D": 2,
+      "V": 1,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4161,
     "mana": 1000,
-    "damage": 319,
-    "prepared_damage": 478,
-    "movement": 6,
+    "damage": 502,
+    "prepared_damage": 753,
+    "movement": 10,
     "defenses": {
       "training": 4,
-      "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "physical_attack": 7,
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 15
     },
     "av": {
       "D": [
-        0,
-        0
+        2,
+        7
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -739,29 +739,29 @@
     "reference_level": 51,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 6173,
     "mana": 1300,
-    "damage": 364,
-    "prepared_damage": 546,
-    "movement": 6,
+    "damage": 611,
+    "prepared_damage": 916,
+    "movement": 8,
     "defenses": {
       "training": 4,
-      "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "physical_attack": 7,
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 15
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -775,32 +775,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 5141,
     "mana": 1300,
-    "damage": 410,
-    "prepared_damage": 615,
-    "movement": 6,
+    "damage": 668,
+    "prepared_damage": 1002,
+    "movement": 8,
     "defenses": {
       "training": 5,
       "physical_attack": 5,
-      "magic_attack": 6,
+      "magic_attack": 8,
       "physical_defense": 15,
-      "magic_defense": 15
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -809,29 +809,29 @@
     "reference_level": 71,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 9672,
     "mana": 1300,
-    "damage": 455,
-    "prepared_damage": 682,
-    "movement": 6,
+    "damage": 870,
+    "prepared_damage": 1305,
+    "movement": 8,
     "defenses": {
       "training": 5,
-      "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "physical_attack": 8,
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -847,20 +847,20 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
-      "physical_defense": 12,
+      "physical_defense": 10,
       "magic_defense": 12
     },
     "av": {
@@ -869,8 +869,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -879,29 +879,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 0,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 0,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 135,
+    "prepared_damage": 202,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -914,24 +914,24 @@
     "reference_level": 10,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 0,
+      "V": 1,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 960,
+    "hp": 1595,
     "mana": 0,
-    "damage": 178,
-    "prepared_damage": 267,
+    "damage": 193,
+    "prepared_damage": 289,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 15,
+      "magic_defense": 13
     },
     "av": {
       "D": [
@@ -949,29 +949,29 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
-    "movement": 6,
+    "damage": 280,
+    "prepared_damage": 420,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 14,
+      "magic_defense": 13
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -984,29 +984,29 @@
     "reference_level": 8,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 960,
+    "hp": 1080,
     "mana": 650,
-    "damage": 169,
-    "prepared_damage": 253,
-    "movement": 6,
+    "damage": 207,
+    "prepared_damage": 310,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
+      "physical_defense": 13,
       "magic_defense": 12
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -1019,21 +1019,21 @@
     "reference_level": 12,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 960,
+    "hp": 1874,
     "mana": 650,
-    "damage": 187,
-    "prepared_damage": 280,
+    "damage": 273,
+    "prepared_damage": 409,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
       "magic_defense": 12
@@ -1055,32 +1055,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 4794,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 634,
+    "prepared_damage": 951,
+    "movement": 8,
     "defenses": {
       "training": 4,
       "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -1089,29 +1089,29 @@
     "reference_level": 8,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 960,
+    "hp": 1080,
     "mana": 650,
-    "damage": 169,
-    "prepared_damage": 253,
-    "movement": 6,
+    "damage": 207,
+    "prepared_damage": 310,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
+      "physical_defense": 13,
       "magic_defense": 12
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -1124,29 +1124,29 @@
     "reference_level": 30,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 0,
+      "F": 2,
+      "D": 1,
+      "V": 2,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 2160,
+    "hp": 4025,
     "mana": 0,
-    "damage": 269,
-    "prepared_damage": 403,
-    "movement": 6,
+    "damage": 459,
+    "prepared_damage": 688,
+    "movement": 8,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
+      "physical_attack": 5,
       "magic_attack": 3,
       "physical_defense": 13,
       "magic_defense": 13
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -1159,29 +1159,29 @@
     "reference_level": 81,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 4320,
+    "hp": 8326,
     "mana": 1600,
-    "damage": 500,
-    "prepared_damage": 750,
-    "movement": 6,
+    "damage": 753,
+    "prepared_damage": 1129,
+    "movement": 8,
     "defenses": {
       "training": 6,
-      "physical_attack": 6,
-      "magic_attack": 7,
+      "physical_attack": 9,
+      "magic_attack": 9,
       "physical_defense": 16,
       "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -1194,33 +1194,33 @@
     "reference_level": 91,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "F": 4,
+      "D": 3,
+      "V": 1,
+      "I": 1,
+      "P": 4,
+      "M": 4
     },
-    "hp": 5880,
+    "hp": 7258,
     "mana": 2050,
-    "damage": 546,
-    "prepared_damage": 819,
-    "movement": 6,
+    "damage": 727,
+    "prepared_damage": 1090,
+    "movement": 12,
     "defenses": {
       "training": 6,
-      "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "physical_attack": 10,
+      "magic_attack": 10,
+      "physical_defense": 18,
+      "magic_defense": 18
     },
     "av": {
       "D": [
-        0,
-        0
+        2,
+        6
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -1230,32 +1230,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 6290,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
-    "movement": 6,
+    "damage": 757,
+    "prepared_damage": 1135,
+    "movement": 8,
     "defenses": {
       "training": 6,
       "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "magic_attack": 9,
+      "physical_defense": 17,
+      "magic_defense": 19
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -1264,24 +1264,24 @@
     "reference_level": 80,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 4320,
+    "hp": 9900,
     "mana": 1600,
-    "damage": 496,
-    "prepared_damage": 744,
+    "damage": 698,
+    "prepared_damage": 1047,
     "movement": 6,
     "defenses": {
       "training": 5,
-      "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "physical_attack": 8,
+      "magic_attack": 8,
+      "physical_defense": 19,
+      "magic_defense": 17
     },
     "av": {
       "D": [
@@ -1289,8 +1289,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -1299,29 +1299,29 @@
     "reference_level": 85,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 8510,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
-    "movement": 6,
+    "damage": 757,
+    "prepared_damage": 1135,
+    "movement": 8,
     "defenses": {
       "training": 6,
-      "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "physical_attack": 9,
+      "magic_attack": 9,
+      "physical_defense": 17,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -1334,29 +1334,29 @@
     "reference_level": 85,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 8510,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
-    "movement": 6,
+    "damage": 757,
+    "prepared_damage": 1135,
+    "movement": 8,
     "defenses": {
       "training": 6,
-      "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "physical_attack": 9,
+      "magic_attack": 9,
+      "physical_defense": 17,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -1369,24 +1369,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 792,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 115,
+    "prepared_damage": 172,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 11
     },
     "av": {
       "D": [
@@ -1405,32 +1405,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3723,
     "mana": 1000,
-    "damage": 319,
-    "prepared_damage": 478,
-    "movement": 6,
+    "damage": 526,
+    "prepared_damage": 789,
+    "movement": 8,
     "defenses": {
       "training": 4,
       "physical_attack": 4,
-      "magic_attack": 5,
+      "magic_attack": 7,
       "physical_defense": 14,
-      "magic_defense": 14
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -1439,29 +1439,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 684,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 142,
+    "prepared_damage": 213,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 11,
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -1474,33 +1474,33 @@
     "reference_level": 25,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "F": 2,
+      "D": 1,
+      "V": 1,
+      "I": 1,
+      "P": 2,
+      "M": 2
     },
-    "hp": 2160,
+    "hp": 2945,
     "mana": 1000,
-    "damage": 246,
-    "prepared_damage": 369,
-    "movement": 6,
+    "damage": 410,
+    "prepared_damage": 615,
+    "movement": 8,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 5,
+      "magic_attack": 5,
+      "physical_defense": 14,
+      "magic_defense": 14
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -1510,32 +1510,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 5631,
     "mana": 1300,
-    "damage": 360,
-    "prepared_damage": 540,
-    "movement": 6,
+    "damage": 726,
+    "prepared_damage": 1089,
+    "movement": 8,
     "defenses": {
       "training": 4,
       "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -1545,32 +1545,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 4320,
+    "hp": 7438,
     "mana": 1600,
-    "damage": 473,
-    "prepared_damage": 709,
-    "movement": 6,
+    "damage": 898,
+    "prepared_damage": 1347,
+    "movement": 8,
     "defenses": {
       "training": 5,
       "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 18
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -1580,32 +1580,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 4,
+      "P": 4,
+      "M": 4
     },
-    "hp": 5880,
+    "hp": 8500,
     "mana": 2150,
-    "damage": 587,
-    "prepared_damage": 880,
-    "movement": 6,
+    "damage": 924,
+    "prepared_damage": 1386,
+    "movement": 8,
     "defenses": {
       "training": 6,
       "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "magic_attack": 10,
+      "physical_defense": 18,
+      "magic_defense": 20
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        3
       ]
     }
   },
@@ -1614,33 +1614,33 @@
     "reference_level": 25,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "F": 2,
+      "D": 1,
+      "V": 1,
+      "I": 1,
+      "P": 2,
+      "M": 2
     },
-    "hp": 2160,
+    "hp": 2945,
     "mana": 1000,
-    "damage": 246,
-    "prepared_damage": 369,
-    "movement": 6,
+    "damage": 410,
+    "prepared_damage": 615,
+    "movement": 8,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 5,
+      "magic_attack": 5,
+      "physical_defense": 14,
+      "magic_defense": 14
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -1649,29 +1649,29 @@
     "reference_level": 50,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 7619,
     "mana": 1300,
-    "damage": 360,
-    "prepared_damage": 540,
-    "movement": 6,
+    "damage": 726,
+    "prepared_damage": 1089,
+    "movement": 8,
     "defenses": {
       "training": 4,
-      "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "physical_attack": 7,
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 15
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -1684,24 +1684,24 @@
     "reference_level": 30,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 2,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 2,
+      "I": 1,
+      "P": 2,
+      "M": 2
     },
-    "hp": 2160,
+    "hp": 3850,
     "mana": 1000,
-    "damage": 269,
-    "prepared_damage": 403,
+    "damage": 355,
+    "prepared_damage": 532,
     "movement": 6,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 5,
+      "magic_attack": 5,
+      "physical_defense": 16,
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -1709,8 +1709,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -1719,24 +1719,24 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4290,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
+    "damage": 378,
+    "prepared_damage": 567,
     "movement": 6,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 17,
+      "magic_defense": 15
     },
     "av": {
       "D": [
@@ -1744,8 +1744,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -1755,32 +1755,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3655,
     "mana": 1000,
-    "damage": 314,
-    "prepared_damage": 471,
-    "movement": 6,
+    "damage": 520,
+    "prepared_damage": 780,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -1789,33 +1789,33 @@
     "reference_level": 20,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "F": 2,
+      "D": 2,
+      "V": 1,
+      "I": 1,
+      "P": 2,
+      "M": 2
     },
-    "hp": 1440,
+    "hp": 2168,
     "mana": 800,
-    "damage": 223,
-    "prepared_damage": 334,
-    "movement": 6,
+    "damage": 330,
+    "prepared_damage": 495,
+    "movement": 10,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
-      "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_attack": 4,
+      "magic_attack": 4,
+      "physical_defense": 14,
+      "magic_defense": 13
     },
     "av": {
       "D": [
-        0,
-        0
+        2,
+        7
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -1824,33 +1824,33 @@
     "reference_level": 30,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "F": 2,
+      "D": 2,
+      "V": 1,
+      "I": 1,
+      "P": 2,
+      "M": 2
     },
-    "hp": 2160,
+    "hp": 2975,
     "mana": 1000,
-    "damage": 269,
-    "prepared_damage": 403,
-    "movement": 6,
+    "damage": 418,
+    "prepared_damage": 627,
+    "movement": 10,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 5,
+      "magic_attack": 5,
+      "physical_defense": 15,
+      "magic_defense": 14
     },
     "av": {
       "D": [
-        0,
-        0
+        2,
+        7
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -1859,24 +1859,24 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2090,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 238,
+    "prepared_damage": 357,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 15,
+      "magic_defense": 13
     },
     "av": {
       "D": [
@@ -1895,32 +1895,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3655,
     "mana": 1000,
-    "damage": 314,
-    "prepared_damage": 471,
-    "movement": 6,
+    "damage": 520,
+    "prepared_damage": 780,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -1930,32 +1930,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 4794,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 634,
+    "prepared_damage": 951,
+    "movement": 8,
     "defenses": {
       "training": 4,
       "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -1964,24 +1964,24 @@
     "reference_level": 60,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 6578,
     "mana": 1300,
-    "damage": 405,
-    "prepared_damage": 607,
+    "damage": 512,
+    "prepared_damage": 768,
     "movement": 6,
     "defenses": {
       "training": 4,
-      "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "physical_attack": 7,
+      "magic_attack": 7,
+      "physical_defense": 18,
+      "magic_defense": 16
     },
     "av": {
       "D": [
@@ -1989,8 +1989,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -2000,32 +2000,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 5661,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
-    "movement": 6,
+    "damage": 719,
+    "prepared_damage": 1078,
+    "movement": 8,
     "defenses": {
       "training": 5,
       "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 18
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -2034,29 +2034,29 @@
     "reference_level": 75,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 4320,
+    "hp": 10062,
     "mana": 1600,
-    "damage": 473,
-    "prepared_damage": 709,
-    "movement": 6,
+    "damage": 898,
+    "prepared_damage": 1347,
+    "movement": 8,
     "defenses": {
       "training": 5,
-      "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "physical_attack": 8,
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -2070,32 +2070,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 7863,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
-    "movement": 6,
+    "damage": 908,
+    "prepared_damage": 1362,
+    "movement": 8,
     "defenses": {
       "training": 6,
       "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "magic_attack": 9,
+      "physical_defense": 17,
+      "magic_defense": 19
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -2105,32 +2105,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 4,
+      "P": 4,
+      "M": 4
     },
-    "hp": 5880,
+    "hp": 8288,
     "mana": 2050,
-    "damage": 564,
-    "prepared_damage": 846,
-    "movement": 6,
+    "damage": 919,
+    "prepared_damage": 1378,
+    "movement": 8,
     "defenses": {
       "training": 6,
       "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "magic_attack": 10,
+      "physical_defense": 18,
+      "magic_defense": 20
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        3
       ]
     }
   },
@@ -2139,24 +2139,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 792,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 115,
+    "prepared_damage": 172,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 11
     },
     "av": {
       "D": [
@@ -2174,24 +2174,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 828,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 10,
+      "magic_defense": 10
     },
     "av": {
       "D": [
@@ -2209,29 +2209,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 684,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 142,
+    "prepared_damage": 213,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 11,
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -2244,29 +2244,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 135,
+    "prepared_damage": 202,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -2282,20 +2282,20 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
-      "physical_defense": 12,
+      "physical_defense": 10,
       "magic_defense": 12
     },
     "av": {
@@ -2304,8 +2304,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -2314,21 +2314,21 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2185,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
       "magic_defense": 12
@@ -2349,29 +2349,29 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1805,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
-    "movement": 6,
+    "damage": 294,
+    "prepared_damage": 441,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 13
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -2384,21 +2384,21 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2185,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
       "magic_defense": 12
@@ -2419,24 +2419,24 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2090,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 238,
+    "prepared_damage": 357,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 15,
+      "magic_defense": 13
     },
     "av": {
       "D": [
@@ -2454,21 +2454,21 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2185,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
       "magic_defense": 12
@@ -2489,24 +2489,24 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2090,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 238,
+    "prepared_damage": 357,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 15,
+      "magic_defense": 13
     },
     "av": {
       "D": [
@@ -2527,21 +2527,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -2549,8 +2549,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -2559,24 +2559,24 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2090,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 238,
+    "prepared_damage": 357,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 15,
+      "magic_defense": 13
     },
     "av": {
       "D": [
@@ -2597,21 +2597,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -2619,8 +2619,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -2629,29 +2629,29 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4485,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 14
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -2664,24 +2664,24 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4290,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
+    "damage": 378,
+    "prepared_damage": 567,
     "movement": 6,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 17,
+      "magic_defense": 15
     },
     "av": {
       "D": [
@@ -2689,8 +2689,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -2700,32 +2700,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3315,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -2735,32 +2735,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3315,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -2769,33 +2769,33 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "F": 3,
+      "D": 2,
+      "V": 1,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3705,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 467,
+    "prepared_damage": 700,
+    "movement": 10,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 15,
+      "magic_defense": 15
     },
     "av": {
       "D": [
-        0,
-        0
+        2,
+        7
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -2805,32 +2805,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3315,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -2839,29 +2839,29 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4485,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 14
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -2875,32 +2875,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3315,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -2910,32 +2910,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3315,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -2944,24 +2944,24 @@
     "reference_level": 55,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 6204,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
+    "damage": 490,
+    "prepared_damage": 735,
     "movement": 6,
     "defenses": {
       "training": 4,
-      "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "physical_attack": 7,
+      "magic_attack": 7,
+      "physical_defense": 18,
+      "magic_defense": 16
     },
     "av": {
       "D": [
@@ -2969,8 +2969,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -2979,29 +2979,29 @@
     "reference_level": 55,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 6486,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 634,
+    "prepared_damage": 951,
+    "movement": 8,
     "defenses": {
       "training": 4,
-      "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "physical_attack": 7,
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 15
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -3015,32 +3015,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 4794,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 634,
+    "prepared_damage": 951,
+    "movement": 8,
     "defenses": {
       "training": 4,
       "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -3050,32 +3050,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 4794,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 634,
+    "prepared_damage": 951,
+    "movement": 8,
     "defenses": {
       "training": 4,
       "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -3084,33 +3084,33 @@
     "reference_level": 55,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "F": 3,
+      "D": 2,
+      "V": 1,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 5358,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 605,
+    "prepared_damage": 907,
+    "movement": 10,
     "defenses": {
       "training": 4,
-      "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "physical_attack": 7,
+      "magic_attack": 7,
+      "physical_defense": 16,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        2,
+        7
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -3120,32 +3120,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 4794,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 634,
+    "prepared_damage": 951,
+    "movement": 8,
     "defenses": {
       "training": 4,
       "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -3155,32 +3155,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 4794,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 634,
+    "prepared_damage": 951,
+    "movement": 8,
     "defenses": {
       "training": 4,
       "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -3190,32 +3190,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 5661,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
-    "movement": 6,
+    "damage": 719,
+    "prepared_damage": 1078,
+    "movement": 8,
     "defenses": {
       "training": 5,
       "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 18
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -3225,32 +3225,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 5661,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
-    "movement": 6,
+    "damage": 719,
+    "prepared_damage": 1078,
+    "movement": 8,
     "defenses": {
       "training": 5,
       "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 18
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -3259,29 +3259,29 @@
     "reference_level": 70,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 7659,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
-    "movement": 6,
+    "damage": 719,
+    "prepared_damage": 1078,
+    "movement": 8,
     "defenses": {
       "training": 5,
-      "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "physical_attack": 8,
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -3295,32 +3295,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 5661,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
-    "movement": 6,
+    "damage": 719,
+    "prepared_damage": 1078,
+    "movement": 8,
     "defenses": {
       "training": 5,
       "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 18
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -3330,32 +3330,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 5661,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
-    "movement": 6,
+    "damage": 719,
+    "prepared_damage": 1078,
+    "movement": 8,
     "defenses": {
       "training": 5,
       "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 18
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -3365,32 +3365,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 5661,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
-    "movement": 6,
+    "damage": 719,
+    "prepared_damage": 1078,
+    "movement": 8,
     "defenses": {
       "training": 5,
       "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 18
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -3399,24 +3399,24 @@
     "reference_level": 85,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 8140,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
+    "damage": 585,
+    "prepared_damage": 877,
     "movement": 6,
     "defenses": {
       "training": 6,
-      "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "physical_attack": 9,
+      "magic_attack": 9,
+      "physical_defense": 20,
+      "magic_defense": 18
     },
     "av": {
       "D": [
@@ -3424,8 +3424,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -3434,24 +3434,24 @@
     "reference_level": 85,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 8140,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
+    "damage": 585,
+    "prepared_damage": 877,
     "movement": 6,
     "defenses": {
       "training": 6,
-      "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "physical_attack": 9,
+      "magic_attack": 9,
+      "physical_defense": 20,
+      "magic_defense": 18
     },
     "av": {
       "D": [
@@ -3459,8 +3459,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -3470,32 +3470,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 6290,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
-    "movement": 6,
+    "damage": 757,
+    "prepared_damage": 1135,
+    "movement": 8,
     "defenses": {
       "training": 6,
       "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "magic_attack": 9,
+      "physical_defense": 17,
+      "magic_defense": 19
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -3505,32 +3505,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 6290,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
-    "movement": 6,
+    "damage": 757,
+    "prepared_damage": 1135,
+    "movement": 8,
     "defenses": {
       "training": 6,
       "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "magic_attack": 9,
+      "physical_defense": 17,
+      "magic_defense": 19
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -3542,20 +3542,20 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
-      "physical_defense": 12,
+      "physical_defense": 10,
       "magic_defense": 12
     },
     "av": {
@@ -3564,8 +3564,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -3574,29 +3574,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 0,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 720,
+    "hp": 684,
     "mana": 0,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 142,
+    "prepared_damage": 213,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 11,
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -3609,29 +3609,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 0,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 720,
+    "hp": 684,
     "mana": 0,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 142,
+    "prepared_damage": 213,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 11,
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -3644,29 +3644,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 0,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 0,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 135,
+    "prepared_damage": 202,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -3679,24 +3679,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 0,
+      "V": 1,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 720,
+    "hp": 828,
     "mana": 0,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 10,
+      "magic_defense": 10
     },
     "av": {
       "D": [
@@ -3714,24 +3714,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 792,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 115,
+    "prepared_damage": 172,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 11
     },
     "av": {
       "D": [
@@ -3749,29 +3749,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 684,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 142,
+    "prepared_damage": 213,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 11,
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -3787,20 +3787,20 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
-      "physical_defense": 12,
+      "physical_defense": 10,
       "magic_defense": 12
     },
     "av": {
@@ -3809,8 +3809,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -3819,24 +3819,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 828,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 10,
+      "magic_defense": 10
     },
     "av": {
       "D": [
@@ -3854,24 +3854,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 828,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 10,
+      "magic_defense": 10
     },
     "av": {
       "D": [
@@ -3889,24 +3889,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 792,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 115,
+    "prepared_damage": 172,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 11
     },
     "av": {
       "D": [
@@ -3924,29 +3924,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 684,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 142,
+    "prepared_damage": 213,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 11,
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -3959,29 +3959,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 135,
+    "prepared_damage": 202,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -3994,24 +3994,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 792,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 115,
+    "prepared_damage": 172,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 11
     },
     "av": {
       "D": [
@@ -4032,20 +4032,20 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
-      "physical_defense": 12,
+      "physical_defense": 10,
       "magic_defense": 12
     },
     "av": {
@@ -4054,8 +4054,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -4064,29 +4064,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 135,
+    "prepared_damage": 202,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -4099,29 +4099,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 684,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 142,
+    "prepared_damage": 213,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 11,
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -4134,29 +4134,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 135,
+    "prepared_damage": 202,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -4172,20 +4172,20 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
-      "physical_defense": 12,
+      "physical_defense": 10,
       "magic_defense": 12
     },
     "av": {
@@ -4194,8 +4194,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -4207,20 +4207,20 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
-      "physical_defense": 12,
+      "physical_defense": 10,
       "magic_defense": 12
     },
     "av": {
@@ -4229,8 +4229,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -4242,20 +4242,20 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
-      "physical_defense": 12,
+      "physical_defense": 10,
       "magic_defense": 12
     },
     "av": {
@@ -4264,8 +4264,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -4274,29 +4274,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 684,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 142,
+    "prepared_damage": 213,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 11,
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -4309,24 +4309,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 828,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 10,
+      "magic_defense": 10
     },
     "av": {
       "D": [
@@ -4344,24 +4344,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 828,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 10,
+      "magic_defense": 10
     },
     "av": {
       "D": [
@@ -4379,24 +4379,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 828,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 10,
+      "magic_defense": 10
     },
     "av": {
       "D": [
@@ -4414,24 +4414,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 792,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 115,
+    "prepared_damage": 172,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 11
     },
     "av": {
       "D": [
@@ -4449,24 +4449,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 828,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 10,
+      "magic_defense": 10
     },
     "av": {
       "D": [
@@ -4484,24 +4484,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 792,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 115,
+    "prepared_damage": 172,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 11
     },
     "av": {
       "D": [
@@ -4522,20 +4522,20 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
-      "physical_defense": 12,
+      "physical_defense": 10,
       "magic_defense": 12
     },
     "av": {
@@ -4544,8 +4544,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -4554,24 +4554,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 792,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 115,
+    "prepared_damage": 172,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 11
     },
     "av": {
       "D": [
@@ -4589,29 +4589,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 684,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 142,
+    "prepared_damage": 213,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 11,
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -4627,20 +4627,20 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
-      "physical_defense": 12,
+      "physical_defense": 10,
       "magic_defense": 12
     },
     "av": {
@@ -4649,8 +4649,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -4662,20 +4662,20 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 720,
+    "hp": 612,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
-      "physical_defense": 12,
+      "physical_defense": 10,
       "magic_defense": 12
     },
     "av": {
@@ -4684,8 +4684,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -4694,24 +4694,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 792,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 115,
+    "prepared_damage": 172,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 11
     },
     "av": {
       "D": [
@@ -4729,29 +4729,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 684,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 142,
+    "prepared_damage": 213,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 11,
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -4764,29 +4764,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 684,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 142,
+    "prepared_damage": 213,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 11,
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -4799,24 +4799,24 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 720,
+    "hp": 828,
     "mana": 550,
-    "damage": 137,
-    "prepared_damage": 205,
+    "damage": 149,
+    "prepared_damage": 223,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 10,
+      "magic_defense": 10
     },
     "av": {
       "D": [
@@ -4834,29 +4834,29 @@
     "reference_level": 1,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 0,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 720,
+    "hp": 684,
     "mana": 0,
-    "damage": 137,
-    "prepared_damage": 205,
-    "movement": 6,
+    "damage": 142,
+    "prepared_damage": 213,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 11,
+      "magic_defense": 11
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -4869,21 +4869,21 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 0,
+      "V": 1,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 1440,
+    "hp": 2185,
     "mana": 0,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
       "physical_defense": 12,
       "magic_defense": 12
@@ -4904,24 +4904,24 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2090,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 238,
+    "prepared_damage": 357,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 15,
+      "magic_defense": 13
     },
     "av": {
       "D": [
@@ -4942,21 +4942,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -4964,8 +4964,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -4977,21 +4977,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -4999,8 +4999,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -5009,24 +5009,24 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 0,
+      "V": 1,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 1440,
+    "hp": 2090,
     "mana": 0,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 238,
+    "prepared_damage": 357,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 15,
+      "magic_defense": 13
     },
     "av": {
       "D": [
@@ -5044,29 +5044,29 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 0,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 0,
-    "damage": 200,
-    "prepared_damage": 300,
-    "movement": 6,
+    "damage": 280,
+    "prepared_damage": 420,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 14,
+      "magic_defense": 13
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -5079,29 +5079,29 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 0,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 1440,
+    "hp": 1805,
     "mana": 0,
-    "damage": 200,
-    "prepared_damage": 300,
-    "movement": 6,
+    "damage": 294,
+    "prepared_damage": 441,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 2,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 13
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -5114,21 +5114,21 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2185,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
       "magic_defense": 12
@@ -5149,21 +5149,21 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2185,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
       "magic_defense": 12
@@ -5184,21 +5184,21 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2185,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
       "magic_defense": 12
@@ -5222,21 +5222,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -5244,8 +5244,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -5257,21 +5257,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -5279,8 +5279,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -5289,29 +5289,29 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1805,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
-    "movement": 6,
+    "damage": 294,
+    "prepared_damage": 441,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 13
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -5327,21 +5327,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -5349,8 +5349,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -5359,24 +5359,24 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2090,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 238,
+    "prepared_damage": 357,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 15,
+      "magic_defense": 13
     },
     "av": {
       "D": [
@@ -5394,24 +5394,24 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2090,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 238,
+    "prepared_damage": 357,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 15,
+      "magic_defense": 13
     },
     "av": {
       "D": [
@@ -5432,21 +5432,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -5454,8 +5454,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -5464,24 +5464,24 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2090,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 238,
+    "prepared_damage": 357,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 15,
+      "magic_defense": 13
     },
     "av": {
       "D": [
@@ -5502,21 +5502,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -5524,8 +5524,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -5534,29 +5534,29 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1805,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
-    "movement": 6,
+    "damage": 294,
+    "prepared_damage": 441,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 13
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -5569,21 +5569,21 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2185,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
       "magic_defense": 12
@@ -5604,29 +5604,29 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1805,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
-    "movement": 6,
+    "damage": 294,
+    "prepared_damage": 441,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 13
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -5639,29 +5639,29 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1805,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
-    "movement": 6,
+    "damage": 294,
+    "prepared_damage": 441,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 13
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -5674,29 +5674,29 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1805,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
-    "movement": 6,
+    "damage": 294,
+    "prepared_damage": 441,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 13
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -5712,21 +5712,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -5734,8 +5734,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -5744,24 +5744,24 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2090,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 238,
+    "prepared_damage": 357,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 15,
+      "magic_defense": 13
     },
     "av": {
       "D": [
@@ -5779,24 +5779,24 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2090,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 238,
+    "prepared_damage": 357,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 15,
+      "magic_defense": 13
     },
     "av": {
       "D": [
@@ -5814,21 +5814,21 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2185,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
       "magic_defense": 12
@@ -5849,21 +5849,21 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2185,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
       "magic_defense": 12
@@ -5884,29 +5884,29 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
+      "F": 1,
+      "D": 1,
       "V": 0,
-      "P": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1805,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
-    "movement": 6,
+    "damage": 294,
+    "prepared_damage": 441,
+    "movement": 8,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 13,
+      "magic_defense": 13
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -5922,21 +5922,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -5944,8 +5944,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -5957,21 +5957,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -5979,8 +5979,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -5989,21 +5989,21 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2185,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
       "magic_defense": 12
@@ -6027,21 +6027,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -6049,8 +6049,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -6062,21 +6062,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -6084,8 +6084,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -6094,24 +6094,24 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2090,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 238,
+    "prepared_damage": 357,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
-      "physical_defense": 12,
-      "magic_defense": 12
+      "physical_defense": 15,
+      "magic_defense": 13
     },
     "av": {
       "D": [
@@ -6129,21 +6129,21 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2185,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
       "magic_defense": 12
@@ -6167,21 +6167,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -6189,8 +6189,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -6202,21 +6202,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -6224,8 +6224,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -6237,21 +6237,21 @@
       "F": 0,
       "D": 0,
       "V": 0,
+      "I": 1,
       "P": 1,
-      "I": 0,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 1615,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
       "physical_attack": 2,
       "magic_attack": 3,
       "physical_defense": 12,
-      "magic_defense": 12
+      "magic_defense": 14
     },
     "av": {
       "D": [
@@ -6259,8 +6259,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -6269,21 +6269,21 @@
     "reference_level": 15,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 1,
       "D": 0,
-      "V": 0,
-      "P": 1,
+      "V": 1,
       "I": 0,
+      "P": 1,
       "M": 1
     },
-    "hp": 1440,
+    "hp": 2185,
     "mana": 800,
-    "damage": 200,
-    "prepared_damage": 300,
+    "damage": 308,
+    "prepared_damage": 462,
     "movement": 6,
     "defenses": {
       "training": 2,
-      "physical_attack": 2,
+      "physical_attack": 3,
       "magic_attack": 3,
       "physical_defense": 12,
       "magic_defense": 12
@@ -6304,29 +6304,29 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 0,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 2160,
+    "hp": 4485,
     "mana": 0,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
+      "physical_attack": 6,
       "magic_attack": 3,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_defense": 14,
+      "magic_defense": 14
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -6340,32 +6340,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3315,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -6374,33 +6374,33 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
+      "F": 3,
+      "D": 2,
+      "V": 1,
+      "I": 1,
       "P": 0,
-      "I": 0,
       "M": 0
     },
-    "hp": 2160,
+    "hp": 3705,
     "mana": 0,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 467,
+    "prepared_damage": 700,
+    "movement": 10,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
+      "physical_attack": 6,
       "magic_attack": 3,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_defense": 15,
+      "magic_defense": 15
     },
     "av": {
       "D": [
-        0,
-        0
+        2,
+        7
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -6409,24 +6409,24 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4290,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
+    "damage": 378,
+    "prepared_damage": 567,
     "movement": 6,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 17,
+      "magic_defense": 15
     },
     "av": {
       "D": [
@@ -6434,8 +6434,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -6444,33 +6444,33 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "F": 3,
+      "D": 2,
+      "V": 1,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3705,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 467,
+    "prepared_damage": 700,
+    "movement": 10,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 15,
+      "magic_defense": 15
     },
     "av": {
       "D": [
-        0,
-        0
+        2,
+        7
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -6479,29 +6479,29 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4485,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 14
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -6514,29 +6514,29 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4485,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 14
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -6549,24 +6549,24 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4290,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
+    "damage": 378,
+    "prepared_damage": 567,
     "movement": 6,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 17,
+      "magic_defense": 15
     },
     "av": {
       "D": [
@@ -6574,8 +6574,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -6585,32 +6585,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3315,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -6619,24 +6619,24 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4290,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
+    "damage": 378,
+    "prepared_damage": 567,
     "movement": 6,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 17,
+      "magic_defense": 15
     },
     "av": {
       "D": [
@@ -6644,8 +6644,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -6654,33 +6654,33 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "F": 3,
+      "D": 2,
+      "V": 1,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3705,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 467,
+    "prepared_damage": 700,
+    "movement": 10,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 15,
+      "magic_defense": 15
     },
     "av": {
       "D": [
-        0,
-        0
+        2,
+        7
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -6689,29 +6689,29 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4485,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 14
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -6724,33 +6724,33 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "F": 3,
+      "D": 2,
+      "V": 1,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3705,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 467,
+    "prepared_damage": 700,
+    "movement": 10,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 15,
+      "magic_defense": 15
     },
     "av": {
       "D": [
-        0,
-        0
+        2,
+        7
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -6759,24 +6759,24 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4290,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
+    "damage": 378,
+    "prepared_damage": 567,
     "movement": 6,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 17,
+      "magic_defense": 15
     },
     "av": {
       "D": [
@@ -6784,8 +6784,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -6795,32 +6795,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3315,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -6830,32 +6830,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3315,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -6864,33 +6864,33 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "F": 3,
+      "D": 2,
+      "V": 1,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3705,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 467,
+    "prepared_damage": 700,
+    "movement": 10,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 15,
+      "magic_defense": 15
     },
     "av": {
       "D": [
-        0,
-        0
+        2,
+        7
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -6899,24 +6899,24 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4290,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
+    "damage": 378,
+    "prepared_damage": 567,
     "movement": 6,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 17,
+      "magic_defense": 15
     },
     "av": {
       "D": [
@@ -6924,8 +6924,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -6934,29 +6934,29 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4485,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 14
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -6970,32 +6970,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3315,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -7005,32 +7005,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3315,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -7039,29 +7039,29 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4485,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 14
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -7075,32 +7075,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3315,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -7109,24 +7109,24 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4290,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
+    "damage": 378,
+    "prepared_damage": 567,
     "movement": 6,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 17,
+      "magic_defense": 15
     },
     "av": {
       "D": [
@@ -7134,8 +7134,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -7144,29 +7144,29 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 4485,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_attack": 6,
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 14
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -7180,32 +7180,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3315,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -7215,32 +7215,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3315,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -7250,32 +7250,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 2160,
+    "hp": 3315,
     "mana": 1000,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
       "physical_attack": 3,
-      "magic_attack": 4,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "magic_attack": 6,
+      "physical_defense": 14,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -7284,29 +7284,29 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 0,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 2160,
+    "hp": 4485,
     "mana": 0,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
+      "physical_attack": 6,
       "magic_attack": 3,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_defense": 14,
+      "magic_defense": 14
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -7319,29 +7319,29 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 0,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 2160,
+    "hp": 4485,
     "mana": 0,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
+      "physical_attack": 6,
       "magic_attack": 3,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_defense": 14,
+      "magic_defense": 14
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -7354,29 +7354,29 @@
     "reference_level": 35,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 0,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
+      "P": 0,
       "M": 0
     },
-    "hp": 2160,
+    "hp": 4485,
     "mana": 0,
-    "damage": 291,
-    "prepared_damage": 436,
-    "movement": 6,
+    "damage": 490,
+    "prepared_damage": 735,
+    "movement": 8,
     "defenses": {
       "training": 3,
-      "physical_attack": 3,
+      "physical_attack": 6,
       "magic_attack": 3,
-      "physical_defense": 13,
-      "magic_defense": 13
+      "physical_defense": 14,
+      "magic_defense": 14
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -7389,24 +7389,24 @@
     "reference_level": 55,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 6204,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
+    "damage": 490,
+    "prepared_damage": 735,
     "movement": 6,
     "defenses": {
       "training": 4,
-      "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "physical_attack": 7,
+      "magic_attack": 7,
+      "physical_defense": 18,
+      "magic_defense": 16
     },
     "av": {
       "D": [
@@ -7414,8 +7414,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -7425,32 +7425,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 4794,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 634,
+    "prepared_damage": 951,
+    "movement": 8,
     "defenses": {
       "training": 4,
       "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -7459,24 +7459,24 @@
     "reference_level": 55,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 6204,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
+    "damage": 490,
+    "prepared_damage": 735,
     "movement": 6,
     "defenses": {
       "training": 4,
-      "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "physical_attack": 7,
+      "magic_attack": 7,
+      "physical_defense": 18,
+      "magic_defense": 16
     },
     "av": {
       "D": [
@@ -7484,8 +7484,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -7495,32 +7495,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 4794,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 634,
+    "prepared_damage": 951,
+    "movement": 8,
     "defenses": {
       "training": 4,
       "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -7530,32 +7530,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 4794,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 634,
+    "prepared_damage": 951,
+    "movement": 8,
     "defenses": {
       "training": 4,
       "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -7565,32 +7565,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 4794,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 634,
+    "prepared_damage": 951,
+    "movement": 8,
     "defenses": {
       "training": 4,
       "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -7599,24 +7599,24 @@
     "reference_level": 55,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 6204,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
+    "damage": 490,
+    "prepared_damage": 735,
     "movement": 6,
     "defenses": {
       "training": 4,
-      "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "physical_attack": 7,
+      "magic_attack": 7,
+      "physical_defense": 18,
+      "magic_defense": 16
     },
     "av": {
       "D": [
@@ -7624,8 +7624,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -7635,32 +7635,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 4794,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 634,
+    "prepared_damage": 951,
+    "movement": 8,
     "defenses": {
       "training": 4,
       "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -7669,24 +7669,24 @@
     "reference_level": 55,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 6204,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
+    "damage": 490,
+    "prepared_damage": 735,
     "movement": 6,
     "defenses": {
       "training": 4,
-      "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "physical_attack": 7,
+      "magic_attack": 7,
+      "physical_defense": 18,
+      "magic_defense": 16
     },
     "av": {
       "D": [
@@ -7694,8 +7694,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -7704,33 +7704,33 @@
     "reference_level": 55,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "F": 3,
+      "D": 2,
+      "V": 1,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 6698,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 726,
+    "prepared_damage": 1089,
+    "movement": 10,
     "defenses": {
       "training": 4,
-      "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "physical_attack": 7,
+      "magic_attack": 7,
+      "physical_defense": 16,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        2,
+        7
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -7740,32 +7740,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 5993,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 760,
+    "prepared_damage": 1140,
+    "movement": 8,
     "defenses": {
       "training": 4,
       "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -7774,33 +7774,33 @@
     "reference_level": 55,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "F": 3,
+      "D": 2,
+      "V": 1,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 6698,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 726,
+    "prepared_damage": 1089,
+    "movement": 10,
     "defenses": {
       "training": 4,
-      "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "physical_attack": 7,
+      "magic_attack": 7,
+      "physical_defense": 16,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        2,
+        7
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -7809,29 +7809,29 @@
     "reference_level": 55,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 8107,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 760,
+    "prepared_damage": 1140,
+    "movement": 8,
     "defenses": {
       "training": 4,
-      "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "physical_attack": 7,
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 15
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -7845,32 +7845,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 4794,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
-    "movement": 6,
+    "damage": 634,
+    "prepared_damage": 951,
+    "movement": 8,
     "defenses": {
       "training": 4,
       "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "magic_attack": 7,
+      "physical_defense": 15,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -7879,24 +7879,24 @@
     "reference_level": 55,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 6204,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
+    "damage": 490,
+    "prepared_damage": 735,
     "movement": 6,
     "defenses": {
       "training": 4,
-      "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "physical_attack": 7,
+      "magic_attack": 7,
+      "physical_defense": 18,
+      "magic_defense": 16
     },
     "av": {
       "D": [
@@ -7904,8 +7904,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -7914,24 +7914,24 @@
     "reference_level": 55,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 6204,
     "mana": 1300,
-    "damage": 382,
-    "prepared_damage": 573,
+    "damage": 490,
+    "prepared_damage": 735,
     "movement": 6,
     "defenses": {
       "training": 4,
-      "physical_attack": 4,
-      "magic_attack": 5,
-      "physical_defense": 14,
-      "magic_defense": 14
+      "physical_attack": 7,
+      "magic_attack": 7,
+      "physical_defense": 18,
+      "magic_defense": 16
     },
     "av": {
       "D": [
@@ -7939,8 +7939,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -7949,24 +7949,24 @@
     "reference_level": 70,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 7326,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
+    "damage": 556,
+    "prepared_damage": 834,
     "movement": 6,
     "defenses": {
       "training": 5,
-      "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "physical_attack": 8,
+      "magic_attack": 8,
+      "physical_defense": 19,
+      "magic_defense": 17
     },
     "av": {
       "D": [
@@ -7974,8 +7974,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -7985,32 +7985,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 7076,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
-    "movement": 6,
+    "damage": 863,
+    "prepared_damage": 1294,
+    "movement": 8,
     "defenses": {
       "training": 5,
       "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 18
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -8020,32 +8020,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 7076,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
-    "movement": 6,
+    "damage": 863,
+    "prepared_damage": 1294,
+    "movement": 8,
     "defenses": {
       "training": 5,
       "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 18
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -8055,32 +8055,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 7076,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
-    "movement": 6,
+    "damage": 863,
+    "prepared_damage": 1294,
+    "movement": 8,
     "defenses": {
       "training": 5,
       "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 18
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -8089,29 +8089,29 @@
     "reference_level": 70,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 9574,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
-    "movement": 6,
+    "damage": 863,
+    "prepared_damage": 1294,
+    "movement": 8,
     "defenses": {
       "training": 5,
-      "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "physical_attack": 8,
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -8124,29 +8124,29 @@
     "reference_level": 70,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 7659,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
-    "movement": 6,
+    "damage": 719,
+    "prepared_damage": 1078,
+    "movement": 8,
     "defenses": {
       "training": 5,
-      "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "physical_attack": 8,
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 16
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -8160,32 +8160,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 5661,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
-    "movement": 6,
+    "damage": 719,
+    "prepared_damage": 1078,
+    "movement": 8,
     "defenses": {
       "training": 5,
       "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 18
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -8195,32 +8195,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 5661,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
-    "movement": 6,
+    "damage": 719,
+    "prepared_damage": 1078,
+    "movement": 8,
     "defenses": {
       "training": 5,
       "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 18
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -8229,24 +8229,24 @@
     "reference_level": 70,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 7326,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
+    "damage": 556,
+    "prepared_damage": 834,
     "movement": 6,
     "defenses": {
       "training": 5,
-      "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "physical_attack": 8,
+      "magic_attack": 8,
+      "physical_defense": 19,
+      "magic_defense": 17
     },
     "av": {
       "D": [
@@ -8254,8 +8254,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -8265,32 +8265,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 5661,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
-    "movement": 6,
+    "damage": 719,
+    "prepared_damage": 1078,
+    "movement": 8,
     "defenses": {
       "training": 5,
       "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 18
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -8300,32 +8300,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 5661,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
-    "movement": 6,
+    "damage": 719,
+    "prepared_damage": 1078,
+    "movement": 8,
     "defenses": {
       "training": 5,
       "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "magic_attack": 8,
+      "physical_defense": 16,
+      "magic_defense": 18
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -8334,24 +8334,24 @@
     "reference_level": 70,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 3120,
+    "hp": 7326,
     "mana": 1300,
-    "damage": 450,
-    "prepared_damage": 675,
+    "damage": 556,
+    "prepared_damage": 834,
     "movement": 6,
     "defenses": {
       "training": 5,
-      "physical_attack": 5,
-      "magic_attack": 6,
-      "physical_defense": 15,
-      "magic_defense": 15
+      "physical_attack": 8,
+      "magic_attack": 8,
+      "physical_defense": 19,
+      "magic_defense": 17
     },
     "av": {
       "D": [
@@ -8359,8 +8359,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -8370,32 +8370,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 6290,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
-    "movement": 6,
+    "damage": 757,
+    "prepared_damage": 1135,
+    "movement": 8,
     "defenses": {
       "training": 6,
       "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "magic_attack": 9,
+      "physical_defense": 17,
+      "magic_defense": 19
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -8404,24 +8404,24 @@
     "reference_level": 85,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 8140,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
+    "damage": 585,
+    "prepared_damage": 877,
     "movement": 6,
     "defenses": {
       "training": 6,
-      "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "physical_attack": 9,
+      "magic_attack": 9,
+      "physical_defense": 20,
+      "magic_defense": 18
     },
     "av": {
       "D": [
@@ -8429,8 +8429,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   },
@@ -8440,32 +8440,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 6290,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
-    "movement": 6,
+    "damage": 757,
+    "prepared_damage": 1135,
+    "movement": 8,
     "defenses": {
       "training": 6,
       "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "magic_attack": 9,
+      "physical_defense": 17,
+      "magic_defense": 19
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -8474,29 +8474,29 @@
     "reference_level": 85,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 10638,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
-    "movement": 6,
+    "damage": 908,
+    "prepared_damage": 1362,
+    "movement": 8,
     "defenses": {
       "training": 6,
-      "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "physical_attack": 9,
+      "magic_attack": 9,
+      "physical_defense": 17,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -8510,32 +8510,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 7863,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
-    "movement": 6,
+    "damage": 908,
+    "prepared_damage": 1362,
+    "movement": 8,
     "defenses": {
       "training": 6,
       "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "magic_attack": 9,
+      "physical_defense": 17,
+      "magic_defense": 19
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -8545,32 +8545,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 6290,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
-    "movement": 6,
+    "damage": 757,
+    "prepared_damage": 1135,
+    "movement": 8,
     "defenses": {
       "training": 6,
       "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "magic_attack": 9,
+      "physical_defense": 17,
+      "magic_defense": 19
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -8579,29 +8579,29 @@
     "reference_level": 85,
     "party_size": 4,
     "stats": {
-      "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
+      "F": 3,
+      "D": 1,
+      "V": 3,
       "I": 0,
-      "M": 1
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 8510,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
-    "movement": 6,
+    "damage": 757,
+    "prepared_damage": 1135,
+    "movement": 8,
     "defenses": {
       "training": 6,
-      "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "physical_attack": 9,
+      "magic_attack": 9,
+      "physical_defense": 17,
+      "magic_defense": 17
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
         0,
@@ -8615,32 +8615,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 6290,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
-    "movement": 6,
+    "damage": 757,
+    "prepared_damage": 1135,
+    "movement": 8,
     "defenses": {
       "training": 6,
       "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "magic_attack": 9,
+      "physical_defense": 17,
+      "magic_defense": 19
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -8650,32 +8650,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 6290,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
-    "movement": 6,
+    "damage": 757,
+    "prepared_damage": 1135,
+    "movement": 8,
     "defenses": {
       "training": 6,
       "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "magic_attack": 9,
+      "physical_defense": 17,
+      "magic_defense": 19
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -8685,32 +8685,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 6290,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
-    "movement": 6,
+    "damage": 757,
+    "prepared_damage": 1135,
+    "movement": 8,
     "defenses": {
       "training": 6,
       "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "magic_attack": 9,
+      "physical_defense": 17,
+      "magic_defense": 19
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -8720,32 +8720,32 @@
     "party_size": 4,
     "stats": {
       "F": 0,
-      "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "D": 1,
+      "V": 1,
+      "I": 3,
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 6290,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
-    "movement": 6,
+    "damage": 757,
+    "prepared_damage": 1135,
+    "movement": 8,
     "defenses": {
       "training": 6,
       "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "magic_attack": 9,
+      "physical_defense": 17,
+      "magic_defense": 19
     },
     "av": {
       "D": [
-        0,
-        0
+        1,
+        3
       ],
       "I": [
-        0,
-        0
+        2,
+        4
       ]
     }
   },
@@ -8754,24 +8754,24 @@
     "reference_level": 85,
     "party_size": 4,
     "stats": {
-      "F": 0,
+      "F": 3,
       "D": 0,
-      "V": 0,
-      "P": 1,
-      "I": 0,
-      "M": 1
+      "V": 3,
+      "I": 1,
+      "P": 3,
+      "M": 3
     },
-    "hp": 5880,
+    "hp": 8140,
     "mana": 2050,
-    "damage": 519,
-    "prepared_damage": 778,
+    "damage": 585,
+    "prepared_damage": 877,
     "movement": 6,
     "defenses": {
       "training": 6,
-      "physical_attack": 6,
-      "magic_attack": 7,
-      "physical_defense": 16,
-      "magic_defense": 16
+      "physical_attack": 9,
+      "magic_attack": 9,
+      "physical_defense": 20,
+      "magic_defense": 18
     },
     "av": {
       "D": [
@@ -8779,8 +8779,8 @@
         0
       ],
       "I": [
-        0,
-        0
+        1,
+        3
       ]
     }
   }

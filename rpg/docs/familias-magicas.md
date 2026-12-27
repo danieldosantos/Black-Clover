@@ -10,12 +10,12 @@ Este documento descreve os dez perfis disponíveis no catálogo executável (`no
 
 | Chave | Perfil | Custo | Alvo | Efeito resumido |
 |---|---|---:|---|---|
-| `pressao` | Pressão mágica | 75 | eu | +50 de dano bruto no próximo ataque mágico, antes de Vigor e proteções; consumido mesmo se errar. |
+| `pressao` | Pressão mágica | 75 | eu | +50 de dano bruto no próximo ataque mágico, antes das proteções; consumido mesmo se errar. |
 | `escudo` | Escudo material | 75 | eu ou aliado a até 6 m | Proteção de 100 contra o próximo golpe que acertar; não acumula com outra proteção. |
 | `ocultacao` | Ocultação limitada | 75 | eu | +2 de defesa contra o próximo ataque recebido; respeita o teto +2 com equipamentos e cobertura. |
 | `mobilidade` | Passo de mana | 50 | posição inteira | Deslocamento adicional de até 6 m (−30 a 30 m); não atravessa contenção. |
 | `precisao` | Foco mágico | 75 | eu | +2 na próxima jogada de ataque mágico; não garante acerto. |
-| `impacto` | Reforço de impacto | 75 | eu | +50 de dano bruto no próximo ataque físico, antes de Vigor e proteções. |
+| `impacto` | Reforço de impacto | 75 | eu | +50 de dano bruto no próximo ataque físico, antes das proteções. |
 | `apoio` | Sintonia de apoio | 75 | eu ou aliado a até 6 m | +1 na próxima jogada de ataque físico ou mágico de um aliado; não acumula com outra fonte. |
 | `deslocamento` | Pressão de posição | 100 | inimigo a até 10 m | Teste mágico contra defesa mágica; se acertar, afasta o inimigo até 3 m. |
 | `dissipacao` | Ruptura de proteção | 100 | inimigo protegido a até 10 m | Teste mágico contra defesa mágica; remove uma proteção temporária (ward, defesa, escudo). |

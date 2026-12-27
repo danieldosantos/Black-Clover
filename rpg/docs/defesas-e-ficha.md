@@ -1,13 +1,15 @@
 # Defesa de Combate e criação da ficha
 
+> Trajes, Vigor, resistências e fichas das criaturas: [Combate no estilo D&D 5e](combate-5e.md).
+
 Adaptação da campanha: novos encontros usam **d20 contra Defesa de Combate**. Não é uma transcrição integral das regras de D&D. As regras são executadas no Node-RED; a IA não escolhe os dados nem altera resultados.
 
 ## Fórmulas
 
 | Tipo | Ataque | Defesa do alvo |
 |---|---|---|
-| Físico | d20 + Força + treinamento | 10 + Destreza + treinamento |
-| Mágico | d20 + Poder + treinamento | 10 + Inteligência + treinamento |
+| Físico | d20 + Força + treinamento | Defesa física do traje |
+| Mágico | d20 + Poder + treinamento | Defesa mágica do traje |
 
 Igualar ou superar a defesa acerta. O dado considerado sendo **1** sempre erra; sendo **20**, sempre acerta. Novos encontros com críticos aumentam o dano bruto em 50% no 20 natural, antes das proteções. No 1 natural, o ataque erra mantendo apenas os custos normais. Encontros anteriores não recebem o aumento. Na esquiva, o dado considerado é o menor dos dois: um 20 descartado não garante acerto.
 
@@ -21,7 +23,7 @@ Igualar ou superar a defesa acerta. O dado considerado sendo **1** sempre erra; 
 
 Treinamento é o bônus por nível; não é a quantidade de treinos diários. Os treinos continuam desenvolvendo atributos e, quando o atributo sobe, os valores derivados se atualizam. Poder, aqui, é o atributo P da campanha; não deve ser somado uma segunda vez como outro bônus de D&D.
 
-Exemplo: Ana tem P=1 e treinamento +2, portanto ataca com d20+3. Bruno tem I=2 e treinamento +2: defesa mágica 14. Um dado 11 resulta em 14 e acerta; um 8 resulta em 11 e erra.
+Exemplo: Ana tem P=1 e treinamento +2, portanto ataca com d20+3. Bruno tem defesa mágica 14 no traje dele. Um dado 11 resulta em 14 e acerta; um 8 resulta em 11 e erra.
 
 ## A ficha e as escolhas iniciais
 
@@ -32,10 +34,10 @@ O personagem continua começando no **nível 1**, com **três atributos diferent
 | Atributo | Impacto |
 |---|---|
 | F — Força | Bônus para acertar e dano físico |
-| D — Destreza | Defesa física, iniciativa, movimento e Av de ataque físico |
-| V — Vigor | Redução do dano recebido após um acerto; não soma à Defesa de Combate |
+| D — Destreza | Defesa física conforme o traje, iniciativa, movimento e Av de ataque físico |
+| V — Vigor | +10% do HP de nível por ponto e resistências; não soma à Defesa de Combate |
 | P — Poder | Bônus para acertar e dano mágico; potência da barreira |
-| I — Inteligência | Defesa mágica, desempate de iniciativa, velocidade mágica e Av de ataque mágico |
+| I — Inteligência | Defesa mágica conforme o traje, desempate de iniciativa, velocidade mágica e Av de ataque mágico |
 | M — Mana | Reserva para magias e barreiras, inclusive tentativas que erram |
 
 Comandos novos:
@@ -48,11 +50,11 @@ Comandos novos:
 
 | Modelo sugerido | Escolha | Ataques físico/mágico | Defesas física/mágica | Mana inicial |
 |---|---|---|---|---:|
-| Físico | F D V | +3 / +2 | 13 / 12 | 850 |
-| Mágico | P I M | +2 / +3 | 12 / 13 | 950 |
-| Híbrido | D P I | +2 / +3 | 13 / 13 | 850 |
+| Físico | F D V | +3 / +2 | 13 / 10 | 850 |
+| Mágico | P I M | +2 / +3 | 12 / 11 | 950 |
+| Híbrido | D P I | +2 / +3 | 13 / 11 | 850 |
 
-São sugestões, não classes obrigatórias. O físico tem redução por Vigor e golpe físico mais forte; o mago tem maior reserva; o híbrido tem as duas defesas melhores, mas reserva menor que o mago. Escolher apenas ataque deixa uma defesa mais baixa. Erros passam a consumir mana, tornando M e a gestão das reações relevantes.
+As defesas consideram o traje médio, escolhido automaticamente nesses casos. São sugestões, não classes obrigatórias. O físico tem mais HP por Vigor (825) e golpe físico mais forte; o mago tem maior reserva; o híbrido tem as duas defesas melhores, mas reserva menor que o mago. Escolher apenas ataque deixa uma defesa mais baixa. Erros passam a consumir mana, tornando M e a gestão das reações relevantes.
 
 ### Redistribuição inicial
 
@@ -70,9 +72,9 @@ O mestre publica a conta do ataque. Se um inimigo errar, não causa dano e não 
 
 - `/reagir esquiva`: gasta a reação disponível; rola outro d20 para o mesmo ataque e usa o **menor** dos dois. Só evita dano se o novo resultado errar a defesa. Não é uma esquiva garantida.
 - `/reagir barreira`: gasta 100 mana e a reação; absorve 100 +100/P após um acerto.
-- `/reagir aceitar`: recebe o golpe, aplicando Vigor e eventual defesa principal.
+- `/reagir aceitar`: recebe o golpe, aplicando eventual defesa principal.
 
-Os requisitos de velocidade e o limite de uma reação, renovada no início do próprio turno continuam valendo. Vigor subtrai 100/V; a ação defender reduz pela metade o dano restante. Mana zero não incapacita: o personagem consciente mantém combate físico, defesa, movimento e itens permitidos. Barreiras e magias exigem o custo indicado.
+Os requisitos de velocidade e o limite de uma reação, renovada no início do próprio turno continuam valendo. A ação defender reduz pela metade o dano restante. Mana zero não incapacita: o personagem consciente mantém combate físico, defesa, movimento e itens permitidos. Barreiras e magias exigem o custo indicado.
 
 Os inimigos também têm nível, bônus, defesas, Av e reserva de mana. Após um acerto do jogador, podem gastar uma reação automática: esquiva válida primeiro; na ausência dela, barreira compatível se houver recursos. Eles não esquivam de um ataque que já errou. A barreira dos NPCs consome a reação disponível e 100 mana. Não há recursos defensivos infinitos.
 
@@ -80,11 +82,7 @@ Ataques acelerados mantêm seu efeito de impedir Av no próximo ataque do alvo, 
 
 ## Balanceamento e compatibilidade
 
-O planejador calcula dano esperado por chance de acerto, em vez de manter o HP que pressupunha acerto automático. No normal, D/I dos inimigos ficam uma unidade abaixo das medianas do grupo, com mínimo zero; no difícil usam as medianas. Força e Poder usam as medianas; o Vigor desses NPCs é zero nesta tabela. O nível do NPC é a mediana arredondada do grupo. HP e dano são fixados ao iniciar o encontro.
-
-As metas são quatro rodadas de dano esperado no normal e seis no difícil; a duração real depende dos dados, defesas e escolhas. A pressão estimada é 10%/14% do HP do grupo por rodada, corrigida pela chance de acerto inimiga e pelo Vigor mediano. É calibração de geração de adversários, não aumento oculto durante a luta. NPCs dispõem de uma reserva de mana de aproximadamente 60% da mediana do grupo e alternam para ataque físico quando necessário.
-
-Foram simulados 9.600 encontros em 96 cenários: grupos de 1, 2, 4 e 8; níveis 1,25,65,100; modelos físicos, mágicos e híbridos; normal/difícil. A estratégia simulada escolhe o ataque com melhor dano esperado e usa reações disponíveis. Os resultados estão em `nodered/tests/defense-balance-results.json`, ligados ao hash das regras. Eles não garantem equilíbrio para toda estratégia, composição mista ou encontro narrativo. Os pilotos reais ainda devem orientar ajustes.
+HP, defesas e dano das criaturas vêm de fichas próprias, em `nodered/src/combat-5e.js`, por nível, função, ameaça e dificuldade. São fixados ao iniciar o encontro e não dependem dos atributos do grupo. A calibração foi feita por simulação e está em `nodered/experiments/combate-5e/README.md`; não garante equilíbrio para toda estratégia ou composição.
 
 Encontros já iniciados, sem o marcador `hit_system`, permanecem com a regra anterior até terminar. Não há reinício de HP, mana, Av, iniciativa ou ações. Novos encontros recebem `hit_system=defense-d20-v1`.
 

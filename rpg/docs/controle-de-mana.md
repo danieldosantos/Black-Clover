@@ -1,5 +1,7 @@
 # Controle de mana: Pele e Zona
 
+> Trajes, Vigor, resistências e fichas das criaturas: [Combate no estilo D&D 5e](combate-5e.md).
+
 Implementação v1 local — 10/11/2026. Adaptação da campanha, com valores iniciais para acompanhamento de balanceamento. Não é uma transcrição das regras da obra. O pacote gerado precisa ser instalado para disponibilizar os comandos na campanha.
 
 Todas as cinco especializações podem aprender. Controle não consome escolhas do grimório e não depende de patente, cargo, espírito ou folhas. Encontros anteriores sem `mana_control_version: 1` preservam suas regras.
@@ -17,7 +19,7 @@ Cada técnica exige três treinos narrativos em dias distintos de São Paulo, co
 
 ## Pele de Mana
 
-`/controle usar pele` consome a ação principal e 100 mana, exigindo pelo menos 1 restante. Uma ativação por encontro. Reduz em 20% o dano físico e mágico restante após Vigor, escudos e outras proteções, arredondando a redução para baixo. A camada protege passivamente contra impactos. O dano periódico de condições segue sua regra própria. Em perigos ambientais suportáveis, mantém a redução de 50% do dano bruto.
+`/controle usar pele` consome a ação principal e 100 mana, exigindo pelo menos 1 restante. Uma ativação por encontro. Reduz em 20% o dano físico e mágico restante após escudos e outras proteções, arredondando a redução para baixo. A camada protege passivamente contra impactos. O dano periódico de condições segue sua regra própria. Em perigos ambientais suportáveis, mantém a redução de 50% do dano bruto.
 
 Termina no início do quarto turno próprio seguinte à ativação. Exemplo: ativada no primeiro turno, permanece nos turnos 2, 3 e 4 e termina no início do turno 5. A redução de dano da Pele pode coexistir com o bônus de defesa do Ki. A Ferramenta de Mana Skin I10 continua concedendo apenas +1 defesa mágica; não ensina a técnica.
 
@@ -36,7 +38,7 @@ Em cada turno, escolha um único modo antes de agir ou mover. Pode escolher imed
 | `/controle modo percepcao` | +1 nas duas defesas até o próximo turno próprio, compartilhando o teto combinado +2 |
 | `/controle modo passo` | +4 m no movimento normal daquele turno; não concede segunda movimentação nem remove contenção |
 
-Amplificação aplica-se aos alvos válidos de uma técnica de área; não aumenta ataques por `/acao`, afinidades, combinações, itens ou técnicas espirituais. Os bônus de dano existentes entram antes do multiplicador; Vigor e barreiras entram depois. Cada alvo continua exigindo acerto e admitindo as reações normais. O bônus não se aplica a cura, proteção ou efeitos de controle sem dano.
+Amplificação aplica-se aos alvos válidos de uma técnica de área; não aumenta ataques por `/acao`, afinidades, combinações, itens ou técnicas espirituais. Os bônus de dano existentes entram antes do multiplicador; barreiras entram depois. Cada alvo continua exigindo acerto e admitindo as reações normais. O bônus não se aplica a cura, proteção ou efeitos de controle sem dano.
 
 A origem espacial é uma coordenada fixa até o próximo turno. Se o usuário se mover, origem e alvos precisam continuar dentro da Zona no momento de conjurar. Ataques físicos e ações comuns não usam essa origem. Não existe vantagem automática por atacar “pelas costas”. O passo aéreo representa reposicionamento no mapa atual, sem voo persistente, altura ou imunidade a ataques.
 
@@ -52,6 +54,6 @@ Ki básico exige NV20. Zetten exige NV60 e Ki aprendido. Cada disciplina exige t
 - `/ki usar basico`: consome a ação, custa zero mana e concede +1 nas defesas até o início do próximo turno próprio. Compartilha o teto de +2 com equipamentos, cobertura e controle de mana.
 - `/ki usar zetten`: consome a ação e **100 mana imediatamente**, deixando pelo menos 1. Prepara +25% de dano bruto no próximo `/acao atacar` ou `/acao magia`, incluindo variantes básicas e Av. É consumido na tentativa, mesmo se errar. Não amplifica `/usar` nem combinações. Expira no início do terceiro próximo turno próprio: há dois turnos seguintes para atacar.
 
-O ataque mantém seu alcance (2 m físico, 20 m mágico), custo habitual de mana, d20, Vigor, proteções e reações. Cada disciplina só pode ser ativada uma vez por encontro. Estado e uso persistem após reinício; encontros antigos não recebem a regra retroativamente. Ki não revela pensamentos nem garante acertos. A derrota encerra efeitos sem devolver a ativação.
+O ataque mantém seu alcance (2 m físico, 20 m mágico), custo habitual de mana, d20, proteções e reações. Cada disciplina só pode ser ativada uma vez por encontro. Estado e uso persistem após reinício; encontros antigos não recebem a regra retroativamente. Ki não revela pensamentos nem garante acertos. A derrota encerra efeitos sem devolver a ativação.
 
 Zetten é uma adaptação numérica desta campanha, separada do recorte anime até o episódio 170 usado no elenco. O funcionamento é verificável por testes; os números ainda exigem calibração em campanha.

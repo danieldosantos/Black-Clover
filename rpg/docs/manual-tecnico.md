@@ -240,6 +240,8 @@ Primeiro configure banco e autenticação; depois conecte a instância e confira
 
 `NARRATIVE_ENABLED` controla recursos narrativos estruturados; não substitui as chaves dos provedores. `DUNGEON_ENABLED`, `DUNGEON_EXPLORATION_ENABLED`, `MEDICAL_ENABLED`, `PAYROLL_ENABLED`, `WEEKLY_ANNOUNCEMENTS_ENABLED`, `ARENA_ENABLED` e `MODERATION_ENABLED` controlam áreas distintas. Agendas usam o fuso de São Paulo.
 
+`COMBAT_5E_ENABLED` escolhe as regras de combate; veja Regras de combate e reversão, no capítulo 13.
+
 O relógio de masmorras usa `DUNGEON_HOURS`, normalmente `10,14,16,20`. A moderação depende também do grupo de punições e das permissões da instância para apagar mensagens. Não habilite avisos em destinos genéricos só porque o nome parece próximo do canal correto.
 
 ## Provedores
@@ -406,6 +408,8 @@ O arquivo `rpg/docs/livro-jogador.md` é gerado: edições feitas nele se perdem
 
 O parser Markdown usado pelos geradores é fornecido na pasta de ferramentas. Ajuste a data editorial ao publicar outra revisão. A fonte do jogador é selecionada por `player_book_content.py`; a técnica está em `rpg/docs/manual-tecnico.md`, com o inventário público de variáveis anexado na geração.
 
+Os catálogos guardam frases das regras de combate anteriores. O livro as troca sozinho; depois de gerar páginas de `rpg/docs` a partir de catálogos, execute `python3 rpg/tools/current_rules.py`.
+
 ## Conferir e distribuir
 Execute `python3 rpg/tools/check_split_documents.py` depois de gerar os dois PDFs.
 
@@ -485,8 +489,29 @@ Cada mensagem tem no máximo duas tentativas automáticas. Depois disso, aparece
 
 A Mega exige `BANK_GROUP_JID` e 25.000 moedas disponíveis no Tesouro. A reserva, os bilhetes e o prêmio passam pelo livro econômico, em `src/economy.sql`. Sem bilhete elegível no sorteio, o valor retorna ao Tesouro.
 
+## Regras de combate e reversão
+O combate no estilo D&D 5e fica em `src/combat-5e.js`: trajes, resistências, HP de Vigor, fichas das criaturas e multiplicadores de portais, despertares, rituais, duelos e lutas solo. As regras para jogadores estão em `rpg/docs/combate-5e.md`.
+
+`COMBAT_5E_ENABLED`, na aba do flow, liga essas regras somente com o valor `true`. Sem a variável, valem as anteriores. A troca espera não haver luta aberta em Aventuras, Masmorras, Arena ou Despertares; até lá, todos os canais continuam na regra em que as lutas começaram. O estado registra `combat_5e=1` quando a regra nova está ativa.
+
+Na troca, cada ficha recebe 10% do HP de nível por ponto de Vigor, com a mesma porcentagem de HP. O valor somado fica em `vigor_hp`; `max_hp` já o inclui. Mudanças de nível, atributo ou joia são recalculadas no comando seguinte, fora de luta. A escolha de `/traje` fica em `traje`; sem ela, vale o traje de maior soma.
+
+Para voltar às regras anteriores, mude a variável para `false` e publique a aba. O HP de Vigor é retirado por inteiro no próximo comando ou tarefa automática sem luta aberta. Prefira essa forma a restaurar um backup de flows, que não reverte as fichas.
+
+A visão SQL `character_combat_stats` ainda calcula defesas pela fórmula anterior. O jogo não a consulta; não a use em relatórios.
+
+Para conferir antes de publicar:
+
+```text
+node rpg/nodered/tests/combat-5e.test.js
+node --test rpg/nodered/experiments/combate-5e/regras.test.js
+node rpg/nodered/experiments/combate-5e/simular.js 30
+```
+
+O primeiro cobre a chave, a troca, a reversão e `/traje`; o segundo, as fórmulas; o terceiro simula as lutas. Os testes antigos de combate continuam verificando as regras anteriores.
+
 ## Bestiário e curva de XP
-As criaturas ficam em `BESTIARY`, no `src/catalog.json`. Depois de alterar o catálogo, sincronize a tabela do painel com `tools/update_bestiary_db.js`, usando `DATABASE_URL`, e recalcule as referências do livro. Criaturas com `dungeon_boss_only` só aparecem como chefes de masmorra de nível 3 ou na última fase do despertar NV90. Mantenha a atribuição ao SRD 5.2 (CC-BY-4.0) em qualquer publicação do bestiário.
+As criaturas ficam em `BESTIARY`, no `src/catalog.json`. Depois de alterar o catálogo, sincronize a tabela do painel com `tools/update_bestiary_db.js`, usando `DATABASE_URL`, e recalcule as referências do livro com `node rpg/tools/manual_bestiary_reference.js`, gravando a saída em `rpg/docs/bestiario-referencias.json`. Criaturas com `dungeon_boss_only` só aparecem como chefes de masmorra de nível 3 ou na última fase do despertar NV90. Mantenha a atribuição ao SRD 5.2 (CC-BY-4.0) em qualquer publicação do bestiário.
 
 `src/progression.js` concentra a exigência de cada nível e o XP por missão. Fichas da regra antiga são convertidas uma única vez, preservando o nível e a porcentagem de avanço; o marcador é `xp_curve=2`.
 

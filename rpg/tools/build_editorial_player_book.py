@@ -13,6 +13,7 @@ from reportlab.platypus import (BaseDocTemplate,PageTemplate,Frame,Flowable,Para
     Table,TableStyle,Spacer,PageBreak,NextPageTemplate,KeepTogether,FrameSplitter,ActionFlowable)
 from reportlab.platypus.tableofcontents import TableOfContents
 import build_manual_pdf as m
+from current_rules import current_rules
 from book_revision import chapter_label,PARTS
 from player_book_content import player_chapters
 from manual_bestiary import references,creature_sheet
@@ -205,6 +206,8 @@ def append_parts(story,parts):
   if isinstance(part,WideBlock):story.extend([NextPageTemplate('wide'),PageBreak(),*part.parts,FrameSplitter('body',['left','right'],gap=15,required=110)])
   else:story.append(part)
 
+def book_rules(text):return re.sub(r'(?m)^> \*\*Regras atuais:\*\*.*\n+','',current_rules(text))
+
 def build(output=None):
  out=Path(output) if output else OUT
  content=player_chapters(m.CAT)
@@ -214,6 +217,7 @@ def build(output=None):
   source=source.replace('{{TECHNIQUE_CARDS}}','\n\n'.join('### '+t['id']+' — '+t['name']+'\n\n'+m.technique_description(t) for t in m.CAT['TECHNIQUES']))
   source=source.replace('{{ITEM_CARDS}}','\n\n'.join('### '+i['id']+' — '+i['name']+'\n\n'+m.item_description(i) for i in m.CAT['ITEMS'] if i['source']!='reserved'))
   source=source.replace('{{BESTIARY_CARDS}}','\n\n'.join(creature_sheet(b,references()[b['id']]) for b in m.CAT['BESTIARY']))
+  source=book_rules(source);content[index-1]=(title,subtitle,source)
   text.extend(['# '+chapter_label(index,title)+' — '+title,'',subtitle,'',source,''])
  (ROOT/'rpg/docs/livro-jogador.md').write_text('\n'.join(text))
  for name in ['cavaleiro','grimorio','arsenal','expedicao','capa-editorial']:

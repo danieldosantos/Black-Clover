@@ -1,5 +1,7 @@
 # Primeiros passos — da ficha ao primeiro turno
 
+> Trajes, Vigor, resistências e fichas das criaturas: [Combate no estilo D&D 5e](combate-5e.md).
+
 Use o mesmo WhatsApp em todos os grupos: ele identifica o dono da ficha. Envie **um comando por mensagem**. Exemplos com nomes e IDs devem ser adaptados ao seu personagem.
 
 O manual completo está organizado por assunto e possui catálogos dos 104 atributos, 91 técnicas, 43 itens, 39 criaturas e 87 NPCs. Durante o jogo, /magia Nome consulta o efeito automático; /afinidade consulta a ativação voluntária; /tecnica ID consulta um movimento aprendido.
@@ -16,7 +18,7 @@ Todos começam no nível 1. Escolha nome, sexo (`masculino` ou `feminino`), magi
 |---|---|---|
 | F | Força | Ataque físico |
 | D | Destreza | Defesa física, iniciativa e movimento |
-| V | Vigor | Redução de dano |
+| V | Vigor | +10% de HP máximo por ponto |
 | P | Poder | Ataque mágico e proteções |
 | I | Inteligência | Defesa e reação mágica |
 | M | Mana | Reserva de mana |

@@ -1,5 +1,7 @@
 # Técnicas táticas das cinco especializações — versão 2
 
+> Trajes, Vigor, resistências e fichas das criaturas: [Combate no estilo D&D 5e](combate-5e.md).
+
 Catálogo de 91 técnicas, com IDs e marcos preservados. Destruição cria pressão e ruptura; Proteção sustenta e intercepta; Controle limita ameaças sem tirar turnos indefinidamente; Mobilidade organiza aproximação, retirada e extração; Recuperação trata HP, condições e reserva de aliados.
 
 Use `/grimorio` para o repertório aprendido e `/tecnica ID` para o efeito exato. Uma técnica usa ação principal ou movimento; técnicas de movimento preservam a ação e consomem o movimento único. Investidas com ataque exigem os dois recursos. Não há ações extras. Novas batalhas de participantes com especialização usam esta versão; encontros já iniciados preservam o catálogo anterior.
@@ -50,7 +52,7 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
 Ataque: 100% do dano mágico comum.
-Reduz movimento em 2 m, máximo combinado 4 m. Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 0.
+Reduz movimento em 2 m, máximo combinado 4 m. Resistência d20 + V + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 0.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G02 1
@@ -98,7 +100,7 @@ Uso: /usar G12 1
 NV5 · 150 mana · marco 5
 
 Especialização: Destruição. Marco: NV5.
-Função: Vencer Vigor.
+Função: Dano perfurante.
 Tempo de conjuração: 1 ação principal.
 Alcance: 20 m.
 Alvos: inimigo identificado pelo número.
@@ -106,7 +108,7 @@ Custo de mana: 150. Recarga: 2 rodada(s), individual por técnica.
 Conjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.
 Duração: Instantânea.
 Efeito:
-Ataque: 105% do dano mágico comum; ignora 40% da redução de Vigor.
+Ataque: 105% do dano mágico comum; +10% de dano perfurante.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G20 1
@@ -180,7 +182,7 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea.
 Efeito:
 Ataque: 100% do dano mágico comum; +50 pontos percentuais contra alvo preparando golpe.
-interrupt Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.
+interrupt Resistência d20 + I + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G24 1
@@ -236,7 +238,7 @@ Custo de mana: 225. Recarga: 3 rodada(s), individual por técnica.
 Conjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.
 Duração: Instantânea.
 Efeito:
-Ataque: 105% do dano mágico comum; ignora 25% da redução de Vigor; +60 pontos percentuais contra alvo contido/lento.
+Ataque: 105% do dano mágico comum; +6% de dano perfurante; +60 pontos percentuais contra alvo contido/lento.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G27 1
@@ -311,7 +313,7 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea.
 Efeito:
 Ataque: 80% do dano mágico comum.
-Empurra até 4 m. Resistência d20 + D + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Empurra até 4 m. Resistência d20 + D + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G31 1,2
@@ -329,7 +331,7 @@ Custo de mana: 325. Recarga: 4 rodada(s), individual por técnica.
 Conjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
-Ataque: 135% do dano mágico comum; ignora 30% da redução de Vigor.
+Ataque: 135% do dano mágico comum; +8% de dano perfurante.
 Se o golpe derrotar o alvo, o conjurador recupera até 50 mana e prepara +25% bruto para a próxima tentativa; uma ativação por uso da técnica. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
@@ -387,8 +389,8 @@ Custo de mana: 450. Recarga: 6 rodada(s), individual por técnica.
 Conjuração: magia do personagem canalizada pela técnica aprendida. Sem componente material consumível ou concentração adicional no sistema atual.
 Duração: Instantânea.
 Efeito:
-Ataque: 150% do dano mágico comum; ignora 35% da redução de Vigor; +75 pontos percentuais contra alvo preparando golpe ou com HP até 50%.
-interrupt Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.
+Ataque: 150% do dano mágico comum; +9% de dano perfurante; +75 pontos percentuais contra alvo preparando golpe ou com HP até 50%.
+interrupt Resistência d20 + I + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.
 Limites: Uma utilização desta técnica por expedição. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G35 1
@@ -727,7 +729,7 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
 Ataque: 30% do dano mágico comum.
-Contém movimento, sem retirar ataque. Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 0.
+Contém movimento, sem retirar ataque. Resistência d20 + V + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 0.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G14 1
@@ -746,8 +748,8 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea.
 Efeito:
 Ataque: 40% do dano mágico comum.
-interrupt Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.
-Empurra até 3 m. Resistência d20 + D + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+interrupt Resistência d20 + I + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.
+Empurra até 3 m. Resistência d20 + D + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G15 1
@@ -766,8 +768,8 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
 Ataque: 30% do dano mágico comum.
-Contém movimento, sem retirar ataque. Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 0.
-Reduz movimento em 2 m, máximo combinado 4 m. Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Contém movimento, sem retirar ataque. Resistência d20 + V + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 0.
+Reduz movimento em 2 m, máximo combinado 4 m. Resistência d20 + V + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G52 1
@@ -786,7 +788,7 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
 Ataque: 35% do dano mágico comum.
-Reduz próximo dano bruto em 25%; 1 ataque(s). Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Reduz próximo dano bruto em 25%; 1 ataque(s). Resistência d20 + I + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G53 1
@@ -805,7 +807,7 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea.
 Efeito:
 Ataque: 35% do dano mágico comum.
-Puxa até 5 m, mantendo pelo menos 2 m do conjurador. Resistência d20 + D + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Puxa até 5 m, mantendo pelo menos 2 m do conjurador. Resistência d20 + D + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G54 1
@@ -824,7 +826,7 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
 Ataque: 35% do dano mágico comum.
--2 no acerto, máximo -2; 2 tentativa(s). Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+-2 no acerto, máximo -2; 2 tentativa(s). Resistência d20 + I + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G55 1
@@ -861,7 +863,7 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
 Ataque: 30% do dano mágico comum.
-Limita alcance mágico a 10 m. Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Limita alcance mágico a 10 m. Resistência d20 + I + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G57 1
@@ -880,8 +882,8 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
 Ataque: 50% do dano mágico comum.
-interrupt Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.
-Reduz próximo dano bruto em 20%; 1 ataque(s). Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+interrupt Resistência d20 + I + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.
+Reduz próximo dano bruto em 20%; 1 ataque(s). Resistência d20 + I + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G58 1
@@ -900,8 +902,8 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
 Ataque: 35% do dano mágico comum.
-Empurra até 6 m. Resistência d20 + D + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
-Reduz movimento em 2 m, máximo combinado 4 m. Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 0.
+Empurra até 6 m. Resistência d20 + D + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Reduz movimento em 2 m, máximo combinado 4 m. Resistência d20 + V + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 0.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G59 1,2
@@ -920,7 +922,7 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
 Ataque: 25% do dano mágico comum.
-Contém movimento, sem retirar ataque. Resistência d20 + V + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 0.
+Contém movimento, sem retirar ataque. Resistência d20 + V + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 0.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G60 1,2
@@ -939,7 +941,7 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
 Ataque: 40% do dano mágico comum.
-Alvo recebe +20% bruto por 3 tentativa(s) ofensiva(s). Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Alvo recebe +20% bruto por 3 tentativa(s) ofensiva(s). Resistência d20 + I + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G61 1
@@ -976,7 +978,7 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea.
 Efeito:
 Ataque: 45% do dano mágico comum.
-interrupt Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.
+interrupt Resistência d20 + I + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.
 Dissipa até 500 pontos de escudo, sem remover guarda.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
@@ -996,7 +998,7 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea.
 Efeito:
 Ataque: 30% do dano mágico comum.
-Puxa até 8 m, mantendo pelo menos 2 m do conjurador. Resistência d20 + D + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Puxa até 8 m, mantendo pelo menos 2 m do conjurador. Resistência d20 + D + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G64 1,2
@@ -1015,8 +1017,8 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
 Ataque: 40% do dano mágico comum.
-Reduz próximo dano bruto em 30%; 2 ataque(s). Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
--1 no acerto, máximo -2; 2 tentativa(s). Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Reduz próximo dano bruto em 30%; 2 ataque(s). Resistência d20 + I + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+-1 no acerto, máximo -2; 2 tentativa(s). Resistência d20 + I + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G65 1
@@ -1054,9 +1056,9 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea nas parcelas imediatas; parcelas persistentes têm prazos e cargas descritos no efeito.
 Efeito:
 Ataque: 60% do dano mágico comum.
-interrupt Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.
-Empurra até 8 m. Resistência d20 + D + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
-Alvo recebe +15% bruto por 1 tentativa(s) ofensiva(s). Resistência d20 + I + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+interrupt Resistência d20 + I + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir.
+Empurra até 8 m. Resistência d20 + D + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Alvo recebe +15% bruto por 1 tentativa(s) ofensiva(s). Resistência d20 + I + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Uma utilização desta técnica por expedição. Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G67 1,2
@@ -1227,7 +1229,7 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea.
 Efeito:
 Avança até 14 m, ficando a 2 m do alvo; exige movimento livre.
-Ataque: 95% do dano mágico comum; ignora 25% da redução de Vigor.
+Ataque: 95% do dano mágico comum; +6% de dano perfurante.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G74 1
@@ -1303,7 +1305,7 @@ Conjuração: magia do personagem canalizada pela técnica aprendida. Sem compon
 Duração: Instantânea.
 Efeito:
 Ataque: 30% do dano mágico comum.
-Troca posição com inimigo após resistência de D. Resistência d20 + D + treino contra 10 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
+Troca posição com inimigo após resistência de D. Resistência d20 + D + treino (se for da especialização) contra 8 + P + treino; imunidade de 3 rodadas ao efeito, mesmo ao resistir. Prazo: até o fim da rodada de aplicação + 1.
 Limites: Sem ações extras, ressurreição ou alta clínica. Escudos e bônus do mesmo tipo não somam; versões mais fracas não renovam as mais fortes.
 Evolução: usa as fórmulas de Poder e treinamento indicadas; marcos liberam novas escolhas. Não há ampliação por espaços de magia ou gasto livre de mana.
 Uso: /usar G78 1

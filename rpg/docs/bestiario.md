@@ -1,5 +1,7 @@
 # Bestiário adaptado da campanha
 
+> Trajes, Vigor, resistências e fichas das criaturas: [Combate no estilo D&D 5e](combate-5e.md).
+
 O catálogo contém 251 perfis, incluindo um construto exclusivo de festival e três perfis de cobertura para encontros temáticos: construto de patrulha, saqueador veterano e fera de mana errante. As fichas usam as regras da campanha. A origem de cada perfil aparece em `/criatura ID`. Os dez perfis B48–B57 reaproveitam arquétipos e o orçamento de combate existente. Consulte as [fichas de criaturas](bestiario-fichas.md). Os perfis B58–B62 pertencem às expedições [Q27–Q31](arcos-campanha.md#expedições-de-alto-nível). Espíritos contratáveis, Dríade, Majin e os chefes de raid ficam fora do sorteio comum.
 Os perfis B63–B102 estão em [40 criaturas adaptadas](proposta-bestiario-40.md) e os B103–B252 em [150 criaturas de D&D](proposta-bestiario-dnd-150.md).
 
@@ -17,32 +19,25 @@ Use `/bestiario` e `/criatura B01` em Fichas, Aventuras ou Masmorras. São consu
 
 Nos encontros novos, a seleção usa a faixa de nível do membro de menor nível e o habitat inferido do cenário/objetivo. O objetivo da quest também restringe a categoria: saqueadores usam humanos, construtos usam construtos e feras de mana usam bestas mágicas. Quando não houver opção no habitat, usa outra criatura da faixa permitida dentro da categoria exigida. A seleção é congelada na abertura e não altera encontros anteriores. Nível da criatura e dificuldade 1/2/3 de masmorra são conceitos distintos. O grupo pode ter até oito participantes.
 
-O gerador preserva um inimigo e uma ação por rodada para cada participante, recalcula HP conforme dano e chances de acerto do grupo e ajusta dano conforme defesa e Vigor. A estimativa base continua quatro rodadas no normal e seis no difícil. Guarda, reações, mana, decisões e dados podem alterar muito a duração real. A masmorra 3 preserva os fatores de elite: HP ×1,4 e dano ×1,2. Não há promessa de vitória ou equilíbrio para formações com grande diferença de nível.
+O gerador preserva um inimigo e uma ação por rodada para cada participante. HP, defesas e dano vêm da ficha da criatura, por nível, função, ameaça e dificuldade, em `src/combat-5e.js`; não são recalculados pelos atributos, equipamento ou HP do grupo. Portais, despertares, rituais, expedições de líder fixo e lutas sem aliados têm multiplicadores próprios. Não há promessa de vitória ou equilíbrio para formações com grande diferença de nível.
 
 Identidade da criatura, ficha temática, atributos, HP, dano, mana e plano ficam congelados no estado persistido. HP/mana atuais, preparo e condições mudam normalmente durante o combate. Não há reajuste por o grupo estar vencendo. Encontros anteriores continuam com as regras registradas na abertura. `BESTIARY_ENABLED=false` desativa somente a seleção para próximos encontros.
 
 ## Pressão e adaptação dos inimigos
 
-Nos novos confrontos de Aventuras e Masmorras, a pressão ofensiva do plano passa a 15% no normal e 20% no difícil. O dano base continua registrado na formação; o impacto de cada ataque considera Vigor e HP máximo do alvo, com faixas indicativas antes das reações e demais proteções.
+O dano de cada criatura não muda conforme o HP ou os atributos do alvo. Elites, chefes e golpes preparados batem mais forte: o preparado causa 225% do dano comum.
 
-| Categoria | Faixa de dano após Vigor, antes das reações |
-|---|---|
-| Criatura comum | 15–20% do HP máximo |
-| Elite | 20–30% do HP máximo |
-| Chefe | 25–40% do HP máximo |
-| Golpe especial preparado | 40–55% do HP máximo |
+Técnicas de dano reduzido e efeitos defensivos preservam sua função. Elites recebem +1 no acerto e chefes +2. A distribuição de ataques continua considerando a ameaça, o alcance e a pressão recente sobre cada jogador, respeitando diferenças de nível.
 
-Técnicas de dano reduzido e efeitos defensivos preservam sua função. Críticos podem elevar o teto em 10 pontos percentuais. Elites recebem +1 no acerto e chefes +2. A distribuição de ataques continua considerando a ameaça, o alcance e a pressão recente sobre cada jogador, respeitando diferenças de nível.
-
-Preparações táticas de criaturas comuns são interrompidas após perda acumulada de 15% do HP máximo da criatura desde o início; elites e chefes exigem 20%. Selos, deslocamento, incapacidade e a desativação do núcleo continuam oferecendo contra-ataques. Criaturas inteligentes que observam um ataque completamente absorvido por barreira podem anunciar uma adaptação uma vez por alvo, ignorando 25% da absorção dessa barreira no próximo impacto bem-sucedido. Esquiva, Vigor e outras proteções ainda se aplicam.
+Preparações táticas de criaturas comuns são interrompidas após perda acumulada de 15% do HP máximo da criatura desde o início; elites e chefes exigem 20%. Selos, deslocamento, incapacidade e a desativação do núcleo continuam oferecendo contra-ataques. Criaturas inteligentes que observam um ataque completamente absorvido por barreira podem anunciar uma adaptação uma vez por alvo, ignorando 25% da absorção dessa barreira no próximo impacto bem-sucedido. Esquiva e outras proteções ainda se aplicam.
 
 Controladores evitam gastar ações com lentidão quando ela não dificulta a luta. Demônios priorizam técnicas ofensivas disponíveis e utilizam controle quando há utilidade, evitando repetir apenas controle. Chefes alternam ataques e preparações anunciadas na segunda fase, com núcleo desativável. A quantidade de ações permanece a mesma. Encontros iniciados antes da melhoria preservam as regras congeladas na abertura.
 
 ## Habilidades disponíveis
 
 - Ataque comum: físico até 2 m; mágico até 20 m, custo de 100 mana e reserva segura acima desse custo. Animais sem magia têm mana zero, não lançam magia, não usam barreira e continuam podendo agir fisicamente.
-- Investida/descarga: uma ação para preparar, com alvo anunciado; no próximo turno próprio, ataque de 150% do dano, com rolagem e reações normais. Se o alvo sair do alcance ou faltar recurso, a preparação se perde. Sem perseguir durante a resolução. Recarga de quatro rodadas após executar. Preparação não causa dano nem concede ataque extra.
-- Guarda: gasta ação, reduz pela metade a perda de HP até o início do próximo turno próprio, após Vigor/barreiras. Afeta ataques comuns, técnicas, itens e técnicas espirituais. Recarga de quatro rodadas.
+- Investida/descarga: uma ação para preparar, com alvo anunciado; no próximo turno próprio, ataque de 225% do dano, com rolagem e reações normais. Se o alvo sair do alcance ou faltar recurso, a preparação se perde. Sem perseguir durante a resolução. Recarga de quatro rodadas após executar. Preparação não causa dano nem concede ataque extra.
+- Guarda: gasta ação, reduz pela metade a perda de HP até o início do próximo turno próprio, após barreiras. Afeta ataques comuns, técnicas, itens e técnicas espirituais. Recarga de quatro rodadas.
 - Caçador: entre alvos alcançáveis, prioriza o mais isolado dos aliados. Conjuradores tentam manter distância de seis metros; não ultrapassam o movimento normal. Não há leitura de dados privados para escolher alvos.
 - Chefe do núcleo na masmorra 3: ao chegar à metade do HP, entra em segunda fase e passa a preparar golpes pesados. Não recupera vida, não ganha ações extras e não aumenta atributos/dano base.
 
@@ -71,7 +66,7 @@ O PDF inclui uma ficha completa para cada perfil, sem imagens, com atributos, HP
 
 ## Decisões táticas
 
-O motor compara alvos alcançáveis, defesas, Vigor, proteções e chance de acerto para estimar dano útil, valorizando finalizações sem superestimar dano além do HP restante. Caçadores também consideram isolamento. Conjuradores podem usar ataque físico quando for mais vantajoso e precisam se aproximar se faltar mana. Movimento respeita a distância disponível e imobilização.
+O motor compara alvos alcançáveis, defesas, proteções e chance de acerto para estimar dano útil, valorizando finalizações sem superestimar dano além do HP restante. Caçadores também consideram isolamento. Conjuradores podem usar ataque físico quando for mais vantajoso e precisam se aproximar se faltar mana. Movimento respeita a distância disponível e imobilização.
 
 Guarda deixa de ser automática: exige criatura ferida e sob ameaça e não substitui uma finalização imediata ao alcance. A preparação de golpe pesado é evitada se o ataque comum puder finalizar ou se dois ataques comuns forem mais úteis, salvo ao aguardar proteção temporária. Aceleração ofensiva só gasta Av se elevar o requisito impedir uma reação disponível. Preparo já anunciado mantém alvo, alcance e janela de resposta, sem perseguir ou trocar o alvo durante a resolução.
 

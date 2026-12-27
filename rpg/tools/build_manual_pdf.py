@@ -17,6 +17,7 @@ from reportlab.platypus import BaseDocTemplate,PageTemplate,Frame,Paragraph,Spac
 from reportlab.platypus.tableofcontents import TableOfContents
 from book_content import chapters
 from book_revision import chapter_label,PARTS
+from current_rules import current_rules
 from manual_bestiary import references, creature_sheet
 ROOT=Path(__file__).resolve().parents[2];DOCS=ROOT/'rpg/docs';OUT=ROOT/'Manual_Ampliado_Black_Clover_RPG.pdf'
 CAT=json.loads((ROOT/'rpg/nodered/src/catalog.json').read_text());STAMP=(datetime.fromisoformat(os.environ['RPG_BOOK_DATE']) if os.environ.get('RPG_BOOK_DATE') else datetime.now(ZoneInfo('America/Sao_Paulo'))).strftime('%d/%m/%Y')
@@ -315,11 +316,12 @@ def creature_card(b,r):
 def document(output=None, illustrated=False):
     out=Path(output) if output else OUT
     content=chapters(CAT)
-    (DOCS/'bestiario-fichas.md').write_text('# Fichas completas do bestiário\n\nExemplos numéricos calculados pelo motor; valores reais variam com o encontro.\n\n'+'\n\n'.join(creature_sheet(b,references()[b['id']]) for b in CAT['BESTIARY']))
+    (DOCS/'bestiario-fichas.md').write_text(current_rules('# Fichas completas do bestiário\n\nExemplos numéricos calculados pelo motor; valores reais variam com o encontro.\n\n'+'\n\n'.join(creature_sheet(b,references()[b['id']]) for b in CAT['BESTIARY'])))
     text=['# Black Clover RPG — Livro do Jogador','',f'Edição de {STAMP}. Regras da campanha.','']
     for n,(title,subtitle,source) in enumerate(content,1):
         text += [f'# {chapter_label(n,title)} — {title}','',subtitle,'',source.replace('{{TECHNIQUE_CARDS}}','\n\n'.join('### '+t['id']+' — '+t['name']+'\n'+f'NV{t["level"]}; {t["mana"]} mana; {t["reach"]} m; recarga {t["cooldown"]}.\n\n'+technique_description(t) for t in CAT['TECHNIQUES'])).replace('{{SPECIALIZATION_CARDS}}','\n\n'.join('### '+t['id']+' — '+t['name']+'\n'+f'NV{t["level"]}; escola {t["specialization"]}; {t["mana"]} mana; {t["reach"]} m; recarga {t["cooldown"]}.\n\n'+technique_description(t) for t in CAT['SPECIALIZED_TECHNIQUES'])).replace('{{BESTIARY_CARDS}}','\n\n'.join(creature_sheet(b,references()[b['id']]) for b in CAT['BESTIARY'])).replace('{{ITEM_CARDS}}','\n\n'.join('### '+i['id']+' — '+i['name']+'\n'+f'NV{i["level"]}; origem {i["source"]}; espaço {i["slot"]}; ativação {i["mana"]} mana.\n\n'+i['description'] for i in CAT['ITEMS'] if i['source']!='reserved')),'']
-    for name in ['manual-atualizado.md','livro-jogador.md']:(DOCS/name).write_text('\n'.join(text))
+    # livro-jogador.md pertence a build_editorial_player_book.py.
+    (DOCS/'manual-atualizado.md').write_text(current_rules('\n'.join(text)))
     candidate=out.with_suffix('.novo.pdf');doc=BookDoc(str(candidate),pagesize=A4,leftMargin=M,rightMargin=M,topMargin=55,bottomMargin=54,title='Black Clover RPG — Livro do Jogador',author='Campanha Clover',subject='Criação, magia, combate, carreira e equipamentos — regras da campanha',pageCompression=1,allowSplitting=1)
     def frame(id,x,y,w,h):return Frame(x,y,w,h,id=id,leftPadding=0,rightPadding=0,topPadding=0,bottomPadding=0)
     doc.addPageTemplates([PageTemplate(id='cover',frames=[frame('coverframe',M,54,FULL,H-108)]),PageTemplate(id='front',frames=[frame('frontframe',M,54,FULL,H-110)],onPage=background),PageTemplate(id='chapter',frames=[frame('chapterfull',M,54,FULL,H-223)],onPage=background,autoNextPageTemplate='body'),PageTemplate(id='body',frames=[frame('bodyfull',M,54,FULL,H-110)],onPage=background)])

@@ -24,7 +24,7 @@ Use `/risco` em **Aventuras e Quests** ou **Portões da Masmorra**:
 - **Depois de preparar um encontro novo:** consulta a fotografia de risco por personagem, calculada antes da iniciativa e com os valores finais dos inimigos, inclusive multiplicadores de masmorra 3. O início do combate também apresenta esse aviso.
 - **Encontro anterior ao recurso:** informa que não existe diagnóstico registrado; não inventa uma análise retrospectiva.
 
-A fotografia inclui HP inicial, nível, maior dano efetivo de um golpe após Vigor, pressão estimada se todos os inimigos focarem aquele personagem e indicação de que um golpe pode derrubá-lo. O golpe preparado de 150%, quando previsto para a criatura, entra como pico separado; não conta como um ataque extra na pressão por rodada.
+A fotografia inclui HP inicial, nível, maior dano efetivo de um golpe, pressão estimada se todos os inimigos focarem aquele personagem e indicação de que um golpe pode derrubá-lo. O golpe preparado de 225%, quando previsto para a criatura, entra como pico separado; não conta como um ataque extra na pressão por rodada.
 
 ### Critérios do diagnóstico
 

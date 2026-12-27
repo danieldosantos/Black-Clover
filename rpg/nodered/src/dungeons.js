@@ -18,14 +18,15 @@ function createDungeons(R,D,clock=()=>new Date(),random=Math.random){
    const fresh=index>0&&e.bestiary_version===1&&!e.demonic_dungeon;
    let enemies;
    if(fresh){
-    const room=R.encounter(chars,e.difficulty,null,2,undefined,e.medical_version===1?1:0,{...context,recent_enemy_ids:recent,extra_enemy:index===2});
+    const room=R.encounter(chars,e.difficulty,null,2,undefined,e.medical_version===1?1:0,{...context,recent_enemy_ids:recent,extra_enemy:index===2&&(!R.combat5e.on||chars.length>1)});
     enemies=room.enemies;previous=room.plan?.bestiary?.biome;
-    if(e.dungeon_tier===3)for(const n of enemies){n.hp=n.max_hp=Math.ceil(n.hp*1.4);n.damage=Math.ceil(n.damage*1.2);}
+    if(e.dungeon_tier===3&&!R.combat5e.on)for(const n of enemies){n.hp=n.max_hp=Math.ceil(n.hp*1.4);n.damage=Math.ceil(n.damage*1.2);}
    }else{enemies=clone(base);if(index===2)enemies.push(clone(base[0]));}
    for(const [i,n]of enemies.entries()){
     if(n.bestiary_id)recent.push(n.bestiary_id);
     n.id=++id;delete n.boss;delete n.boss_phase;delete n.boss_anchor;
-    n.hp=n.max_hp=Math.max(1,Math.ceil(n.max_hp*scale*(index===2&&!fresh?base.length/enemies.length:1)));
+    const portal=R.combat5e.on&&R.combat5e.MASMORRA.portal[e.dungeon_tier]||{hp:1,dano:1};n.damage=Math.ceil(n.damage*portal.dano);
+    n.hp=n.max_hp=Math.max(1,Math.ceil(n.max_hp*portal.hp*scale*(index===2&&!fresh?base.length/enemies.length:1)));
     n.damage=Math.max(1,Math.ceil(n.damage*(index===0?.8:index===1?.9:fresh?1:base.length/enemies.length)));
     n.name=`${n.name.replace(/ \d+$/,'')} — sala ${index+1}`;
     if(index===2&&i===0){n.boss=true;n.name='Boss do núcleo — '+n.name;n.hp=n.max_hp=Math.ceil(n.hp*1.5);n.damage=Math.ceil(n.damage*1.15);}
@@ -59,7 +60,7 @@ function createDungeons(R,D,clock=()=>new Date(),random=Math.random){
   const us=[...p.members],chars=us.map(u=>s.chars[u]);const context={devil_contracts:cfg.DEVIL_CONTRACTS_ENABLED==='true',grimoire_bonuses:cfg.GRIMOIRE_BONUSES_ENABLED==='true',surprise:cfg.SURPRISE_ENABLED==='true',critical_hits:cfg.CRITICAL_HITS_ENABLED==='true',enabled:cfg.BESTIARY_ENABLED==='true',source:'dungeon',tier:p.tier,recent_enemy_ids:Object.values(d.runs||{}).sort((a,b)=>(a.started_at||0)-(b.started_at||0)).slice(-3).flatMap(r=>r.waves_at_start?.flatMap(w=>w.enemies.map(n=>n.bestiary_id).filter(Boolean))||r.plan?.bestiary?.enemy_ids||[])};const e=R.encounter(chars,p.tier===1?'normal':'dificil',null,2,undefined,cfg.MEDICAL_ENABLED==='true'?1:0,context);e.members=us;e.dungeon_run=p.id;e.dungeon_tier=p.tier;e.setting=`Masmorra Mágica — Nível ${p.tier}`;e.objective='Derrotar os guardiões e recuperar o tesouro do núcleo.';e.material_reward_plan=R.professions.materialPlan({source:'dungeon',activity_id:p.id,tier:p.tier,theme:e.setting});e.professions_loot_version=2;
   const danger=p.demonic?1+Math.floor(random()*4):0;
   if(danger){e.demonic_dungeon={difficulty:danger};e.setting='Masmorra Demoníaca';e.specialization_tactics_version=2;e.specialization_catalog=clone(D.SPECIALIZED_TECHNIQUES);}
-  if(p.tier===3){for(const n of e.enemies){n.hp=n.max_hp=Math.ceil(n.hp*1.4);n.damage=Math.ceil(n.damage*1.2);}e.plan.elite_hp_multiplier=1.4;e.plan.elite_damage_multiplier=1.2;if(e.bestiary_version===1){e.enemies[0].boss=true;e.enemies[0].name='Guardião do núcleo — '+e.enemies[0].name;}}
+  if(p.tier===3){if(!R.combat5e.on)for(const n of e.enemies){n.hp=n.max_hp=Math.ceil(n.hp*1.4);n.damage=Math.ceil(n.damage*1.2);}e.plan.elite_hp_multiplier=1.4;e.plan.elite_damage_multiplier=1.2;if(e.bestiary_version===1){e.enemies[0].boss=true;e.enemies[0].name='Guardião do núcleo — '+e.enemies[0].name;}}
   const names={1:'Guardião das ruínas',2:'Sentinela arcana',3:'Soberano do núcleo'};for(const n of e.enemies)if(!e.bestiary_version)n.name=`${names[p.tier]} ${n.id}`;
   const avg=chars.reduce((a,c)=>a+c.level,0)/chars.length,defs=D.DUNGEONS.tiers[p.tier-1];
   const rewards={xp_percent:R.dungeonExperiencePercent(p.tier,!!danger),xp:Math.max(defs.min_xp,Math.ceil(avg*defs.xp_scale)),coins:defs.coins,fame:defs.fame,merits:defs.merits,treasure:defs.treasures[draw(defs.treasures.length)-1],rarity:defs.rarity,stars:0};

@@ -26,8 +26,8 @@ Administração, testes, backups e atualização conservadora.
 
 
 
-EDIÇÃO 26/12/2026 • ARQUIVOS PÚBLICOS E MARCADORES DE CONFIGURAÇÃO
-CLOVER / MANUAL TÉCNICO                                                                    EDIÇÃO 26/12/2026
+EDIÇÃO 27/12/2026 • ARQUIVOS PÚBLICOS E MARCADORES DE CONFIGURAÇÃO
+CLOVER / MANUAL TÉCNICO                                                                    EDIÇÃO 27/12/2026
 
 
 
@@ -45,7 +45,7 @@ serviços em execução.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                      1
-CLOVER / MANUAL TÉCNICO                                                                                             EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                                             EDIÇÃO 27/12/2026
 
 
 
@@ -132,7 +132,7 @@ Como usar este manual                                                           
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                                                2
-CLOVER / MANUAL TÉCNICO                                                                                             EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                                             EDIÇÃO 27/12/2026
 
 
 
@@ -218,7 +218,7 @@ INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                  
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                                                3
-CLOVER / MANUAL TÉCNICO                                                                                           EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                                           EDIÇÃO 27/12/2026
 
 
 
@@ -227,9 +227,11 @@ INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                  
 
   Eventos de fim de ano    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
 
-  Bestiário e curva de XP . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+  Regras de combate e reversão . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
 
-  Avisos de atualização . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+  Bestiário e curva de XP . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+
+  Avisos de atualização . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
 
   Descrições dos grupos    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
 
@@ -274,7 +276,7 @@ Apêndice — Inventário público de variáveis                                
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                                              4
-CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 27/12/2026
 
 
 
@@ -319,7 +321,7 @@ credenciais da instalação atual.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                           5
-CLOVER / MANUAL TÉCNICO                                                                                    EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                                    EDIÇÃO 27/12/2026
 
 
 
@@ -387,7 +389,7 @@ privada do contexto de construção.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                                      6
-CLOVER / MANUAL TÉCNICO                                                                       EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                       EDIÇÃO 27/12/2026
 
 
 
@@ -452,7 +454,7 @@ coordenada, com backup e atualização das conexões.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                          7
-CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 27/12/2026
 
 
 
@@ -498,7 +500,7 @@ independente.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            8
-CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 27/12/2026
 
 
 
@@ -548,7 +550,7 @@ históricos ou credenciais em logs públicos.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            9
-CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 27/12/2026
 
 
 
@@ -616,7 +618,7 @@ também o webhook global desabilitado (WEBHOOK_GLOBAL_ENABLED=false); ele não e
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                           10
-CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 27/12/2026
 
 
 
@@ -680,7 +682,7 @@ fornecido aponta para a imagem de base, não inclui automaticamente essa modific
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                          11
-CLOVER / MANUAL TÉCNICO                                                                   EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                   EDIÇÃO 27/12/2026
 
 
 
@@ -694,7 +696,7 @@ campanha. Uma instância conectada não comprova que webhook, fila e permissões
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                    12
-CLOVER / MANUAL TÉCNICO                                                                              EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                              EDIÇÃO 27/12/2026
 
 
 
@@ -713,6 +715,8 @@ requisitos. Por último, mude SEND_ENABLED na aba para true e teste em um grupo 
 NARRATIVE_ENABLED controla recursos narrativos estruturados; não substitui as chaves dos provedores.
 DUNGEON_ENABLED, DUNGEON_EXPLORATION_ENABLED, MEDICAL_ENABLED, PAYROLL_ENABLED, WEEKLY_ANNOUNCEMENTS_ENABLED,
 ARENA_ENABLED e MODERATION_ENABLED controlam áreas distintas. Agendas usam o fuso de São Paulo.
+
+COMBAT_5E_ENABLED escolhe as regras de combate; veja Regras de combate e reversão, no capítulo 13.
 
 O relógio de masmorras usa DUNGEON_HOURS, normalmente 10,14,16,20. A moderação depende também do grupo
 de punições e das permissões da instância para apagar mensagens. Não habilite avisos em destinos
@@ -742,7 +746,7 @@ nos grupos.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                               13
-CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 27/12/2026
 
 
 
@@ -789,7 +793,7 @@ necessárias no WhatsApp.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                         14
-CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 27/12/2026
 
 
 
@@ -844,7 +848,7 @@ volumes como forma de “corrigir” conexão: isso apaga o estado persistente.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                           15
-CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 27/12/2026
 
 
 
@@ -909,7 +913,7 @@ comprova permissões ou exibição em todos os clientes WhatsApp.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                           16
-CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 27/12/2026
 
 
 
@@ -954,7 +958,7 @@ confirmação da API e o estado final.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                         17
-CLOVER / MANUAL TÉCNICO                                                                           EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                           EDIÇÃO 27/12/2026
 
 
 
@@ -998,6 +1002,8 @@ O parser Markdown usado pelos geradores é fornecido na pasta de ferramentas. Aj
 publicar outra revisão. A fonte do jogador é selecionada por player_book_content.py; a técnica está em
 rpg/docs/manual-tecnico.md, com o inventário público de variáveis anexado na geração.
 
+Os catálogos guardam frases das regras de combate anteriores. O livro as troca sozinho; depois de gerar
+páginas de rpg/docs a partir de catálogos, execute python3 rpg/tools/current_rules.py.
 
 Conferir e distribuir
 Execute python3 rpg/tools/check_split_documents.py depois de gerar os dois PDFs.
@@ -1015,16 +1021,15 @@ Instalação oficial do Docker
 
 Documentação do Docker Compose
 
-Node-RED em Docker
-
-
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            18
-CLOVER / MANUAL TÉCNICO                                                                    EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                    EDIÇÃO 27/12/2026
 
 
 
+
+Node-RED em Docker
 
 Documentação oficial da Evolution API
 
@@ -1042,7 +1047,7 @@ WhatsApp, o QR e a entrega real dependem do operador e não são realizados ao g
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                     19
-CLOVER / MANUAL TÉCNICO                                                                                        EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                                        EDIÇÃO 27/12/2026
 
 
 
@@ -1108,7 +1113,7 @@ Falha na consulta ou no envio da imagem não impede a entrega do texto.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                                         20
-CLOVER / MANUAL TÉCNICO                                                                              EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                            EDIÇÃO 27/12/2026
 
 
 
@@ -1118,13 +1123,13 @@ Cada mensagem tem no máximo duas tentativas automáticas. Depois disso, aparece
 pendência manual. Enviar autoriza mais uma tentativa. Descartar retira da lista sem entregar e grava sent=2,
 nunca sent=1. O anúncio de que um portal ainda depende não pode ser descartado.
 
- Valor de sent                            Significado
+ Valor de sent                          Significado
 
- 0                                        Na fila ou em pendência manual.
+ 0                                      Na fila ou em pendência manual.
 
- 1                                        Aceita pela Evolution; não confirma leitura.
+ 1                                      Aceita pela Evolution; não confirma leitura.
 
- 2                                        Descartada pelo administrador.
+ 2                                      Descartada pelo administrador.
 
 
 
@@ -1136,29 +1141,70 @@ automática para e espera o pareamento manual. Sem leitura open nos últimos 35 
 turno ficam parados e recomeçam com 3 minutos na volta.
 
 Eventos de fim de ano
- Evento                                            Período em São           Fonte
-                                                   Paulo
+ Evento                                          Período em São           Fonte
+                                                 Paulo
 
- Natal em Dobro                                    24/12 às 00h até         src/holiday-rewards.js
-                                                   25/12 às 18h
+ Natal em Dobro                                  24/12 às 00h até         src/holiday-rewards.js
+                                                 25/12 às 18h
 
- Caixas de Natal                                   Ganhas de 24 a           src/holiday-rewards.js
-                                                   31/12; abertas até
-                                                   07/01
+ Caixas de Natal                                 Ganhas de 24 a           src/holiday-rewards.js
+                                                 31/12; abertas até
+                                                 07/01
 
- Virada dos Portais                                31/12 às 00h até         src/holiday-rewards.js
-                                                   02/01 às 00h
+ Virada dos Portais                              31/12 às 00h até         src/holiday-rewards.js
+                                                 02/01 às 00h
 
- Mega da Virada                                    Vendas de 15/12 até      src/mega.js
-                                                   31/12 às 21h
+ Mega da Virada                                  Vendas de 15/12 até      src/mega.js
+                                                 31/12 às 21h
 
 
 A Mega exige BANK_GROUP_JID e 25.000 moedas disponíveis no Tesouro. A reserva, os bilhetes e o prêmio
 passam pelo livro econômico, em src/economy.sql. Sem bilhete elegível no sorteio, o valor retorna ao Tesouro.
 
+Regras de combate e reversão
+O combate no estilo D&D 5e fica em src/combat-5e.js: trajes, resistências, HP de Vigor, fichas das criaturas e
+multiplicadores de portais, despertares, rituais, duelos e lutas solo. As regras para jogadores estão em
+rpg/docs/combate-5e.md.
+
+COMBAT_5E_ENABLED, na aba do flow, liga essas regras somente com o valor true. Sem a variável, valem as
+anteriores. A troca espera não haver luta aberta em Aventuras, Masmorras, Arena ou Despertares; até lá,
+todos os canais continuam na regra em que as lutas começaram. O estado registra combat_5e=1 quando a
+regra nova está ativa.
+
+Na troca, cada ficha recebe 10% do HP de nível por ponto de Vigor, com a mesma porcentagem de HP. O
+valor somado fica em vigor_hp; max_hp já o inclui. Mudanças de nível, atributo ou joia são recalculadas no
+comando seguinte, fora de luta. A escolha de /traje fica em traje; sem ela, vale o traje de maior soma.
+
+Para voltar às regras anteriores, mude a variável para false e publique a aba. O HP de Vigor é retirado por
+inteiro no próximo comando ou tarefa automática sem luta aberta. Prefira essa forma a restaurar um backup
+de flows, que não reverte as fichas.
+
+
+
+
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                             21
+CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 27/12/2026
+
+
+
+
+A visão SQL character_combat_stats ainda calcula defesas pela fórmula anterior. O jogo não a consulta; não a
+use em relatórios.
+
+Para conferir antes de publicar:
+
+node rpg/nodered/tests/combat-5e.test.js
+node --test rpg/nodered/experiments/combate-5e/regras.test.js
+node rpg/nodered/experiments/combate-5e/simular.js 30
+
+
+O primeiro cobre a chave, a troca, a reversão e /traje; o segundo, as fórmulas; o terceiro simula as lutas. Os
+testes antigos de combate continuam verificando as regras anteriores.
+
 Bestiário e curva de XP
 As criaturas ficam em BESTIARY, no src/catalog.json. Depois de alterar o catálogo, sincronize a tabela do painel
-com tools/update_bestiary_db.js, usando DATABASE_URL, e recalcule as referências do livro. Criaturas com
+com tools/update_bestiary_db.js, usando DATABASE_URL, e recalcule as referências do livro com node
+rpg/tools/manual_bestiary_reference.js, gravando a saída em rpg/docs/bestiario-referencias.json. Criaturas com
 dungeon_boss_only só aparecem como chefes de masmorra de nível 3 ou na última fase do despertar NV90.
 Mantenha a atribuição ao SRD 5.2 (CC-BY-4.0) em qualquer publicação do bestiário.
 
@@ -1176,14 +1222,6 @@ O JSON tem key e body. A chave é única por atualização: a mesma chave com ou
 gera um segundo envio. Só considere o aviso enviado quando a outbox mostrar sent=1 para project-update:
 seguido da chave.
 
-
-
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                               21
-CLOVER / MANUAL TÉCNICO                                                                      EDIÇÃO 26/12/2026
-
-
-
-
 Descrições dos grupos
 Os textos ficam em rpg/docs/grupos/descricoes-whatsapp.json, com até 2.048 caracteres cada.
 tools/sync_group_descriptions.cjs recebe um JSON com os grupos a alterar, guarda as descrições anteriores em
@@ -1193,8 +1231,8 @@ deseja mudar.
 
 
 
-INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                       22
-CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 26/12/2026
+INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                           22
+CLOVER / MANUAL TÉCNICO                                                                        EDIÇÃO 27/12/2026
 
 
 
@@ -1257,7 +1295,7 @@ desfazer. A permissão administrativa do número permanece. O administrador pode
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                         23
-CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                         EDIÇÃO 27/12/2026
 
 
 
@@ -1321,7 +1359,7 @@ acompanha o painel, aproximadamente a cada dez segundos.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            24
-CLOVER / MANUAL TÉCNICO                                                                       EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                       EDIÇÃO 27/12/2026
 
 
 
@@ -1383,7 +1421,7 @@ reserva de envio de cinco minutos para evitar concorrência na mesma entrega.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                        25
-CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                          EDIÇÃO 27/12/2026
 
 
 
@@ -1407,7 +1445,7 @@ alteram a campanha, e seus tokens locais aparecem como agente local-admin.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                            26
-CLOVER / MANUAL TÉCNICO                                                                  EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                                                  EDIÇÃO 27/12/2026
 
 
 
@@ -1483,7 +1521,7 @@ serviços opcionais desligados até a configuração.
 
 
 INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                                                   27
-CLOVER / MANUAL TÉCNICO                                              EDIÇÃO 26/12/2026
+CLOVER / MANUAL TÉCNICO                                              EDIÇÃO 27/12/2026
 
 
 
@@ -1535,6 +1573,8 @@ INSTALAÇÃO • CONFIGURAÇÃO • OPERAÇÃO                                  
  CRITICAL_HITS_ENABLED                 true
 
  COMBAT_VERSION                        2
+
+ COMBAT_5E_ENABLED                     true
 
  UPSTREAM_WEBHOOK_HEADERS_JSON         {}
 

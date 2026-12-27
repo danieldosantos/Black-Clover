@@ -18,7 +18,7 @@ def creature_sheet(b,r):
     if not b['magical']:text+='**Sem magia:** mana zero; age só fisicamente.\n\n'
     ability=b['ability'] if b['skill']!='basic' else ('Ataque comum físico: uma ação, alcance 2 m, sem custo de mana; usa o dano base e a jogada de ataque da ficha.' if physical else 'Ataque comum mágico: uma ação, alcance 20 m, custo 100 mana; usa o dano base e a jogada de ataque da ficha.')
     text+='**Comportamento:** '+b['behavior']+' Escolhe alvo e ação por alcance e dano esperado.'+'\n\n**Habilidade:** '+ability+'\n\n'
-    if b['skill'] in ['charge','surge']:text+=f"**Dano preparado no exemplo:** {r['prepared_damage']} antes de Vigor, barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.\n\n"
+    if b['skill'] in ['charge','surge']:text+=f"**Dano preparado no exemplo:** {r['prepared_damage']} antes de barreiras e defesa; exige acerto. Pode ser esquivado ou bloqueado. Selo interrompe a preparação.\n\n"
     elif b['skill']=='guard':text+='**Guarda:** aplica-se também a técnicas de grimório, itens e técnicas espirituais; termina no começo do próximo turno, mesmo se esse turno for perdido.\n\n'
     if b['defeat']!=COMMON_DEFEAT:text+='**Derrota:** '+b['defeat']+'\n\n'
     if b['limits']!=COMMON_LIMITS:text+='**Limites:** '+b['limits']+'\n\n'

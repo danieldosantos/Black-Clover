@@ -60,7 +60,7 @@ Fichas antigas usam `/sexo masculino` ou `/sexo feminino` uma única vez no grup
 Escolha três atributos diferentes. Cada escolhido começa em 1; os demais começam em 0. Todos podem chegar ao máximo de 5 por treinamento.
 
 '''+table(['Atributo','O que influencia'],[
-('F — Força','Acerto e dano físico.'),('D — Destreza','Defesa física, iniciativa, movimento e Av físico.'),('V — Vigor','Reduz o dano depois do acerto; não aumenta a defesa.'),('P — Poder','Acerto e dano mágico; potência das proteções.'),('I — Inteligência','Defesa mágica, desempate da iniciativa e Av mágico.'),('M — Mana','Aumenta a reserva máxima de mana.')])+r'''
+('F — Força','Acerto e dano físico.'),('D — Destreza','Defesa física conforme o traje, iniciativa, movimento e Av físico.'),('V — Vigor','+10% de HP máximo por ponto e resistências; não aumenta a defesa.'),('P — Poder','Acerto e dano mágico; potência das proteções.'),('I — Inteligência','Defesa mágica conforme o traje, desempate da iniciativa e Av mágico.'),('M — Mana','Aumenta a reserva máxima de mana.')])+r'''
 
 **P significa Poder neste livro.** O bônus de treinamento por nível é outro valor; não some um segundo bônus de proficiência.
 
@@ -110,7 +110,7 @@ Use `/historia` seguido de 20 a 1.500 caracteres. A história inspira a narraç�
 ## Exemplo de ficha inicial
 Akira escolhe Fogo e P I M. Sem equipamento, começa com Força 0, Destreza 0, Vigor 0, Poder 1, Inteligência 1 e Mana 1. O treinamento de nível 1 é +2.
 
-Seu HP é 750 e a mana é 950. O ataque físico soma +2; o mágico, +3. Defesa física 12, defesa mágica 13. O golpe comum causa 150 físico ou 300 mágico antes das reduções; os básicos causam 75 e 150.
+Seu HP é 750 e a mana é 950. O ataque físico soma +2; o mágico, +3. Com o traje médio, defesa física 12 e mágica 11. O golpe comum causa 150 físico ou 300 mágico antes das reduções; os básicos causam 75 e 150.
 
 Ao escolher Destruição, Akira recebe G01 Pulso (25 mana), G02 Rajada de Pressão (100) e G12 Impacto Concentrado (125). O Impacto causa 375 de dano bruto nesse exemplo e tem recarga de duas rodadas. Ele não recebe cura nem Escudo por essa escolha; outras especializações têm repertórios próprios.
 
@@ -270,9 +270,52 @@ Os preços e fichas de todos os itens disponíveis estão no capítulo 11. O cat
 ## O dado de vinte faces
 Ataques usam d20. Some o atributo apropriado e o treinamento; igualar ou superar a defesa acerta. O dado considerado sendo 1 sempre erra e, sendo 20, sempre acerta. Novos encontros com críticos aumentam o dano bruto em 50% no 20 natural, antes das proteções; o 1 natural erra mantendo os custos normais. Encontros anteriores conservam a regra registrada.
 
-'''+table(['Ataque','Conta','Defesa do alvo'],[('Físico','d20 + F + treino','10 + D + treino'),('Mágico','d20 + P + treino','10 + I + treino')])+r'''
+'''+table(['Ataque','Conta','Defesa do alvo'],[('Físico','d20 + F + treino','Defesa física do traje'),('Mágico','d20 + P + treino','Defesa mágica do traje')])+r'''
 
 Acrescente bônus válidos de equipamento às contas correspondentes, respeitando seus tetos. O bônus conjugal soma +2 ao acerto físico e mágico quando ambos os cônjuges estão presentes e ativos no mesmo encontro. É separado do teto de equipamento; não aumenta dano nem defesa. Na esquiva, o dado considerado é o menor dos dois; um 20 descartado não garante o acerto.
+
+## Defesas e trajes
+
+Seu traje define as defesas. Consulte ou troque em Fichas, fora de encontros e sem custo.
+
+| Traje | Defesa física | Defesa mágica | Exigência |
+|---|---|---|---|
+| Leve | 10 + Destreza | 10 + Inteligência | Nenhuma |
+| Médio | 12 + Destreza, até +2 | 10 + Inteligência, até +4 | Nenhuma |
+| Pesado | 14 | 11 + Inteligência, até +2 | Força 3 |
+
+Todo traje ganha +1 nos níveis 25, 45, 65 e 85. Proteções equipadas continuam somando, dentro dos limites delas. O treinamento por nível não soma mais à defesa. Quem não escolhe usa o traje de maior soma para a própria ficha.
+
+```text
+/traje
+/traje medio
+/traje automatico
+```
+
+## Vigor vira HP
+
+Vigor não desconta mais dano dos golpes. Cada ponto soma 10% ao HP de nível. Exemplo: 1.000 HP de nível e Vigor 2 resultam em 1.200 HP. Na conversão, a porcentagem de HP que a ficha tinha foi mantida.
+
+## Resistências
+
+O alvo rola d20 + atributo contra **8 + Poder + treinamento** de quem ataca. O treinamento do alvo só soma nas duas resistências da especialização:
+
+| Especialização | Resistências com treino |
+|---|---|
+| Destruição | Vigor e Inteligência |
+| Proteção | Força e Vigor |
+| Controle | Destreza e Inteligência |
+| Mobilidade | Destreza e Força |
+| Recuperação | Inteligência e Vigor |
+| Sem especialização | Destreza e Vigor |
+
+Nas resistências, 20 e 1 naturais não decidem sozinhos. Nos ataques nada mudou: 20 natural acerta com crítico e 1 natural erra.
+
+## Criaturas com ficha própria
+
+HP, defesas e dano das criaturas dependem do nível, da função e da ameaça delas. Não são mais calculados pelos atributos, pelo equipamento ou pelo HP do grupo: melhorar a ficha melhora de verdade o resultado. Bater menos vezes e com mais força é esperado, assim como receber golpes mais pesados. Quem luta sem aliados enfrenta criaturas um pouco mais leves.
+
+Técnicas que ignoravam parte do Vigor agora causam dano perfurante: um bônus de dano de um quarto daquela porcentagem.
 
 ## Treinamento por nível
 '''+table(['Nível','Bônus'],[('1–20','+2'),('21–40','+3'),('41–60','+4'),('61–80','+5'),('81–100','+6')])+r'''
@@ -283,9 +326,9 @@ Esse bônus é derivado do nível. Não é a quantidade de treinos diários e n�
 Akira tem P=1 e treinamento +2. Seu ataque mágico é d20+3. Contra defesa 14, um dado 11 resulta em 14 e acerta. Um dado 8 resulta em 11 e erra. Uma varinha com +1 de acerto mudaria a conta para d20+4.
 
 ## Acertar não é causar dano integral
-Após o acerto, Vigor, proteções e reações podem reduzir ou evitar o dano. O ataque que falha não devolve ação, mana ou Av utilizados. Um comando inválido por alvo, alcance, turno ou recursos é recusado sem executar a ação.
+Após o acerto, proteções e reações podem reduzir ou evitar o dano. O ataque que falha não devolve ação, mana ou Av utilizados. Um comando inválido por alvo, alcance, turno ou recursos é recusado sem executar a ação.
 
-Vigor não soma à Defesa de Combate: ele reduz **100 × V** depois de um acerto. Defesa alta ajuda a não ser atingido; Vigor reduz o que passou pela defesa.
+Vigor não soma à Defesa de Combate nem desconta golpes: cada ponto soma 10% ao HP de nível. Defesa alta ajuda a não ser atingido; Vigor ajuda a aguentar o que passou.
 
 ## Investigar uma sala
 Em masmorras antigas com exploração, `/explorar` usa **d20 + I + treinamento**, acrescido do bônus válido de ferramenta. A dificuldade é **11 + 2 × nível da masmorra**. Natural 1 falha; natural 20 tem sucesso.
@@ -351,7 +394,7 @@ Av D é usado para ataques físicos acelerados. Av I, por magia acelerada. Ataqu
 A espera é em rodadas completas e começa quando a reserva se esgota. Se gastar o último Av D=1 na rodada 1, espere as rodadas 2, 3 e 4; ele retorna na 5. Nova missão reinicia Av, mas não recupera HP e mana.
 
 ## A ordem do dano
-Subtraia do dano bruto: Vigor, proteção ativa e barreira de reação. O resultado mínimo é zero. Se estiver defendendo, divida o restante por dois, arredondando para baixo.
+Subtraia do dano bruto: proteção ativa e barreira de reação. O resultado mínimo é zero. Se estiver defendendo, divida o restante por dois, arredondando para baixo.
 
 > **Exemplo de redução.** Um golpe de 500, contra V=1 e uma barreira de 200, deixa 200 de dano efetivo. Se o alvo também estiver defendendo, recebe 100. Proteção excedente não vira cura.
 
@@ -629,7 +672,7 @@ Valores em ouro. A descrição e o nível mínimo estão nas fichas seguintes. E
 Dentro da raridade, os itens exclusivos têm chances iguais. Cada participante elegível recebe no máximo um equipamento extra por execução. As chances acima são independentes da chance de abrir o portal e não substituem o tesouro habitual.
 
 ## A faca paralisadora
-O ataque é físico, a até 2 m. Ao acertar, o alvo testa d20 + Vigor + treinamento contra **10 + Poder + treinamento do atacante**. Natural 20 resiste; natural 1 falha.
+O ataque é físico, a até 2 m. Ao acertar, o alvo testa d20 + Vigor (+ treinamento, se for resistência da especialização) contra **8 + Poder + treinamento do atacante**.
 
 A falha impede o movimento do próximo turno, preservando ação e reação. A proteção contra nova aplicação dura até a rodada atual +3. Há uma tentativa por encontro, mesmo que erre o ataque. A faca não oferece uma paralisia completa de chefes.
 
@@ -687,7 +730,7 @@ A arena informa rodada e vez em `/status`. Use `/grimorio`, `/tecnica ID`, `/usa
 
 Os níveis não são igualados. Cada turno tem uma ação e um movimento. Equipamentos passivos valem; consumíveis, poderes de entidades e Selo Arcano ficam fora dos duelos. Áreas atingem o adversário uma vez. Não há bônus conjugal contra o oponente. Só participa quem está livre de encontros, filas e treinos, com mais de 35% do HP máximo e mana positiva.
 
-**Nunca há morte na arena**, nem por intenção letal ou dano massivo. Queda a zero HP causa 24 horas de internação; são 48 horas quando o golpe causa dano efetivo de pelo menos 75% do HP máximo ou excesso de pelo menos 25% além do HP restante. Vigor e proteções são descontados antes. O sistema anuncia entrada, diagnóstico e alta na Enfermaria; cura não antecipa a alta e comandos permanecem bloqueados.
+**Nunca há morte na arena**, nem por intenção letal ou dano massivo. Queda a zero HP causa 24 horas de internação; são 48 horas quando o golpe causa dano efetivo de pelo menos 75% do HP máximo ou excesso de pelo menos 25% além do HP restante. Proteções são descontadas antes. O sistema anuncia entrada, diagnóstico e alta na Enfermaria; cura não antecipa a alta e comandos permanecem bloqueados.
 
 Mana zero não encerra a participação; o duelista continua podendo atacar fisicamente, mover e defender. Magias e barreiras exigem mana suficiente. `/desistir-duelo` permite desistir sem ataque pendente. Recursos gastos permanecem gastos. Não há XP, ouro, méritos, fama, estrelas ou pontos de relação. `/duelos` mostra os últimos resultados. Após 30 minutos sem ação, o duelo é cancelado sem novo dano.
 
@@ -724,7 +767,7 @@ Avisos automáticos: folha de salários, óbitos, contratos espirituais sorteado
 Uma ação principal, um movimento de até 6 + 2D m, antes ou depois da ação. Técnicas de movimento substituem esse movimento e podem ampliar seu limite. Em Aventuras e Masmorras, uma poção por turno pode ser usada por `/acao-bonus`; na Arena, não. `/fim` encerra; atacar sozinho não encerra.
 
 ## Para acertar
-Físico: d20 + F + treinamento contra 10 + D + treinamento. Mágico: d20 + P + treinamento contra 10 + I + treinamento. Equipamentos válidos somam seus bônus. Casados juntos e ativos no encontro somam +2 ao ataque, sem aumentar dano ou defesa. Igualar acerta; natural 1 erra; natural 20 acerta.
+Físico: d20 + F + treinamento contra a defesa física do traje. Mágico: d20 + P + treinamento contra a defesa mágica do traje. Equipamentos válidos somam seus bônus. Casados juntos e ativos no encontro somam +2 ao ataque, sem aumentar dano ou defesa. Igualar acerta; natural 1 erra; natural 20 acerta.
 
 ## Para reagir
 `/reagir esquiva`: uma reação, pior de dois d20 no ataque. `/reagir barreira`: uma reação e 100 mana, absorve 100 + 100P. `/reagir aceitar`: recebe com reduções. Uma reação renovada no início do próprio turno e requisitos de velocidade.
@@ -764,7 +807,7 @@ Golpe letal com dano efetivo ≥ HP atual + máximo causa morte. Outros golpes q
 
 **Treinamento.** Bônus derivado do nível. Não confundir com o XP de treinos diários.
 
-**Vigor.** Atributo que reduz o dano depois do acerto, sem aumentar a defesa.
+**Vigor.** Atributo que soma 10% de HP por ponto e ajuda em resistências, sem aumentar a defesa.
 ''')
     add('Ferramentas do organizador','Administração da campanha, separada das regras do jogador.',r'''
 ## Autoridade e limites
@@ -940,26 +983,19 @@ Consulta: `/bestiario` mostra o resumo; `/bestiario 40` lista as criaturas do n�
 
 Créditos: nomes e histórias foram adaptados para a campanha. This work includes material from the System Reference Document 5.2 ("SRD 5.2") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-Novos encontros selecionam pela faixa permitida ao integrante de menor nível, pelo habitat e pela categoria exigida pelo objetivo da quest. Saqueadores usam humanos, construtos usam construtos e feras de mana usam bestas mágicas. Sem opção local, usam outra criatura elegível da categoria exigida. HP e dano consideram o grupo, suas defesas e chances de acerto. A base de planejamento continua quatro rodadas normais ou seis difíceis, sem garantia de vitória ou duração. Diferenças grandes de nível exigem cautela. O plano fica registrado; não se aumenta o HP porque o grupo está vencendo.
+Novos encontros selecionam pela faixa permitida ao integrante de menor nível, pelo habitat e pela categoria exigida pelo objetivo da quest. Saqueadores usam humanos, construtos usam construtos e feras de mana usam bestas mágicas. Sem opção local, usam outra criatura elegível da categoria exigida. O tamanho do grupo muda a quantidade de criaturas; HP, defesas e dano vêm da ficha de cada uma. Quem luta sozinho enfrenta criaturas mais leves. Não há garantia de vitória ou duração. Diferenças grandes de nível exigem cautela. O plano fica registrado; não se aumenta o HP porque o grupo está vencendo.
 
-Animais sem magia têm mana zero e continuam atacando fisicamente. Humanos e criaturas mágicas usam as mesmas defesas, Vigor, reações e custos do combate. Guarda é escolhida quando a criatura está ferida e sob ameaça, sem uma finalização imediata ao alcance. Consome uma ação e reduz à metade a perda de HP até o próximo turno próprio, com recarga de quatro rodadas. A seleção combina alcance, chance de acerto, Vigor/proteções e dano esperado. Caçadores valorizam alvos isolados; conjuradores mantêm distância quando podem lançar e se aproximam para ataque físico quando falta mana. Golpes preparados são evitados quando um ataque comum é mais eficiente ou pode finalizar o alvo. Av ofensivo é poupado quando a aceleração não impediria uma reação disponível.
+Animais sem magia têm mana zero e continuam atacando fisicamente. Humanos e criaturas mágicas usam as mesmas defesas, reações e custos do combate. Guarda é escolhida quando a criatura está ferida e sob ameaça, sem uma finalização imediata ao alcance. Consome uma ação e reduz à metade a perda de HP até o próximo turno próprio, com recarga de quatro rodadas. A seleção combina alcance, chance de acerto, proteções e dano esperado. Caçadores valorizam alvos isolados; conjuradores mantêm distância quando podem lançar e se aproximam para ataque físico quando falta mana. Golpes preparados são evitados quando um ataque comum é mais eficiente ou pode finalizar o alvo. Av ofensivo é poupado quando a aceleração não impediria uma reação disponível.
 
-Investida e descarga consomem uma ação de preparação com alvo anunciado. No próximo turno próprio, fazem um ataque de 150% do dano; sair do alcance pode evitar a execução. Não há ataque extra; recarga de quatro rodadas após executar. No nível 3 de masmorra, o guardião do núcleo muda para golpes preparados quando chega à metade do HP, sem cura ou ações extras. Os fatores de elite continuam HP ×1,4 e dano ×1,2.
+Investida e descarga consomem uma ação de preparação com alvo anunciado. No próximo turno próprio, fazem um ataque de 225% do dano; sair do alcance pode evitar a execução. Não há ataque extra; recarga de quatro rodadas após executar. No nível 3 de masmorra, o guardião do núcleo muda para golpes preparados quando chega à metade do HP, sem cura ou ações extras.
 
 ## Pressão e adaptação dos inimigos
 
-Nos novos confrontos de Aventuras e Masmorras, a pressão ofensiva do plano passa a 15% no normal e 20% no difícil. O dano base continua registrado na formação; o impacto de cada ataque considera Vigor e HP máximo do alvo, com faixas indicativas antes das reações e demais proteções.
+O dano de cada criatura vem da ficha dela, por nível, função e ameaça, e não muda conforme o HP ou os atributos do alvo. Elites, chefes e golpes preparados batem mais forte.
 
-| Categoria | Faixa de dano após Vigor, antes das reações |
-|---|---|
-| Criatura comum | 15–20% do HP máximo |
-| Elite | 20–30% do HP máximo |
-| Chefe | 25–40% do HP máximo |
-| Golpe especial preparado | 40–55% do HP máximo |
+Técnicas de dano reduzido e efeitos defensivos preservam sua função. Elites recebem +1 no acerto e chefes +2. A distribuição de ataques continua considerando a ameaça, o alcance e a pressão recente sobre cada jogador, respeitando diferenças de nível.
 
-Técnicas de dano reduzido e efeitos defensivos preservam sua função. Críticos podem elevar o teto em 10 pontos percentuais. Elites recebem +1 no acerto e chefes +2. A distribuição de ataques continua considerando a ameaça, o alcance e a pressão recente sobre cada jogador, respeitando diferenças de nível.
-
-Preparações táticas de criaturas comuns são interrompidas após perda acumulada de 15% do HP máximo da criatura desde o início; elites e chefes exigem 20%. Selos, deslocamento, incapacidade e a desativação do núcleo continuam oferecendo contra-ataques. Criaturas inteligentes que observam um ataque completamente absorvido por barreira podem anunciar uma adaptação uma vez por alvo, ignorando 25% da absorção dessa barreira no próximo impacto bem-sucedido. Esquiva, Vigor e outras proteções ainda se aplicam.
+Preparações táticas de criaturas comuns são interrompidas após perda acumulada de 15% do HP máximo da criatura desde o início; elites e chefes exigem 20%. Selos, deslocamento, incapacidade e a desativação do núcleo continuam oferecendo contra-ataques. Criaturas inteligentes que observam um ataque completamente absorvido por barreira podem anunciar uma adaptação uma vez por alvo, ignorando 25% da absorção dessa barreira no próximo impacto bem-sucedido. Esquiva e outras proteções ainda se aplicam.
 
 Controladores evitam gastar ações com lentidão quando ela não dificulta a luta. Demônios priorizam técnicas ofensivas disponíveis e utilizam controle quando há utilidade, evitando repetir apenas controle. Chefes alternam ataques e preparações anunciadas na segunda fase, com núcleo desativável. A quantidade de ações permanece a mesma. Encontros iniciados antes da melhoria preservam as regras congeladas na abertura.
 
@@ -974,16 +1010,16 @@ A aba Bestiário permite buscar perfis por nome, ID ou categoria e consultar o p
     title,subtitle,body=C[index('Aventuras e masmorras')];C[index('Aventuras e masmorras')]=(title,subtitle,body+"""
 
 ## Fichas completas das criaturas
-As fichas abaixo incluem cada perfil do catálogo e um exemplo numérico reproduzível calculado pelo próprio motor. Os números do exemplo não são valores fixos de espécie: na campanha, o grupo real define os valores da abertura. Nenhuma ilustração é necessária para usar as fichas.
+As fichas abaixo incluem cada perfil do catálogo e um exemplo numérico reproduzível calculado pelo próprio motor. Os números do exemplo não são valores fixos de espécie: na campanha, nível, ameaça e dificuldade definem os valores da abertura. Nenhuma ilustração é necessária para usar as fichas.
 
 ### Como ler atributos e recursos
-No encontro, o nível do oponente é a mediana arredondada dos níveis do grupo. F, P e M usam a mediana truncada do atributo correspondente; V é zero nesta versão. D e I usam a mediana truncada, reduzida em um no normal, sem ficar abaixo de zero. Criaturas sem magia têm P, I, M e mana zerados.
+No encontro, o nível do oponente é a mediana arredondada dos níveis do grupo. Atributos e as duas resistências treinadas vêm da função dela: brutamontes, sentinela, caçador, combatente ou conjurador. Criaturas sem magia têm P, I, M e mana zerados.
 
-Treinamento varia de +2 a +6 conforme o nível. Ataque físico usa d20 + F + treinamento; mágico usa d20 + P + treinamento. Defesa física é 10 + D + treinamento; mágica é 10 + I + treinamento. Igualar acerta; natural 1 erra e natural 20 acerta. Nos novos encontros com críticos, 20 natural aumenta o dano bruto em 50% antes das proteções. O 1 natural erra mantendo os custos normais; não acrescenta punições.
+Treinamento varia de +2 a +6 conforme o nível. Ataque físico usa d20 + F + treinamento; mágico usa d20 + P + treinamento. A defesa das criaturas vem da ficha própria, por nível e função. Igualar acerta; natural 1 erra e natural 20 acerta. Nos novos encontros com críticos, 20 natural aumenta o dano bruto em 50% antes das proteções. O 1 natural erra mantendo os custos normais; não acrescenta punições.
 
-HP considera o dano esperado do grupo, suas chances de acerto e a duração-base de quatro ou seis rodadas. Dano base considera HP atual do grupo, chances de acerto do oponente e Vigor do grupo. Mana mágica é 60% da mediana da mana máxima, arredondada ao múltiplo de 50 mais próximo, mínimo 200. Valores ficam congelados na abertura. Recursos atuais e condições continuam mudando.
+HP, defesas e dano vêm da ficha da criatura, por nível, função, ameaça e dificuldade, e não dependem dos atributos, do equipamento ou do HP do grupo. Valores ficam congelados na abertura. Recursos atuais e condições continuam mudando.
 
-Os exemplos assumem quatro personagens iguais no nível mínimo permitido à espécie, atributos P I M sem treinos extras e crescimento normal de HP/mana/dano por nível. Não incluem casamento, equipamentos ou fatores de elite. O menor nível do grupo limita a escolha da espécie; não é o nível do oponente em formações mistas. A masmorra 3 aplica HP ×1,4 e dano ×1,2; seu guardião entra em segunda fase na metade do HP.
+Os exemplos assumem quatro personagens iguais no nível mínimo permitido à espécie, atributos P I M sem treinos extras e crescimento normal de HP/mana/dano por nível. Não incluem casamento, equipamentos ou fatores de elite. O menor nível do grupo limita a escolha da espécie; não é o nível do oponente em formações mistas. O guardião da masmorra 3 entra em segunda fase na metade do HP.
 
 ### Regras que valem para todas as fichas
 - **Exemplo calculado:** encontro normal com quatro personagens no nível indicado, atributos P I M sem treinos extras, HP e mana completos e sem equipamentos, contra quatro oponentes da mesma espécie.

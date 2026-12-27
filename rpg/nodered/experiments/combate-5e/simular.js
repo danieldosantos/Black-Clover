@@ -24,15 +24,16 @@ function jogar(R,e,p,erros){
 }
 function grupo(R,cenario){const p={};
  cenario.niveis.forEach((nv,i)=>{const perfil=cenario.perfis?cenario.perfis[i]:cenario.perfil==='misto'?['destruicao','fisico','recuperacao','protecao','controle','mobilidade'][i%6]:cenario.perfil,c=character(R,nv,perfil,cenario.treino||'referencia',i);for(const [a,v]of Object.entries(cenario.stats||{}))c.stats[a]=v;for(const id of cenario.itens||[]){const it=R.items.byId(id);c.inventory[id]=1;c.equipment={...c.equipment,[it.slot==='accessory'?(c.equipment?.accessory1?'accessory2':'accessory1'):it.slot]:id};}if(cenario.trajes?.[i])c.traje=cenario.trajes[i];p['p'+i]=c;});return p;}
+const EXPEDICOES={};(function acha(x){if(Array.isArray(x))x.forEach(acha);else if(x&&typeof x==='object'){if(x.refinement_encounter)EXPEDICOES[x.id]=x;else Object.values(x).forEach(acha);}})(D.QUESTS);
 function combate(versao,cenario,semente){
  const R=motor(versao)(D,relogio,rng(semente)),p=grupo(R,cenario);
- const e=R.encounter(Object.values(p),cenario.dificuldade,null,2,'defense-d20-v1',1,{enabled:true,source:'quest',open_party:true,critical_hits:true});
+ const e=R.encounter(Object.values(p),cenario.dificuldade,null,2,'defense-d20-v1',1,{enabled:true,source:'quest',open_party:true,critical_hits:true,...(cenario.expedicao?{refinement_encounter:EXPEDICOES[cenario.expedicao].refinement_encounter,title:EXPEDICOES[cenario.expedicao].title+' '+EXPEDICOES[cenario.expedicao].objective}:{})});
  e.members=Object.keys(p);return lutar(R,e,p,cenario,()=>false);
 }
 function lutar(R,e,p,cenario,avancar){
  const inimigos=e.enemies.map(n=>({hp:n.max_hp,dano:n.damage}));if(!e.order)R.begin(e,p);
  const rol=new Map(),erros={},hp0=Object.fromEntries(Object.entries(p).map(([u,c])=>[u,c.max_hp]));let passos=0;const ver=()=>{for(const r of e.attack_log||[])rol.set(r.id,{...r});};ver();
- while(!e.outcome&&e.round<=(cenario.masmorra?120:40)&&passos++<9000){if(e.phase==='between_waves'){avancar();ver();continue;}if(e.pending)reagir(R,e,p);else{const t=R.current(e),u=t.slice(2);if(!e.turn_action)jogar(R,e,p,erros);if(!e.outcome&&!e.pending&&R.current(e)===t&&(e.turn_action||passos%2===0))R.endTurn(e,p,u);}avancar(true);ver();}
+ while(!e.outcome&&e.round<=(cenario.masmorra||cenario.despertar?120:40)&&passos++<9000){if(e.phase==='between_waves'){avancar();ver();continue;}if(e.pending)reagir(R,e,p);else{const t=R.current(e),u=t.slice(2);if(!e.turn_action)jogar(R,e,p,erros);if(!e.outcome&&!e.pending&&R.current(e)===t&&(e.turn_action||passos%2===0))R.endTurn(e,p,u);}avancar(true);ver();}
  const r=[...rol.values()],j=r.filter(x=>x.actor_token.startsWith('p:')),n=r.filter(x=>x.actor_token.startsWith('e:'));
  return {vitoria:e.outcome==='vitória',preso:!e.outcome,rodadas:e.round,quedas:Object.values(p).filter(c=>c.hp===0).length/cenario.niveis.length,mortes:Object.values(p).filter(c=>c.medical?.status==='dead').length/cenario.niveis.length,hp:media(Object.values(p).map(c=>c.hp/c.max_hp)),mana:media(Object.values(p).map(c=>c.mana/c.max_mana)),aj:j.length,hj:j.filter(x=>x.success).length,an:n.length,hn:n.filter(x=>x.success).length,golpe:n.filter(x=>x.success&&x.damage>0).map(x=>x.damage/hp0[x.target_token.slice(2)]),inimigo_hp:media(inimigos.map(x=>x.hp)),inimigo_dano:media(inimigos.map(x=>x.dano)),erros};
 }
@@ -46,6 +47,15 @@ function masmorra(versao,cenario,semente){
   for(const [u,c]of Object.entries(p))if(R.active(e,p,u)&&!cenario.sem_descanso&&(c.hp<c.max_hp*.7||c.mana<c.max_mana*.5))try{R.rest(c,'');}catch(x){if(!(x instanceof R.RuleError))throw x;}
   sala++;R.dungeon.command(s,R.partyLeader(e,p),'dg','/avancar',DG);});
  return {...r,vitoria:/^vit/.test(e.outcome||''),sala};
+}
+// Despertar completo pelo módulo real, sozinho; as fases se sucedem sem descanso.
+const DP={RULESET_APPROVED:'true',MEDICAL_ENABLED:'true',BESTIARY_ENABLED:'true',CRITICAL_HITS_ENABLED:'true',COMBAT_VERSION:'2',ADMIN_JIDS:'adm',AWAKENING_GROUP_JID:'w',SHEETS_GROUP_JID:'s',ADVENTURE_GROUP_JID:'a'};
+function despertar(versao,cenario,semente){
+ const R=motor(versao)(D,relogio,rng(semente)),p=grupo(R,cenario),c=p.p0,stages={};c.squad='touros-negros';for(const l of [30,60,90])if(l<cenario.despertar)stages[l]={status:'rewarded'};
+ stages[cenario.despertar]={status:'available',history:Array.from({length:cenario.derrotas||0},()=>({source:'personal_mission_result',result:'failed',battle:true})),mission:{id:'DP-SIM',title:'Prova da estrada',premise:'Saqueadores atacam a vila jurada.',personality:'x',kind:'battle',evidence_ids:[]}};c.awakenings={version:2,stages};
+ const s={chars:p,lobby:[]};R.ensure(s);const manda=()=>R.awakenings.command(s,'p0','w','/iniciar-despertar',DP);manda();const e=s.encounter;
+ const r=lutar(R,e,p,cenario,fim=>{if(fim)R.awakenings.finishBattle(s);else manda();}),venceu=e.outcome==='vitória';
+ return {...r,vitoria:venceu,quedas:venceu?0:1,sala:e.awakening_battle.phase};
 }
 const AR={ARENA_ENABLED:'true',ARENA_GROUP_JID:'arena',RULESET_APPROVED:'true',MAGIC_SPECIALIZATIONS_ENABLED:'true',CRITICAL_HITS_ENABLED:'true'};
 function duelo(versao,cenario,semente){
@@ -69,8 +79,8 @@ function duelo(versao,cenario,semente){
 }
 // Falha interna do motor vira contagem com a semente, em vez de derrubar a medição.
 const falhas={};
-function executar(v,c,s){try{return (c.masmorra?masmorra:c.duelo?duelo:combate)(v,c,s);}catch(x){(falhas[v+'|'+c.nome+'|'+c.dificuldade] ||= []).push({semente:s,erro:String(x.stack).split('\n').slice(0,2).join(' ').replace(/\/tmp\/[^/]+\//,'')});return null;}}
-function medir(versao,cenario,amostras,semente0){const pedidas=amostras,x=Array.from({length:amostras},(_,i)=>executar(versao,cenario,semente0+i)).filter(Boolean);amostras=x.length;const s=k=>x.reduce((n,r)=>n+r[k],0);return {falhas:pedidas-amostras,...(pedidas>amostras?{exemplo:falhas[versao+'|'+cenario.nome+'|'+cenario.dificuldade][0]}:{}),vitoria:pct(s('vitoria')/amostras),presos:s('preso'),rodadas:Math.round(s('rodadas')/amostras*10)/10,quedas:pct(s('quedas')/amostras),mortes:pct(s('mortes')/amostras),hp_final:pct(s('hp')/amostras),mana_final:pct(s('mana')/amostras),acerto_jogador:pct(s('hj')/s('aj')),acerto_inimigo:pct(s('hn')/s('an')),...(cenario.duelo?{primeiro:pct(s('primeiro')/amostras)}:{}),...(cenario.masmorra?{sala:Math.round(s('sala')/amostras*10)/10}:{}),golpe_pct_hp:pct(media(x.flatMap(r=>r.golpe))),inimigo_hp:Math.round(s('inimigo_hp')/amostras),inimigo_dano:Math.round(s('inimigo_dano')/amostras),erros:x.reduce((a,r)=>{for(const [k,v]of Object.entries(r.erros))a[k]=(a[k]||0)+v;return a;},{})};}
+function executar(v,c,s){try{return (c.despertar?despertar:c.masmorra?masmorra:c.duelo?duelo:combate)(v,c,s);}catch(x){(falhas[v+'|'+c.nome+'|'+c.dificuldade] ||= []).push({semente:s,erro:String(x.stack).split('\n').slice(0,2).join(' ').replace(/\/tmp\/[^/]+\//,'')});return null;}}
+function medir(versao,cenario,amostras,semente0){const pedidas=amostras,x=Array.from({length:amostras},(_,i)=>executar(versao,cenario,semente0+i)).filter(Boolean);amostras=x.length;const s=k=>x.reduce((n,r)=>n+r[k],0);return {falhas:pedidas-amostras,...(pedidas>amostras?{exemplo:falhas[versao+'|'+cenario.nome+'|'+cenario.dificuldade][0]}:{}),vitoria:pct(s('vitoria')/amostras),presos:s('preso'),rodadas:Math.round(s('rodadas')/amostras*10)/10,quedas:pct(s('quedas')/amostras),mortes:pct(s('mortes')/amostras),hp_final:pct(s('hp')/amostras),mana_final:pct(s('mana')/amostras),acerto_jogador:pct(s('hj')/s('aj')),acerto_inimigo:pct(s('hn')/s('an')),...(cenario.duelo?{primeiro:pct(s('primeiro')/amostras)}:{}),...(cenario.masmorra||cenario.despertar?{sala:Math.round(s('sala')/amostras*10)/10}:{}),golpe_pct_hp:pct(media(x.flatMap(r=>r.golpe))),inimigo_hp:Math.round(s('inimigo_hp')/amostras),inimigo_dano:Math.round(s('inimigo_dano')/amostras),erros:x.reduce((a,r)=>{for(const [k,v]of Object.entries(r.erros))a[k]=(a[k]||0)+v;return a;},{})};}
 function cenarios(){const l=[];
  for(const nv of [1,20,50,100])for(const tam of [1,4,8])for(const dificuldade of ['normal','dificil'])for(const perfil of tam===1?['destruicao','fisico']:['misto'])l.push({grupo:'geral',nome:`NV${nv} x${tam} ${perfil}`,niveis:Array(tam).fill(nv),perfil,dificuldade});
  for(const nv of [20,50,100])for(const [nome,stats]of [['V0',{V:0}],['V3',{V:3}],['V5',{V:5}],['D0 I0',{D:0,I:0}],['D3 I3',{D:3,I:3}],['D5 I5',{D:5,I:5}]])l.push({grupo:'atributo',nome:`NV${nv} x4 ${nome}`,niveis:Array(4).fill(nv),perfil:'misto',dificuldade:'normal',stats:{F:3,D:2,V:1,P:3,I:2,M:2,...stats}});
@@ -80,20 +90,25 @@ function cenarios(){const l=[];
  for(const nv of [50,100])l.push({grupo:'demoniaca',nome:`Demoníaca NV${nv} x4`,masmorra:2,demoniaca:true,niveis:Array(4).fill(nv),perfil:'misto',dificuldade:'dificil'});
  for(const nv of [1,20,50,100])for(const perfis of [['destruicao','destruicao'],['fisico','fisico'],['destruicao','fisico']])l.push({grupo:'arena',nome:`NV${nv} ${perfis.join(' × ')}`,duelo:true,niveis:[nv,nv],perfis,dificuldade:'duelo'});
  for(const niveis of [[20,25],[50,60],[20,50]])l.push({grupo:'arena',nome:`NV${niveis.join(' × NV')} destruicao`,duelo:true,niveis,perfis:['destruicao','destruicao'],dificuldade:'duelo'});
+ for(const [etapa,nv]of [[30,30],[30,42],[60,60],[60,72],[90,90],[90,97]])for(const perfil of ['destruicao','fisico','recuperacao','protecao','controle','mobilidade'])l.push({grupo:'despertar',nome:`Despertar ${etapa} NV${nv} ${perfil}`,despertar:etapa,niveis:[nv],perfil,dificuldade:'normal'});
+ for(const [q,nv,tams]of [['Q27',60,[1,4,8]],['Q27',80,[1,4,8]],['Q28',70,[1,4,8]],['Q28',90,[1,4,8]],['Q29',75,[3,5,8]],['Q30',85,[3,5,8]],['Q31',95,[4,6,8]]])for(const tam of tams)l.push({grupo:'expedicao',nome:`${q} NV${nv} x${tam}`,expedicao:q,niveis:Array(tam).fill(nv),perfil:tam===1?'destruicao':'misto',dificuldade:'dificil'});
+ for(const q of [['Q27',60],['Q28',70]])l.push({grupo:'expedicao',nome:`${q[0]} NV${q[1]} x1 fisico`,expedicao:q[0],niveis:[q[1]],perfil:'fisico',dificuldade:'dificil'});
  return l;}
-module.exports={combate,masmorra,duelo,executar,medir,cenarios,motor,D,relogio,character,rng,base5e,baseAtual};
+// Encontro com criatura definida: rituais demoníacos e treino de festival.
+function ritual(R,cenario){const p=grupo(R,cenario),e=R.encounter(Object.values(p),cenario.dificuldade,null,2,'defense-d20-v1',1,{enabled:true,creature_ids:[cenario.criatura],source:cenario.fonte||'quest',training:!!cenario.treino_,critical_hits:true,grimoire_bonuses:true,devil_contracts:true});e.members=Object.keys(p);return lutar(R,e,p,cenario,()=>false);}
+module.exports={ritual,lutar,combate,masmorra,duelo,executar,medir,cenarios,motor,D,relogio,character,rng,base5e,baseAtual};
 if(process.env.SIM_TAREFAS){for(const [i,versao,amostras,semente]of JSON.parse(process.env.SIM_TAREFAS))process.send([i,versao,medir(versao,cenarios()[i],amostras,semente)]);process.disconnect();}
 else if(require.main===module)principal().catch(x=>{console.error(x);process.exitCode=1;});
 // Divide os cenários entre processos; as sementes são por cenário, então o resultado não depende da divisão.
 function peso(c){return c.niveis.length*(c.masmorra?4:1);}
 async function principal(){
  const amostras=Number(process.argv[2]||100),saida=process.argv[3],filtro=process.argv[4];if(!Number.isInteger(amostras)||amostras<1)throw Error('Amostras inválidas');
- const {fork}=require('node:child_process'),processos=Math.max(1,Math.min(6,require('node:os').cpus().length-2)),dir=base5e(),dirAtual=baseAtual();
- const linhas=cenarios(),tarefas=linhas.flatMap((c,i)=>filtro&&!filtro.split(',').includes(c.grupo)?[]:(process.env.SO_TESTE?['5e']:['atual','5e']).map(v=>[i,v,amostras,Number(process.env.SEMENTE||20270101)+i*10000])).sort((a,b)=>peso(linhas[b[0]])-peso(linhas[a[0]]));
+ const {fork}=require('node:child_process'),processos=Math.max(1,Math.min(Number(process.env.PROCESSOS||6),require('node:os').cpus().length-2)),dir=base5e(),dirAtual=baseAtual();
+ const linhas=cenarios(),tarefas=linhas.flatMap((c,i)=>filtro&&!filtro.split(',').includes(c.grupo)?[]:(process.env.SO_TESTE?['5e']:process.env.SO_ATUAL?['atual']:['atual','5e']).map(v=>[i,v,amostras,Number(process.env.SEMENTE||20270101)+i*10000])).sort((a,b)=>peso(linhas[b[0]])-peso(linhas[a[0]]));
  await Promise.all(Array.from({length:processos},(_,k)=>new Promise((ok,falha)=>{const f=fork(__filename,[],{env:{...process.env,COMBATE_5E_DIR:dir,COMBATE_ATUAL_DIR:dirAtual,SIM_TAREFAS:JSON.stringify(tarefas.filter((_,i)=>i%processos===k))}});f.on('message',([i,v,r])=>{linhas[i][v==='5e'?'teste':'atual']=r;});f.on('exit',c=>c?falha(Error('Processo de simulação falhou')):ok());})));
- const feitas=linhas.filter(l=>l.teste),f=x=>`vit ${x.vitoria}% rod ${x.rodadas} queda ${x.quedas}% morte ${x.mortes}% ac ${x.acerto_jogador}/${x.acerto_inimigo}% golpe ${x.golpe_pct_hp}% HP ${x.inimigo_hp} dn ${x.inimigo_dano}${x.primeiro!==undefined?' 1º '+x.primeiro+'%':''}${x.sala?' sala '+x.sala:''}${x.falhas?' FALHA '+x.falhas+' '+JSON.stringify(x.exemplo):''}${x.presos?' PRESO '+x.presos:''}`;
- for(const l of feitas)console.log(`${l.nome} ${l.dificuldade}${l.atual?'\n   atual '+f(l.atual):''}\n   5e    ${f(l.teste)}`);
+ const feitas=linhas.filter(l=>l.teste||l.atual),f=x=>`vit ${x.vitoria}% rod ${x.rodadas} queda ${x.quedas}% morte ${x.mortes}% ac ${x.acerto_jogador}/${x.acerto_inimigo}% golpe ${x.golpe_pct_hp}% HP ${x.inimigo_hp} dn ${x.inimigo_dano}${x.primeiro!==undefined?' 1º '+x.primeiro+'%':''}${x.sala?' sala '+x.sala:''}${x.falhas?' FALHA '+x.falhas+' '+JSON.stringify(x.exemplo):''}${x.presos?' PRESO '+x.presos:''}`;
+ for(const l of feitas)console.log(`${l.nome} ${l.dificuldade}${l.atual?'\n   atual '+f(l.atual):''}${l.teste?'\n   5e    '+f(l.teste):''}`);
  const hash=x=>crypto.createHash('sha256').update(fs.readFileSync(x)).digest('hex');
- if(saida)fs.writeFileSync(saida,JSON.stringify({amostras,combates:amostras*feitas.length*2,hashes:Object.fromEntries(['rules.js','bestiary.js','battle-conditions.js','catalog.json'].map(x=>[x,hash(path.join(raiz,'src',x))])),perfis:hash(path.join(__dirname,'perfis.js')),linhas:feitas},null,1)+'\n');
+ if(saida)fs.writeFileSync(saida,JSON.stringify({amostras,combates:amostras*feitas.length*2,hashes:Object.fromEntries(['rules.js','bestiary.js','battle-conditions.js','catalog.json'].map(x=>[x,hash(path.join(raiz,'src',x))])),perfis:hash(path.join(raiz,'src/combat-5e.js')),linhas:feitas},null,1)+'\n');
  for(const d of [dir,dirAtual])fs.rmSync(d,{recursive:true,force:true});
 }

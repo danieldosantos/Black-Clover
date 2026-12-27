@@ -1,5 +1,7 @@
 # Condições por técnica — versão 2
 
+> Trajes, Vigor, resistências e fichas das criaturas: [Combate no estilo D&D 5e](combate-5e.md).
+
 Nos novos combates de Aventuras/Quests, Masmorras e Arena, cada condição vem de uma fonte declarada: técnica aprendida, técnica preparada de monstro, manobra ou tratamento registrado. Ataques comuns, propriedades passivas dos atributos e afinidades não aplicam automaticamente as 19 condições. As demais parcelas próprias de bônus, recursos, proteções e terreno permanecem distintas.
 
 Combates já iniciados conservam sua versão, inclusive os da primeira implantação das condições. Nenhuma ficha recebe técnicas ou escolhas gratuitas.
@@ -11,7 +13,7 @@ Combates já iniciados conservam sua versão, inclusive os da primeira implanta�
 - **Acerto, dano efetivo e resistência:** além de acertar, precisa retirar HP. Um golpe inteiramente absorvido não causa aquela condição.
 - **Em si:** aplica o benefício registrado ao conjurador, pagando ação/movimento, mana e recarga, sem resistência hostil.
 
-Resistências usam d20 + atributo declarado + treinamento contra 10 + Poder + treinamento do autor; chefes têm +2. As regras próprias de vantagem/desvantagem e falhas automáticas por condição continuam valendo. Nenhum teste periódico é inventado: a fonte precisa declarar que permite repeti-lo no fim do turno. O sistema mantém a proteção contra bloqueio contínuo de turnos e o colapso não letal da Exaustão como adaptações da campanha.
+Resistências usam d20 + atributo declarado + treinamento (se for da especialização) contra 8 + Poder + treinamento do autor; chefes têm +2. As regras próprias de vantagem/desvantagem e falhas automáticas por condição continuam valendo. Nenhum teste periódico é inventado: a fonte precisa declarar que permite repeti-lo no fim do turno. O sistema mantém a proteção contra bloqueio contínuo de turnos e o colapso não letal da Exaustão como adaptações da campanha.
 
 ## Catálogo das condições
 
