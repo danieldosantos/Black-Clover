@@ -54,7 +54,9 @@ function createDemonicDungeons(R,D,clock,random){
   const personality=record.personality||voice(c,devil,record.id);
   const oldPact=catalog.entities.find(d=>d.id===c.devil_pact?.id);
   if(oldPact&&oldPact.id!==record.devil_id)n.demonic_techniques.push(...oldPact.techniques.slice(0,c.devil_pact.level).map(t=>({...copy(t),id:oldPact.id+'-'+t.id})));
-  return {...n,name:c.name+' — Receptáculo de '+n.name,element:c.element,level:c.level,stats:copy(c.stats),max_hp:c.max_hp,hp:c.max_hp,max_mana:c.max_mana,mana:c.max_mana,damage:R.magic(c),weapon_profile:R.items.weapon(c)||null,
+  const propria=R.combat5e.on?{level:n.level,stats:{...n.stats},max_hp:n.max_hp,hp:n.max_hp,damage:n.damage}:{level:c.level,stats:copy(c.stats),max_hp:c.max_hp,hp:c.max_hp,damage:R.magic(c)};
+  // A cópia luta na força da sala: o nível antigo da ficha não a deixa fraca nem invencível. Técnicas, item e voz continuam dela.
+  return {...n,...propria,name:c.name+' — Receptáculo de '+n.name,element:c.element,max_mana:R.combat5e.on?Math.max(c.max_mana,n.max_mana):c.max_mana,mana:R.combat5e.on?Math.max(c.max_mana,n.max_mana):c.max_mana,weapon_profile:R.items.weapon(c)||null,
    equipment:copy(c.equipment||{}),inventory:copy(c.inventory||{}),technique_names:copy(c.technique_names||{}),specialization:c.specialization,magic_version:c.magic_version,magic_choices:copy(c.magic_choices||{}),magic_variant:c.magic_variant,grimoire:copy(c.grimoire||{}),level_damage:c.level_damage,spell_bonus:c.spell_bonus,career:{stage:c.career?.stage??9},
    vessel_id:record.id,vessel_voice:personality,character_techniques:copy(R.specializations.known(c,e))};
  }
@@ -69,7 +71,8 @@ function createDemonicDungeons(R,D,clock,random){
  }
  function populate(s,e,difficulty){
   const previous=Object.values(s.demonic_vessels||{});
-  const base=copy(e.dungeon_waves[0].enemies[0]);
+  // Na regra 5e, a cópia parte do acompanhante da sala final; antes, partia da primeira sala.
+  const base=copy(R.combat5e.on?e.dungeon_waves[2].enemies.at(-1):e.dungeon_waves[0].enemies[0]);
   const recent=new Set(Object.values(s.dungeons?.runs||{}).filter(r=>r.id!==e.dungeon_run).sort((a,b)=>(a.started_at||0)-(b.started_at||0)).slice(-2).flatMap(r=>(r.waves_at_start||[]).flatMap(w=>w.enemies.map(n=>n.devil_id).filter(Boolean))));
   const selected=[];
   for(const [index,wave] of e.dungeon_waves.entries()){

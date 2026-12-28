@@ -43,7 +43,7 @@ function createAwakenings(R,D,clock=()=>new Date(),random=Math.random){
  }
  function startBattle(s,u,g,level,stage,cfg){
   const c=R.vigorHp(s.chars[u]),m=stage.mission,day=R.day(),on=k=>cfg[k]==='true';
-  const ctx={enabled:true,source:'quest',devil_contracts:on('DEVIL_CONTRACTS_ENABLED'),grimoire_bonuses:on('GRIMOIRE_BONUSES_ENABLED'),critical_hits:on('CRITICAL_HITS_ENABLED')};
+  const ctx={enabled:true,source:'quest',awakening:true,devil_contracts:on('DEVIL_CONTRACTS_ENABLED'),grimoire_bonuses:on('GRIMOIRE_BONUSES_ENABLED'),critical_hits:on('CRITICAL_HITS_ENABLED')};
   if(c.hp<=c.max_hp*.35||c.mana<=0)fail('Recupere-se antes do despertar: HP acima de 35% e mana positiva.');
   const losses=(stage.history||[]).filter(h=>h.source==='personal_mission_result'&&h.result==='failed'&&h.battle).length,recent=[],phases=Array.from({length:phaseCount(level)},(_,i)=>foes(c,level,i+1,m,ctx,recent,losses));
   const q={id:m.id,title:m.title,objective:m.premise,min_level:level,min_rank:0,min_party:1,difficulty:'normal',fame:0,merits:0,stars:0,mission_xp:0,repeatable:false,personal_awakening:{owner:u,level,mission_id:m.id}};

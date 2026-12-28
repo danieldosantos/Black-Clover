@@ -1,5 +1,7 @@
 # Afinidades de objetos e expressão — AF051 a AF065
 
+> **Regra anterior.** Vale só para lutas iniciadas antes de 27/12/2026. As atuais estão em [Afinidades: passiva e ativa](afinidades.md).
+
 Os 15 atributos possuem 60 manifestações nos níveis 1, 30, 60 e 90. Use `/afinidade` para consultar, `/menu` para escolher com confirmação ou `/afinidade usar NÍVEL ALVO`. Uma ativação por expedição inteira; as salas de masmorra não renovam o uso. Ativações custam 50/100/175/300 mana e uma ação principal, duram 2/2/3/3 rodadas; NV90 mantém 50 mana por turno seguinte e concentração sujeita a interrupção. Controles custam 25 mana, ou 50 em NV90, e uma ação; movimentos por controle usam também o movimento normal. Sempre mantenha 1 mana.
 
 Plantas Venenosas usa plantas frágeis e doses de contato; Correntes prende e interrompe uma preparação específica; Espadas compartilha lâminas entre ataque e interceptação; Corte desgasta barreiras e escudos. Fios usa marionetes preparadas; Espelhos conecta rotas curtas; Pintura atribui função às construções; Comida entrega porções individuais finitas. Som aplica vibração e surdez; Canção depende de ouvintes e de uma fonte audível; Bússola registra rotas observadas; Chaves testa aberturas compatíveis; Dados altera apenas margens de ataque; Dança Butoh exige movimento ritual; Cunhas de Gelo fixa alvos a estruturas rompíveis.

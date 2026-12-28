@@ -1,5 +1,7 @@
 # Afinidades especiais — AF066 a AF088
 
+> **Regra anterior.** Vale só para lutas iniciadas antes de 27/12/2026. As atuais estão em [Afinidades: passiva e ativa](afinidades.md).
+
 Os 23 atributos têm 92 manifestações nos níveis 1, 30, 60 e 90. `/afinidade` consulta; `/menu` oferece escolhas com confirmação; `/afinidade usar NÍVEL ALVO` ativa. Uma manifestação por expedição inteira, sem renovação entre salas. Custos: 50/100/175/300 mana, uma ação principal e duração de 2/2/3/3 rodadas. NV90 exige manutenção de 50 por turno seguinte e concentração sujeita a interrupção. Controles custam 25 mana, ou 50 em NV90, e uma ação; movimentação também usa o movimento normal. Mantenha ao menos 1 mana.
 
 Funções aprimoradas continuam disponíveis nas evoluções, sem somar os recursos dos quatro estágios. Tempo atua em orçamento e recargas, sem apagar turnos ou mortes. Gravidade altera vetores e terreno, sem dano ilimitado. Trevas absorve uma parcela finita de magia compatível, enquanto Sombras utiliza construções e rotas. Luz e Estrelas usam trajetórias reais. Espacial conecta pontos preparados do mesmo campo, sem transferir pessoas entre canais ou completar objetivos por teleporte.

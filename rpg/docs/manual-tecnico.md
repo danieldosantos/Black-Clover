@@ -240,7 +240,7 @@ Primeiro configure banco e autenticação; depois conecte a instância e confira
 
 `NARRATIVE_ENABLED` controla recursos narrativos estruturados; não substitui as chaves dos provedores. `DUNGEON_ENABLED`, `DUNGEON_EXPLORATION_ENABLED`, `MEDICAL_ENABLED`, `PAYROLL_ENABLED`, `WEEKLY_ANNOUNCEMENTS_ENABLED`, `ARENA_ENABLED` e `MODERATION_ENABLED` controlam áreas distintas. Agendas usam o fuso de São Paulo.
 
-`COMBAT_5E_ENABLED` escolhe as regras de combate; veja Regras de combate e reversão, no capítulo 13.
+`COMBAT_5E_ENABLED` escolhe as regras de combate e `AFFINITY_KIT_ENABLED` escolhe as de afinidade; veja Regras de combate e reversão, no capítulo 13.
 
 O relógio de masmorras usa `DUNGEON_HOURS`, normalmente `10,14,16,20`. A moderação depende também do grupo de punições e das permissões da instância para apagar mensagens. Não habilite avisos em destinos genéricos só porque o nome parece próximo do canal correto.
 
@@ -497,6 +497,12 @@ O combate no estilo D&D 5e fica em `src/combat-5e.js`: trajes, resistências, HP
 Na troca, cada ficha recebe 10% do HP de nível por ponto de Vigor, com a mesma porcentagem de HP. O valor somado fica em `vigor_hp`; `max_hp` já o inclui. Mudanças de nível, atributo ou joia são recalculadas no comando seguinte, fora de luta. A escolha de `/traje` fica em `traje`; sem ela, vale o traje de maior soma.
 
 Para voltar às regras anteriores, mude a variável para `false` e publique a aba. O HP de Vigor é retirado por inteiro no próximo comando ou tarefa automática sem luta aberta. Prefira essa forma a restaurar um backup de flows, que não reverte as fichas.
+
+A dificuldade de quests, aventuras, masmorras e expedições fica na tabela `DESAFIO` de `src/combat-5e.js`: um multiplicador de HP e dano por atividade, nível e tamanho do grupo. `ESTILO` ajusta lutas individuais pela especialização, `SALAS` define o peso de cada sala, com as duas primeiras mais fortes para grupos pequenos e `BARREIRA` limita a barreira contra criaturas. O encontro grava `desafio_version=1`; lutas já abertas mantêm os números com que começaram. Para recalibrar, use `experiments/desafio/calibrar.js`, que roda só com personagens sintéticos.
+
+As afinidades com passiva e ativa ficam em `src/affinity-kit.js`, com os dados de 97 atributos em `src/affinity-kit-catalog.js`; os outros sete têm regra própria no primeiro arquivo. `AFFINITY_KIT_ENABLED` liga essas regras somente com o valor `true`. Cada luta grava `affinity_kit=1` ao começar e termina na regra em que começou, então a troca não precisa esperar as lutas abertas. Nada muda nas fichas: para voltar às manifestações anteriores, mude a variável para `false` e publique a aba.
+
+Ao alterar valores ou textos, execute `node rpg/tools/build_affinity_docs.js` para refazer `rpg/docs/afinidades.md`, usado pelo Livro do Jogador, e depois gere os PDFs. As medições estão em `rpg/nodered/experiments/afinidades/README.md`.
 
 A visão SQL `character_combat_stats` ainda calcula defesas pela fórmula anterior. O jogo não a consulta; não a use em relatórios.
 

@@ -1,5 +1,7 @@
 # Afinidades restritas — AF091 a AF104
 
+> **Regra anterior.** Vale só para lutas iniciadas antes de 27/12/2026. As atuais estão em [Afinidades: passiva e ativa](afinidades.md).
+
 As 14 referências têm 56 manifestações nos níveis 1, 30, 60 e 90, com progressão condicional. Permanecem fora da escolha e do sorteio na criação. Nível 100, grimório de cinco folhas, contrato demoníaco, treinamento ou narrativa isolada não concedem acesso. O personagem precisa obter o atributo por uma regra especial da campanha e ter uma autorização administrativa registrada com regra e evidência. A autorização de progressão não troca a magia da ficha, não concede itens ou poderes e não substitui o evento de aquisição do atributo.
 
 O nível limita o estágio depois da autorização, nunca substitui o desbloqueio. Cada registro tem teto NV1, NV30, NV60 ou NV90. Subir de nível não aumenta o teto: a nova evolução exige ampliação administrativa explícita com regra e evidência, sem superar o nível atual. `/magia Nome` mostra a referência; `/afinidade` informa requisitos e disponibilidade pessoal; `/menu` oferece somente usos autorizados. Autorizações são específicas para cada personagem e atributo. Revogação encerra manifestações restritas sustentadas, sem reembolso. Decisões da campanha são atestadas pelo administrador; a interpretação de texto livre não autoriza poderes automaticamente.

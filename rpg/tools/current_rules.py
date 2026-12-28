@@ -29,10 +29,14 @@ PHRASES=[
 def current_rules(text):
  for a,b in PHRASES:text=text.replace(a,b)
  return re.sub(r'ignora (\d+)% da redução de Vigor',lambda x:f'+{int(int(x[1])/4+.5)}% de dano perfurante',text)
+# Páginas das manifestações anteriores às regras de docs/afinidades.md.
+ANTERIORES=['familias-magicas','familias-magicas-catalogo','propriedades-magicas-v2',*('afinidades-'+x for x in 'individuais naturais materiais corpo-criaturas objetos-expressao especiais adicionais restritas'.split())]
+AVISO='> **Regra anterior.** Vale só para lutas iniciadas antes de 27/12/2026. As atuais estão em [Afinidades: passiva e ativa](afinidades.md).'
 # Registros datados e propostas guardam o que valia na época.
 HISTORY=re.compile(r'^(valida|proposta|correcao|revisao|adaptacao|virada|separacao|recuperacao|protecao-|combate-5e)')
 if __name__=='__main__':
  for p in sorted([*DOCS.glob('*.md'),DOCS/'tecnicas-taticas-v2.csv']):
   if HISTORY.match(p.name):continue
   old=p.read_bytes().decode();new=current_rules(old)
+  if p.stem in ANTERIORES and AVISO not in new:new=re.sub(r'(?m)^(# .*)$',lambda x:x[1]+'\n\n'+AVISO,new,count=1)
   if new!=old:p.write_bytes(new.encode());print('Atualizado:',p.name)

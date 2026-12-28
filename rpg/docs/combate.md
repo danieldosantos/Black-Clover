@@ -43,7 +43,7 @@ Cada jogador dispõe de **uma reação, renovada no início do próprio turno**,
 | Resposta | Custo | Efeito |
 |---|---|---|
 | `/reagir esquiva` | 1 reação | Rola outro d20 para o ataque e usa o pior resultado; evita dano se ele errar a defesa |
-| `/reagir barreira` | 1 reação e 100 mana | Absorve 100 + 100 × P de dano |
+| `/reagir barreira` | 1 reação e 100 mana | Absorve 100 + 100 × P de dano. Contra criaturas em quests, masmorras e aventuras, segura no máximo 60% do golpe. |
 | `/reagir aceitar` | Nenhum recurso de reação | Recebe o ataque; a defesa principal continua valendo |
 
 Defesa por velocidade: contra ataque acelerado, o atributo da reação precisa ser igual ou superior ao atributo de velocidade anunciado. Sem Av no ataque, a reação admite até um nível inferior. Uma reação impossível é recusada sem gasto; o jogador pode tentar outra opção ou aceitar. Se faltar velocidade, mana para a única opção ou a reação já tiver sido usada, o mestre aplica o dano automaticamente.

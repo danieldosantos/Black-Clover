@@ -1,5 +1,7 @@
 # Afinidades dos materiais — AF024 a AF038
 
+> **Regra anterior.** Vale só para lutas iniciadas antes de 27/12/2026. As atuais estão em [Afinidades: passiva e ativa](afinidades.md).
+
 Os 15 materiais possuem 60 manifestações, desbloqueadas em NV1, NV30, NV60 e NV90. Escolha uma por encontro/expedição inteira; não acumula os quatro estágios nem restaura o uso ao mudar de sala. Use `/afinidade`, `/afinidade usar NÍVEL ALVO` ou `/menu`. Os 23 atributos naturais continuam com suas 92 manifestações; os 12 atributos do corpo e criaturas também têm 48 manifestações; os 15 atributos de objetos e expressão também têm evoluções; os 23 especiais também têm evoluções; as 14 referências restritas preservam suas afinidades anteriores. As 14 referências especiais continuam bloqueadas.
 
 Custos de ativação: 50/100/175/300 mana. Todas as ativações usam ação principal. Prazos: 2/2/3/3 rodadas. NV90 cobra 50 mana em cada turno seguinte e segue a regra de concentração dos domínios naturais. Controles usam ação principal e 25 mana, ou 50 em NV90; gastos extras e reservas são informados em cada regra. Movimento por controle também usa o movimento normal; não existe ação extra de construto ou arma autônoma.

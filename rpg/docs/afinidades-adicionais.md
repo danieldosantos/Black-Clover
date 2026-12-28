@@ -1,5 +1,7 @@
 # Afinidades adicionais — AF089 e AF090
 
+> **Regra anterior.** Vale só para lutas iniciadas antes de 27/12/2026. As atuais estão em [Afinidades: passiva e ativa](afinidades.md).
+
 Papel e Catalisador têm oito manifestações, nos níveis 1, 30, 60 e 90. Use `/afinidade` para consultar, `/menu` para escolher com confirmação ou `/afinidade usar NÍVEL ALVO`. Uma ativação por expedição inteira, compartilhada pelas salas. Custos: 50/100/175/300 mana e uma ação; duração: 2/2/3/3 rodadas. NV90 cobra manutenção de 50 por turno seguinte e pode perder concentração. Controles usam uma ação e 25 mana, ou 50 em NV90; mantenha sempre 1 mana.
 
 Papel representa centenas de folhas por conjuntos controláveis de HP finitos; os estágios avançados já começam com figuras preparadas. Dobrar e guiar não renovam HP ou prazo. Aves e folhas atacam por ordem do jogador; escudos consomem seus próprios HP ao interceptar dano físico; pontes reduzem somente custos adicionais de terreno. Laços exigem resistência e podem ser rompidos para libertar o alvo. Paredes de papel mantêm os HP restantes do conjunto e podem ser desdobradas novamente. Não existem turnos autônomos, munição infinita, papel vendável ou recursos de profissão gerados pela afinidade.

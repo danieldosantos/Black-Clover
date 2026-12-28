@@ -191,7 +191,7 @@ class Cover(Flowable):
 NOTES={
  'Comece por aqui':('Como consultar','Os comandos acompanham as regras. Use o sumário clicável e os marcadores do PDF para voltar ao assunto durante a sessão.'),
  'Criação do personagem':('Escolhas que importam','Você começa distribuindo três pontos entre atributos diferentes. Uma descrição criativa dá identidade ao personagem; os bônus vêm da ficha e das regras.'),
- 'Grimório e especializações':('Três camadas da magia','Atributo mágico, afinidade e técnica são registros diferentes. Consulte sua ficha antes de escolher a ação.'),
+ 'Grimório e especializações':('Três camadas da magia','O atributo mágico traz uma passiva e uma ativa. As técnicas vêm da especialização. Consulte sua ficha antes de escolher a ação.'),
  'Combate e economia de ações':('Uma ação, uma decisão','O ataque consome a ação principal. Movimento e reação têm suas próprias regras. Uma descrição de vários golpes não concede ataques adicionais.'),
  'Aventuras e masmorras':('Jogue em equipe','Confirme sua presença no canal indicado, acompanhe a fase da missão e aguarde sua vez antes de executar uma ação.'),
  'Catálogo de itens mágicos':('Prepare seu equipamento','Compre no Mercado e equipe em Fichas antes do encontro. Possuir um item no inventário não significa que ele está equipado.'),

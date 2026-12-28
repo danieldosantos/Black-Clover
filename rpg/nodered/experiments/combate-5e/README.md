@@ -6,6 +6,7 @@
 - A regra só troca quando não há luta aberta em nenhum canal. O estado registra `combat_5e=1`; o HP de Vigor fica em `vigor_hp` e sai por inteiro se a chave for desligada.
 - Para voltar: mude a variável para `false` e publique a aba. As fichas revertem no próximo comando ou tarefa automática, depois que as lutas abertas terminarem.
 - Depois do protótipo: alívio para lutas solo e rituais (`SOLO`, `RITUAL`) e dano perfurante. As tabelas abaixo são anteriores a esses ajustes.
+- Dificuldade de quests, aventuras, masmorras e expedições: refeita em `../desafio/calibrar.js`. Os multiplicadores de portal, expedição e lutas solo deste relatório foram substituídos pela tabela `DESAFIO`.
 - A visão SQL `character_combat_stats` ainda usa a fórmula antiga de defesa; nenhum módulo do jogo a consulta.
 - `montar.js` copia o motor para uma pasta temporária com a chave ligada, para testes e simulação.
 

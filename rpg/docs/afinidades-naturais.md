@@ -1,5 +1,7 @@
 # Manifestações dos 23 atributos naturais
 
+> **Regra anterior.** Vale só para lutas iniciadas antes de 27/12/2026. As atuais estão em [Afinidades: passiva e ativa](afinidades.md).
+
 
 
 

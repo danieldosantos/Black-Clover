@@ -1,5 +1,7 @@
 # Afinidades do corpo e das criaturas — AF039 a AF050
 
+> **Regra anterior.** Vale só para lutas iniciadas antes de 27/12/2026. As atuais estão em [Afinidades: passiva e ativa](afinidades.md).
+
 Os 12 atributos têm 48 manifestações, nos níveis 1, 30, 60 e 90. Use `/afinidade` para consultar sua ficha, `/menu` para escolher ou `/afinidade usar NÍVEL ALVO`. Só uma manifestação por expedição inteira, sem renovar ao mudar de sala. Ações de controle usam `/afinidade controlar OPÇÃO ALVO`; o menu mostra as opções aplicáveis. Ativações custam 50/100/175/300 mana e uma ação; duram 2/2/3/3 rodadas. Controles custam 25 mana, ou 50 em NV90, e uma ação. Mantenha ao menos 1 mana. NV90 exige manutenção de 50 nos turnos seguintes e pode ser interrompido por dano significativo ou incapacidade.
 
 Reservas, cargas e capturas são finitas e compartilhadas entre os pontos. Trocar configuração não renova recursos ou prazo. As funções básicas declaradas continuam nas evoluções que as aprimoram; a evolução escolhida usa somente suas próprias cargas e reserva, sem somar os quatro estágios. Golpes aprimorados consomem carga na tentativa, mesmo ao errar. Não há ataques, ações ou equipamentos permanentes gratuitos.

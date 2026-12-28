@@ -14,20 +14,22 @@ function createDungeons(R,D,clock=()=>new Date(),random=Math.random){
  // Três ondas congeladas na formação; cada sala reutiliza o mesmo estado dos jogadores.
  function prepareWaves(e,chars,context){
   const base=clone(e.enemies),recent=[...(context?.recent_enemy_ids||[])];let id=0,previous=e.plan?.bestiary?.biome;
-  const waves=[.75,1,1.25].map((scale,index)=>{
+  // Na regra 5e, as duas primeiras salas também desgastam; o chefe segue como o ponto mais difícil.
+  const forma=R.combat5e.on?R.combat5e.salas(chars):{hp:[.75,1,1.25],dano:[.8,.9,1]};
+  const waves=forma.hp.map((scale,index)=>{
    const fresh=index>0&&e.bestiary_version===1&&!e.demonic_dungeon;
    let enemies;
    if(fresh){
     const room=R.encounter(chars,e.difficulty,null,2,undefined,e.medical_version===1?1:0,{...context,recent_enemy_ids:recent,extra_enemy:index===2&&(!R.combat5e.on||chars.length>1)});
     enemies=room.enemies;previous=room.plan?.bestiary?.biome;
     if(e.dungeon_tier===3&&!R.combat5e.on)for(const n of enemies){n.hp=n.max_hp=Math.ceil(n.hp*1.4);n.damage=Math.ceil(n.damage*1.2);}
-   }else{enemies=clone(base);if(index===2)enemies.push(clone(base[0]));}
+   }else{enemies=clone(base);if(index===2)enemies.push({...clone(base[0]),...(R.combat5e.on?{companion:true}:{})});}
    for(const [i,n]of enemies.entries()){
     if(n.bestiary_id)recent.push(n.bestiary_id);
     n.id=++id;delete n.boss;delete n.boss_phase;delete n.boss_anchor;
-    const portal=R.combat5e.on&&R.combat5e.MASMORRA.portal[e.dungeon_tier]||{hp:1,dano:1};n.damage=Math.ceil(n.damage*portal.dano);
-    n.hp=n.max_hp=Math.max(1,Math.ceil(n.max_hp*portal.hp*scale*(index===2&&!fresh?base.length/enemies.length:1)));
-    n.damage=Math.max(1,Math.ceil(n.damage*(index===0?.8:index===1?.9:fresh?1:base.length/enemies.length)));
+    const k=R.combat5e.on?R.combat5e.desafio(e.demonic_dungeon?'demoniaca_'+e.demonic_dungeon.difficulty:'portal_'+e.dungeon_tier,chars):1,divide=index===2&&!fresh&&!R.combat5e.on?base.length/enemies.length:1,peso=n.companion?.5:1;delete n.companion;n.damage=Math.ceil(n.damage*k*peso);
+    n.hp=n.max_hp=Math.max(1,Math.ceil(n.max_hp*k*peso*scale*divide));
+    n.damage=Math.max(1,Math.ceil(n.damage*forma.dano[index]*divide));
     n.name=`${n.name.replace(/ \d+$/,'')} — sala ${index+1}`;
     if(index===2&&i===0){n.boss=true;n.name='Boss do núcleo — '+n.name;n.hp=n.max_hp=Math.ceil(n.hp*1.5);n.damage=Math.ceil(n.damage*1.15);}
    }

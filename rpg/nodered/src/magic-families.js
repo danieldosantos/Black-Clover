@@ -38,10 +38,10 @@ function createMagicFamilies(R,D,clock=()=>new Date()){
   lookup:(c,version=2)=>version===1?legacy.lookup(c):individual.lookup(c),
   snapshot:(chars,version=2)=>version===1?legacy.snapshot(chars):individual.snapshot(chars),
   info:c=>R.nature.find(c.element)?R.nature.info(c):individual.info(c),
-  command:(s,u,g,text,cfg)=>{const e=individual.selected(s,g,cfg);if(R.nature.enabled(e)&&(R.nature.entry(s.chars[u],e)||/^\/afinidade\s+(areas|romper|encerrar|controlar)(?:\s|$)/i.test(text))||!e&&R.nature.find(s.chars[u]?.element))return R.nature.command(s,u,g,text,cfg);return e?.magic_family_version===1?legacy.command(s,u,g,text,cfg):individual.command(s,u,g,text,cfg);},
+  command:(s,u,g,text,cfg)=>{const kit=R.affinityKit?.command(s,u,g,text,cfg);if(kit!=null)return kit;const e=individual.selected(s,g,cfg);if(R.nature.enabled(e)&&(R.nature.entry(s.chars[u],e)||/^\/afinidade\s+(areas|romper|encerrar|controlar)(?:\s|$)/i.test(text))||!e&&R.nature.find(s.chars[u]?.element))return R.nature.command(s,u,g,text,cfg);return e?.magic_family_version===1?legacy.command(s,u,g,text,cfg):individual.command(s,u,g,text,cfg);},
   modifiers:(e,...args)=>e.magic_family_version===2?individual.modifiers(e,...args):legacy.modifiers(e,...args),
   reconcile:individual.reconcile,
-  stateText:(e,u)=>e.magic_family_version===2?individual.stateText(e,u):legacy.stateText(e,u),
+  stateText:(e,u,c)=>R.affinityKit.dono(e,'p:'+u,c)?R.affinityKit.estado(e,u):e.magic_family_version===2?individual.stateText(e,u):legacy.stateText(e,u),
   example:(e,c,u)=>{if(R.nature.enabled(e)&&R.nature.entry(c,e)){const a=R.nature.entry(c,e).stages[0],from=e.positions['p:'+u];return '/afinidade usar 1 '+(a.target==='self'?'eu':a.target==='enemy'?'1':Math.min(30,from+(c.element==='Terra'?1:2)));}return e.magic_family_version===2?individual.example(e,c,u):legacy.example(e,c,u);},
   extra:roll=>(roll?.affinity_raw||0)+(roll?.unique_raw||0)+(roll?.nature_raw||0),individual
  };

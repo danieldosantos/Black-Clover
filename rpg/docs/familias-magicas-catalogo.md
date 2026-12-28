@@ -1,5 +1,7 @@
 # Afinidades individuais dos 104 atributos
 
+> **Regra anterior.** Vale só para lutas iniciadas antes de 27/12/2026. As atuais estão em [Afinidades: passiva e ativa](afinidades.md).
+
 As 14 referências AF091–AF104 têm 56 manifestações condicionais. A criação e o sorteio continuam bloqueados; o uso exige atributo adquirido e autorização administrativa por regra e evidência da campanha. Nível, folhas e pacto não substituem essa decisão.
 
 Nos novos encontros, cada atributo usa sua própria afinidade voluntária. Para os 23 atributos naturais, escolha uma das quatro manifestações desbloqueadas em NV1/30/60/90. Os dez perfis antigos permanecem apenas para compatibilidade de combates já iniciados. Personagens jogadores não recebem segunda propriedade automática ao acertar nos novos encontros. Criaturas mantêm seus traços registrados no encontro; lacres também podem bloquear sua próxima propriedade automática, sem cancelar técnicas.

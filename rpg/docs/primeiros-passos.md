@@ -4,7 +4,7 @@
 
 Use o mesmo WhatsApp em todos os grupos: ele identifica o dono da ficha. Envie **um comando por mensagem**. Exemplos com nomes e IDs devem ser adaptados ao seu personagem.
 
-O manual completo está organizado por assunto e possui catálogos dos 104 atributos, 91 técnicas, 43 itens, 39 criaturas e 87 NPCs. Durante o jogo, /magia Nome consulta o efeito automático; /afinidade consulta a ativação voluntária; /tecnica ID consulta um movimento aprendido.
+O manual completo está organizado por assunto e possui catálogos dos 104 atributos, 91 técnicas, 43 itens, 39 criaturas e 87 NPCs. Durante o jogo, /afinidade mostra a sua passiva e a sua ativa; /magia Nome mostra as de outro atributo; /tecnica ID consulta um movimento aprendido.
 
 Ficar com mana zero não causa inconsciência ou retirada automática. Durante o combate, você pode continuar com ataques físicos, defesa e movimento, ou usar poção de mana quando o modo permitir. Magias continuam exigindo seu custo.
 
@@ -136,7 +136,7 @@ Consulte `/despertar` em Fichas e Esquadrões. Nos níveis 30, 60 e 90, os agent
 
 ## Afinidade do atributo
 
-`/afinidade` mostra a regra tática da sua magia. Em combate novo, `/afinidade usar ALVO` consome uma ação e só pode ser ativado uma vez no encontro. Variantes herdam o atributo-base; o grimório mantém suas três técnicas iniciais. [Guia e catálogo](familias-magicas.md).
+Cada atributo tem uma passiva, sempre ligada, e uma ativa. `/afinidade` explica as suas. Em combate, `/afinidade usar 1` usa a ativa no inimigo 1: custa mana e a ação principal, e volta depois de 4 rodadas. Variantes herdam o atributo-base; o grimório mantém suas três técnicas iniciais. [Guia e catálogo](afinidades.md).
 
 ## Combinar magia com um aliado
 

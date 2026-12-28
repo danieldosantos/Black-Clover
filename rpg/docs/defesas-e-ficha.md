@@ -71,7 +71,7 @@ Uma tentativa válida consome a ação, a mana da magia e o Av do ataque acelera
 O mestre publica a conta do ataque. Se um inimigo errar, não causa dano e não abre uma reação. Se acertar e o jogador tiver recursos para reagir, o ataque fica pendente antes de perder HP:
 
 - `/reagir esquiva`: gasta a reação disponível; rola outro d20 para o mesmo ataque e usa o **menor** dos dois. Só evita dano se o novo resultado errar a defesa. Não é uma esquiva garantida.
-- `/reagir barreira`: gasta 100 mana e a reação; absorve 100 +100/P após um acerto.
+- `/reagir barreira`: gasta 100 mana e a reação; absorve 100 +100/P após um acerto. Contra criaturas em quests, masmorras e aventuras, segura no máximo 60% do golpe.
 - `/reagir aceitar`: recebe o golpe, aplicando eventual defesa principal.
 
 Os requisitos de velocidade e o limite de uma reação, renovada no início do próprio turno continuam valendo. A ação defender reduz pela metade o dano restante. Mana zero não incapacita: o personagem consciente mantém combate físico, defesa, movimento e itens permitidos. Barreiras e magias exigem o custo indicado.

@@ -380,7 +380,7 @@ Inimigos dos novos combates clínicos usam intenção letal por padrão. Para pe
 ## Reação antes do dano
 Você dispõe de uma reação, renovada no início do próprio turno, compartilhada entre esquiva e barreira. Quando um inimigo acerta e há recursos para reagir, o mestre pausa antes de descontar HP. Apenas o alvo responde.
 
-'''+table(['Resposta','Custo','Resultado'],[('esquiva','1 reação','Outro d20; vale o menor para o ataque.'),('barreira','1 reação + 100 mana','Absorve 100 + 100 × P.'),('aceitar','Sem reação','Recebe com as reduções aplicáveis.')])+r'''
+'''+table(['Resposta','Custo','Resultado'],[('esquiva','1 reação','Outro d20; vale o menor para o ataque.'),('barreira','1 reação + 100 mana','Absorve 100 + 100 × P. Contra criaturas em quests, masmorras e aventuras, segura no máximo 60% do golpe.'),('aceitar','Sem reação','Recebe com as reduções aplicáveis.')])+r'''
 
 Use `/reagir esquiva` (também aceita `/reagir esquivar`), `/reagir barreira` ou `/reagir aceitar`. Esquivar só evita dano se o novo resultado errar a defesa. Aceitar não gasta a reação. Se já a usou, isso não cria outra.
 
@@ -770,7 +770,7 @@ Uma ação principal, um movimento de até 6 + 2D m, antes ou depois da ação. 
 Físico: d20 + F + treinamento contra a defesa física do traje. Mágico: d20 + P + treinamento contra a defesa mágica do traje. Equipamentos válidos somam seus bônus. Casados juntos e ativos no encontro somam +2 ao ataque, sem aumentar dano ou defesa. Igualar acerta; natural 1 erra; natural 20 acerta.
 
 ## Para reagir
-`/reagir esquiva`: uma reação, pior de dois d20 no ataque. `/reagir barreira`: uma reação e 100 mana, absorve 100 + 100P. `/reagir aceitar`: recebe com reduções. Uma reação renovada no início do próprio turno e requisitos de velocidade.
+`/reagir esquiva`: uma reação, pior de dois d20 no ataque. `/reagir barreira`: uma reação e 100 mana, absorve 100 + 100P, até 60% do golpe de criaturas em quests, masmorras e aventuras. `/reagir aceitar`: recebe com reduções. Uma reação renovada no início do próprio turno e requisitos de velocidade.
 
 ## Para preservar recursos
 Básico físico: metade do golpe, zero mana. Básico mágico: metade do projétil sem aprimoramentos, 25 mana. Comuns: físico zero, mágico 100. Usar uma poção ocupa a ação e o limite compartilhado do encontro.

@@ -18,7 +18,7 @@ Este manual descreve as adaptações executáveis da campanha pelo WhatsApp. A I
 | Área | Entrega do projeto |
 |---|---|
 | Personagem | Criação, grimório, cinco especializações, treino, níveis, patentes e cargos. |
-| Magias | 104 atributos: 90 jogáveis e 14 referências; 104 afinidades individuais voluntárias; condições pertencem às técnicas. |
+| Magias | 104 atributos: 90 jogáveis e 14 referências; cada um com uma passiva e uma ativa próprias. |
 | Técnicas | 91 técnicas especializadas; aparência e nome personalizados sem alterar seus custos. |
 | Combate | Iniciativa, ação principal, movimento, reações, condições e poções como ação bônus em Aventuras e Masmorras. |
 | Jornadas | Quests, exploração de masmorras, objetivos de missão, Arena e despertares pessoais. |
@@ -28,7 +28,7 @@ Este manual descreve as adaptações executáveis da campanha pelo WhatsApp. A I
 ## Três regras para evitar confusão
 1. Um turno é a vez de um participante; uma rodada percorre a iniciativa.
 2. Nível, patente, cargo, estágio e reconhecimento arcano são progressos diferentes.
-3. Atributo mágico dá identidade e parcelas próprias; técnicas declaram condições; afinidade é uma ativação separada, sem duplicação.
+3. O atributo mágico dá uma passiva, sempre ligada, e uma ativa, usada com /afinidade; as técnicas vêm da especialização.
 
 ## Guia rápido de criação
 Envie cada comando em uma mensagem no grupo indicado:
@@ -344,162 +344,49 @@ Encontros/inscrições já ativos preservam o repertório legado até terminar. 
 
 O elemento define o tema e os efeitos próprios do atributo. A especialização define o repertório de técnicas. Em fichas novas, Água, Plantas e Luz permitem técnicas de Recuperação de HP. Os demais elementos seguem as opções de Destruição, Proteção, Controle e Mobilidade. Fichas anteriores conservam seu repertório. Consulte /magia e /antimagia.
 
-# Capítulo 04 — Afinidades individuais
-
-Uma regra voluntária própria para cada atributo mágico.
-
-Os **perfis de família** são a camada tática comum que um personagem pode acionar gastando mana, independentemente do elemento. Eles representam gestos de controle ensinados no treinamento de Cavaleiro Mágico — não substituem a magia do elemento nem a especialização, e não são hereditários.
-
-Este documento descreve os dez perfis disponíveis no catálogo executável (`nodered/src/catalog.json → MAGIC_FAMILY_PROFILES`). As regras completas de ativação, custo e limites estão em [controle-de-mana.md](controle-de-mana.md) e no livro do jogador. Os valores abaixo são a referência rápida; em caso de divergência, vale o catálogo.
-
-> **Cânone × adaptação:** a existência de um repertório tático comum é uma **adaptação** da campanha para o motor d20. Na obra, o que define o poder é o elemento, a quantidade de mana, o grimório e a criatividade do usuário — não uma "família" de gestos padronizados.
-
-## Os dez perfis
-
-| Chave | Perfil | Custo | Alvo | Efeito resumido |
-|---|---|---:|---|---|
-| `pressao` | Pressão mágica | 75 | eu | +50 de dano bruto no próximo ataque mágico, antes das proteções; consumido mesmo se errar. |
-| `escudo` | Escudo material | 75 | eu ou aliado a até 6 m | Proteção de 100 contra o próximo golpe que acertar; não acumula com outra proteção. |
-| `ocultacao` | Ocultação limitada | 75 | eu | +2 de defesa contra o próximo ataque recebido; respeita o teto +2 com equipamentos e cobertura. |
-| `mobilidade` | Passo de mana | 50 | posição inteira | Deslocamento adicional de até 6 m (−30 a 30 m); não atravessa contenção. |
-| `precisao` | Foco mágico | 75 | eu | +2 na próxima jogada de ataque mágico; não garante acerto. |
-| `impacto` | Reforço de impacto | 75 | eu | +50 de dano bruto no próximo ataque físico, antes das proteções. |
-| `apoio` | Sintonia de apoio | 75 | eu ou aliado a até 6 m | +1 na próxima jogada de ataque físico ou mágico de um aliado; não acumula com outra fonte. |
-| `deslocamento` | Pressão de posição | 100 | inimigo a até 10 m | Teste mágico contra defesa mágica; se acertar, afasta o inimigo até 3 m. |
-| `dissipacao` | Ruptura de proteção | 100 | inimigo protegido a até 10 m | Teste mágico contra defesa mágica; remove uma proteção temporária (ward, defesa, escudo). |
-| `reserva` | Reequilíbrio de mana | 0 | eu | Recupera até 50 de mana, respeitando o máximo; não recupera HP nem reanima. |
-
-## Como se relacionam com elemento e especialização
-
-- **Elemento:** define o tema visual e narrativo da magia (fogo, água, luz, trevas, espacial etc.).
-- **Especialização:** define a função principal de combate (Destruição, Proteção, Controle, Mobilidade, Recuperação).
-- **Perfil de família:** é um gesto tático avulso, disponível a qualquer personagem treinado, com custo e limite próprios.
-
-Os perfis **não** transformam um mago de Fogo em curador nem concedem efeitos permanentes. Eles apenas oferecem ferramentas pontuais de combate, coerentes com o treinamento de um Cavaleiro Mágico.
-
-## Limites de uso
-
-- Cada ativação informa custo, alvo, gatilho e consequência próprios.
-- Uma ativação por personagem por encontro; masmorras compartilham o mesmo uso entre as três salas.
-- Mantém pelo menos 1 de mana.
-- Tentativas hostis resistidas consomem custo e uso.
-- Falta de requisito ou ausência de qualquer efeito aplicável preserva os recursos.
-- Um lacre de afinidade consome a próxima ativação inteira e expira ao fazê-lo.
-
-## Documentos relacionados
-
-- [controle-de-mana.md](controle-de-mana.md) — Pele de Mana, Zona de Mana e economia de recursos.
-- [afinidades-individuais.md](afinidades-individuais.md) — afinidades por atributo mágico.
-- [afinidades-naturais.md](afinidades-naturais.md), [afinidades-materiais.md](afinidades-materiais.md) — manifestações por categoria.
-- [carreira.md](carreira.md) — treinamento e patentes que liberam o repertório.
-
-Guia de referência: [Perfis de família mágica](familias-magicas.md).
-
-Cada natureza libera quatro manifestações em NV1, NV30, NV60 e NV90. O nível libera uma nova escolha, sem ativar as quatro ao mesmo tempo. Uma ativação por personagem por encontro/expedição; as três salas da masmorra compartilham o uso. A passagem de sala encerra áreas anteriores, mantendo o uso consumido. Os 15 materiais e os 12 atributos do corpo e criaturas também têm evoluções; os 15 atributos de objetos e expressão também têm evoluções; os 23 especiais também têm evoluções; as 14 referências restritas conservam suas afinidades individuais.
-
-Use `/afinidade` para consultar os quatro estágios e requisitos. `/afinidade usar NÍVEL ALVO` escolhe a manifestação. Sem nível, a forma curta ativa NV1. Alvo é posição inteira, inimigo numérico ou `eu`, conforme a manifestação. `/menu` oferece evolução, alvos, controles e respostas válidas.
-
-Toda área possui centro, raio e prazo em rodadas. O combate continua usando o mapa linear de -30 a 30 m: corredores e redes são trechos conectados nessa linha, sem altura ou espaço tridimensional inventado. Muralhas bloqueiam passagem e trajetória; estruturas mostram HP e podem ser rompidas com `/afinidade romper N1`, a até 2 m, usando uma ação física. Criaturas também gastam a ação para romper muralhas que bloqueiam seu caminho. As proteções sustentadas por uma estrutura desaparecem quando ela é destruída. Destruir estruturas não concede XP, itens ou recompensas.
-
-NV1/30/60 duram 2/2/3 rodadas. NV90 dura até 3 rodadas e cobra 50 mana no início de cada turno seguinte do autor. Sem mana suficiente para pagar e manter 1, a manifestação termina. Incapacitação do autor encerra a conjuração. Ao perder pelo menos 10% do HP máximo efetivo em um impacto, um domínio NV90 exige resistência de Vigor: dificuldade 10 + um por 100 de dano, máximo 18. Falhar encerra o domínio. Reorganizar não renova a duração. `/afinidade encerrar` permite terminar voluntariamente, sem reembolso.
-
-Controles exigem ação principal e 25 mana (NV1/30/60) ou 50 (NV90). Travessias também usam o movimento normal, limitado pelo orçamento. Canalizar transfere mana já existente, além de pagar o controle. Não há turnos autônomos de plantas, estruturas ou colossos. Reduções naturais do mesmo tipo usam a maior; cobertura mantém teto total +2 e penalidades naturais de acerto não somam além de -2.
-
-As condições expressamente declaradas pelas manifestações usam o registro canônico das técnicas: Queimando, Sangrando, Caído, Agarrado, Contido e Congelado têm fontes e duração registradas. Não há uma segunda condição com nome diferente. Penalidades da mesma condição não somam; dano gradual da mesma condição usa a parcela mais forte. Exposições de uma rede compartilham um recibo por alvo e turno, impedindo repetição por atravessar bordas várias vezes. Resistências usam d20 + atributo + treinamento (se for da especialização) contra 8 + Poder + treinamento do autor; natural 20 resiste e 1 falha, respeitando imunidades existentes.
-
-Terreno físico altera o orçamento real: paredes impedem passagem, lama e neve encarecem o percurso, pontes e correntes preparadas podem reduzir seu custo. Deslocamentos forçados respeitam limites, âncoras e estruturas; não geram oportunidade. Visibilidade não muda coordenadas reais: fumaça opaca bloqueia técnicas que exigem visão, mas sentidos alternativos podem localizar alvos. Áreas hostis reconhecem os aliados do autor; os custos físicos do terreno continuam relevantes para todos, salvo regra explícita.
-
-As áreas e os custos são calculados pelo motor. A narração não pode aumentar alcance, duração, dano, quantidade de alvos ou criar sufocamento. Esta é uma adaptação tática das descrições fornecidas. Combates anteriores mantêm suas versões e catálogos; as manifestações valem para encontros novos.
-
-Os 15 materiais possuem 60 manifestações, desbloqueadas em NV1, NV30, NV60 e NV90. Escolha uma por encontro/expedição inteira; não acumula os quatro estágios nem restaura o uso ao mudar de sala. Use `/afinidade`, `/afinidade usar NÍVEL ALVO` ou `/menu`. Os 23 atributos naturais continuam com suas 92 manifestações; os 12 atributos do corpo e criaturas também têm 48 manifestações; os 15 atributos de objetos e expressão também têm evoluções; os 23 especiais também têm evoluções; as 14 referências restritas preservam suas afinidades anteriores. As 14 referências especiais continuam bloqueadas.
-
-Custos de ativação: 50/100/175/300 mana. Todas as ativações usam ação principal. Prazos: 2/2/3/3 rodadas. NV90 cobra 50 mana em cada turno seguinte e segue a regra de concentração dos domínios naturais. Controles usam ação principal e 25 mana, ou 50 em NV90; gastos extras e reservas são informados em cada regra. Movimento por controle também usa o movimento normal; não existe ação extra de construto ou arma autônoma.
-
-As reservas pertencem à manifestação e são compartilhadas entre os seus pontos; não se duplicam por criar conexões. Só a maior interceptação material absorve cada impacto. Energia armazenada é somente a parcela compatível realmente absorvida ou o dano efetivo expressamente declarado. Dano devolvido e dano gradual não geram nova carga. Refração, ressonância e rebote exigem uma nova ação e podem ser resistidos; não são ataques extras gratuitos.
-
-Ferro e Aço criam ou reforçam construções temporárias de combate. Não geram itens no inventário, equipamento permanente, matéria-prima, ouro ou produtos vendáveis. Mercúrio mágico não causa intoxicação por narrativa. A denominação Núcleo Indestrutível não concede imunidade: placas, segmentos e estruturas são finitos e podem ser esgotados.
-
-Cristal conserva energia defensiva; Cobre transmite mana com perdas e só intercepta magia de Raio; Vidro refrata Luz; Bronze e Gel dependem dos impactos compatíveis declarados. Algodão pode amortecer Caído e Muco pode impedir Agarrado, somente após falha na resistência e gastando reserva. Não removem condições já existentes nem concedem imunidade geral. Prisões usam o registro canônico das técnicas, sem duplicar condições ou dano periódico.
-
-Todos os pontos usam o mapa linear de -30 a 30 m; não existe voo tridimensional, passagem por parede sólida ou posição secreta inventada. Shakudo dificulta leitura mecânica, sem ocultar coordenadas já publicadas no chat. Pigmento pode localizar um alvo marcado sem apagar Invisível. Bolhas protegem ou reposicionam alvos conforme a manifestação; não criam ou transferem itens de inventário. Pontos de referência de uma rede não são esferas ou reservas adicionais.
-
-Consulte `/afinidade areas` para ver reservas, energia e estruturas. `/afinidade romper N1` gasta uma ação física contra estrutura a até 2 m; não concede XP. `/afinidade encerrar` encerra os efeitos próprios sem reembolso. Destruir uma fonte remove as proteções sustentadas por ela; romper uma cápsula remove apenas sua própria fonte de Contido. Combates já iniciados preservam seus snapshots: materiais evoluídos valem para encontros novos.
-
-Os 12 atributos têm 48 manifestações, nos níveis 1, 30, 60 e 90. Use `/afinidade` para consultar sua ficha, `/menu` para escolher ou `/afinidade usar NÍVEL ALVO`. Só uma manifestação por expedição inteira, sem renovar ao mudar de sala. Ações de controle usam `/afinidade controlar OPÇÃO ALVO`; o menu mostra as opções aplicáveis. Ativações custam 50/100/175/300 mana e uma ação; duram 2/2/3/3 rodadas. Controles custam 25 mana, ou 50 em NV90, e uma ação. Mantenha ao menos 1 mana. NV90 exige manutenção de 50 nos turnos seguintes e pode ser interrompido por dano significativo ou incapacidade.
-
-Reservas, cargas e capturas são finitas e compartilhadas entre os pontos. Trocar configuração não renova recursos ou prazo. As funções básicas declaradas continuam nas evoluções que as aprimoram; a evolução escolhida usa somente suas próprias cargas e reserva, sem somar os quatro estágios. Golpes aprimorados consomem carga na tentativa, mesmo ao errar. Não há ataques, ações ou equipamentos permanentes gratuitos.
-
-Bestas usa instinto, forma e combate desarmado; Sangue gasta HP próprio para uma reserva controlada; Corpo alterna configurações físicas; Ossos divide reserva entre placas, arsenal e paredes; Cabelos captura e resgata; Pele adapta revestimentos. Olhos lê ataques observados; Globos Oculares cria observadores destrutíveis; Unhas exige mãos sem arma equipada; Língua cria vínculos rompíveis; Asas introduz altitude limitada; Veneno usa toxinas e condições canônicas. Nenhum desses atributos controla livremente a ficha, pensamentos ou sangue de outro personagem.
-
-O mapa continua linear de -30 a 30 m, com altitude discreta exclusiva das Asas: 0, 3 ou 6 m. Teto padrão de masmorra é 3 m, nos demais encontros 6 m, podendo ser menor se definido no encontro. Voo usa o movimento normal e impede golpes físicos entre alturas cuja diferença supera 2 m; magia à distância continua válida. Não atravessa paredes, resolve salas, gera tesouros ou concede imunidade a áreas. Ao acabar, a manifestação pousa no mesmo ponto horizontal; Caído derruba e mantém a condição. Planar não cria altitude.
-
-Percepção respeita paredes e fumaça opaca. Leitura de ataques revela apenas informações de golpes já registrados, nunca técnicas secretas ou pensamentos. Emissões e movimento recentes referem-se à rodada atual ou anterior. Olhos próprios não anulam Cego; olhos externos íntegros podem observar por sua posição enquanto o autor permanece consciente. Detectar Invisível não apaga a condição.
-
-Capturas exigem resistência, têm prazo e novo teste ao final; romper uma extensão remove somente a contenção sustentada por ela. Puxões e resgates respeitam âncoras e paredes. Veneno não duplica dano gradual ou penalidade de Envenenado já aplicado por técnica; antídotos e resistências continuam válidos. Toxina lenta afeta o orçamento de movimento, sem criar outra condição com o mesmo nome.
-
-`/afinidade areas` mostra posições, estruturas, reservas e altitude. `/afinidade romper N1` permite atacar estruturas próximas com uma ação, sem XP. `/afinidade encerrar` termina sua manifestação sem reembolso. Os 23 naturais e 15 materiais mantêm suas evoluções; os 15 atributos de objetos e expressão também têm evoluções; os 23 especiais também têm evoluções; as 14 referências restritas mantêm seus perfis individuais, incluindo 14 referências de acesso restrito. Encontros anteriores conservam seus snapshots e não recebem estas regras retroativamente.
-
-Os 15 atributos possuem 60 manifestações nos níveis 1, 30, 60 e 90. Use `/afinidade` para consultar, `/menu` para escolher com confirmação ou `/afinidade usar NÍVEL ALVO`. Uma ativação por expedição inteira; as salas de masmorra não renovam o uso. Ativações custam 50/100/175/300 mana e uma ação principal, duram 2/2/3/3 rodadas; NV90 mantém 50 mana por turno seguinte e concentração sujeita a interrupção. Controles custam 25 mana, ou 50 em NV90, e uma ação; movimentos por controle usam também o movimento normal. Sempre mantenha 1 mana.
-
-Plantas Venenosas usa plantas frágeis e doses de contato; Correntes prende e interrompe uma preparação específica; Espadas compartilha lâminas entre ataque e interceptação; Corte desgasta barreiras e escudos. Fios usa marionetes preparadas; Espelhos conecta rotas curtas; Pintura atribui função às construções; Comida entrega porções individuais finitas. Som aplica vibração e surdez; Canção depende de ouvintes e de uma fonte audível; Bússola registra rotas observadas; Chaves testa aberturas compatíveis; Dados altera apenas margens de ataque; Dança Butoh exige movimento ritual; Cunhas de Gelo fixa alvos a estruturas rompíveis.
-
-Evoluções que aprimoram uma função conservam suas opções inferiores, mas usam somente a reserva do estágio escolhido. Recursos são compartilhados por todas as construções da manifestação; trocar função, posição, receita ou formação não restaura HP, mana, cargas ou duração. Construções não têm turnos autônomos nem criam itens permanentes, matérias-primas, comida vendável ou produtos de profissão. `/afinidade areas` mostra reservas, posições e estruturas; `/afinidade romper N1` usa uma ação contra estrutura próxima, sem XP; `/afinidade encerrar` encerra a fonte sem reembolso.
-
-Plantas e prisões usam as condições canônicas, sem somar dano da mesma condição com técnicas ou outras afinidades. Romper uma prisão remove somente sua própria fonte de contenção. Correntes de supressão só cancela golpe preparado de NPC preso pela própria corrente após resistência; não retira o turno, não bloqueia magia comum nem produz silêncio permanente. Som pode causar Surdo, que é diferente de Silenciado. Canção é interrompida por Silenciado e não beneficia quem está Surdo ou fora do alcance auditivo.
-
-Espelhos, rotas e dança respeitam paredes, posições e orçamento de movimento. Não permitem atravessar cenários arbitrários, concluir missões, revelar salas ocultas ou gerar tesouro. Bússola registra somente posições observadas dos aliados; marca dá direção geral próxima, sem revelar dados privados. Chaves abre passagem temporária somente em muralha material destrutível registrada e dentro do limite de HP máximo; libertação remove uma fonte compatível de Agarrado ou Contido, preservando outras. Proteções absolutas são incompatíveis.
-
-Comida começa servindo mingau ao alvo inicial. Caldo restaura mana usando reserva nutritiva menor que o custo de ativação; uma porção por pessoa, sem restaurar Av ou HP. Canção distribui batidas e proteção enquanto a fonte permanece ativa; não cria ações ou ataques extras. Receitas e melodias oferecem escolhas de suporte distintas.
-
-Dados preserva o d20, 1 natural, 20 natural e críticos por condição. Correção e defesa afetam somente margem de 1; aposta pode melhorar ou piorar o total em 2. Cargas não se repetem ao recalcular o mesmo ataque ou ao receber webhook duplicado. Esquiva posterior ainda pode mudar o resultado. Dados não afeta drops, tesouros, resistências ou escolhas aleatórias do mundo.
-
-Os 23 naturais, 15 materiais e 12 atributos do corpo conservam suas evoluções. Com estes 15, são 90 atributos com 360 manifestações; os outros 39 preservam perfis individuais, incluindo 14 referências restritas. Encontros em andamento mantêm suas versões salvas; objetos e expressão evoluídos valem para encontros novos.
-
-Os 23 atributos têm 92 manifestações nos níveis 1, 30, 60 e 90. `/afinidade` consulta; `/menu` oferece escolhas com confirmação; `/afinidade usar NÍVEL ALVO` ativa. Uma manifestação por expedição inteira, sem renovação entre salas. Custos: 50/100/175/300 mana, uma ação principal e duração de 2/2/3/3 rodadas. NV90 exige manutenção de 50 por turno seguinte e concentração sujeita a interrupção. Controles custam 25 mana, ou 50 em NV90, e uma ação; movimentação também usa o movimento normal. Mantenha ao menos 1 mana.
-
-Funções aprimoradas continuam disponíveis nas evoluções, sem somar os recursos dos quatro estágios. Tempo atua em orçamento e recargas, sem apagar turnos ou mortes. Gravidade altera vetores e terreno, sem dano ilimitado. Trevas absorve uma parcela finita de magia compatível, enquanto Sombras utiliza construções e rotas. Luz e Estrelas usam trajetórias reais. Espacial conecta pontos preparados do mesmo campo, sem transferir pessoas entre canais ou completar objetivos por teleporte.
-
-Memória registra apenas padrões recentes observados para respostas defensivas; não aprende a técnica do alvo. Imitação possui repertório fechado: escudo reduzido a partir de magia básica observada e, a partir de NV30, projétil reduzido com resistência D. Não copia técnicas de especialização, Arcano, Antimagia, contratos, folhas ou poderes exclusivos. Reproduzir paga mana adicional de 25 a 75 e uma carga. Registros são identificados por A1, A2 etc.; `/afinidade areas` mostra registros e construções.
-
-Modificação só altera construções desta manifestação. Transmutação e Recombinação conservam HP atuais e máximos como massa de combate: mudar material, fundir ou dividir não repara, cria itens permanentes ou transforma inventários. Permeação atravessa no máximo uma muralha material destrutível registrada, dentro do limite de HP e de 4 m, sem abrir a parede para os demais. Contenção, âncoras, orçamento e proteções absolutas continuam válidos; efeitos mágicos ainda atingem o personagem. Não existe intangibilidade permanente.
-
-Selamento declara qual ativação interfere: afinidade, preparação de NPC ou orçamento de rota. Não apaga todas as técnicas nem o turno do inimigo. Barreira divide HP finitos entre setores: Proteção Absoluta é um nome, sem invulnerabilidade. Balança transfere recursos existentes e perde energia nas conversões previstas; não iguala níveis ou atributos. Legião e ecos compartilham as ações do jogador e consomem HP de construções para atacar, defender ou resgatar.
-
-Alma detecta assinaturas locais sem ler pensamentos; vínculos não alteram a vontade. Cadáveres de Alma exige inimigo mágico realmente derrotado na sala e consome cada vestígio uma vez por expedição. Ecos não são personagens ressuscitados e não geram nova recompensa ao serem destruídos. Palavras só executa repelir, proteger e, a partir de NV30, ancorar; frases combinam exatamente duas palavras com duas cargas e 25 mana adicionais. Pedidos como matar, ressuscitar ou parar tempo ficam fora do catálogo.
-
-Maldições usa gatilhos explícitos de ataque, movimento ou magia, com resistência e remoção por `/acao limpar`. Sonhos interfere em percepção e medo com resistência, sem inventar memórias privadas ou substituir posições reais. Árvore do Mundo conecta apenas pontos preparados do encontro; transferências usam mana própria com perdas, e destruir o tronco encerra a rede. Condições canônicas não acumulam penalidades ou dano gradual com fontes equivalentes de técnicas.
-
-`/afinidade areas` é consulta sem ativação; `/afinidade romper N1` usa uma ação física próxima contra estrutura, sem XP; `/afinidade encerrar` encerra a própria fonte sem reembolso. São agora 90 atributos com 360 manifestações. As 14 referências restritas têm progressão condicional, com aquisição e autorização da campanha obrigatórias. Encontros existentes conservam seus snapshots; as evoluções especiais valem para encontros novos.
-
-Papel e Catalisador têm oito manifestações, nos níveis 1, 30, 60 e 90. Use `/afinidade` para consultar, `/menu` para escolher com confirmação ou `/afinidade usar NÍVEL ALVO`. Uma ativação por expedição inteira, compartilhada pelas salas. Custos: 50/100/175/300 mana e uma ação; duração: 2/2/3/3 rodadas. NV90 cobra manutenção de 50 por turno seguinte e pode perder concentração. Controles usam uma ação e 25 mana, ou 50 em NV90; mantenha sempre 1 mana.
-
-Papel representa centenas de folhas por conjuntos controláveis de HP finitos; os estágios avançados já começam com figuras preparadas. Dobrar e guiar não renovam HP ou prazo. Aves e folhas atacam por ordem do jogador; escudos consomem seus próprios HP ao interceptar dano físico; pontes reduzem somente custos adicionais de terreno. Laços exigem resistência e podem ser rompidos para libertar o alvo. Paredes de papel mantêm os HP restantes do conjunto e podem ser desdobradas novamente. Não existem turnos autônomos, munição infinita, papel vendável ou recursos de profissão gerados pela afinidade.
-
-Catalisador melhora somente tentativas mágicas pagas com rolagem de acerto. Físico, ataque gratuito, dano periódico e afinidade de dano direto ficam fora do repertório de amplificação. Potência acrescenta dano bruto fixo; precisão acrescenta +1 respeitando o teto combinado do motor. Críticos e falhas naturais continuam seguindo as regras normais. Não multiplica o efeito por quantidade de vínculos, não concede ações extras nem reinicia recargas ou limites de cura.
-
-Cada tentativa compatível consome uma carga e 25/40/50/75 mana adicionais do dono do Catalisador, inclusive quando o beneficiado é um aliado ou quando o ataque erra. O custo mágico normal do ataque continua sendo pago por quem ataca. O dono precisa estar ativo, ter mana para manter ao menos 1 e estar a até 6 m do beneficiado. Sem combustível ou fora do alcance, o ataque normal continua sem bônus e sem gasto catalítico. Ataques de área pagam por cada rolagem beneficiada. Recalcular o mesmo ataque ou receber mensagem duplicada não paga outra amplificação. Havendo vários catalisadores aptos, aplica-se um só, priorizando o estágio mais alto.
-
-O controle vincular grupo prepara os aliados elegíveis em uma ação, respeitando alcance e capacidade. Até NV30 o efeito é próprio; NV60 permite três vínculos incluindo o dono, e NV90 quatro. Em NV90, dono e beneficiado ficam dentro da região do reator, que tem 150 HP destrutíveis; cada amplificação também consome 25 HP, mantendo ao menos 1. Destruir a fonte ou encerrar a manifestação impede novas amplificações. `/afinidade controlar regular desligado` suspende a catálise; mudar modo ou vínculo não recupera recursos.
-
-`/afinidade areas` mostra conjuntos, funções, cargas, vínculos e HP do reator. `/afinidade romper N1` usa uma ação contra estrutura próxima, sem XP; romper prisão remove apenas sua fonte de Contido. `/afinidade encerrar` encerra efeitos próprios sem reembolso. As mesmas condições não duplicam penalidade ou dano gradual com técnicas.
-
-Os 90 atributos iniciais possuem agora 360 manifestações. As 14 referências restritas têm progressão condicional e continuam bloqueadas na criação, exigindo aquisição e autorização da campanha. Encontros já iniciados mantêm suas regras salvas; estas evoluções valem para encontros novos.
-
-As 14 referências têm 56 manifestações nos níveis 1, 30, 60 e 90, com progressão condicional. Permanecem fora da escolha e do sorteio na criação. Nível 100, grimório de cinco folhas, contrato demoníaco, treinamento ou narrativa isolada não concedem acesso. O personagem precisa obter o atributo por uma regra especial da campanha e ter uma autorização administrativa registrada com regra e evidência. A autorização de progressão não troca a magia da ficha, não concede itens ou poderes e não substitui o evento de aquisição do atributo.
-
-O nível limita o estágio depois da autorização, nunca substitui o desbloqueio. Cada registro tem teto NV1, NV30, NV60 ou NV90. Subir de nível não aumenta o teto: a nova evolução exige ampliação administrativa explícita com regra e evidência, sem superar o nível atual. `/magia Nome` mostra a referência; `/afinidade` informa requisitos e disponibilidade pessoal; `/menu` oferece somente usos autorizados. Autorizações são específicas para cada personagem e atributo. Revogação encerra manifestações restritas sustentadas, sem reembolso. Decisões da campanha são atestadas pelo administrador; a interpretação de texto livre não autoriza poderes automaticamente.
-
-Cada manifestação custa 50/100/175/300 da reserva operacional de combate existente e uma ação; o motor contabiliza essa reserva nos mesmos comandos de mana. Duração: 2/2/3/3 rodadas; NV90 exige 50 por turno seguinte e concentração sujeita a interrupção. Controles custam 25 ou 50 em NV90 e uma ação. Mantenha ao menos 1 na reserva. Esta progressão não concede automaticamente energia, arma, afinidade secundária, grimório ou mudança na ficha de Antimagia. Arma compatível precisa estar realmente equipada para a operação que a exige.
-
-As quatro opções não se acumulam: uma manifestação por expedição, compartilhada pelas salas. Magias demoníacas conservam reservas finitas, condições canônicas e resistências. Magias verdadeiras usam mana natural como tema e não criam HP, combustível ou matéria ilimitada. Defesas, setores, nuvens, prisões e focos podem ser rompidos. HP não é restaurado por reorganizar uma estrutura; recursos não entram no inventário, não são vendidos e não concedem XP ao destruir construções.
-
-Queimando e Contido usam o mesmo registro e os mesmos meios de resposta das técnicas, sem dano gradual ou penalidade duplicados. Chama demoníaca não é irremovível; contramedidas existentes continuam válidas. Drenagem demoníaca transfere mana real com perda de 50%, preservando 1 no alvo, e não se repete no mesmo alvo no mesmo turno. Antimagia anula parcelas de proteção por contato e não apaga atributos, cenários, mortes ou todos os poderes de um personagem.
-
-Nuvens verdadeiras amortecem dano físico com HP reais; água verdadeira pode interceptar dano mágico com HP e cargas; vento desvia apenas golpes à distância. Vento verdadeiro em NV90 pode elevar o próprio autor a 3 m se o teto permitir, usando ação, carga e movimento; Caído força pouso e preserva a condição. A altura respeita as mesmas regras de alcance físico das Asas, sem atravessar paredes, conceder imunidade ou concluir exploração automaticamente. Encerrar ou expirar a fonte pousa no mesmo ponto horizontal.
-
-`/afinidade areas` mostra recursos, setores e altitude; `/afinidade romper N1` usa uma ação física próxima contra estrutura e não gera XP; `/afinidade encerrar` termina sua fonte sem reembolso. Nenhuma autorização ou atributo é distribuído pela publicação deste catálogo. Novos encontros recebem a versão condicional; encontros anteriores conservam as regras salvas.
-
-O catálogo total contém 104 atributos e 416 manifestações: 360 para os 90 iniciais e 56 condicionais para as 14 referências. O conjunto inicial e suas 10.800 variantes continuam separados do catálogo de referências.
+# Capítulo 04 — Afinidades
+
+A passiva e a ativa de cada atributo mágico.
+
+## Como funciona
+- **Passiva:** está sempre ligada. Não pede comando, mana ou ação.
+- **Ativa:** você escolhe quando usar. Gasta a ação principal, salvo quando o texto dela diz o contrário, e volta depois de 4 rodadas. Não há mais o limite de uma vez por expedição.
+- **Suprema:** no NV90, a ativa ganha uma versão mais forte, com 300 mana, força ×1,5 e mais alvos nas que atingem vários. Uma vez por expedição.
+
+| Seu nível | Custo da ativa |
+|---|---|
+| NV1 | 60 mana |
+| NV30 | 110 mana |
+| NV60 | 160 mana |
+| NV90 | 220 mana |
+
+É preciso sobrar pelo menos 1 de mana. As duas habilidades melhoram sozinhas nos níveis 30, 60 e 90, sem escolha nem treino.
+
+## Comandos
+| Comando | Uso |
+|---|---|
+| /afinidade | Mostra a sua passiva, a sua ativa, o custo e se ela já voltou. |
+| /afinidade usar 1 | Usa a ativa no inimigo 1. |
+| /afinidade usar eu | Usa em você uma ativa de apoio; a2 escolhe o aliado 2. |
+| /afinidade usar 90 1 | Usa a suprema no inimigo 1. |
+| /magia Nome | Mostra a passiva e a ativa de qualquer atributo. |
+
+Papel escolhe a forma: `/afinidade usar lanca 1`, `/afinidade usar escudo eu` ou `/afinidade usar laco 1`. Em `/menu`, as opções aparecem com os alvos válidos da sua vez.
+
+## Acerto, resistência e dano
+- "Ataque comum" é o seu melhor dano básico, mágico ou físico. "85% do ataque comum" já parte dele.
+- Uma ativa de ataque rola o d20 contra a defesa do alvo. As que atingem vários alvos ou puxam pedem resistência: quem resiste sofre metade.
+- Condições como Caído, Contido e Congelado só entram quando o alvo falha na resistência indicada.
+- Mover pela ativa não gasta o seu movimento e não provoca ataque de oportunidade.
+- Passivas valem para personagens dos jogadores, não para as criaturas.
+
+## Na Arena
+A ativa de ataque vira um ataque normal: tem jogada de acerto, e o oponente pode esquivar ou usar barreira. O efeito extra só vale se o golpe entrar. Ativas de apoio usam somente `eu`.
+
+## Atributos restritos
+Os 14 atributos restritos seguem bloqueados na criação. Quem os recebe na campanha usa a passiva e a ativa até o nível autorizado pela administração. Subir de nível não aumenta essa autorização.
+
+A passiva e a ativa de cada atributo estão no apêndice A.
 
 # Capítulo 05 — Espíritos e mentoria
 
@@ -636,7 +523,7 @@ Duas pessoas podem coordenar uma ação aprovada, sem criar efeitos por descriç
 | C02 | Condução Tempestuosa | Água + Raio, em qualquer ordem | Um ataque com 75% da soma e +1 no acerto; alcance 20 m |
 | C03 | Baluarte Vivo | Terra + Plantas, em qualquer ordem | Proteção de 250 para cada participante, sem cura nem acúmulo de wards |
 
-A contribuição de cada pessoa é seu dano mágico comum, incluindo o bônus válido de equipamento, antes de aplicar a porcentagem da receita. O resultado é arredondado para baixo. Não se somam dois ataques inteiros, não se multiplicam efeitos de entidades novamente e o equipamento do executor não é contado duas vezes. A afinidade ofensiva preparada do executor pode afetar a jogada normal; a do preparador não é copiada para o parceiro.
+A contribuição de cada pessoa é seu dano mágico comum, incluindo o bônus válido de equipamento, antes de aplicar a porcentagem da receita. O resultado é arredondado para baixo. Não se somam dois ataques inteiros, não se multiplicam efeitos de entidades novamente e o equipamento do executor não é contado duas vezes. A passiva de afinidade do executor pode afetar a jogada; a do preparador não é copiada para o parceiro.
 
 ## Passo a passo — Aventuras ou combate de Masmorras
 
@@ -812,7 +699,7 @@ Você dispõe de uma reação, renovada no início do próprio turno, compartilh
 | Resposta | Custo | Resultado |
 |---|---|---|
 | esquiva | 1 reação | Outro d20; vale o menor para o ataque. |
-| barreira | 1 reação + 100 mana | Absorve 100 + 100 × P. |
+| barreira | 1 reação + 100 mana | Absorve 100 + 100 × P. Contra criaturas em quests, masmorras e aventuras, segura no máximo 60% do golpe. |
 | aceitar | Sem reação | Recebe com as reduções aplicáveis. |
 
 Use `/reagir esquiva` (também aceita `/reagir esquivar`), `/reagir barreira` ou `/reagir aceitar`. Esquivar só evita dano se o novo resultado errar a defesa. Aceitar não gasta a reação. Se já a usou, isso não cria outra.
@@ -1465,7 +1352,7 @@ O aviso segue a fila de mensagens e dispensa geração por IA. Se a vez já pass
 
 > Trajes, Vigor, resistências e fichas das criaturas: [Combate no estilo D&D 5e](combate-5e.md).
 
-Nos novos combates de Aventuras/Quests, Masmorras e Arena, cada condição vem de uma fonte declarada: técnica aprendida, técnica preparada de monstro, manobra ou tratamento registrado. Ataques comuns, propriedades passivas dos atributos e afinidades não aplicam automaticamente as 19 condições. As demais parcelas próprias de bônus, recursos, proteções e terreno permanecem distintas.
+Nos novos combates de Aventuras/Quests, Masmorras e Arena, cada condição vem de uma fonte declarada: técnica aprendida, ativa da afinidade, técnica preparada de monstro, manobra ou tratamento registrado. Ataques comuns e passivas de afinidade não aplicam as 19 condições. As demais parcelas próprias de bônus, recursos, proteções e terreno permanecem distintas.
 
 Combates já iniciados conservam sua versão, inclusive os da primeira implantação das condições. Nenhuma ficha recebe técnicas ou escolhas gratuitas.
 
@@ -1598,7 +1485,7 @@ Sono só acaba com dano quando a técnica declara essa interrupção. Encantamen
 
 Monstros usam fontes próprias de golpes preparados, registradas no catálogo congelado do combate. Exigem atributo, nível, preparação, acerto, dano, resistência e recarga de três rodadas. Um ataque comum de monstro não ganha paralisia ou queimadura só por ser de Raio ou Fogo.
 
-As dez afinidades continuam com seus papéis de reforço, escudo, ocultação, mobilidade, precisão, impacto, apoio, deslocamento, dissipação e reserva. Não aplicam nem removem as 19 condições e não adicionam uma segunda aplicação à técnica. Seus custos, limite de uma ativação e restrições de movimento permanecem.
+A ativa de uma afinidade pode causar uma condição quando o alvo falha na resistência indicada, e algumas removem as suas condições. O texto de cada atributo diz qual. Várias fontes da mesma condição não somam. [Veja as afinidades](afinidades.md).
 
 ## Consultas e tratamentos
 
@@ -1644,9 +1531,9 @@ O comando não gasta nem recupera sua ação principal ou movimento. Pode ser us
 O caminho /usar-item continua usando ação principal e seus limites de categoria por encontro. A ação bônus não usa esse limite antigo: sua restrição é uma poção por turno e o estoque. A Arena não oferece /acao-bonus nesta edição; outras habilidades ainda não foram marcadas como bônus. Não use ação bônus para presumir ativação de Ki, Zona, espírito ou técnica.
 
 ## Depois do dano: efeitos automáticos
-A técnica declara se exige acerto e resistência, acerto com dano efetivo e resistência, somente resistência ou aplicação em si. Não há condição automática pelo atributo ou afinidade. Dano gradual é processado uma vez no início do turno; várias fontes do mesmo estado não somam seus danos. Pode incapacitar, respeitando as regras não letais da Enfermaria.
+A técnica declara se exige acerto e resistência, acerto com dano efetivo e resistência, somente resistência ou aplicação em si. A ativa da afinidade também pode causar uma condição, se o alvo falhar na resistência indicada. Dano gradual é processado uma vez no início do turno; várias fontes do mesmo estado não somam seus danos. Pode incapacitar, respeitando as regras não letais da Enfermaria.
 
-/acao limpar usa a ação principal para remover as condições mágicas próprias deste módulo. Não desfaz internação, Selo Arcano ou os controles antigos de técnicas. Consulte Afinidades individuais e o apêndice A para os valores de cada atributo.
+/acao limpar usa a ação principal para remover as condições mágicas próprias deste módulo. Não desfaz internação, Selo Arcano ou os controles antigos de técnicas. Consulte Afinidades e o apêndice A para os valores de cada atributo.
 
 # Capítulo 10 — Continuidade das sessões
 
@@ -1807,9 +1694,9 @@ Reúna as três pistas e feche o acordo para concluir a investigação. Sucesso 
 ## Masmorra Demoníaca
 Nos Portões da Masmorra, o portal demoníaco tem 10% de chance por tentativa automática às 10h, 14h, 16h e 20h de São Paulo, quando o canal está livre. A chance do portal normal continua a mesma. A inscrição dura cinco minutos após a entrega do aviso. Para aceitar o risco, cada jogador envia /start aceitar.
 
-A dificuldade fica oculta. A expedição tem três salas, com chefe na última, e pode encontrar demônios de escalão inferior a supremo. Cair a 0 HP encaminha o personagem à Enfermaria, mesmo que o grupo vença. A ficha continua vinculada ao jogador.
+A dificuldade fica oculta e as criaturas acompanham o nível e o tamanho do grupo. Descanse entre as salas: todas desgastam. A expedição tem três salas, com chefe na última, e pode encontrar demônios de escalão inferior a supremo. Cair a 0 HP encaminha o personagem à Enfermaria, mesmo que o grupo vença. A ficha continua vinculada ao jogador.
 
-Ao cair, o personagem deixa uma cópia demoníaca como receptáculo inimigo. Em futuras masmorras demoníacas, um receptáculo pode aparecer na sala final ao lado do chefe. Ele pode usar técnicas do antigo grimório e poderes do demônio que o possuiu. Sua fala combina traços da ficha original e da entidade.
+Ao cair, o personagem deixa uma cópia demoníaca como receptáculo inimigo. Em futuras masmorras demoníacas, um receptáculo pode aparecer na sala final ao lado do chefe. Ele pode usar técnicas do antigo grimório e poderes do demônio que o possuiu. Sua fala combina traços da ficha original e da entidade. A força dele acompanha a sala, não o nível antigo da ficha.
 
 A vitória final concede 300% do XP de uma missão difícil do seu nível e 4 a 6 vezes os ouros da base, além de tesouros como equipamentos e consumíveis. Há uma rolagem de relíquia para a expedição. Quando cai, ela é vinculada a um sobrevivente elegível sorteado.
 
@@ -1925,7 +1812,7 @@ Só o primeiro duelo válido de cada dupla por dia de São Paulo pontua. É prec
 
 O histórico guarda participantes, nível e esquadrão no início, vencedor, motivo, duração, rodadas, recursos antes/depois, acertos, dano efetivo ao HP, mana gasta, internação, cobrança e variação de pontos. Guarda até as últimas 200 rolagens; os contadores preservam o total completo. Excesso de dano não aumenta a estatística. Pontos, V/D/E e sequências consideram só duelos rankeados; dano, acertos e mana incluem todos os duelos novos. O histórico anterior permanece sem pontuação retroativa.
 
-A ação bônus de poção não está disponível na Arena nesta edição. As afinidades individuais e /acao limpar usam as mesmas regras das aventuras.
+A ação bônus de poção não está disponível na Arena nesta edição. /acao limpar usa as mesmas regras das aventuras. A ativa da afinidade é um ataque que o oponente pode esquivar ou barrar; veja o capítulo Afinidades.
 
 # Capítulo 14 — Ferimentos e consequências
 
@@ -2816,7 +2703,7 @@ Uma ação principal, um movimento de até 6 + 2D m, antes ou depois da ação. 
 Físico: d20 + F + treinamento contra a defesa física do traje. Mágico: d20 + P + treinamento contra a defesa mágica do traje. Equipamentos válidos somam seus bônus. Casados juntos e ativos no encontro somam +2 ao ataque, sem aumentar dano ou defesa. Igualar acerta; natural 1 erra; natural 20 acerta.
 
 ## Para reagir
-`/reagir esquiva`: uma reação, pior de dois d20 no ataque. `/reagir barreira`: uma reação e 100 mana, absorve 100 + 100P. `/reagir aceitar`: recebe com reduções. Uma reação renovada no início do próprio turno e requisitos de velocidade.
+`/reagir esquiva`: uma reação, pior de dois d20 no ataque. `/reagir barreira`: uma reação e 100 mana, absorve 100 + 100P, até 60% do golpe de criaturas em quests, masmorras e aventuras. `/reagir aceitar`: recebe com reduções. Uma reação renovada no início do próprio turno e requisitos de velocidade.
 
 ## Para preservar recursos
 Básico físico: metade do golpe, zero mana. Básico mágico: metade do projétil sem aprimoramentos, 25 mana. Comuns: físico zero, mágico 100. /usar-item usa ação principal e limite de categoria por encontro; /acao-bonus P01 ou P02 usa a reserva bônus por turno em Aventuras e Masmorras.
@@ -2858,8 +2745,9 @@ Golpe letal com dano efetivo ≥ HP atual + máximo causa morte. Outros golpes q
 ## Comandos adicionados ao combate
 | Comando | Uso |
 |---|---|
-| /magia Nome | Identidade e afinidade individual voluntária do atributo. |
-| /afinidade | Custo e uso da ativação voluntária. |
+| /magia Nome | Passiva e ativa de qualquer atributo. |
+| /afinidade | Sua passiva, sua ativa, o custo e a recarga. |
+| /afinidade usar 1 | Usa a ativa no inimigo 1; eu ou a2 para ativas de apoio. |
 | /acao limpar | Limpa condições mágicas próprias; ação principal. |
 | /acao-bonus P01 | Poção de HP como bônus; Aventuras e Masmorras. |
 | /acao-bonus P02 | Poção de mana como bônus; Aventuras e Masmorras. |
@@ -2874,2309 +2762,858 @@ Golpe letal com dano efetivo ≥ HP atual + máximo causa morte. Outros golpes q
 
 Identidades, efeitos operacionais e acesso.
 
-Os 104 registros abaixo vêm do catálogo executável de afinidades individuais. Cada afinidade possui regra própria; jogadores não recebem efeito automático adicional em novos encontros. As condições pertencem às técnicas e às manifestações de afinidade que as declaram. Referências especiais continuam bloqueadas na criação e exigem aquisição e autorização da campanha para progredir.
+Valores separados por barra seguem a ordem NV1/NV30/NV60/NV90.
 
 ## Natureza
 
-### Fogo — manifestações naturais [AF001]
+### Fogo
 
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Acesso:** Escolha direta.
 
-**NV1 — Combustão:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Brasas:** Seus ataques que acertam deixam brasas: 5/6/7/8% do dano por turno, por 2 turnos do alvo. Vale a maior brasa, sem somar.
 
-Na entrada ou início do turno, resistência D contra Queimando por 2 turnos; dano gradual 25/37/50/50 conforme estágio, sem somar com outra fonte de Queimando.
+**Ativa — Explosão de Brasas:** Explosão em até 2/2/3/3 inimigos a 3 m do alvo: 50/55/60/65% do ataque comum, metade se resistir com D. Consome as brasas do alvo e causa o que faltava ×1,5. Alcance 20 m.
 
-**NV30 — Chamas Persistentes:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Água
 
-Na entrada ou início do turno, resistência D contra Queimando por 2 turnos; dano gradual 25/37/50/50 conforme estágio, sem somar com outra fonte de Queimando. A faixa incendiada acrescenta 1 m de custo por metro percorrido.
+**Acesso:** Escolha direta.
 
-**NV60 — Combustão Superior:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Maré Restauradora:** Recupera 2/2,4/2,8/3,2% do HP máximo no começo do seu turno.
 
-Na entrada ou início do turno, resistência D contra Queimando por 2 turnos; dano gradual 25/37/50/50 conforme estágio, sem somar com outra fonte de Queimando. Na exposição ao fogo, resistência V evita desgaste de até 50 de uma proteção temporária. /afinidade controlar detonar N consome um foco; inimigos no raio resistem com D ao dano bruto de metade da magia comum + potência e ao desgaste de 50 de proteção.
+**Ativa — Onda de Impacto:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 40/45/50/55% do ataque comum, metade se resistir com Força; se falhar na resistência de Força, o alvo é empurrado 3 m; remove as suas condições negativas. Alcance 20 m.
 
-**NV90 — Domínio Solar:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+### Vento
 
-Na entrada ou início do turno, resistência D contra Queimando por 2 turnos; dano gradual 25/37/50/50 conforme estágio, sem somar com outra fonte de Queimando. /afinidade controlar detonar N consome um foco; inimigos no raio resistem com D ao dano bruto de metade da magia comum + potência e ao desgaste de 50 de proteção. Cria três focos conectados; exposições dos focos compartilham o limite de uma resolução por alvo e turno. /afinidade controlar mover-foco POS desloca o foco central até 4 m, sem renovar a duração.
+**Acesso:** Escolha direta.
 
-**Consulta:** /magia Fogo e /afinidade.
+**Passiva — Passo do Vento:** Ataques contra você sofrem -1 no acerto a 8 m ou mais; +2 m de movimento.
 
-### Água — manifestações naturais [AF002]
+**Ativa — Rajada Cortante:** Atinge até 2/2/3/3 inimigos em linha com 45/50/55/60% do ataque comum, metade se resistir com Destreza; se falhar na resistência de Destreza, o alvo é empurrado 4 m. Alcance 20 m.
 
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
+### Terra
 
-**NV1 — Fluxo Manipulado:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Escolha direta.
 
-Resistência D evita empurrão de até 3 m; âncoras e obstáculos podem impedir o deslocamento.
+**Passiva — Chão Firme:** Reduz 5/6/7/8% do dano físico; vantagem em resistências de Força.
 
-**NV30 — Pressão Hidráulica:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Fissura:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 36/41/46/51% do ataque comum, metade se resistir com Destreza; se falhar na resistência de Destreza, o alvo principal fica Caído. Alcance 20 m.
 
-Resistência D evita empurrão de até 3 m; âncoras e obstáculos podem impedir o deslocamento. Resistência V evita desgaste de até 100 de proteção temporária antes da tentativa de deslocamento; não altera equipamento permanente.
+### Gelo
 
-**NV60 — Domínio das Marés:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Escolha direta.
 
-Aliados na corrente gastam metade do orçamento por metro; recebem escudo mágico de 50 no início do próprio turno, sem acumular a mesma fonte. /afinidade controlar empurrar ou puxar N reposiciona inimigo na área em até 3 m após resistência D.
+**Passiva — Pele de Geada:** Reduz 5/6/7/8% do dano mágico; quem você acerta perde 2 m de movimento.
 
-**NV90 — Oceano Soberano:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Ativa — Prisão Glacial:** Ataque com 85/90/95/100% do ataque comum; se falhar na resistência de Força, o alvo fica Congelado. Alcance 20 m.
 
-No início do turno inimigo dentro da inundação, resistência F evita deslocamento de 2 m para fora do centro. Aliados na corrente gastam metade do orçamento por metro; recebem escudo mágico de 50 no início do próprio turno, sem acumular a mesma fonte. /afinidade controlar empurrar ou puxar N reposiciona inimigo na área em até 3 m após resistência D.
+### Raio
 
-**Consulta:** /magia Água e /afinidade.
+**Acesso:** Escolha direta.
 
-### Vento — manifestações naturais [AF003]
+**Passiva — Reflexo Elétrico:** +2/2/3/3 na iniciativa. Seu primeiro acerto em cada luta ou sala causa +10/12/14/16% de dano.
 
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Ativa — Descarga em Cadeia:** Ataque com 85/90/95/100% do ataque comum. Se acertar, salta para outro inimigo a até 6 m com 50/50/55/60% dessa força, metade se resistir com D. Sem segundo alvo, o golpe ganha +15%. Alcance 20 m.
 
-**NV1 — Corrente Aérea:** 50 mana; movimento normal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Plantas
 
-Deslocamento seguro até 6 m usando movimento normal; respeita orçamento, impedimentos e estruturas.
+**Acesso:** Escolha direta.
 
-**NV30 — Ventos Cortantes:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Seiva Viva:** Vantagem em resistências de Vigor; recupera 1,2/1,4/1,7/1,9% do HP máximo no começo do seu turno.
 
-Uma descarga na ativação: inimigos no raio resistem com D ao dano bruto da magia básica + potência. Ataques físicos à distância contra aliados na área têm -2 no acerto, respeitando o teto de penalidades naturais.
+**Ativa — Raízes Vivas:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 35/40/45/50% do ataque comum, metade se resistir com Destreza; se falhar na resistência de Destreza, o alvo fica Contido. Alcance 20 m.
 
-**NV60 — Domínio Atmosférico:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+### Névoa
 
-Aliados sustentados na área evitam os gatilhos de chão durante uma travessia inteiramente contida nela; também desvia ataques físicos à distância. Permite empurrar ou puxar um inimigo dentro da área por ação de controle.
+**Acesso:** Escolha direta.
 
-**NV90 — Soberania dos Céus:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Passiva — Vulto na Névoa:** Ataques contra você sofrem -1 no acerto a 8 m ou mais.
 
-Aliados percorrem a área a meio custo e podem atravessar a rede com controle; ataques físicos distantes sofrem desvio. Ataques físicos à distância contra aliados na área têm -2 no acerto, respeitando o teto de penalidades naturais. Permite empurrar ou puxar um inimigo dentro da área por ação de controle.
+**Ativa — Assalto Nebuloso:** Avança até 8/10/12/14 m, sem gastar movimento; ataque com 85/90/95/100% do ataque comum; se falhar na resistência de Vigor, o alvo fica Cego. Alcance 20 m.
 
-**Consulta:** /magia Vento e /afinidade.
+### Areia
 
-### Terra — manifestações naturais [AF004]
+**Acesso:** Escolha direta.
 
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Passiva — Grãos Abrasivos:** Quem você acerta perde 2 m de movimento; quem você acerta sofre -1 no próximo ataque.
 
-**NV1 — Moldagem Terrestre:** 50 mana; ação principal; alcance 10 m; raio 0 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Tempestade de Areia:** Atinge até 2/2/3/3 inimigos em linha com 40/45/50/55% do ataque comum, metade se resistir com Vigor; se falhar na resistência de Vigor, o alvo fica Cego. Alcance 20 m.
 
-Ergue estrutura com HP que bloqueia passagem e ataques entre lados. Não pode nascer sobre criaturas. Pode ser rompida a até 2 m.
+### Cinzas
 
-**NV30 — Fortificação Terrestre:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Escolha direta.
 
-Ergue estrutura com HP que bloqueia passagem e ataques entre lados. Não pode nascer sobre criaturas. Pode ser rompida a até 2 m. A trincheira acrescenta 1 m de custo por metro, sem retirar ações.
+**Passiva — Cinza Quente:** Acertos deixam 4/4,8/5,6/6,4% do dano por turno, por 2 turnos do alvo; quem você acerta sofre -1 no próximo ataque.
 
-**NV60 — Transformação Geológica:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Nuvem Incandescente:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 40/45/50/55% do ataque comum, metade se resistir com Destreza; deixa 10/12/14/16% do dano por turno, por 2 turnos. Alcance 20 m.
 
-Ergue estrutura com HP que bloqueia passagem e ataques entre lados. Não pode nascer sobre criaturas. Pode ser rompida a até 2 m. Aliados na plataforma recebem cobertura +1, dentro do teto total +2. Controle moldar POS reposiciona a estrutura para um ponto vazio, sem renovar HP ou prazo.
+### Fumaça
 
-**NV90 — Domínio Continental:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Acesso:** Escolha direta.
 
-Ergue estrutura com HP que bloqueia passagem e ataques entre lados. Não pode nascer sobre criaturas. Pode ser rompida a até 2 m. A trincheira acrescenta 1 m de custo por metro, sem retirar ações. Controle moldar POS reposiciona a estrutura para um ponto vazio, sem renovar HP ou prazo. Cria uma segunda muralha 3 m ao lado do centro; ambas têm HP próprio e terminam com a manifestação.
+**Passiva — Corpo Fumegante:** Ataques contra você sofrem -1 no acerto quando você está com até metade do HP; vantagem em resistências de Destreza.
 
-**Consulta:** /magia Terra e /afinidade.
+**Ativa — Cortina Sufocante:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 45/50/55/60% do ataque comum, metade se resistir com Vigor; o alvo sofre -1 no próximo ataque; desfaz guarda, escudo e golpe preparado do alvo. Alcance 20 m.
 
-### Gelo — manifestações naturais [AF005]
+### Neve
 
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Acesso:** Escolha direta.
 
-**NV1 — Congelamento:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Toque Gelado:** Quem você acerta perde 2 m de movimento e sofre -1 no próximo ataque, até o fim da rodada seguinte.
 
-Na entrada ou início do turno, resistência D evita Caído. Levantar usa as regras normais e não remove o piso.
+**Ativa — Avalanche:** Atinge até 2/2/3/3 inimigos a 3 m do alvo: 35/40/45/50% do ataque comum, metade se resistir com F. Quem falhar é empurrado 3 m e fica Caído. Alcance 20 m.
 
-**NV30 — Cristalização Glacial:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Lama
 
-Resistência D evita Contido por 1 turno, com nova resistência no fim; destruir a estrutura também liberta, sem retirar o turno inteiro.
+**Acesso:** Escolha direta.
 
-**NV60 — Inverno Absoluto:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Solo Viscoso:** Reduz 4/4,8/5,6/6,4% do dano físico; quem você acerta perde 2 m de movimento.
 
-Após dois inícios de turno dentro da região, resistência V evita Congelado por 1 turno; sair zera a exposição ao frio. Na entrada ou início do turno, resistência D evita Caído. Levantar usa as regras normais e não remove o piso.
+**Ativa — Atoleiro:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 45/50/55/60% do ataque comum, metade se resistir com Força; se falhar na resistência de Força, o alvo é puxado 3 m; tira 2 m de movimento. Alcance 20 m.
 
-**NV90 — Reino da Geada Eterna:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+### Pedra
 
-Após dois inícios de turno dentro da região, resistência V evita Congelado por 1 turno; sair zera a exposição ao frio. Na entrada ou início do turno, resistência D evita Caído. Levantar usa as regras normais e não remove o piso. Controle moldar POS cria ou reposiciona uma única parede de gelo destrutível; conserva o prazo da região.
+**Acesso:** Escolha direta.
 
-**Consulta:** /magia Gelo e /afinidade.
+**Passiva — Punho de Pedra:** +5/6/7/8% de dano a até 4 m.
 
-### Raio — manifestações naturais [AF006]
+**Ativa — Projétil de Rocha:** Ataque com 90/95/100/105% do ataque comum; se falhar na resistência de Força, o alvo fica Caído. Alcance 20 m.
 
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
+### Rocha
 
-**NV1 — Condução Elétrica:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Resistência V evita a inibição da aceleração por Av no próximo ataque; o alvo pode atacar normalmente.
+**Passiva — Couraça Rochosa:** O primeiro golpe sofrido em cada luta ou sala perde 20/24/28/32% do dano.
 
-**NV30 — Circuito Elétrico:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Colosso:** Ataque com 80/85/90/95% do ataque comum; você ganha escudo de 8/9,6/11,2/12,8% do HP máximo contra o próximo golpe. Alcance 20 m.
 
-Prepara três nós; cruzar ou iniciar turno neles permite resistência V para evitar descarga de potência, antes das demais proteções. Uma descarga por rede, alvo e turno.
+### Arenito
 
-**NV60 — Domínio Eletromagnético:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Portadores de arma metálica ou atributo metálico sofrem -2 no acerto dentro do campo. Cada ataque mágico pago consome até 25 mana adicionais, mantendo 1. Resistência V evita a inibição da aceleração por Av no próximo ataque; o alvo pode atacar normalmente.
+**Passiva — Erosão:** +5/6/7/8% de dano contra alvo com HP cheio; ignora 1 ponto de cobertura.
 
-**NV90 — Rede do Deus do Trovão:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Ativa — Desgaste Estrutural:** Ataque com 115/120/125/130% do ataque comum; desfaz guarda, escudo e golpe preparado do alvo. Alcance 20 m.
 
-Prepara três nós; cruzar ou iniciar turno neles permite resistência V para evitar descarga de potência, antes das demais proteções. Uma descarga por rede, alvo e turno. Detecta criaturas em nós conectados quando o observador também está na rede, inclusive sem visão; não permite atravessar muralhas com ataques. Controle disparar N direciona uma descarga a inimigo na rede; resistência D evita magia básica + potência de dano bruto.
+### Árvore
 
-**Consulta:** /magia Raio e /afinidade.
+**Acesso:** Escolha direta.
 
-### Plantas — manifestações naturais [AF007]
+**Passiva — Casca Ancestral:** O primeiro golpe sofrido em cada luta ou sala perde 18/21,6/25,2/28,8% do dano; recupera 1/1,2/1,4/1,6% do HP máximo no começo do seu turno.
 
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Ativa — Copa Guardiã:** Alcança você ou um aliado; recupera 6/7,2/8,4/9,6% do HP máximo; ganha escudo de 14/16,8/19,6/22,4% do HP máximo contra o próximo golpe. Alcance 20 m.
 
-**NV1 — Germinação:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Espinheiros
 
-Vegetação destrutível acrescenta 1 m de custo por metro; romper a colônia remove o obstáculo.
+**Acesso:** Escolha direta.
 
-**NV30 — Crescimento Acelerado:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Cerca de Espinhos:** Devolve 15/18/21/24% do dano físico sofrido de perto, sem derrubar o atacante.
 
-Vegetação destrutível acrescenta 1 m de custo por metro; romper a colônia remove o obstáculo. No turno do autor, a estrutura vegetal recupera até 25 de HP, sem superar seu valor original.
+**Ativa — Moita Cortante:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 50/55/60/65% do ataque comum, metade se resistir com Destreza; tira 2 m de movimento. Alcance 20 m.
 
-**NV60 — Floresta Animada:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+### Trepadeiras
 
-Permite capturar ou empurrar um inimigo na região por ação de controle, com resistência e sem ação autônoma das plantas. Vegetação destrutível acrescenta 1 m de custo por metro; romper a colônia remove o obstáculo.
+**Acesso:** Sorteio.
 
-**NV90 — Grande Jardim Primordial:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Passiva — Cipós Atentos:** +6/7,2/8,4/9,6% de dano contra alvo sob alguma condição; vantagem em resistências de Destreza.
 
-Permite capturar ou empurrar um inimigo na região por ação de controle, com resistência e sem ação autônoma das plantas. Vegetação destrutível acrescenta 1 m de custo por metro; romper a colônia remove o obstáculo. Na entrada ou início do turno, resistência D evita Contido por 1 turno, com resistência ao final.
+**Ativa — Cipó de Captura:** Ataque com 95/100/105/110% do ataque comum; se falhar na resistência de Força, o alvo é puxado 6 m e fica Agarrado. Alcance 20 m.
 
-**Consulta:** /magia Plantas e /afinidade.
+### Flores de Cerejeira
 
-### Névoa — manifestações naturais [AF008]
+**Acesso:** Sorteio.
 
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Passiva — Pétalas de Escolta:** Ataques contra você sofrem -1 no acerto no primeiro ataque de cada rodada.
 
-**NV1 — Véu Nebuloso:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Dança das Pétalas:** Ataque com 80/85/90/95% do ataque comum; se acertar, salta para até 1/1/2/2 inimigo(s) a 6 m com 50% dessa força, metade se resistir com Destreza. Alcance 20 m.
 
-Ataques a mais de 2 m através da névoa sofrem -2 no acerto; a névoa leve não torna invisível nem inventa outra posição física.
+### Fungos
 
-**NV30 — Névoa Ilusória:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Escolha direta.
 
-Após o autor mudar da posição inicial, recebe cobertura +2 contra a primeira tentativa recebida, dentro do teto total; a silhueta não altera sua posição real.
+**Passiva — Esporos Parasitas:** Acertos deixam 3/3,6/4,2/4,8% do dano por turno, por 2 turnos do alvo; cada acerto drena até 12/24/36/48 de mana.
 
-**NV60 — Labirinto Nebuloso:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Nuvem de Esporos:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 35/40/45/50% do ataque comum, metade se resistir com Vigor; se falhar na resistência de Vigor, o alvo fica Envenenado. Alcance 20 m.
 
-Cria três trechos preparados de névoa que dificultam tiros à distância; cada trecho conserva coordenadas reais. Ataques a mais de 2 m através da névoa sofrem -2 no acerto; a névoa leve não torna invisível nem inventa outra posição física.
+### Ar
 
-**NV90 — Domínio da Névoa Infinita:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Cria três trechos preparados de névoa que dificultam tiros à distância; cada trecho conserva coordenadas reais. Após o autor mudar da posição inicial, recebe cobertura +2 contra a primeira tentativa recebida, dentro do teto total; a silhueta não altera sua posição real. Permite atravessar trechos da rede nebulosa com movimento normal e ação de controle, sem oportunidade.
+**Passiva — Corrente Leve:** Vantagem em resistências de Força; +2 m de movimento.
 
-**Consulta:** /magia Névoa e /afinidade.
+**Ativa — Bala de Pressão:** Ataque com 95/100/105/110% do ataque comum; se falhar na resistência de Força, o alvo é empurrado 6 m e fica Caído. Alcance 20 m.
 
-### Areia — manifestações naturais [AF009]
+### Vórtice
 
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Acesso:** Sorteio.
 
-**NV1 — Areia Movediça:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Olho do Turbilhão:** +4/4,8/5,6/6,4% de dano a até 4 m; quem você acerta perde 2 m de movimento.
 
-Cada metro na região instável custa 1 m adicional; o alvo pode sair com seu movimento disponível.
-
-**NV30 — Tempestade de Areia:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-A nuvem abrasiva impõe -2 ao acerto de ataques a mais de 2 m através dela; não aplica Cego automaticamente. Cada metro na região instável custa 1 m adicional; o alvo pode sair com seu movimento disponível.
-
-**NV60 — Mar de Dunas:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Controle empurrar reposiciona inimigos após resistência; moldar cria uma única parede arenosa destrutível. Cada metro na região instável custa 1 m adicional; o alvo pode sair com seu movimento disponível.
-
-**NV90 — Deserto Soberano:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Controle empurrar reposiciona inimigos após resistência; moldar cria uma única parede arenosa destrutível. A nuvem abrasiva impõe -2 ao acerto de ataques a mais de 2 m através dela; não aplica Cego automaticamente. Prepara uma parede arenosa destrutível ao lado da região, sem reduzir sua área; controle moldar mantém uma única parede secundária.
-
-**Consulta:** /magia Areia e /afinidade.
-
-### Cinzas — manifestações naturais [AF010]
-
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Resíduo Vulcânico:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Resíduos sobre o atacante impõem -1 ao acerto enquanto ele permanecer na área. Não causam asfixia ou morte por narrativa.
-
-**NV30 — Cinzas Incandescentes:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Ao cruzar cinzas quentes, resistência V evita perda de até 25 mana, mantendo 1; uma vez por alvo e turno. Resíduos sobre o atacante impõem -1 ao acerto enquanto ele permanecer na área. Não causam asfixia ou morte por narrativa.
-
-**NV60 — Tempestade de Cinzas:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Cinzas densas dificultam ataques distantes com -2 no acerto; a penalidade não soma com outras da mesma natureza. Ao cruzar cinzas quentes, resistência V evita perda de até 25 mana, mantendo 1; uma vez por alvo e turno.
-
-**NV90 — Cremação Cinzenta:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Cinzas densas dificultam ataques distantes com -2 no acerto; a penalidade não soma com outras da mesma natureza. Ao cruzar cinzas quentes, resistência V evita perda de até 25 mana, mantendo 1; uma vez por alvo e turno. Controle reformar POS muda o centro e amplia o raio em 1 m, até 5 m, sem renovar prazo.
-
-**Consulta:** /magia Cinzas e /afinidade.
-
-### Fumaça — manifestações naturais [AF011]
-
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Cortina de Fumaça:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Fumaça opaca bloqueia percepção visual além de 2 m e impõe -2 ao acerto de tiros; sentidos alternativos continuam válidos.
-
-**NV30 — Corpo Fumegante:** 100 mana; movimento normal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Permite movimento seguro até 6 m e reduz pela metade um único impacto residual; o corpo real acompanha a posição e não atravessa paredes.
-
-**NV60 — Domínio da Fumaça:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Cria três regiões conectadas; controle atravessar POS usa movimento normal entre regiões preparadas, sem oportunidade. Fumaça opaca bloqueia percepção visual além de 2 m e impõe -2 ao acerto de tiros; sentidos alternativos continuam válidos.
-
-**NV90 — Mundo da Fumaça:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Cria três regiões conectadas; controle atravessar POS usa movimento normal entre regiões preparadas, sem oportunidade. Fumaça opaca bloqueia percepção visual além de 2 m e impõe -2 ao acerto de tiros; sentidos alternativos continuam válidos. Aliados na fumaça recebem cobertura +1, respeitando teto total; a cortina mantém opacidade.
-
-**Consulta:** /magia Fumaça e /afinidade.
-
-### Neve — manifestações naturais [AF012]
-
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Nevasca Leve:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-O acúmulo acrescenta 1, depois 2 e até 3 m de custo por metro conforme as rodadas; não congela o alvo.
-
-**NV30 — Manto Invernal:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-O acúmulo acrescenta 1, depois 2 e até 3 m de custo por metro conforme as rodadas; não congela o alvo. A nevasca bloqueia percepção visual além de 2 m e penaliza ataques distantes; sensores alternativos podem localizar alvos.
-
-**NV60 — Avalanche Controlada:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Ao ser atravessada ou no início do turno, a massa permite resistência D contra deslocamento de até 3 m e um teste separado contra Caído.
-
-**NV90 — Inverno Branco:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-O acúmulo acrescenta 1, depois 2 e até 3 m de custo por metro conforme as rodadas; não congela o alvo. A nevasca bloqueia percepção visual além de 2 m e penaliza ataques distantes; sensores alternativos podem localizar alvos. Controle avalanche N exige resistência F contra deslocamento de até 4 m e permite resistência D contra Caído.
-
-**Consulta:** /magia Neve e /afinidade.
-
-### Lama — manifestações naturais [AF013]
-
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Solo Viscoso:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Cada metro de lama custa 2 m adicionais; aliados também precisam considerar o terreno físico.
-
-**NV30 — Aprisionamento Lodoso:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Resistência F evita Agarrado por 1 turno, com resistência ao final; a estrutura ou a saída do controle não apaga outras fontes de agarramento.
-
-**NV60 — Pântano Vivo:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Cada metro de lama custa 2 m adicionais; aliados também precisam considerar o terreno físico. Controle capturar N tenta Agarrado com resistência F; empurrar permite deslocar massas e inimigos na área após resistência.
-
-**NV90 — Abismo de Lodo:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Cada metro de lama custa 2 m adicionais; aliados também precisam considerar o terreno físico. Resistência F evita Agarrado por 1 turno, com resistência ao final; a estrutura ou a saída do controle não apaga outras fontes de agarramento. Controle capturar N tenta Agarrado com resistência F; empurrar permite deslocar massas e inimigos na área após resistência.
-
-**Consulta:** /magia Lama e /afinidade.
-
-### Pedra — manifestações naturais [AF014]
-
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Fragmentação:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Atinge no máximo um inimigo na ativação: resistência D evita dano físico bruto da magia básica + potência.
-
-**NV30 — Formações Rochosas:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Cria cobertura mineral destrutível; aliados a seu redor recebem cobertura +1, sem bloquear toda a passagem como uma muralha.
-
-**NV60 — Arsenal Mineral:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Enquanto na formação, a próxima magia e as seguintes durante o prazo recebem +50 bruto; também permite disparo por controle, usando a ação. Atinge no máximo um inimigo na ativação: resistência D evita dano físico bruto da magia básica + potência.
-
-**NV90 — Fortaleza de Pedra Viva:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Cria cobertura mineral destrutível; aliados a seu redor recebem cobertura +1, sem bloquear toda a passagem como uma muralha. Enquanto na formação, a próxima magia e as seguintes durante o prazo recebem +50 bruto; também permite disparo por controle, usando a ação. Controle moldar POS reposiciona a cobertura mineral, sem restaurar HP nem conceder ataque extra.
-
-**Consulta:** /magia Pedra e /afinidade.
-
-### Rocha — manifestações naturais [AF015]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Corpo Rochoso:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-A camada acompanha o autor e reduz em 20% o dano físico residual; não protege outros personagens.
-
-**NV30 — Couraça Monolítica:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-A camada acompanha o autor e reduz em 20% o dano físico residual; não protege outros personagens. Prepara resistência ao próximo deslocamento forçado; a âncora é consumida ao bloqueá-lo.
-
-**NV60 — Colosso Rochoso:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-A estrutura acompanha o autor e reduz em 35% seu dano físico residual, substituindo a camada menor.
-
-**NV90 — Titã da Montanha:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-A estrutura acompanha o autor e reduz em 35% seu dano físico residual, substituindo a camada menor. Aliados na região do colosso reduzem em 20% o dano mágico residual. Ataques físicos normais do autor a até 2 m recebem +75 de dano bruto enquanto estiver no colosso; nenhum ataque adicional é criado.
-
-**Consulta:** /magia Rocha e /afinidade.
-
-### Arenito — manifestações naturais [AF016]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Erosão:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Resistência V evita desgaste de até 75 de uma proteção temporária; equipamento e atributos permanentes não são alterados.
-
-**NV30 — Desgaste Acelerado:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Resistência V evita desgaste de até 75 de uma proteção temporária; equipamento e atributos permanentes não são alterados. Na ativação, erode estruturas na área; nos turnos seguintes do autor, desgasta mais 50 HP de cada estrutura ainda presente.
-
-**NV60 — Erosão Estrutural:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Resistência V evita desgaste de até 150 de proteção; estruturas na área sofrem erosão localizada.
-
-**NV90 — Desintegração Sedimentar:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Resistência V evita desgaste de até 150 de proteção; estruturas na área sofrem erosão localizada. Além da erosão, uma guarda material de criatura pode ser removida após falha na resistência; não destrói inventários.
-
-**Consulta:** /magia Arenito e /afinidade.
-
-### Árvore — manifestações naturais [AF017]
-
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Raízes Protetoras:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Entrega escudo físico de 75 ao autor, com prazo de dois turnos próprios e sem acumular a mesma fonte.
-
-**NV30 — Árvore Guardiã:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Cria árvore destrutível que entrega escudo a aliados presentes no início do próprio turno; valor 50 + nível da manifestação, limitado a 100 por golpe.
-
-**NV60 — Rede Arbórea:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Cria árvore destrutível que entrega escudo a aliados presentes no início do próprio turno; valor 50 + nível da manifestação, limitado a 100 por golpe. Cria três árvores conectadas e permite travessia por controle; cada proteção tem sua própria posição.
-
-**NV90 — Grande Árvore Ancestral:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Cria árvore destrutível que entrega escudo a aliados presentes no início do próprio turno; valor 50 + nível da manifestação, limitado a 100 por golpe. Cria três árvores conectadas e permite travessia por controle; cada proteção tem sua própria posição. Aliados sob a copa reduzem em 25% dano mágico residual, sem somar duas copas naturais.
-
-**Consulta:** /magia Árvore e /afinidade.
-
-### Espinheiros — manifestações naturais [AF018]
-
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Espinhos Perfurantes:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Um inimigo resiste com D ao espinho físico; somente se perder HP e sobreviver, resistência V evita Sangrando por 1 turno, 15 de dano.
-
-**NV30 — Cerca Espinhosa:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-A cerca tem HP e aplica Sangrando por 2 turnos somente ao atravessá-la, após resistência V; 25 por turno, sem somar fontes iguais.
-
-**NV60 — Labirinto de Espinhos:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-A cerca tem HP e aplica Sangrando por 2 turnos somente ao atravessá-la, após resistência V; 25 por turno, sem somar fontes iguais. A trama acrescenta 2 m de custo por metro para inimigos dentro dos corredores, além de manter a travessia perigosa.
-
-**NV90 — Catedral dos Espinhos:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-A cerca tem HP e aplica Sangrando por 2 turnos somente ao atravessá-la, após resistência V; 25 por turno, sem somar fontes iguais. A trama acrescenta 2 m de custo por metro para inimigos dentro dos corredores, além de manter a travessia perigosa. Na entrada ou início do turno, resistência D evita Contido por 1 turno; a prisão pode ser rompida.
-
-**Consulta:** /magia Espinheiros e /afinidade.
-
-### Trepadeiras — manifestações naturais [AF019]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Cipós de Captura:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Resistência D evita tração de até 3 m em direção ao autor, respeitando âncoras e paredes.
-
-**NV30 — Rede de Trepadeiras:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Aliados percorrem a ponte a meio custo e evitam gatilhos de chão durante travessia inteiramente preparada; não atravessa muralhas.
-
-**NV60 — Tecelagem Vegetal:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Permite puxar ou capturar por controle; atravessar a rede permite resistência D contra Agarrado por 1 turno. Resistência D evita tração de até 3 m em direção ao autor, respeitando âncoras e paredes.
-
-**NV90 — Domínio das Mil Trepadeiras:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Permite puxar ou capturar por controle; atravessar a rede permite resistência D contra Agarrado por 1 turno. Aliados percorrem a ponte a meio custo e evitam gatilhos de chão durante travessia inteiramente preparada; não atravessa muralhas. Controle resgatar aN traz outro aliado conectado em até 4 m, sem gastar a ação dele e respeitando âncoras.
-
-**Consulta:** /magia Trepadeiras e /afinidade.
-
-### Flores de Cerejeira — manifestações naturais [AF020]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Pétalas Cortantes:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Divide pétalas entre até dois inimigos no raio; cada um resiste com D ao dano bruto de metade da magia básica + metade da potência.
-
-**NV30 — Dança das Pétalas:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Entrar ou iniciar turno no enxame permite resistência D contra dano de potência, uma vez por alvo e turno da manifestação.
-
-**NV60 — Tempestade Floral:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Entrar ou iniciar turno no enxame permite resistência D contra dano de potência, uma vez por alvo e turno da manifestação. Prepara três trajetórias de enxame e permite controle disparar N; resistência D evita a descarga dirigida.
-
-**NV90 — Primavera Eterna:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Entrar ou iniciar turno no enxame permite resistência D contra dano de potência, uma vez por alvo e turno da manifestação. Prepara três trajetórias de enxame e permite controle disparar N; resistência D evita a descarga dirigida. Aliados na região reduzem em 15% dano físico residual, sem escudo infinito ou ataques extras.
-
-**Consulta:** /magia Flores de Cerejeira e /afinidade.
-
-### Fungos — manifestações naturais [AF021]
-
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Esporos:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Movimento inimigo dentro dos esporos deixa um rastro detectável pelo autor a até 10 m, inclusive contra Invisível, enquanto o alvo permanecer na nuvem. Não remove a condição nem aplica veneno.
-
-**NV30 — Colônia Fúngica:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Colônias têm HP e acrescentam 1 m de custo por metro de terreno colonizado.
-
-**NV60 — Rede Micelial:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Detecta criaturas em colônias conectadas quando o observador também está na rede; mantém as posições reais e bloqueios físicos. Cria três pontos de rede; controle canalizar aN transfere até 75 da própria mana para outro aliado conectado, além do custo da ação de controle.
-
-**NV90 — Reino Micelial:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Detecta criaturas em colônias conectadas quando o observador também está na rede; mantém as posições reais e bloqueios físicos. Cria três pontos de rede; controle canalizar aN transfere até 75 da própria mana para outro aliado conectado, além do custo da ação de controle. Colônias têm HP e acrescentam 1 m de custo por metro de terreno colonizado.
-
-**Consulta:** /magia Fungos e /afinidade.
-
-### Ar — manifestações naturais [AF022]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Compressão Aérea:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Amortece 15% do dano físico residual na área; não concede movimento seguro como Vento.
-
-**NV30 — Manipulação de Pressão:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Resistência F evita impulso de até 3 m; a compressão respeita obstáculos e âncoras.
-
-**NV60 — Correntes de Alta Pressão:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-A região comprimida amortece 25% de dano físico residual. Na ativação, um projétil de pressão permite resistência D contra magia básica + potência de dano bruto.
-
-**NV90 — Domínio da Pressão Atmosférica:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-A região comprimida amortece 25% de dano físico residual. Prepara três células que custam 1 m adicional por metro aos inimigos e permitem disparo dirigido por controle. Permite empurrar adversários na área através de controle, após resistência D.
-
-**Consulta:** /magia Ar e /afinidade.
-
-### Vórtice — manifestações naturais [AF023]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Redemoinho:** 50 mana; ação principal; alcance 10 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Cria um centro de atração; na ativação, entrada ou início do turno, resistência D evita deslocamento de até 3 m em direção ao centro preparado.
-
-**NV30 — Turbilhão Concentrado:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Resistência D evita atração para até 1 m do centro; afastar-se do centro custa 1 m adicional por metro, sem perder a ação.
-
-**NV60 — Vórtices Múltiplos:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Prepara três vórtices; controle ligar N desloca um inimigo entre pontos após resistência D, respeitando âncoras e paredes. No estágio NV60, os nós periféricos também atraem inimigos em até 3 m na entrada ou início do turno, com resistência D.
-
-**NV90 — Olho da Tempestade:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Prepara três vórtices; controle ligar N desloca um inimigo entre pontos após resistência D, respeitando âncoras e paredes. No estágio NV60, os nós periféricos também atraem inimigos em até 3 m na entrada ou início do turno, com resistência D. Amplia as escolhas de controle para empurrar e puxar dentro da rede, sem desviar ataques para aliados automaticamente.
-
-**Consulta:** /magia Vórtice e /afinidade.
+**Ativa — Redemoinho:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 50/55/60/65% do ataque comum, metade se resistir com Força; se falhar na resistência de Força, o alvo é puxado 4 m. Alcance 20 m.
 
 ## Materiais
 
-### Vidro — manifestações materiais [AF024]
+### Vidro
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Acesso:** Sorteio.
 
-**NV1 — Fragmentação Vítrea:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Estilhaços:** Ignora 1 ponto de cobertura; devolve 8/9,6/11,2/12,8% do dano físico sofrido de perto, sem derrubar o atacante.
 
-Um inimigo resiste com D a fragmentos físicos: magia básica + 25 de dano bruto. Não cria itens de vidro no inventário. Se perder HP e sobreviver, o primeiro movimento entre os fragmentos permite resistência V contra Sangrando por 1 turno (15), sem acumular com outra fonte.
+**Ativa — Chuva de Vidro:** Ataque com 85/90/95/100% do ataque comum; se acertar, salta para até 1/1/2/2 inimigo(s) a 6 m com 50% dessa força, metade se resistir com Destreza; deixa 10/12/14/16% do dano por turno, por 2 turnos. Alcance 20 m.
 
-**NV30 — Refração Mágica:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Cristal
 
-Painéis destrutíveis impõem -2 a ataques mágicos de Luz contra aliados na área e absorvem 30% desses impactos, até 50 por golpe, com reserva de 150.
+**Acesso:** Escolha direta.
 
-**NV60 — Labirinto de Vidro:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Prisma Protetor:** Reduz 8/9,6/11,2/12,8% do dano mágico.
 
-Três painéis ligados dão cobertura +1 contra tiros e encarecem passagem inimiga em 1 m por metro; remodelar muda um painel sem renovar HP ou prazo.
+**Ativa — Raio Cristalino:** Atinge até 2/2/3/3 inimigos em linha com 42/47/52/57% do ataque comum, metade se resistir com Destreza; você ganha escudo de 6/7,2/8,4/9,6% do HP máximo contra o próximo golpe. Alcance 20 m.
 
-**NV90 — Palácio dos Mil Reflexos:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+### Coríndon
 
-Além dos painéis, até 100 da luz efetivamente absorvida pode ser armazenada. Controle refratar N usa ação e energia armazenada, com resistência D; não copia a magia nem cria contra-ataque gratuito.
+**Acesso:** Sorteio.
 
-**Consulta:** /magia Vidro e /afinidade.
+**Passiva — Dureza Mineral:** Reduz 5/6/7/8% do dano recebido.
 
-### Cristal — manifestações materiais [AF025]
+**Ativa — Escudo Adamantino:** Alcança você ou um aliado; ganha escudo de 15/18/21/24% do HP máximo contra o próximo golpe. Não gasta a ação principal. Alcance 20 m.
 
-**Acesso:** Escolha direta. Uma manifestação por expedição; escolha o estágio desbloqueado.
+### Ferro
 
-**NV1 — Cristalização:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Escudo universal de 75 no autor, debitado de uma reserva cristalina de 100.
+**Passiva — Forja Pronta:** +12/14,4/16,8/19,2% de dano no primeiro acerto de cada luta ou sala.
 
-**NV30 — Ressonância Cristalina:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Lança de Ferro:** Ataque com 105/110/115/120% do ataque comum; deixa 8/9,6/11,2/12,8% do dano por turno, por 2 turnos. Alcance 20 m.
 
-Reserva defensiva de 150 absorve até 50 por impacto em aliados na área e registra a posição do último impacto; não revela um atacante distante.
+### Aço
 
-**NV60 — Rede de Cristais:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Três cristais partilham uma única reserva de 200; controle cristalizar aN entrega até 75 de escudo, descontados da reserva. A mesma energia não é duplicada.
+**Passiva — Fio Temperado:** +6/7,2/8,4/9,6% de dano contra alvo com HP cheio.
 
-**NV90 — Catedral Cristalina:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Ativa — Investida de Aço:** Ataque com 90/95/100/105% do ataque comum; desfaz guarda, escudo e golpe preparado do alvo; você ganha escudo de 8/9,6/11,2/12,8% do HP máximo contra o próximo golpe. Alcance 20 m.
 
-Três estruturas podem receber até 40% de um impacto aliado, máximo 75 por golpe, perdendo HP real. Controle ancorar N escolhe o cristal receptor; a reserva de 200 para escudos é finita.
+### Mercúrio
 
-**Consulta:** /magia Cristal e /afinidade.
+**Acesso:** Sorteio.
 
-### Coríndon — manifestações materiais [AF026]
+**Passiva — Metal Fluido:** Reduz 4/4,8/5,6/6,4% do dano físico; +2 m de movimento.
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Ativa — Corpo Mercurial:** Avança até 8/10/12/14 m, sem gastar movimento; ataque com 90/95/100/105% do ataque comum; se falhar na resistência de Vigor, o alvo fica Envenenado. Alcance 20 m.
 
-**NV1 — Dureza Mineral:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Bronze
 
-Uma placa absorve até 80 de um impacto físico, consumindo sua reserva de 100.
+**Acesso:** Sorteio.
 
-**NV30 — Armadura de Coríndon:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Liga Resistente:** Vantagem em resistências de Força e Vigor.
 
-Placas de reserva 150 amortecem 30% físico, máximo 60 por golpe; contra arma explicitamente perfurante o limite sobe a 80.
+**Ativa — Sino de Guerra:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 45/50/55/60% do ataque comum, metade se resistir com Vigor; se falhar na resistência de Vigor, o alvo fica Surdo; o alvo sofre -1 no próximo ataque. Alcance 20 m.
 
-**NV60 — Núcleo Indestrutível:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+### Cobre
 
-Reserva 200 concentra 45% de proteção no tipo escolhido (fisico ou magico), máximo 80 por impacto. Controle focar muda o tipo; não há invulnerabilidade.
+**Acesso:** Sorteio.
 
-**NV90 — Fortaleza Adamantina:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Passiva — Condutor:** Recupera 1,5/1,8/2,1/2,4% da mana máxima no começo do seu turno.
 
-Reserva 240 protege como o núcleo; controle repor eu gasta mais 50 mana além do controle e repõe até 80, uma única vez, sem ultrapassar 240.
+**Ativa — Circuito de Cobre:** Ataque com 90/95/100/105% do ataque comum; se acertar, salta para até 1/1/2/2 inimigo(s) a 6 m com 50% dessa força, metade se resistir com Destreza; drena até 20/40/60/80 de mana. Alcance 20 m.
 
-**Consulta:** /magia Coríndon e /afinidade.
+### Shakudo
 
-### Ferro — manifestações materiais [AF027]
+**Acesso:** Sorteio.
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Passiva — Pátina:** Ataques contra você sofrem -1 no acerto no primeiro ataque de cada rodada; reduz 3/3,6/4,2/4,8% do dano mágico.
 
-**NV1 — Forja Instantânea:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Golpe Oculto:** Ataque com 95/100/105/110% do ataque comum; o alvo sofre -1 no próximo ataque; desfaz guarda, escudo e golpe preparado do alvo. Alcance 20 m.
 
-Ferramenta mágica temporária concede +25 bruto a até dois ataques físicos desarmados; controle acorrentar N tenta Agarrado com resistência F por 1 turno. Não concede arma permanente.
+### Ocre Vermelho
 
-**NV30 — Arsenal de Ferro:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Arsenal concede +50 bruto às próximas três tentativas físicas do autor; arremessar N usa ação, mana e uma carga, com resistência D.
+**Passiva — Pigmento Revelador:** Quem você acerta fica marcado: +1 no acerto de você e dos aliados contra ele, até o fim da rodada seguinte.
 
-**NV60 — Legião de Ferro:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Selo Carmesim:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 40/45/50/55% do ataque comum, metade se resistir com Inteligência; marca o alvo: +1 no acerto contra ele; desfaz guarda, escudo e golpe preparado do alvo. Alcance 20 m.
 
-Legião possui estrutura destrutível: modo guarda absorve até 75 por golpe aliado e perde esse HP; modo ataque usa as três cargas ofensivas. Construtos não têm turno próprio.
+### Óleo Negro
 
-**NV90 — Reino da Forja:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Oficina pode forjar até três cargas ou remendar a estrutura em até 75 por operação, usando ação e mana; limite de três operações por domínio. Tudo desaparece ao terminar.
+**Passiva — Superfície Oleosa:** Quem você acerta perde 2 m de movimento; cada acerto drena até 8/16/24/32 de mana.
 
-**Consulta:** /magia Ferro e /afinidade.
+**Ativa — Mar Negro:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 32/37/42/47% do ataque comum, metade se resistir com Destreza; se falhar na resistência de Destreza, o alvo principal fica Caído; deixa 10/12/14/16% do dano por turno, por 2 turnos. Alcance 20 m.
 
-### Aço — manifestações materiais [AF028]
+### Algodão
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Acesso:** Sorteio.
 
-**NV1 — Têmpera:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Amortecimento:** Reduz 3/3,6/4,2/4,8% do dano físico; o primeiro golpe sofrido em cada luta ou sala perde 18/21,6/25,2/28,8% do dano.
 
-Têmpera prepara +25 bruto para uma tentativa física e reforça em até 25 um escudo temporário próprio existente, sem modificar equipamento permanente.
+**Ativa — Nuvem de Algodão:** Alcança você ou um aliado; ganha escudo de 12/14,4/16,8/19,2% do HP máximo contra o próximo golpe; remove as condições negativas. Não gasta a ação principal. Alcance 20 m.
 
-**NV30 — Lâminas Temperadas:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Gel
 
-Duas tentativas físicas com arma equipada recebem +50 bruto; desarmado recebe +25. Não concede uma arma nova.
+**Acesso:** Sorteio.
 
-**NV60 — Armadura de Guerra:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Rebote:** Reduz 5/6/7/8% do dano físico; devolve 5/6/7/8% do dano físico sofrido de perto, sem derrubar o atacante.
 
-Três segmentos podem ser usados em modo defensivo (30% físico, máximo 60) ou ofensivo (+75 bruto físico). Cada tentativa/impacto elegível consome um segmento.
+**Ativa — Impacto Elástico:** Ataque com 85/90/95/100% do ataque comum; se falhar na resistência de Força, o alvo é empurrado 4 m; você ganha escudo de 8/9,6/11,2/12,8% do HP máximo contra o próximo golpe. Alcance 20 m.
 
-**NV90 — Cavaleiro de Aço Supremo:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+### Muco
 
-Quatro segmentos permitem modo hibrido (25% físico ou mágico, máximo 60), ofensivo ou defensivo. Reconfigurar não restaura segmentos consumidos.
+**Acesso:** Sorteio.
 
-**Consulta:** /magia Aço e /afinidade.
+**Passiva — Película Viscosa:** Vantagem em resistências de Vigor; quem você acerta perde 2 m de movimento.
 
-### Mercúrio — manifestações materiais [AF029]
+**Ativa — Matriz Adesiva:** Ataque com 90/95/100/105% do ataque comum; se falhar na resistência de Destreza, o alvo fica Contido; deixa 8/9,6/11,2/12,8% do dano por turno, por 2 turnos. Alcance 20 m.
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+### Bolhas
 
-**NV1 — Metal Líquido:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Reserva líquida de 100 assume modo escudo (até 50 por impacto físico) ou lamina (+50 bruto físico por 50 de reserva). Controle capturar usa 50 de reserva e resistência F contra Agarrado.
+**Passiva — Bolha de Emergência:** Ataques contra você sofrem -1 no acerto quando você está com até metade do HP; o primeiro golpe sofrido em cada luta ou sala perde 12/14,4/16,8/19,2% do dano.
 
-**NV30 — Corpo Mercurial:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Reserva 150 acompanha o corpo; mover-se na própria região ignora até 1 m de custo adicional por metro, sem atravessar paredes. Escudo, lâmina e captura compartilham reserva.
-
-**NV60 — Mar de Mercúrio:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Região de reserva 250 permite proteger aN com até 75 ou capturar inimigo próximo. Transferências e ataques gastam a mesma massa mágica.
-
-**NV90 — Soberania Mercurial:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Reserva 300 pode formar uma estrutura de 100 HP por controle estruturar POS. Até duas estruturas, descontadas da reserva, sem reembolso ao serem destruídas.
-
-**Consulta:** /magia Mercúrio e /afinidade.
-
-### Bronze — manifestações materiais [AF030]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Liga Defensiva:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Reserva de bronze de 100 absorve até 60 de dano físico por golpe.
-
-**NV30 — Armadura Ressonante:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Armadura de reserva 150 absorve 25% físico até 60; só a parcela realmente absorvida gera vibração, até 75 armazenados.
-
-**NV60 — Sinos de Guerra:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Sinos destrutíveis registram dano efetivo recebido por aliados na região, até 100. Controle ressoar N usa até 75 da vibração e permite resistência V; sem retaliação automática.
-
-**NV90 — Templo de Bronze:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Templo permite ressoar ou pulso aN: a energia armazenada vira dano ou escudo de até 100, nunca ambos. Danos devolvidos e dano gradual não realimentam vibrações.
-
-**Consulta:** /magia Bronze e /afinidade.
-
-### Cobre — manifestações materiais [AF031]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Condução Metálica:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Fio preparado transfere até 50 de mana própria a outro aliado conectado, com perda de 20%, além do custo do controle. Não cria mana.
-
-**NV30 — Circuito Condutor:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Três pontos conduzem sinais e capturam 25% de ataques mágicos de Raio recebidos, até 50 por impacto e 100 armazenados. Controle conduzir N libera energia com perda de 20% e resistência V.
-
-**NV60 — Rede de Condução:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Rede permite conectar um ponto adicional, máximo quatro. Carregar eu converte até 50 de mana própria em carga, com perda de 10%; transmissão de mana também perde 10%.
-
-**NV90 — Grande Circuito de Cobre:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Circuito mantém as perdas de 10% e permite isolar aN com energia armazenada: proteção vale somente contra magia de Raio e é consumida. Não reflete ataques ilimitadamente.
-
-**Consulta:** /magia Cobre e /afinidade.
-
-### Shakudo — manifestações materiais [AF032]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Pátina Protetora:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Pátina remove uma marca automática própria e bloqueia a próxima marca automática ou pigmentação hostil. Não remove nem concede Invisível.
-
-**NV30 — Camuflagem Metálica:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Além da pátina, o primeiro ataque físico contra um alvo ainda não atacado pelo autor ganha +1 no acerto, uma única vez. Equipamentos não ficam invisíveis permanentemente.
-
-**NV60 — Armadura de Pátina:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-A primeira tentativa mágica de cada atacante contra o autor sofre -2; após a leitura inicial, aquele atacante não sofre novamente. Placa de camuflagem pode ser destruída.
-
-**NV90 — Domínio da Liga Oculta:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Estende a leitura difícil aos aliados na região. A primeira tentativa de romper uma estrutura aliada exige teste I; falhar usa a ação. Coordenadas já públicas não são ocultadas do chat.
-
-**Consulta:** /magia Shakudo e /afinidade.
-
-### Ocre Vermelho — manifestações materiais [AF033]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Pigmentação Mágica:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Resistência D evita pigmento no alvo. Enquanto estiver até 10 m e sem parede entre ele e o autor, o pigmento permite localizar mesmo um alvo Invisível, sem remover a condição.
-
-**NV30 — Selos Pigmentados:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Três selos preparados permitem ativar N: consome uma das três doses de tinta e exige resistência D contra 50 de dano mágico.
-
-**NV60 — Território Marcado:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Ativar usa um selo próximo do alvo como origem: magia básica + 25 bruto, resistência D e trajetória desimpedida a partir do selo. Reserva de três doses.
-
-**NV90 — Grande Pintura Carmesim:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Pode pintar um ponto novo, máximo quatro, ou transpor N entre selos em até 4 m após resistência D. Cada controle usa uma dose; não renova duração.
-
-**Consulta:** /magia Ocre Vermelho e /afinidade.
-
-### Óleo Negro — manifestações materiais [AF034]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Lubrificação:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Ao percorrer mais de 2 m pelo óleo, inimigos resistem com D contra Caído. Não aplica dano ou incêndio sozinho.
-
-**NV30 — Fluxo Oleoso:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Aliados percorrem o óleo a meio custo; inimigos gastam 1 m adicional por metro. Travessia aplica marcador de óleo, consumido por uma fonte real de Queimando para drenar 10 mana, sem duplicar queimadura.
-
-**NV60 — Mar Negro:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Duas cargas de corrente permitem escoar N até 3 m após resistência D. Movimento acelerado e escorregamento continuam sujeitos ao orçamento e ao limite por turno.
-
-**NV90 — Domínio do Petróleo Negro:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Três volumes são compartilhados entre corrente e modo barreira: este absorve 30% físico, até 75 por golpe, consumindo um volume. Reconfigurar não restaura volumes.
-
-**Consulta:** /magia Óleo Negro e /afinidade.
-
-### Algodão — manifestações materiais [AF035]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Amortecimento:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Reserva de algodão 100 absorve até 50 de dano físico; pode gastar 50 para amortecer uma aplicação de Caído após a resistência falhar.
-
-**NV30 — Nuvens de Algodão:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Plataformas dão cobertura +1 e evitam gatilhos de chão em travessias totalmente preparadas. Reserva de 150 continua finita.
-
-**NV60 — Fortaleza Acolchoada:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Fortaleza destrutível usa seu próprio HP como acolchoamento: até 75 por impacto físico ou 50 para amortecer uma queda. Romper a estrutura encerra a proteção.
-
-**NV90 — Céu de Algodão:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Três plataformas partilham o mesmo acolchoamento; flutuar POS usa ação e movimento normal até 6 m, sem voo tridimensional. Acolchoar aN transfere até 75 da reserva para escudo físico.
-
-**Consulta:** /magia Algodão e /afinidade.
-
-### Gel — manifestações materiais [AF036]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Elasticidade:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Reserva elástica 120 absorve 20% de dano físico, até 50 por impacto.
-
-**NV30 — Rebote Gelatinoso:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-A força física efetivamente absorvida gera até 100 de energia. Rebater N gasta energia e ação, com resistência F; impactos devolvidos não geram nova carga.
-
-**NV60 — Corpo de Gel:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Corpo acompanha o autor e reduz custos adicionais de terreno dentro da própria região; não atravessa paredes sólidas nem inventa aberturas.
-
-**NV90 — Domínio Elástico:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Região armazena até 100; rebater usa energia em ataque ou impulsionar POS gasta 25 para movimento seguro até 6 m. Cada controle usa ação e não concede movimento extra.
-
-**Consulta:** /magia Gel e /afinidade.
-
-### Muco — manifestações materiais [AF037]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Adesão:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Aderência acrescenta 2 m ao custo para sair da região, em vez de encarecer cada metro. Não arranca equipamento nem tira a ação.
-
-**NV30 — Película Protetora:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Película de reserva 100 absorve até 25 físico e pode gastar 50 para impedir uma aplicação de Agarrado após falha na resistência; não bloqueia Contido.
-
-**NV60 — Membrana Adaptativa:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Modo deslizante preserva a defesa; modo aderente encarece a saída em 4 m e pode enfraquecer a próxima tentativa física de um atacante corpo a corpo que acertar. Reserva compartilhada de 150.
-
-**NV90 — Matriz Viscosa:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Três membranas permitem colar N: gasta 50 da reserva 200 e exige resistência F contra Contido por 1 turno, com resistência no fim. Não acumula prisões.
-
-**Consulta:** /magia Muco e /afinidade.
-
-### Bolhas — manifestações materiais [AF038]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Bolhas Mágicas:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Três bolhas podem entregar escudo universal de 50; uma é usada inicialmente no aliado mais próximo dentro da região. Não cria nem transfere itens de inventário.
-
-**NV30 — Cápsulas Flutuantes:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Um inimigo resiste com D à cápsula: Contido por 1 turno, com resistência ao final. A cápsula tem HP e rompê-la liberta somente essa fonte. Em aliado, a cápsula acompanha sua posição e oferece escudo de 75 mais até 50 de absorção por impacto, consumindo os 150 HP da esfera; não aplica Contido ao aliado.
-
-**NV60 — Esferas de Pressão:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Três esferas são gastas em proteger aN (75 de escudo) ou pressurizar N (até 2 m, resistência F). Não há ataque autônomo.
-
-**NV90 — Oceano de Esferas:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Campo de quatro esferas permite isolar N em cápsula ou transportar um alvo já encapsulado em até 4 m, após resistência F para inimigos. Respeita âncoras, paredes e prazo original. A prisão de NV90 dura até 2 turnos, com resistência ao final, permitindo transportar no turno seguinte se ainda estiver contido.
-
-**Consulta:** /magia Bolhas e /afinidade.
+**Ativa — Cápsulas Protetoras:** Alcança você e todos os aliados em combate; ganha escudo de 6/7,2/8,4/9,6% do HP máximo contra o próximo golpe. Não gasta a ação principal. Alcance 20 m.
 
 ## Corpo e criaturas
 
-### Bestas — manifestações do corpo e criaturas [AF039]
+### Bestas
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Acesso:** Sorteio.
 
-**NV1 — Instinto Animal:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Caçador de Feridos:** +6/7,2/8,4/9,6% de dano contra alvo com até metade do HP.
 
-Localiza movimentos recentes a até 6 m, sem atravessar paredes; cobertura +1 contra a primeira tentativa física próxima.
+**Ativa — Bote Selvagem:** Avança até 6/8/10/12 m, sem gastar movimento; ataque com 85/90/95/100% do ataque comum; se falhar na resistência de Força, o alvo fica Caído. Alcance 20 m.
 
-**NV30 — Aspectos Selvagens:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Sangue
 
-Duas tentativas físicas desarmadas recebem +25 bruto; mantém sentidos de movimento.
+**Acesso:** Sorteio.
 
-**NV60 — Forma Bestial:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Hemoabsorção:** Recupera em HP 4/4,8/5,6/6,4% do dano causado.
 
-Forma escolhida por controle: lobo (leitura de movimento), urso (25% físico, reserva 150) ou falcao (travessia segura com movimento normal). Nenhuma forma copia ficha de monstro.
+**Ativa — Lâmina Carmesim:** Ataque com 90/95/100/105% do ataque comum; recupera em HP 18/21,6/25,2/28,8% do dano. Alcance 20 m.
 
-**NV90 — Avatar da Besta Primordial:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+### Corpo
 
-Combina as três funções; quatro cargas ofensivas de +50 desarmado e reserva defensiva 200. Não concede turnos ou ataques extras.
+**Acesso:** Sorteio.
 
-**Consulta:** /magia Bestas e /afinidade.
+**Passiva — Corpo Adaptativo:** Reduz 3/3,6/4,2/4,8% do dano recebido; +2 m de movimento.
 
-### Sangue — manifestações do corpo e criaturas [AF040]
+**Ativa — Golpe Supremo:** Ataque com 95/100/105/110% do ataque comum; você recupera 5/6/7/8% do HP máximo. Alcance 20 m.
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+### Ossos
 
-**NV1 — Manipulação Sanguínea:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Paga 30 HP próprios, mantendo 1, e cria reserva sanguínea de 60. Duas tentativas podem gastar 25 de reserva por +25 bruto físico.
+**Passiva — Armadura Óssea:** O primeiro golpe sofrido em cada luta ou sala perde 15/18/21/24% do dano; devolve 6/7,2/8,4/9,6% do dano físico sofrido de perto, sem derrubar o atacante.
 
-**NV30 — Arsenal Carmesim:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Lanças de Marfim:** Atinge até 2/2/3/3 inimigos em linha com 42/47/52/57% do ataque comum, metade se resistir com Destreza; deixa 10/12/14/16% do dano por turno, por 2 turnos. Alcance 20 m.
 
-Paga 50 HP e recebe 100 de reserva; projetar N gasta 25 e permite resistência D contra magia básica +25.
+### Cabelos
 
-**NV60 — Circulação Soberana:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Paga 75 HP e recebe 150 de reserva; circular eu adianta uma recarga de Av D esgotada em 1 rodada, nunca para a atual, uma única vez, gastando 25 da reserva.
+**Passiva — Fios Protetores:** Seus fios amortecem 8/10/12/14% do dano físico. Vantagem em /escapar.
 
-**NV90 — Domínio Hemático:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Ativa — Laço de Fios:** Puxa um inimigo até 4/6/8/10 m e causa 55/60/65/70% do ataque comum, metade se resistir com F. Se falhar, chega ao seu lado e fica Agarrado. Alcance 12 m.
 
-Paga 100 HP e recebe 200 de reserva compartilhada em três pontos; proteger aN converte até 75 em escudo. Não controla sangue alheio, não cura HP e não cria itens.
+### Pele
 
-**Consulta:** /magia Sangue e /afinidade.
+**Acesso:** Sorteio.
 
-### Corpo — manifestações do corpo e criaturas [AF041]
+**Passiva — Couraça Viva:** Reduz 5/6/7/8% do dano físico; vantagem em resistências de Vigor.
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Ativa — Troca de Pele:** Ataque com 85/90/95/100% do ataque comum; você ganha escudo de 10/12/14/16% do HP máximo contra o próximo golpe; remove as suas condições negativas. Alcance 20 m.
 
-**NV1 — Reforço Corporal:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Olhos
 
-Duas tentativas físicas recebem +25 bruto, sem alterar Força permanente.
+**Acesso:** Sorteio.
 
-**NV30 — Reconfiguração Física:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Leitura de Trajetória:** +1 no acerto a 8 m ou mais; ignora 1 ponto de cobertura.
 
-Pode configurar forca ou resistencia: quatro cargas ofensivas de +50 ou reserva 150 para absorver 25% físico, máximo 50 por impacto.
+**Ativa — Olhar Analítico:** Ataque com 105/110/115/120% do ataque comum; marca o alvo: +1 no acerto contra ele. Alcance 20 m.
 
-**NV60 — Corpo Adaptativo:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+### Globos Oculares
 
-Também permite agilidade, que reduz custos adicionais de terreno dentro da própria região; deslocar POS usa ação e movimento normal seguro, até 6 m.
+**Acesso:** Sorteio.
 
-**NV90 — Corpo Supremo:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Passiva — Vigilância:** +2/2/3/3 na iniciativa; quem você acerta fica marcado: +1 no acerto de você e dos aliados contra ele, até o fim da rodada seguinte.
 
-Quatro cargas de +75 e reserva 200 permitem alternar configurações sem recuperar cargas, HP ou reserva consumidos.
+**Ativa — Rede Ocular:** Ataque com 80/85/90/95% do ataque comum; se acertar, salta para até 1/1/2/2 inimigo(s) a 6 m com 50% dessa força, metade se resistir com Destreza; marca o alvo: +1 no acerto contra ele. Alcance 20 m.
 
-**Consulta:** /magia Corpo e /afinidade.
+### Unhas
 
-### Ossos — manifestações do corpo e criaturas [AF042]
+**Acesso:** Sorteio.
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Passiva — Garras Mágicas:** +4/4,8/5,6/6,4% de dano a até 4 m; acertos deixam 3/3,6/4,2/4,8% do dano por turno, por 2 turnos do alvo.
 
-**NV1 — Armadura Óssea:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Cem Garras:** Ataque com 95/100/105/110% do ataque comum; deixa 14/16,8/19,6/22,4% do dano por turno, por 2 turnos; tira 2 m de movimento. Alcance 20 m.
 
-Placas de reserva 100 absorvem até 50 físico por impacto.
+### Língua
 
-**NV30 — Arsenal Esquelético:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-A mesma reserva 150 sustenta placas ou armas: cada tentativa desarmada pode gastar 25 por +50 bruto físico.
+**Passiva — Saliva Pegajosa:** +1 no acerto contra alvo sob alguma condição; cada acerto drena até 10/20/30/40 de mana.
 
-**NV60 — Fortaleza de Ossos:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Captura Lingual:** Ataque com 100/105/110/115% do ataque comum; se falhar na resistência de Força, o alvo é puxado 8 m; drena até 20/40/60/80 de mana. Alcance 20 m.
 
-Reserva 200 pode erguer uma barreira óssea de 100 HP por 100 de reserva. A barreira tem posição real e pode ser rompida.
+### Asas
 
-**NV90 — Soberano de Marfim:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Reserva 250 acompanha o autor; armadura, arsenal e barreiras continuam compartilhando a reserva, sem ataque independente de membros extras.
+**Passiva — Voo Curto:** +5/6/7/8% de dano a 8 m ou mais; +3 m de movimento.
 
-**Consulta:** /magia Ossos e /afinidade.
+**Ativa — Mergulho Alado:** Avança até 12/14/16/18 m, sem gastar movimento; ataque com 110/115/120/125% do ataque comum; se falhar na resistência de Força, o alvo é empurrado 3 m. Alcance 20 m.
 
-### Cabelos — manifestações do corpo e criaturas [AF043]
+### Veneno
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Acesso:** Sorteio.
 
-**NV1 — Fios Animados:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Toxina:** Acertos deixam 5/6/7/8% do dano por turno, por 2 turnos do alvo.
 
-Puxar N a até 6 m permite resistência D contra deslocamento de até 2 m.
+**Ativa — Dose Concentrada:** Ataque com 80/85/90/95% do ataque comum; se falhar na resistência de Vigor, o alvo fica Envenenado; deixa 15/18/21/24% do dano por turno, por 2 turnos. Alcance 20 m.
 
-**NV30 — Tranças de Captura:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Plantas Venenosas
 
-Capturar N tenta Agarrado por 1 turno, resistência D e nova resistência ao final; vínculo rompe além de 6 m do autor.
+**Acesso:** Sorteio.
 
-**NV60 — Manto Capilar:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Seiva Tóxica:** Recupera 1/1,2/1,4/1,6% do HP máximo no começo do seu turno; acertos deixam 3/3,6/4,2/4,8% do dano por turno, por 2 turnos do alvo.
 
-Reserva 150 amortece 25% físico, máximo 50; resgatar aN move outro aliado até 3 m, respeitando âncoras e paredes.
-
-**NV90 — Domínio dos Mil Fios:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Três pontos permitem prender até dois alvos por controle capturar, consumindo uma carga por alvo; quatro cargas totais. Vínculos limitados a 18 m, sem ação autônoma dos fios.
-
-**Consulta:** /magia Cabelos e /afinidade.
-
-### Pele — manifestações do corpo e criaturas [AF044]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Endurecimento Cutâneo:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Reserva cutânea 100 reduz em 20% dano físico, máximo 40 por impacto.
-
-**NV30 — Pele Adaptativa:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Após sofrer um tipo de dano, adapta-se à próxima ocorrência desse tipo: 35%, máximo 50, da reserva 150. Não copia ataques nem fica imune.
-
-**NV60 — Couraça Viva:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Pode trocar eu: gasta 25 mana adicionais para regenerar até 50 da reserva, até duas vezes, sem curar HP ou superar 200.
-
-**NV90 — Corpo de Mil Peles:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Escolhe revestimento fisica, perfurante ou termica. Reduz 40%, máximo 60, apenas contra o tipo compatível, usando reserva 250; demais ataques continuam válidos.
-
-**Consulta:** /magia Pele e /afinidade.
-
-### Olhos — manifestações do corpo e criaturas [AF045]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Visão Aprimorada:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Precisão +1 contra o último atacante registrado, se observável e até 10 m; não prevê o dado.
-
-**NV30 — Leitura de Trajetórias:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Observar N usa ação para ler um alvo; as próximas duas tentativas próprias contra ele recebem +1, respeitando paredes e sentidos.
-
-**NV60 — Visão Analítica:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Pode registrar três alvos e exibir o último tipo de ataque observado; não revela técnicas não utilizadas ou pensamentos.
-
-**NV90 — Olhos da Verdade:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Localiza emissões mágicas recentes a até 12 m, inclusive de alvo Invisível, sem apagar a condição. Cego e paredes sólidas impedem esta visão.
-
-**Consulta:** /magia Olhos e /afinidade.
-
-### Globos Oculares — manifestações do corpo e criaturas [AF046]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Olhos Flutuantes:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Um olho destrutível de 50 HP observa seu ponto preparado. Linha de visão e opacidade continuam relevantes.
-
-**NV30 — Vigilância Distribuída:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Dois olhos preparados observam posições distintas; cada olho tem HP próprio.
-
-**NV60 — Rede Ocular:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Três olhos compartilham observação; conectar POS reposiciona um olho em ponto desimpedido, sem renovar HP ou prazo.
-
-**NV90 — Observatório Vivo:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Quatro olhos detectam emissões mágicas recentes nos pontos observados. Destruir a fonte encerra a rede; não há visão através de paredes ou acesso a conversas privadas.
-
-**Consulta:** /magia Globos Oculares e /afinidade.
-
-### Unhas — manifestações do corpo e criaturas [AF047]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Garras Mágicas:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Duas tentativas desarmadas recebem +25 bruto. Arma equipada impede o bônus e não gasta carga.
-
-**NV30 — Lâminas Retráteis:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Três cargas de garras retráteis concedem +50 bruto desarmado.
-
-**NV60 — Arsenal de Garras:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Retalhar 1,2 divide um único ataque entre até dois inimigos próximos: cada um resiste com D a metade do físico básico +25, consumindo uma carga por alvo.
-
-**NV90 — Predador das Cem Garras:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Quatro cargas de +75 desarmado e reserva 150 para aparar 25% físico, máximo 50; não pode combinar com arma equipada nem ganhar ataques extras.
-
-**Consulta:** /magia Unhas e /afinidade.
-
-### Língua — manifestações do corpo e criaturas [AF048]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Extensão Lingual:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Puxar N a até 4 m permite resistência F contra tração de até 2 m.
-
-**NV30 — Captura Lingual:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Capturar N cria extensão de 75 HP e tenta Agarrado, resistência F por 1 turno e teste no fim. Romper a extensão liberta somente essa fonte.
-
-**NV60 — Línguas Múltiplas:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Duas extensões podem capturar alvos distintos; reserva de três capturas, sem turnos autônomos.
-
-**NV90 — Domínio das Línguas Vivas:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Rede de três pontos e quatro capturas permite também resgatar aliados em até 3 m. Cada deslocamento usa controle e respeita âncoras e estruturas.
-
-**Consulta:** /magia Língua e /afinidade.
-
-### Asas — manifestações do corpo e criaturas [AF049]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Asas Mágicas:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Planar POS usa ação de controle e movimento normal, até 6 m, sem oportunidade; não cria altitude de voo.
-
-**NV30 — Voo Controlado:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Voo a 3 m usa também o movimento da ativação. Ataques físicos exigem diferença vertical até 2 m; ataques à distância e áreas mágicas continuam válidos.
-
-**NV60 — Asas de Combate:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Reserva 100 permite proteção física de 25%, máximo 50; rajada N tenta empurrão de 2 m com resistência F. Mergulhar N pousa e usa um único ataque, consumindo ação e movimento.
-
-**NV90 — Serafim Alado:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Pode escolher altitude 0, 3 ou 6 m, conforme teto do encontro; mudar altitude usa ação e movimento. Sem atravessar paredes, completar exploração ou receber tesouro por voar. Ao terminar, pousa no mesmo ponto horizontal.
-
-**Consulta:** /magia Asas e /afinidade.
-
-### Veneno — manifestações do corpo e criaturas [AF050]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Toxina Mágica:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Um alvo resiste com V contra Envenenado por 1 turno, sem dano automático.
-
-**NV30 — Veneno Especializado:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Pode selecionar debilitante (Envenenado), corrosivo (Envenenado com 20 por turno por 2 turnos) ou lento (redução de orçamento de 2 m por 2 turnos).
-
-**NV60 — Nuvem Tóxica:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Área preparada aplica a toxina escolhida na entrada ou início do turno, com resistência V e recibo único por alvo/turno.
-
-**NV90 — Jardim Venenoso:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Três regiões podem usar toxinas diferentes por controle toxina N:TIPO. Fontes de Envenenado não somam penalidade ou dano gradual; antídotos e resistências existentes continuam válidos.
-
-**Consulta:** /magia Veneno e /afinidade.
-
-### Plantas Venenosas — manifestações de objetos e expressão [AF051]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Espinhos Tóxicos:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Uma planta destrutível de 75 HP; contato hostil na entrada/início permite V contra Envenenado por 1 turno. Não cria nuvem de veneno.
-
-**NV30 — Jardim Venenoso:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Duas plantas compartilham quatro doses; especie N:toxica, lenta ou debilitante escolhe Envenenado, -2 m de orçamento ou -1 na próxima tentativa, com resistência V.
-
-**NV60 — Floresta Tóxica:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Três plantas conectadas usam seis doses; brotar POS reposiciona uma planta sem restaurar HP, doses ou prazo.
-
-**NV90 — Éden Venenoso:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Quatro espécies preparadas compartilham oito doses. Espinhosa causa 15 HP de contato após falha em V; toxica usa Envenenado com 15 por turno. Dano da mesma condição não acumula.
-
-**Consulta:** /magia Plantas Venenosas e /afinidade.
+**Ativa — Jardim Venenoso:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 35/40/45/50% do ataque comum, metade se resistir com Vigor; se falhar na resistência de Vigor, o alvo fica Envenenado; deixa 8/9,6/11,2/12,8% do dano por turno, por 2 turnos. Alcance 20 m.
 
 ## Objetos e expressão
 
-### Correntes — manifestações de objetos e expressão [AF052]
+### Correntes
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Acesso:** Sorteio.
 
-**NV1 — Grilhões Mágicos:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Elo Implacável:** +8/9,6/11,2/12,8% de dano contra alvo sob alguma condição.
 
-Uma corrente de 100 HP tenta Agarrado, resistência F, novo teste ao fim e vínculo até 6 m; romper a corrente liberta somente essa fonte.
+**Ativa — Grilhões:** Ataque com 90/95/100/105% do ataque comum; se falhar na resistência de Destreza, o alvo fica Contido; drena até 15/30/45/60 de mana. Alcance 20 m.
 
-**NV30 — Correntes de Supressão:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Espadas
 
-Além da captura, suprimir N cancela um golpe preparado de NPC preso pela própria corrente, com resistência P e uma carga; não retira ações ou magias comuns.
+**Acesso:** Sorteio.
 
-**NV60 — Prisão de Correntes:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Duelista:** +1 no acerto contra alvo com HP cheio.
 
-Três regiões permitem prender alvos por controles separados, com três cargas compartilhadas e correntes de 125 HP.
+**Ativa — Arsenal Flutuante:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 60/65/70/75% do ataque comum, metade se resistir com Destreza. Alcance 20 m.
 
-**NV90 — Julgamento das Mil Correntes:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+### Corte
 
-Quatro regiões e quatro cargas permitem captura e supressão coordenadas; cada operação usa uma ação, resistência e carga. Não silencia nem sela permanentemente.
+**Acesso:** Sorteio.
 
-**Consulta:** /magia Correntes e /afinidade.
+**Passiva — Fio Perfeito:** +3/3,6/4,2/4,8% de dano em todo ataque; ignora 1 ponto de cobertura.
 
-### Espadas — manifestações de objetos e expressão [AF053]
+**Ativa — Corte Absoluto:** Ataque com 120/125/130/135% do ataque comum. Alcance 20 m.
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+### Fios
 
-**NV1 — Arsenal Mágico:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Duas espadas temporárias: cada tentativa física sem arma equipada gasta uma por +25 bruto. Não cria item de inventário.
+**Passiva — Teia de Controle:** +1 no acerto contra alvo sob alguma condição; quem você acerta perde 2 m de movimento.
 
-**NV30 — Espadas Flutuantes:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Marionetes:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 35/40/45/50% do ataque comum, metade se resistir com Destreza; se falhar na resistência de Destreza, o alvo é puxado 3 m e fica Contido. Alcance 20 m.
 
-Três lâminas podem executar lancar N: uma única projeção com resistência D, dano mágico básico +25 e uma lâmina consumida.
+### Espelhos
 
-**NV60 — Arsenal Celestial:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Quatro lâminas alternam ataque ou interceptacao. Interceptação protege aliados na região: consome uma lâmina para absorver até 50 de um golpe à distância.
+**Passiva — Reflexo:** Reduz 4/4,8/5,6/6,4% do dano mágico; devolve 6/7,2/8,4/9,6% do dano físico sofrido de perto, sem derrubar o atacante.
 
-**NV90 — Domínio das Mil Lâminas:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Ativa — Golpe Espelhado:** Ataque com 90/95/100/105% do ataque comum; o alvo sofre -1 no próximo ataque; você ganha escudo de 9/10,8/12,6/14,4% do HP máximo contra o próximo golpe. Alcance 20 m.
 
-Cinco lâminas distribuídas por três pontos compartilham ataque e defesa. coordenar 1,2 divide um único golpe em até dois alvos; uma lâmina por alvo, resistência D individual.
+### Pintura
 
-**Consulta:** /magia Espadas e /afinidade.
+**Acesso:** Sorteio.
 
-### Corte — manifestações de objetos e expressão [AF054]
+**Passiva — Traço Enganoso:** Ataques contra você sofrem -1 no acerto no primeiro ataque de cada rodada; quem você acerta fica marcado: +1 no acerto de você e dos aliados contra ele, até o fim da rodada seguinte.
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Ativa — Tela Viva:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 38/43/48/53% do ataque comum, metade se resistir com Inteligência; você ganha escudo de 7/8,4/9,8/11,2% do HP máximo contra o próximo golpe. Alcance 20 m.
 
-**NV1 — Fenda Cortante:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Comida
 
-Um corte mágico em um inimigo permite resistência D contra metade do dano mágico básico +25. Não atravessa parede.
+**Acesso:** Sorteio.
 
-**NV30 — Corte de Precisão:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Ração Partilhada:** No começo do seu turno, o aliado mais ferido (ou você) recupera 1,5/1,8/2,1/2,4% do HP máximo.
 
-fender N desgasta estrutura material temporária em até 125 HP; aparar N desgasta até 50 de escudo temporário do alvo, com resistência D.
+**Ativa — Banquete:** Alcança você e todos os aliados em combate; recupera 7/8,4/9,8/11,2% do HP máximo. Alcance 20 m.
 
-**NV60 — Corte Dimensional Limitado:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+### Som
 
-Fendas alcançam 15 m a partir do autor e causam até 175 à estrutura material. Atacar uma barreira não atinge automaticamente quem está atrás; defesas mágicas continuam válidas.
+**Acesso:** Sorteio.
 
-**NV90 — Julgamento da Lâmina Absoluta:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Passiva — Ressonância:** Ignora 1 ponto de cobertura; quem você acerta sofre -1 no próximo ataque.
 
-Duas cargas de cisao N atingem até 250 HP de estrutura ; aparar pode desgastar até 75 de proteção em uma ação separada. Não corta espaço, objetivos, selos absolutos ou inventários.
+**Ativa — Onda de Ruptura:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 45/50/55/60% do ataque comum, metade se resistir com Vigor; se falhar na resistência de Vigor, o alvo fica Surdo; desfaz guarda, escudo e golpe preparado do alvo. Alcance 20 m.
 
-**Consulta:** /magia Corte e /afinidade.
+### Canção
 
-### Fios — manifestações de objetos e expressão [AF055]
+**Acesso:** Sorteio.
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Passiva — Cadência:** +2/2/3/3 na iniciativa; no começo do seu turno, o aliado mais ferido (ou você) recupera 1,2/1,4/1,7/1,9% do HP máximo.
 
-**NV1 — Fios Mágicos:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Harmonia:** Alcança você e todos os aliados em combate; recupera 5/6/7/8% do HP máximo; remove as condições negativas. Alcance 20 m.
 
-Um carretel destrutível de 75 HP conecta fios: puxar N tenta deslocar 2 m com resistência D; capturar N tenta Agarrado por 1 turno, com resistência F e vínculo de 6 m.
+### Bússola
 
-**NV30 — Marionetes de Fios:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Duas marionetes temporárias de 75 HP permitem projetar N a partir de uma construção preparada: resistência D contra metade do mágico básico +25; três cargas de fio.
+**Passiva — Rumo Certo:** +1 no acerto a 8 m ou mais; +2 m de movimento.
 
-**NV60 — Teia de Controle:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Rota de Perseguição:** Avança até 8/10/12/14 m, sem gastar movimento; ataque com 100/105/110/115% do ataque comum; marca o alvo: +1 no acerto contra ele. Alcance 20 m.
 
-Três pontos permitem redirecionar uma marionete sem renovar HP e interceptar uma trajetória à distância por até 40, gastando uma carga.
+### Chaves
 
-**NV90 — Grande Tear Arcano:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Quatro pontos e cinco cargas permitem costurar N:POS para deslocar uma própria marionete até 4 m e projetar um único ataque a partir dela. Não controla corpos ou itens de outros jogadores.
+**Passiva — Sem Trancas:** Vantagem em resistências de Destreza e Força.
 
-**Consulta:** /magia Fios e /afinidade.
+**Ativa — Chave Mestra:** Ataque com 110/115/120/125% do ataque comum; desfaz guarda, escudo e golpe preparado do alvo; remove as suas condições negativas. Alcance 20 m.
 
-### Espelhos — manifestações de objetos e expressão [AF056]
+### Dados
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Acesso:** Sorteio.
 
-**NV1 — Reflexo Mágico:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Sorte de Principiante:** +1 no acerto quando você está com até metade do HP; +8/9,6/11,2/12,8% de dano no primeiro acerto de cada luta ou sala.
 
-Um espelho destrutível de 75 HP concede cobertura +1 contra uma tentativa à distância contra o autor próximo, sem esconder coordenadas.
+**Ativa — Aposta Arcana:** Ataque com 95/100/105/110% do ataque comum, multiplicado pela sorte (de ×0,6 a ×1,5). Alcance 20 m.
 
-**NV30 — Passagem Espelhada:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Dança Butoh
 
-Dois espelhos permitem atravessar POS: até 4 m entre pontos preparados, usando ação e movimento normal seguro. Paredes sólidas e contenção impedem a travessia.
+**Acesso:** Sorteio.
 
-**NV60 — Dimensão de Reflexos:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Passo Ritual:** Ataques contra você sofrem -1 no acerto a até 4 m.
 
-Três espelhos permitem rotas de até 6 m entre pontos preparados e desviar eu para trocar o foco ilusório sem restaurar a única cobertura disponível.
+**Ativa — Dança das Formas:** Avança até 6/8/10/12 m, sem gastar movimento; ataque com 75/80/85/90% do ataque comum; se acertar, salta para até 1/1/2/2 inimigo(s) a 6 m com 50% dessa força, metade se resistir com Destreza. Alcance 20 m.
 
-**NV90 — Palácio dos Espelhos:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+### Cunhas de Gelo
 
-Quatro espelhos conectados permitem resgatar aN, deslocando voluntariamente outro aliado até 3 m entre pontos; âncoras e paredes continuam bloqueando. Não duplica personagens nem reflete dano automaticamente.
+**Acesso:** Sorteio.
 
-**Consulta:** /magia Espelhos e /afinidade.
+**Passiva — Estacas Frias:** +6/7,2/8,4/9,6% de dano no primeiro acerto de cada luta ou sala; quem você acerta perde 2 m de movimento.
 
-### Pintura — manifestações de objetos e expressão [AF057]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Pintura Animada:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Uma pintura de abrigo tem 100 HP e oferece cobertura +1 a aliado próximo. Sem item permanente ou criatura com turno próprio.
-
-**NV30 — Criação Artística:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Duas construções compartilham 150 de tinta: pintar guardiao ou abrigo muda a função sem renovar HP; animar N usa uma ação, 25 de tinta e resistência D contra mágico básico reduzido.
-
-**NV60 — Tela Viva:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Três construções e 200 de tinta permitem função ponte, reduzindo custos adicionais de terreno somente dentro das regiões pintadas; paredes continuam bloqueando.
-
-**NV90 — Mundo Ilustrado:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Quatro construções e 250 de tinta mantêm paisagem funcional. restaurar N gasta 50 de tinta para reparar até 50 HP, sem renovar duração ou criar recursos de profissão.
-
-**Consulta:** /magia Pintura e /afinidade.
-
-### Comida — manifestações de objetos e expressão [AF058]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Alimento Mágico:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Uma porção concede 50 de escudo temporário a aliado consciente e ativo; uma porção por pessoa nesta manifestação, sem item vendável.
-
-**NV30 — Banquete Restaurador:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Duas porções e reserva nutritiva total 75; receita caldo recupera até 50 mana, mingau concede 50 escudo. Somente uma porção por pessoa, mantendo saldo total menor que o custo da ativação.
-
-**NV60 — Culinária Arcana:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Três porções e reserva 100; receita fisica ou magica concede até 75 de escudo apenas contra esse dano. Consumo não remove condições nem restaura Av.
-
-**NV90 — Grande Banquete Mágico:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Quatro porções e reserva 150 atendem a equipe. servir aN usa ação, mana de controle e reserva restante; não cura HP, não ressuscita e não repõe a própria reserva nutritiva.
-
-**Consulta:** /magia Comida e /afinidade.
-
-### Som — manifestações de objetos e expressão [AF059]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Ondas Sonoras:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Uma onda direcional permite V contra Surdo por 1 turno; não é Silenciado e não impede magias por si só.
-
-**NV30 — Ressonância Destrutiva:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-ressoar N explora estruturas de vidro, cristal, bronze ou gelo: teste P contra CD da estrutura, até 150 HP de desgaste; outras estruturas sofrem até 50.
-
-**NV60 — Domínio Acústico:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Região acústica permite onda N: resistência F contra empurrão de 2 m e V independente contra Surdo, com três pulsos compartilhados.
-
-**NV90 — Sinfonia da Ruptura:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Quatro pulsos compartilhados e três focos; afinar N:POS reposiciona um foco até 4 m sem renovar recursos. Ondas não atravessam paredes e Surdo não torna imune a impactos.
-
-**Consulta:** /magia Som e /afinidade.
-
-### Canção — manifestações de objetos e expressão [AF060]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Melodia Encantada:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Uma melodia concede +1 à próxima tentativa de ataque de um aliado a até 6 m que consiga ouvir. Silenciado interrompe a fonte, Surdo impede receber o benefício.
-
-**NV30 — Harmonia Coletiva:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Até três ouvintes podem ser harmonizados; três batidas compartilhadas alimentam bônus +1 em tentativas. harmonizar aN usa ação e controle, não cria batidas.
-
-**NV60 — Orquestra Mágica:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Pode alternar melodia inspiracao, marcha ou amparo: precisão, redução de custos adicionais do terreno ou escudo de até 50 consumindo reserva 150 e uma batida.
-
-**NV90 — Grande Sinfonia Arcana:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Quatro ouvintes compartilham quatro batidas e reserva 200. Os benefícios exigem permanecer a até 12 m, ouvir e ter a canção ativa; não concedem ação ou ataque extra.
-
-**Consulta:** /magia Canção e /afinidade.
-
-### Bússola — manifestações de objetos e expressão [AF061]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Orientação Mágica:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Registra posições de aliados presentes como pontos conhecidos; orientar eu mostra o mapa observado sem revelar salas, inimigos ocultos ou conversas.
-
-**NV30 — Rota de Perseguição:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-marcar N exige resistência I e registra direção de um inimigo observável a até 12 m; acompanhar eu informa apenas sua direção geral enquanto estiver próximo, sem visão através de parede.
-
-**NV60 — Cartografia Arcana:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-tracar POS prepara até três posições já visitadas por aliados; seguir POS usa ação e movimento normal seguro até 6 m por uma rota conhecida, sem teleporte.
-
-**NV90 — Domínio dos Caminhos:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Quatro rotas conhecidas reduzem custos adicionais de terreno a aliados na rede. Não revela áreas inexploradas nem conclui objetivos de missão por orientação.
-
-**Consulta:** /magia Bússola e /afinidade.
-
-### Chaves — manifestações de objetos e expressão [AF062]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Abertura Mágica:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Duas operações de chave tentam abrir passagem em estrutura material temporária de até 150 HP máximos: teste I contra CD da estrutura. Não afeta cenário sem mecanismo registrado.
-
-**NV30 — Chave de Libertação:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-libertar aN tenta remover uma única fonte Agarrado ou Contido originada de estrutura mágica destrutível compatível até 200 HP máximos, com teste I; demais fontes permanecem.
-
-**NV60 — Chaves de Passagem:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Três operações abrem até duas passagens temporárias em barreiras compatíveis de até 300 HP máximos; HP e propriedade da barreira são preservados.
-
-**NV90 — Chave Mestra Arcana:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Quatro operações e até três passagens em barreiras de até 400 HP máximos. Passagem fecha ao terminar a chave; resistência, limites de estrutura e proteção absoluta continuam válidos.
-
-**Consulta:** /magia Chaves e /afinidade.
-
-### Dados — manifestações de objetos e expressão [AF063]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Sorte Manipulada:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Uma carga corrige erro por margem exatamente 1 em ataque próprio. Preserva o d20, 1 natural, 20 natural e bloqueios físicos.
-
-**NV30 — Aposta Arcana:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Duas cargas; apostar par ou impar prepara a próxima tentativa própria: +2 se cumprir a aposta e -2 se não cumprir. Gasta carga no risco, sem garantir acerto.
-
-**NV60 — Probabilidade Condicionada:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Três cargas e condicionar ataque ou defesa: corrige uma margem de 1 em ataque próprio ou reduz em 1 o total de uma tentativa recebida que acertou por margem zero. Nunca altera críticos.
-
-**NV90 — Jogo do Destino:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Quatro cargas na região preparada; regra aliados ou inimigos aplica a correção limitada ao lado escolhido. Só uma regra probabilística evoluída resolve cada rolagem; não altera resistência, tesouro ou tabelas de drop.
-
-**Consulta:** /magia Dados e /afinidade.
-
-### Dança Butoh — manifestações de objetos e expressão [AF064]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Movimento Ritualístico:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Um movimento normal voluntário no próprio turno prepara uma esquiva ritual: cobertura +1 contra uma tentativa física, uma vez na manifestação. Movimento forçado não conta.
-
-**NV30 — Dança de Combate:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Após movimento próprio voluntário, a postura ataque prepara +50 bruto no próximo ataque mágico. Duas sequências compartilhadas; o ataque continua usando sua ação normal.
-
-**NV60 — Ritual das Formas:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-postura ataque, defesa ou mobilidade alterna função; mobilidade permite passo POS seguro até 4 m com ação e movimento, sem recuperar cargas.
-
-**NV90 — Dança da Transcendência:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Três sequências permitem encadear POS:ALVO: após um movimento ritual anterior, avança até 4 m e faz um único golpe com resistência D, usando ação e movimento; não concede novo turno.
-
-**Consulta:** /magia Dança Butoh e /afinidade.
-
-### Cunhas de Gelo — manifestações de objetos e expressão [AF065]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Estacas Congeladas:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Uma estaca de 100 HP; cravar N tenta Agarrado com D, vínculo até 4 m e teste ao fim. Destruir a estaca libera somente sua própria fonte.
-
-**NV30 — Ancoragem Glacial:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Duas estacas de 125 HP podem fixar N por Contido com D por 1 turno; reserva de três fixações. Não aplica Congelado automaticamente.
-
-**NV60 — Campo de Estacas:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Três estacas de 150 HP definem posições de defesa; conectar POS reposiciona uma estaca sem renovar HP ou prazo; quatro fixações compartilhadas.
-
-**NV90 — Sepulcro Glacial:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Quatro estacas de 175 HP e cinco fixações permitem muralha POS: converte uma estaca em barreira de HP restante, em posição vazia e até 4 m. O bloqueio é físico e pode ser rompido.
-
-**Consulta:** /magia Cunhas de Gelo e /afinidade.
+**Ativa — Campo de Estacas:** Ataque com 70/75/80/85% do ataque comum; se acertar, salta para até 1/1/2/2 inimigo(s) a 6 m com 50% dessa força, metade se resistir com Força; se falhar na resistência de Força, o alvo fica Contido. Alcance 20 m.
 
 ## Especiais
 
-### Luz — manifestações especiais [AF066]
+### Luz
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Acesso:** Sorteio.
 
-**NV1 — Facho Luminoso:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Olhar Luminoso:** Ignora 1 ponto de cobertura. Quem você acerta fica iluminado: +1 no acerto de você e dos aliados contra ele, até o fim da rodada seguinte.
 
-Feixe inicial: resistência D contra magia básica reduzida; ilumina a posição atingida sem apagar Invisível. Feixes seguem trajetórias válidas e Cego impede a localização visual. iluminar N permite repetir um feixe, com uma das 2 cargas restantes.
+**Ativa — Feixe Revelador:** Feixe em linha em até 2/2/3/3 inimigos na direção do alvo: 45/50/55/60% do ataque comum, metade se resistir com D. Tira invisibilidade e deixa todos iluminados. Alcance 20 m.
 
-**NV30 — Refração Luminosa:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Trevas
 
-Feixe inicial: resistência D contra magia básica reduzida; ilumina a posição atingida sem apagar Invisível. Feixes seguem trajetórias válidas e Cego impede a localização visual. Dois prismas preparados permitem refratar N a partir de superfície íntegra, mantendo alcance 12 m desde ela e 18 m do autor.
+**Acesso:** Sorteio.
 
-**NV60 — Corpo de Luz Parcial:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Absorção Sombria:** Quem você acerta sofre -1 no próximo ataque; cada acerto drena até 10/20/30/40 de mana.
 
-Feixe inicial: resistência D contra magia básica reduzida; ilumina a posição atingida sem apagar Invisível. Feixes seguem trajetórias válidas e Cego impede a localização visual. passo-luz POS usa ação e movimento seguro até 6 m; uma evasão consome carga para cobertura +1.
+**Ativa — Mar de Trevas:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 40/45/50/55% do ataque comum, metade se resistir com Vigor; se falhar na resistência de Vigor, o alvo fica Cego; desfaz guarda, escudo e golpe preparado do alvo. Alcance 20 m.
 
-**NV90 — Domínio da Luz Celestial:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+### Sombras
 
-Feixe inicial: resistência D contra magia básica reduzida; ilumina a posição atingida sem apagar Invisível. Feixes seguem trajetórias válidas e Cego impede a localização visual. Três prismas conectados compartilham quatro cargas entre feixes, refração, evasão e movimentação, sem ataques simultâneos gratuitos.
+**Acesso:** Sorteio.
 
-**Consulta:** /magia Luz e /afinidade.
+**Passiva — Emboscada:**
 
-### Trevas — manifestações especiais [AF067]
+- NV1: Contra inimigo isolado (nenhum aliado dele a 4 m) ou com até metade do HP: +1 no acerto.
+- NV30: Contra inimigo isolado (nenhum aliado dele a 4 m) ou com até metade do HP: +1 no acerto e +3% de dano.
+- NV60: Contra inimigo isolado (nenhum aliado dele a 4 m) ou com até metade do HP: +1 no acerto e +5% de dano.
+- NV90: Contra inimigo isolado (nenhum aliado dele a 4 m) ou com até metade do HP: +1 no acerto e +7% de dano.
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Ativa — Passo Sombrio:** Atravessa até 6/8/10/12 m pela sombra, sem gastar movimento nem provocar oportunidade, e ataca com 100/105/110/115% do ataque comum. Alcance 20 m.
 
-**NV1 — Absorção Sombria:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Espacial
 
-Absorve apenas magia compatível: 20%/25%/30%/35%, até 50/50/75/75 por impacto, de reserva finita 100/150/200/250. Antimagia, dano devolvido e dano gradual não geram energia armazenada. Reserva absorvente é compartilhada na região preparada.
+**Acesso:** Sorteio.
 
-**NV30 — Gravidade Sombria:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Distorção Local:** +2/2/3/3 na iniciativa; +2 m de movimento.
 
-Absorve apenas magia compatível: 20%/25%/30%/35%, até 50/50/75/75 por impacto, de reserva finita 100/150/200/250. Antimagia, dano devolvido e dano gradual não geram energia armazenada. atrair N tenta puxar até 2 m com D; três controles não criam objetos ou dano de esmagamento.
+**Ativa — Salto Espacial:** Avança até 16/18/20/22 m, sem gastar movimento; ataque com 105/110/115/120% do ataque comum. Alcance 20 m.
 
-**NV60 — Mar de Trevas:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+### Tempo
 
-Absorve apenas magia compatível: 20%/25%/30%/35%, até 50/50/75/75 por impacto, de reserva finita 100/150/200/250. Antimagia, dano devolvido e dano gradual não geram energia armazenada. A área custa +1 m por metro hostil; drenar N consome 50 de energia realmente absorvida para desgastar até 75 de proteção.
+**Acesso:** Sorteio.
 
-**NV90 — Abismo das Trevas:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Passiva — Antecipação:** +3/3/4/4 na iniciativa.
 
-Absorve apenas magia compatível: 20%/25%/30%/35%, até 50/50/75/75 por impacto, de reserva finita 100/150/200/250. Antimagia, dano devolvido e dano gradual não geram energia armazenada. dissolver N consome 50 de energia armazenada para desgastar 75 HP de uma estrutura destrutível visível; não apaga toda magia ou proteção absoluta.
+**Ativa — Campo Temporal:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 50/55/60/65% do ataque comum, metade se resistir com Inteligência; tira 2 m de movimento; adianta em 1 rodada a recarga de uma técnica sua. Alcance 20 m.
 
-**Consulta:** /magia Trevas e /afinidade.
+### Gravidade
 
-### Sombras — manifestações especiais [AF068]
+**Acesso:** Sorteio.
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Passiva — Peso Oculto:** +4/4,8/5,6/6,4% de dano a 8 m ou mais; quem você acerta perde 2 m de movimento.
 
-**NV1 — Manipulação Sombria:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Poço Gravitacional:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 36/41/46/51% do ataque comum, metade se resistir com Força; se falhar na resistência de Força, o alvo principal é puxado 4 m e fica Caído. Alcance 20 m.
 
-Uma, duas, três ou quatro sombras preparadas de 50 HP criam uma rede física de combate. Sombras protegem por gasto do HP real das construções, sem copiar a ficha de criaturas. proteger aN converte até 50 HP de uma sombra em escudo, uma única vez por operação.
+### Estrelas
 
-**NV30 — Passagem pelas Sombras:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Uma, duas, três ou quatro sombras preparadas de 50 HP criam uma rede física de combate. Sombras protegem por gasto do HP real das construções, sem copiar a ficha de criaturas. sombrapasso POS percorre até 6 m entre pontos preparados, usando ação e movimento normal seguro.
+**Passiva — Constelação:** Recupera 0,8/1/1,1/1,3% da mana máxima no começo do seu turno; quem você acerta fica marcado: +1 no acerto de você e dos aliados contra ele, até o fim da rodada seguinte.
 
-**NV60 — Exército de Sombras:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Chuva Estelar:** Ataque com 75/80/85/90% do ataque comum; se acertar, salta para até 1/1/2/2 inimigo(s) a 6 m com 50% dessa força, metade se resistir com Destreza; você ganha escudo de 7/8,4/9,8/11,2% do HP máximo contra o próximo golpe. Alcance 20 m.
 
-Uma, duas, três ou quatro sombras preparadas de 50 HP criam uma rede física de combate. Sombras protegem por gasto do HP real das construções, sem copiar a ficha de criaturas. ordenar N comanda uma projeção sombria, gasta 25 HP de uma sombra e permite D contra dano mágico reduzido.
+### Sonhos
 
-**NV90 — Reino das Sombras:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Uma, duas, três ou quatro sombras preparadas de 50 HP criam uma rede física de combate. Sombras protegem por gasto do HP real das construções, sem copiar a ficha de criaturas. Quatro sombras conservam HP e prazo entre proteção, projeção e rotas; sem duplicação de personagens ou ações.
+**Passiva — Mente Desperta:** Vantagem em resistências de Inteligência; quem você acerta sofre -1 no próximo ataque.
 
-**Consulta:** /magia Sombras e /afinidade.
+**Ativa — Pesadelo:** Ataque com 75/80/85/90% do ataque comum; se falhar na resistência de Inteligência, o alvo fica Enfeitiçado. Alcance 20 m.
 
-### Espacial — manifestações especiais [AF069]
+### Memória
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Acesso:** Sorteio.
 
-**NV1 — Distorção Local:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Arquivo de Combate:** +1 no acerto contra alvo com até metade do HP; vantagem em resistências de Inteligência.
 
-Portais preparados conectam pontos visíveis do mesmo encontro. Passagens usam ação, carga e movimento normal, até 4/4/6/6 m. Paredes, âncoras e contenção continuam relevantes; não transporta inventários ou conclui exploração. O primeiro portal conecta a origem do autor e o ponto escolhido, se a trajetória estiver desimpedida.
+**Ativa — Recordar o Golpe:** Ataque com 100/105/110/115% do ataque comum; adianta em 1 rodada a recarga de uma técnica sua. Alcance 20 m.
 
-**NV30 — Passagem Espacial:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Imitação
 
-Portais preparados conectam pontos visíveis do mesmo encontro. Passagens usam ação, carga e movimento normal, até 4/4/6/6 m. Paredes, âncoras e contenção continuam relevantes; não transporta inventários ou conclui exploração. Mais um ponto preparado permite escolher a saída por portal POS.
+**Acesso:** Sorteio.
 
-**NV60 — Rede de Portais:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Mimetismo:** Reduz 4/4,8/5,6/6,4% do dano mágico; +2/2/3/3 na iniciativa.
 
-Portais preparados conectam pontos visíveis do mesmo encontro. Passagens usam ação, carga e movimento normal, até 4/4/6/6 m. Paredes, âncoras e contenção continuam relevantes; não transporta inventários ou conclui exploração. resgatar aN:POS reposiciona outro aliado conectado até 3 m por ação, respeitando paredes e âncoras.
+**Ativa — Cópia Parcial:** Ataque com 85/90/95/100% do ataque comum; desfaz guarda, escudo e golpe preparado do alvo; drena até 15/30/45/60 de mana; você ganha escudo de 8/9,6/11,2/12,8% do HP máximo contra o próximo golpe. Alcance 20 m.
 
-**NV90 — Domínio das Coordenadas:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+### Modificação
 
-Portais preparados conectam pontos visíveis do mesmo encontro. Passagens usam ação, carga e movimento normal, até 4/4/6/6 m. Paredes, âncoras e contenção continuam relevantes; não transporta inventários ou conclui exploração. desviar N tenta reposicionar um inimigo na rede em até 2 m, com resistência D, nunca para fora do encontro ou para morte automática.
+**Acesso:** Sorteio.
 
-**Consulta:** /magia Espacial e /afinidade.
+**Passiva — Adaptação Arcana:** Vantagem em resistências de Destreza e Vigor.
 
-### Tempo — manifestações especiais [AF070]
+**Ativa — Reconfiguração:** Ataque com 95/100/105/110% do ataque comum; se falhar na resistência de Força, o alvo fica Caído; remove as suas condições negativas. Alcance 20 m.
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+### Transmutação
 
-**NV1 — Aceleração Momentânea:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Na ativação, aceleração dá +2 de orçamento de movimento por até 2 turnos próprios. Não concede ação, turno ou Av extra e não repõe limites de recuperação. passo-temporal POS usa ação e movimento seguro até 4 m.
+**Passiva — Alquimia Menor:** Cada acerto drena até 12/24/36/48 de mana.
 
-**NV30 — Aceleração Temporal:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Decompor Matéria:** Ataque com 110/115/120/125% do ataque comum; desfaz guarda, escudo e golpe preparado do alvo; drena até 20/40/60/80 de mana. Alcance 20 m.
 
-Na ativação, aceleração dá +2 de orçamento de movimento por até 2 turnos próprios. Não concede ação, turno ou Av extra e não repõe limites de recuperação. acelerar eu adianta uma recarga técnica elegível em 1 rodada, nunca para a atual; cada técnica só pode ser ajustada uma vez por manifestação.
+### Recombinação
 
-**NV60 — Campo Temporal:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Na ativação, aceleração dá +2 de orçamento de movimento por até 2 turnos próprios. Não concede ação, turno ou Av extra e não repõe limites de recuperação. retardar N permite D contra -2 de orçamento por 1 turno; o campo adiciona custo de deslocamento hostil. Não prolonga internação, treino ou profissões.
+**Passiva — Síntese:** Reduz 3/3,6/4,2/4,8% do dano recebido; recupera 0,8/1/1,1/1,3% do HP máximo no começo do seu turno.
 
-**NV90 — Soberania Temporal Limitada:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Ativa — Estrutura Recombinada:** Alcança você ou um aliado; recupera 6/7,2/8,4/9,6% do HP máximo; ganha escudo de 10/12/14/16% do HP máximo contra o próximo golpe; remove as condições negativas. Alcance 20 m.
 
-Na ativação, aceleração dá +2 de orçamento de movimento por até 2 turnos próprios. Não concede ação, turno ou Av extra e não repõe limites de recuperação. Pode acelerar também aliado aN conectado; a mesma técnica de cada pessoa não recebe aceleração repetida. Mortes, turnos passados e limites de cura nunca são revertidos.
+### Permeação
 
-**Consulta:** /magia Tempo e /afinidade.
+**Acesso:** Sorteio.
 
-### Gravidade — manifestações especiais [AF071]
+**Passiva — Corpo Permeável:** Ignora 1 ponto de cobertura; ataques contra você sofrem -1 no acerto a até 4 m.
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Ativa — Passagem Intangível:** Avança até 8/10/12/14 m, sem gastar movimento; ataque com 95/100/105/110% do ataque comum; desfaz guarda, escudo e golpe preparado do alvo. Alcance 20 m.
 
-**NV1 — Pressão Gravitacional:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Selamento
 
-Pressão inicial: resistência F contra Caído. Campos gravitacionais dificultam deslocamentos hostis por custo adicional, sem dano esmagador ilimitado nem mudança de atributos permanentes. Erguer um alvo não é voo livre: a aplicação inicial limita-se à condição Caído.
+**Acesso:** Sorteio.
 
-**NV30 — Campo Gravitacional:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Lacre Leve:** Reduz 4/4,8/5,6/6,4% do dano mágico; quem você acerta sofre -1 no próximo ataque.
 
-Pressão inicial: resistência F contra Caído. Campos gravitacionais dificultam deslocamentos hostis por custo adicional, sem dano esmagador ilimitado nem mudança de atributos permanentes. vetor dentro ou fora define a direção; gravitar N permite F contra deslocamento de até 2 m.
+**Ativa — Selo de Supressão:** Ataque com 100/105/110/115% do ataque comum; se falhar na resistência de Inteligência, o alvo fica Silenciado; drena até 20/40/60/80 de mana. Alcance 20 m.
 
-**NV60 — Poço Gravitacional:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+### Barreira
 
-Pressão inicial: resistência F contra Caído. Campos gravitacionais dificultam deslocamentos hostis por custo adicional, sem dano esmagador ilimitado nem mudança de atributos permanentes. O poço custa +2 por metro hostil e tem três cargas compartilhadas de gravitar.
+**Acesso:** Sorteio.
 
-**NV90 — Domínio da Gravidade Suprema:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Passiva — Barreira Reflexa:** Reduz 3/3,6/4,2/4,8% do dano mágico; o primeiro golpe sofrido em cada luta ou sala perde 22/26,4/30,8/35,2% do dano.
 
-Pressão inicial: resistência F contra Caído. Campos gravitacionais dificultam deslocamentos hostis por custo adicional, sem dano esmagador ilimitado nem mudança de atributos permanentes. aterrar N permite F contra Caído, inclusive contra voo limitado; proteções canônicas continuam válidas e nenhuma ação extra é removida.
+**Ativa — Domo Protetor:** Alcança você e todos os aliados em combate; ganha escudo de 5/6/7/8% do HP máximo contra o próximo golpe; remove as condições negativas. Não gasta a ação principal. Alcance 20 m.
 
-**Consulta:** /magia Gravidade e /afinidade.
+### Balança
 
-### Estrelas — manifestações especiais [AF072]
+**Acesso:** Sorteio.
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Passiva — Compensação:** +7/8,4/9,8/11,2% de dano quando você tem menos HP, em proporção, que o alvo.
 
-**NV1 — Estrela Mágica:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Julgamento:** Ataque com 90/95/100/105% do ataque comum; recupera em HP 15/18/21/24% do dano; drena até 15/30/45/60 de mana. Alcance 20 m.
 
-Uma a quatro estrelas de 50 HP marcam posições. irradiar N usa uma estrela íntegra como origem e consome 25 de seu HP para um feixe com resistência D. Não concede leitura de coordenadas secretas. Estrela é uma construção atacável, sem emissão autônoma.
+### Legião
 
-**NV30 — Constelação:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Uma a quatro estrelas de 50 HP marcam posições. irradiar N usa uma estrela íntegra como origem e consome 25 de seu HP para um feixe com resistência D. Não concede leitura de coordenadas secretas. salto-estelar POS percorre até 6 m entre estrelas preparadas, com ação e movimento normal.
+**Passiva — Pressão da Formação:** +5/6/7/8% de dano contra inimigo isolado; +2/2/3/3 na iniciativa.
 
-**NV60 — Rede Estelar:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Pelotão Arcano:** Ataque com 80/85/90/95% do ataque comum; se acertar, salta para até 1/1/2/2 inimigo(s) a 6 m com 50% dessa força, metade se resistir com Força; se falhar na resistência de Força, o alvo é empurrado 2 m. Alcance 20 m.
 
-Uma a quatro estrelas de 50 HP marcam posições. irradiar N usa uma estrela íntegra como origem e consome 25 de seu HP para um feixe com resistência D. Não concede leitura de coordenadas secretas. ligar POS reposiciona uma estrela em até 4 m sem restaurar HP; irradiar ainda usa um único ataque por ação.
+### Alma
 
-**NV90 — Firmamento Arcano:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Uma a quatro estrelas de 50 HP marcam posições. irradiar N usa uma estrela íntegra como origem e consome 25 de seu HP para um feixe com resistência D. Não concede leitura de coordenadas secretas. Alinhamento dá +1 a uma tentativa própria quando autor e alvo ocupam regiões estelares distintas, consumindo uma carga; sem acerto garantido.
+**Passiva — Vínculo de Essência:** Recupera em HP 3/3,6/4,2/4,8% do dano causado; cada acerto drena até 8/16/24/32 de mana.
 
-**Consulta:** /magia Estrelas e /afinidade.
+**Ativa — Ressonância das Almas:** Ataque com 85/90/95/100% do ataque comum; se falhar na resistência de Inteligência, o alvo fica Amedrontado; recupera em HP 8/9,6/11,2/12,8% do dano. Alcance 20 m.
 
-### Sonhos — manifestações especiais [AF073]
+### Cadáveres de Alma
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Acesso:** Sorteio.
 
-**NV1 — Ilusão Onírica:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Vestígio Guardião:** O primeiro golpe sofrido em cada luta ou sala perde 10/12/14/16% do dano; recupera em HP 3/3,6/4,2/4,8% do dano causado.
 
-Ilusão inicial exige resistência I e enfraquece uma tentativa por -1. Não inventa pensamentos, altera posições reais, faz dormir automaticamente ou substitui a realidade física. O efeito enfraquecedor pode ser removido e não revela a história íntima do alvo.
+**Ativa — Exército de Ecos:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 40/45/50/55% do ataque comum, metade se resistir com Inteligência; se falhar na resistência de Inteligência, o alvo fica Amedrontado. Alcance 20 m.
 
-**NV30 — Pesadelo Induzido:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Palavras
 
-Ilusão inicial exige resistência I e enfraquece uma tentativa por -1. Não inventa pensamentos, altera posições reais, faz dormir automaticamente ou substitui a realidade física. pesadelo N tenta Amedrontado com I por 1 turno, sem escolher ou narrar trauma privado como fato.
+**Acesso:** Sorteio.
 
-**NV60 — Cenário Onírico:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Verbo Firme:** +1 no acerto contra alvo com HP cheio; vantagem em resistências de Inteligência.
 
-Ilusão inicial exige resistência I e enfraquece uma tentativa por -1. Não inventa pensamentos, altera posições reais, faz dormir automaticamente ou substitui a realidade física. iludir N afeta um alvo selecionado na região, com resistência e carga individual.
+**Ativa — Comando Verbal:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 36/41/46/51% do ataque comum, metade se resistir com Inteligência; se falhar na resistência de Inteligência, o alvo principal fica Caído; o alvo sofre -1 no próximo ataque. Alcance 20 m.
 
-**NV90 — Mundo dos Sonhos:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+### Maldições
 
-Ilusão inicial exige resistência I e enfraquece uma tentativa por -1. Não inventa pensamentos, altera posições reais, faz dormir automaticamente ou substitui a realidade física. cenario nevoa ou labirinto altera somente cobertura limitada ou custo de terreno de alvos com marca ativa; /acao limpar e sair da área permitem resposta.
+**Acesso:** Sorteio.
 
-**Consulta:** /magia Sonhos e /afinidade.
+**Passiva — Marca Amaldiçoada:** +4/4,8/5,6/6,4% de dano contra alvo com até metade do HP; acertos deixam 3/3,6/4,2/4,8% do dano por turno, por 2 turnos do alvo.
 
-### Memória — manifestações especiais [AF074]
+**Ativa — Maldição Vinculada:** Ataque com 85/90/95/100% do ataque comum; deixa 20/24/28/32% do dano por turno, por 2 turnos; o alvo sofre -1 no próximo ataque. Alcance 20 m.
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+### Árvore do Mundo
 
-**NV1 — Registro Mágico:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Sorteio.
 
-Registrar A1 usa somente ataques recentes observados no encontro. A capacidade é de 1/2/3/4 registros; padrão defensivo reduz 25% do mesmo tipo e autor observado, máximo 50, de reserva 75/100/150/200. Registros não copiam dano, nomes secretos ou técnicas não utilizadas.
+**Passiva — Rede de Raízes:** Recupera 0,8/1/1,1/1,3% da mana máxima no começo do seu turno; no começo do seu turno, o aliado mais ferido (ou você) recupera 1,2/1,4/1,7/1,9% do HP máximo.
 
-**NV30 — Recordação de Movimento:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Registrar A1 usa somente ataques recentes observados no encontro. A capacidade é de 1/2/3/4 registros; padrão defensivo reduz 25% do mesmo tipo e autor observado, máximo 50, de reserva 75/100/150/200. recordar POS repete somente o retorno de um movimento próprio realmente registrado, até 6 m, com ação e movimento normal.
-
-**NV60 — Arquivo de Combate:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Registrar A1 usa somente ataques recentes observados no encontro. A capacidade é de 1/2/3/4 registros; padrão defensivo reduz 25% do mesmo tipo e autor observado, máximo 50, de reserva 75/100/150/200. Arquivo mantém até três autores/tipos; defesa só consome reserva quando corresponde ao padrão registrado.
-
-**NV90 — Biblioteca das Memórias:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Registrar A1 usa somente ataques recentes observados no encontro. A capacidade é de 1/2/3/4 registros; padrão defensivo reduz 25% do mesmo tipo e autor observado, máximo 50, de reserva 75/100/150/200. selecionar A1 escolhe um dos quatro registros preservados e concentra a defesa desse padrão em 35%, máximo 75; nunca aprende a técnica de outro jogador nem repõe recarga.
-
-**Consulta:** /magia Memória e /afinidade.
-
-### Imitação — manifestações especiais [AF075]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Cópia Parcial:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Repertório de cópia: propriedade defensiva de magia básica observada e, a partir de NV30, projétil reduzido. Não copia técnicas de especialização, Antimagia, poderes exclusivos, folhas, contratos ou atributos permanentes. reproduzir eu converte o padrão observado em escudo de 25, usando carga e mana adicional de cópia.
-
-**NV30 — Mimetismo Mágico:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Repertório de cópia: propriedade defensiva de magia básica observada e, a partir de NV30, projétil reduzido. Não copia técnicas de especialização, Antimagia, poderes exclusivos, folhas, contratos ou atributos permanentes. reproduzir N usa projétil compatível reduzido, com D, dano limitado e custo adicional de 25 a 75 mana conforme o registro.
-
-**NV60 — Reprodução Avançada:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Repertório de cópia: propriedade defensiva de magia básica observada e, a partir de NV30, projétil reduzido. Não copia técnicas de especialização, Antimagia, poderes exclusivos, folhas, contratos ou atributos permanentes. Até três padrões de magia básica observada podem ser registrados; selecionar A1 escolhe o padrão ativo.
-
-**NV90 — Espelho das Mil Magias:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Repertório de cópia: propriedade defensiva de magia básica observada e, a partir de NV30, projétil reduzido. Não copia técnicas de especialização, Antimagia, poderes exclusivos, folhas, contratos ou atributos permanentes. Até quatro padrões e quatro cargas; potência limitada a 85% do básico próprio e teto bruto 250. Regras especiais e técnicas completas continuam fora do repertório.
-
-**Consulta:** /magia Imitação e /afinidade.
-
-### Modificação — manifestações especiais [AF076]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Alteração Simples:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Modifica somente construções temporárias criadas por esta manifestação: defesa, emissor ou, a partir de NV30, móvel. Configurar não renova HP; disparar consome 25 HP da construção. Não reescreve poderes de outro personagem. Uma peça de 100 HP só muda entre defesa e emissor.
-
-**NV30 — Reconfiguração:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Modifica somente construções temporárias criadas por esta manifestação: defesa, emissor ou, a partir de NV30, móvel. Configurar não renova HP; disparar consome 25 HP da construção. Não reescreve poderes de outro personagem. Duas peças de 75 HP podem ser reposicionadas em até 4 m por reconfigurar N:POS.
-
-**NV60 — Adaptação Arcana:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Modifica somente construções temporárias criadas por esta manifestação: defesa, emissor ou, a partir de NV30, móvel. Configurar não renova HP; disparar consome 25 HP da construção. Não reescreve poderes de outro personagem. Três peças de 65 HP podem assumir funções diferentes, cada uma com seus HP próprios.
-
-**NV90 — Engenharia da Realidade Mágica:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Modifica somente construções temporárias criadas por esta manifestação: defesa, emissor ou, a partir de NV30, móvel. Configurar não renova HP; disparar consome 25 HP da construção. Não reescreve poderes de outro personagem. Quatro peças de 60 HP mantêm funções independentes; toda modificação usa ação e recurso sem alterar regras fundamentais.
-
-**Consulta:** /magia Modificação e /afinidade.
-
-### Transmutação — manifestações especiais [AF077]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Mudança de Matéria:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Massa estrutural total de 100/150/200/250 HP é dividida entre 1/2/3/4 construções próprias. Material pedra oferece cobertura; borracha reduz impacto físico; metal pode virar projétil consumindo 25 HP reais. Nada entra no inventário. Somente pedra; HP total 100.
-
-**NV30 — Transmutação Estrutural:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Massa estrutural total de 100/150/200/250 HP é dividida entre 1/2/3/4 construções próprias. Material pedra oferece cobertura; borracha reduz impacto físico; metal pode virar projétil consumindo 25 HP reais. Nada entra no inventário. Permite pedra e borracha; a última absorve 20% físico, máximo 40, consumindo seus próprios HP.
-
-**NV60 — Transmutação Complexa:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Massa estrutural total de 100/150/200/250 HP é dividida entre 1/2/3/4 construções próprias. Material pedra oferece cobertura; borracha reduz impacto físico; metal pode virar projétil consumindo 25 HP reais. Nada entra no inventário. Permite metal; projetar N usa 25 HP de uma peça metálica e permite D contra magia básica reduzida.
-
-**NV90 — Alquimia Suprema:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Massa estrutural total de 100/150/200/250 HP é dividida entre 1/2/3/4 construções próprias. Material pedra oferece cobertura; borracha reduz impacto físico; metal pode virar projétil consumindo 25 HP reais. Nada entra no inventário. Quatro setores escolhem materiais independentemente por transmutar N:material; mudar material conserva HP atuais e máximos e não repara estruturas.
-
-**Consulta:** /magia Transmutação e /afinidade.
-
-### Recombinação — manifestações especiais [AF078]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — União de Partes:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Duas a quatro peças repartem massa estrutural total de 100/150/200/250 HP. fundir N1,N2 conserva HP atuais e máximos e remove a peça consumida; não converte inimigos, cenário ou itens em matéria gratuita. Cada peça pode ser usada em guardar aN por até 25 de escudo, consumindo massa real.
-
-**NV30 — Estrutura Recombinada:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Duas a quatro peças repartem massa estrutural total de 100/150/200/250 HP. fundir N1,N2 conserva HP atuais e máximos e remove a peça consumida; não converte inimigos, cenário ou itens em matéria gratuita. dividir N:POS divide exatamente os HP atuais e máximos em duas peças dentro do limite de quantidade, sem reparo.
-
-**NV60 — Síntese Adaptativa:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Duas a quatro peças repartem massa estrutural total de 100/150/200/250 HP. fundir N1,N2 conserva HP atuais e máximos e remove a peça consumida; não converte inimigos, cenário ou itens em matéria gratuita. funcao N:escudo, arma ou ponte define a função; arma permite projetar N, gastando 25 HP reais.
-
-**NV90 — Arquitetura da Recombinação:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Duas a quatro peças repartem massa estrutural total de 100/150/200/250 HP. fundir N1,N2 conserva HP atuais e máximos e remove a peça consumida; não converte inimigos, cenário ou itens em matéria gratuita. Quatro peças podem ser fundidas e repartidas em configurações novas; a soma de HP nunca cresce por recombinação.
-
-**Consulta:** /magia Recombinação e /afinidade.
-
-### Permeação — manifestações especiais [AF079]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Passagem Parcial:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Cada uso de atravessar POS passa por no máximo uma muralha material registrada de até 100/175/250/300 HP máximos, em até 4 m, usando ação, carga e movimento normal. Mantém a parede íntegra para os demais. Não permite atravessar selos, muralhas imateriais, paredes absolutas ou cenários não registrados.
-
-**NV30 — Corpo Permeável:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Cada uso de atravessar POS passa por no máximo uma muralha material registrada de até 100/175/250/300 HP máximos, em até 4 m, usando ação, carga e movimento normal. Mantém a parede íntegra para os demais. Uma evasão física reduz 50%, máximo 50, de um impacto, consumindo carga.
-
-**NV60 — Permeação Seletiva:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Cada uso de atravessar POS passa por no máximo uma muralha material registrada de até 100/175/250/300 HP máximos, em até 4 m, usando ação, carga e movimento normal. Mantém a parede íntegra para os demais. Até três cargas divididas entre travessia e evasão; efeitos mágicos continuam válidos.
-
-**NV90 — Forma Intangível Limitada:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Cada uso de atravessar POS passa por no máximo uma muralha material registrada de até 100/175/250/300 HP máximos, em até 4 m, usando ação, carga e movimento normal. Mantém a parede íntegra para os demais. Quatro intervalos de permeação, máximo 75 de redução física por impacto; sem imunidade contínua, fuga automática ou movimento enquanto contido.
-
-**Consulta:** /magia Permeação e /afinidade.
-
-### Selamento — manifestações especiais [AF080]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Selo Arcano:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Selo básico permite resistência P e bloqueia uma única próxima ativação de afinidade. A ativação selada paga o custo normal e consome o uso; não bloqueia ataques básicos, todas as magias ou o turno inteiro. Uma carga de lacrar N:afinidade adicional exige nova resistência P.
-
-**NV30 — Lacre Especializado:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Selo básico permite resistência P e bloqueia uma única próxima ativação de afinidade. A ativação selada paga o custo normal e consome o uso; não bloqueia ataques básicos, todas as magias ou o turno inteiro. lacrar N:preparo cancela um golpe preparado de NPC após resistência P; não consome sua ação futura.
-
-**NV60 — Prisão de Selos:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Selo básico permite resistência P e bloqueia uma única próxima ativação de afinidade. A ativação selada paga o custo normal e consome o uso; não bloqueia ataques básicos, todas as magias ou o turno inteiro. lacrar N:rota aplica lentidão de orçamento removível por 1 turno, após P; não apaga todas as técnicas de movimento.
-
-**NV90 — Grande Selo de Supressão:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Selo básico permite resistência P e bloqueia uma única próxima ativação de afinidade. A ativação selada paga o custo normal e consome o uso; não bloqueia ataques básicos, todas as magias ou o turno inteiro. Quatro alvos/seleções compartilham quatro cargas; cada lacre é aplicado em ação própria com resistência e prazo, sem supressão global automática.
-
-**Consulta:** /magia Selamento e /afinidade.
-
-### Barreira — manifestações especiais [AF081]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Escudo Mágico:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Setores de barreira dividem 100/150/200/250 HP reais. Cada impacto contra aliado próximo consome HP do setor, até 50/50/75/75. Setores podem ser rompidos; o nome Proteção Absoluta não concede imunidade. proteger aN converte até 50 HP de um setor em escudo temporário, sem copiar HP.
-
-**NV30 — Barreira Estrutural:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Setores de barreira dividem 100/150/200/250 HP reais. Cada impacto contra aliado próximo consome HP do setor, até 50/50/75/75. Setores podem ser rompidos; o nome Proteção Absoluta não concede imunidade. muralha N:POS transforma um setor íntegro em parede com seus HP restantes, somente em ponto vazio.
-
-**NV60 — Fortaleza de Barreiras:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Setores de barreira dividem 100/150/200/250 HP reais. Cada impacto contra aliado próximo consome HP do setor, até 50/50/75/75. Setores podem ser rompidos; o nome Proteção Absoluta não concede imunidade. Três setores protegem regiões distintas; cada setor paga os impactos que intercepta.
-
-**NV90 — Domínio da Proteção Absoluta:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Setores de barreira dividem 100/150/200/250 HP reais. Cada impacto contra aliado próximo consome HP do setor, até 50/50/75/75. Setores podem ser rompidos; o nome Proteção Absoluta não concede imunidade. Quatro setores têm HP independentes e limite total 250; muralhas e setores podem ser rompidos, sem proteção absoluta real.
-
-**Consulta:** /magia Barreira e /afinidade.
-
-### Balança — manifestações especiais [AF082]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Equilíbrio de Recursos:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-equilibrar aN transfere mana própria para um aliado com menos mana: até metade da diferença, limitada a 25/50/75/100, mantendo 1 mana além do controle. Não iguala níveis ou atributos. A diferença é calculada sobre mana atual e o custo de controle é separado.
-
-**NV30 — Compensação Arcana:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-equilibrar aN transfere mana própria para um aliado com menos mana: até metade da diferença, limitada a 25/50/75/100, mantendo 1 mana além do controle. Não iguala níveis ou atributos. compensar eu converte até 50 do próprio escudo em metade dessa quantidade de mana, se houver espaço; o escudo é realmente consumido.
-
-**NV60 — Equalização de Forças:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-equilibrar aN transfere mana própria para um aliado com menos mana: até metade da diferença, limitada a 25/50/75/100, mantendo 1 mana além do controle. Não iguala níveis ou atributos. Até três transferências compartilham orçamento total 150 e nunca retiram mana de aliados sem comando próprio.
-
-**NV90 — Julgamento da Balança:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-equilibrar aN transfere mana própria para um aliado com menos mana: até metade da diferença, limitada a 25/50/75/100, mantendo 1 mana além do controle. Não iguala níveis ou atributos. pesar N permite I contra transferência hostil de até 25 mana, com perda de 25%, mantendo 1 no alvo; máximo quatro operações, sem roubar níveis ou HP.
-
-**Consulta:** /magia Balança e /afinidade.
-
-### Legião — manifestações especiais [AF083]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Soldado Mágico:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Uma a quatro unidades de 75 HP compartilham 2/3/4/5 ordens. ordenar N:ALVO comanda um único ataque resistido, gastando uma ordem e 25 HP da unidade. Não existem turnos autônomos de soldados. defender N:aN converte até 25 HP da unidade em escudo para aliado próximo.
-
-**NV30 — Pelotão Arcano:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Uma a quatro unidades de 75 HP compartilham 2/3/4/5 ordens. ordenar N:ALVO comanda um único ataque resistido, gastando uma ordem e 25 HP da unidade. Não existem turnos autônomos de soldados. Funções das unidades podem ser ataque ou guarda; nenhuma unidade age sem uma ordem do jogador.
-
-**NV60 — Exército Coordenado:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Uma a quatro unidades de 75 HP compartilham 2/3/4/5 ordens. ordenar N:ALVO comanda um único ataque resistido, gastando uma ordem e 25 HP da unidade. Não existem turnos autônomos de soldados. resgatar N:aN desloca outro aliado até 3 m em direção à unidade, com uma ordem e respeitando âncoras.
-
-**NV90 — Grande Legião:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Uma a quatro unidades de 75 HP compartilham 2/3/4/5 ordens. ordenar N:ALVO comanda um único ataque resistido, gastando uma ordem e 25 HP da unidade. Não existem turnos autônomos de soldados. Quatro unidades compartilham cinco ordens; dano, defesa e resgate não geram ataques de oportunidade ou turnos extras de soldados.
-
-**Consulta:** /magia Legião e /afinidade.
-
-### Alma — manifestações especiais [AF084]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Percepção Espiritual:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Percepção espiritual localiza somente assinaturas mágicas vivas próximas a até 6 m, sem atravessar paredes ou acessar biografias e conversas. Não controla a vontade ou revela toda a ficha do alvo. sentir eu mostra somente assinaturas próximas e alterações gerais já observáveis.
-
-**NV30 — Vínculo de Essência:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Percepção espiritual localiza somente assinaturas mágicas vivas próximas a até 6 m, sem atravessar paredes ou acessar biografias e conversas. Não controla a vontade ou revela toda a ficha do alvo. vincular aN registra um aliado vivo para perceber energia enfraquecida ou estável, sem ler pensamentos.
-
-**NV60 — Ressonância das Almas:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Percepção espiritual localiza somente assinaturas mágicas vivas próximas a até 6 m, sem atravessar paredes ou acessar biografias e conversas. Não controla a vontade ou revela toda a ficha do alvo. Aliados vinculados próximos recebem +1 em até três tentativas compartilhadas; a fonte precisa manter o vínculo e o alcance.
-
-**NV90 — Santuário das Almas:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Percepção espiritual localiza somente assinaturas mágicas vivas próximas a até 6 m, sem atravessar paredes ou acessar biografias e conversas. Não controla a vontade ou revela toda a ficha do alvo. purificar aN tenta remover uma única fonte Amedrontado ou Enfeitiçado com I contra sua CD; não altera lealdade permanente ou desfaz todas as condições.
-
-**Consulta:** /magia Alma e /afinidade.
-
-### Cadáveres de Alma — manifestações especiais [AF085]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Vestígio Espiritual:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Exige resíduo mágico de inimigo realmente derrotado nesta sala. Cada corpo só pode ser consumido uma vez na expedição; o vestígio gera um eco destrutível de 75 HP. Não ressuscita personagens ou gera loot/XP novamente. O primeiro resíduo disponível gera um eco. Ecos são construções, não personagens vivos.
-
-**NV30 — Servos de Vestígios:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Exige resíduo mágico de inimigo realmente derrotado nesta sala. Cada corpo só pode ser consumido uma vez na expedição; o vestígio gera um eco destrutível de 75 HP. Não ressuscita personagens ou gera loot/XP novamente. evocar ID consome outro corpo mágico derrotado elegível para um segundo eco, sem repetir corpo já usado.
-
-**NV60 — Exército de Ecos:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Exige resíduo mágico de inimigo realmente derrotado nesta sala. Cada corpo só pode ser consumido uma vez na expedição; o vestígio gera um eco destrutível de 75 HP. Não ressuscita personagens ou gera loot/XP novamente. Até três ecos compartilham ordens finitas; ordenar N consome 25 HP de um eco para um ataque resistido.
-
-**NV90 — Necrópole dos Ecos:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Exige resíduo mágico de inimigo realmente derrotado nesta sala. Cada corpo só pode ser consumido uma vez na expedição; o vestígio gera um eco destrutível de 75 HP. Não ressuscita personagens ou gera loot/XP novamente. Até quatro ecos e cinco ordens. Expirar ou destruir ecos não devolve resíduo, não ressuscita o NPC e não gera recompensas.
-
-**Consulta:** /magia Cadáveres de Alma e /afinidade.
-
-### Palavras — manifestações especiais [AF086]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Palavra Mágica:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Catálogo verbal fechado: repelir:ALVO e proteger:aN; a partir de NV30, ancorar:ALVO. Repelir permite F contra até 2 m; proteção é de 25; âncora permite D contra Agarrado por 1 turno. Voz é obrigatória. Cada palavra usa ação, carga e custo do controle; não existe comando livre matar, ressuscitar ou parar tempo.
-
-**NV30 — Frase Arcana:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Catálogo verbal fechado: repelir:ALVO e proteger:aN; a partir de NV30, ancorar:ALVO. Repelir permite F contra até 2 m; proteção é de 25; âncora permite D contra Agarrado por 1 turno. Voz é obrigatória. frase combina exatamente duas palavras permitidas, usa duas cargas e 25 mana adicionais; empurrão de frase é limitado a 1 m por palavra.
-
-**NV60 — Comando Verbal:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Catálogo verbal fechado: repelir:ALVO e proteger:aN; a partir de NV30, ancorar:ALVO. Repelir permite F contra até 2 m; proteção é de 25; âncora permite D contra Agarrado por 1 turno. Voz é obrigatória. Quatro cargas podem preparar respostas do catálogo em ações separadas; Silenciado impede a execução verbal.
-
-**NV90 — Livro das Palavras Soberanas:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Catálogo verbal fechado: repelir:ALVO e proteger:aN; a partir de NV30, ancorar:ALVO. Repelir permite F contra até 2 m; proteção é de 25; âncora permite D contra Agarrado por 1 turno. Voz é obrigatória. Cinco cargas para repertório autorizado; frases continuam com duas palavras, resistências por alvo e sem gerar eventos fora do catálogo.
-
-**Consulta:** /magia Palavras e /afinidade.
-
-### Maldições — manifestações especiais [AF087]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Marca Amaldiçoada:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Marca permite resistência P e tem gatilho explícito ataque. Ao disparar, penaliza uma tentativa por -1 e se consome. A marca é um estado mágico removível por /acao limpar; não há penalidade permanente. Aplicar ou disparar não causa dano gradual de condição nem interfere em drops.
-
-**NV30 — Maldição Vinculada:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Marca permite resistência P e tem gatilho explícito ataque. Ao disparar, penaliza uma tentativa por -1 e se consome. A marca é um estado mágico removível por /acao limpar; não há penalidade permanente. gatilho movimento ou magia prepara marcas novas: movimento aplica -2 de orçamento na próxima oportunidade; magia consome até 25 mana, mantendo 1.
-
-**NV60 — Rede de Maldições:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Marca permite resistência P e tem gatilho explícito ataque. Ao disparar, penaliza uma tentativa por -1 e se consome. A marca é um estado mágico removível por /acao limpar; não há penalidade permanente. Até três alvos marcados na região têm gatilhos individuais e cada marca se consome ao disparar.
-
-**NV90 — Grande Ritual de Maldição:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Marca permite resistência P e tem gatilho explícito ataque. Ao disparar, penaliza uma tentativa por -1 e se consome. A marca é um estado mágico removível por /acao limpar; não há penalidade permanente. Quatro marcas compartilham orçamento de cinco aplicações; mudar gatilho não reescreve marcas existentes, e cada efeito continua removível e resistível.
-
-**Consulta:** /magia Maldições e /afinidade.
-
-### Árvore do Mundo — manifestações especiais [AF088]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Raiz Dimensional:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Árvore de 150 HP e raízes de 50 HP conectam pontos do mesmo campo. Raízes não atravessam paredes nem alcançam outros grupos; romper o tronco encerra a rede. raiz POS reposiciona uma raiz até 4 m sem criar um ponto fora do alcance ou renovar HP.
-
-**NV30 — Ramos de Passagem:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Árvore de 150 HP e raízes de 50 HP conectam pontos do mesmo campo. Raízes não atravessam paredes nem alcançam outros grupos; romper o tronco encerra a rede. transferir aN leva até 50 da própria mana pela rede, com perda de 10%, custo de controle separado e 1 mana preservada.
-
-**NV60 — Rede da Árvore do Mundo:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Árvore de 150 HP e raízes de 50 HP conectam pontos do mesmo campo. Raízes não atravessam paredes nem alcançam outros grupos; romper o tronco encerra a rede. percorrer POS usa a rede preparada com ação e movimento normal até 8 m; proteger aN converte 25 HP de uma raiz em escudo.
-
-**NV90 — Yggdrasil Arcana:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Árvore de 150 HP e raízes de 50 HP conectam pontos do mesmo campo. Raízes não atravessam paredes nem alcançam outros grupos; romper o tronco encerra a rede. Três raízes e tronco compartilham quatro operações; rotas, proteção e transferência não duplicam recursos, atravessam paredes ou afetam outros canais.
-
-**Consulta:** /magia Árvore do Mundo e /afinidade.
+**Ativa — Ramos da Vida:** Alcança você e todos os aliados em combate; recupera 5/6/7/8% do HP máximo; recupera 4/4,8/5,6/6,4% da mana máxima. Alcance 20 m.
 
 ## Anime adicional
 
-### Papel — manifestações adicionais [AF089]
+### Papel
 
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Acesso:** Sorteio.
 
-**NV1 — Folhas Animadas:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Folhas Guardiãs:** O primeiro golpe que você sofre em cada luta ou sala perde 30/35/40/45% do dano.
 
-Dois conjuntos de folhas compartilham 100 HP reais. lancar ALVO consome 25 HP de um conjunto para ataque mágico reduzido, com resistência D; guiar N:POS desloca um conjunto até 2 m sem atravessar paredes. Não cria inventário ou ações autônomas.
+**Ativa — Origami:** Escolha: lanca N (100/105/110/115% do ataque comum); escudo eu ou aN (protege 18/20/22/24% do HP máximo contra o próximo golpe, até o turno do protegido); laco N (50/55/60/65% do ataque comum, metade se resistir com D; se falhar, fica Contido). Alcance 20 m.
 
-**NV30 — Origami Arcano:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Catalisador
 
-Três origamis dividem 150 HP e começam como folha, ave e escudo. dobrar N:folha, N:ave ou N:escudo troca função sem reparar HP; aves projetam até 12 m, folhas até 6 m. Escudos próximos interceptam 30% físico, máximo 50, consumindo HP do próprio origami. Guiar permite até 4 m.
+**Acesso:** Sorteio.
 
-**NV60 — Biblioteca de Papel:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Reação Contínua:** +3/3,6/4,2/4,8% de dano a 8 m ou mais; recupera 1/1,2/1,4/1,6% da mana máxima no começo do seu turno.
 
-Quatro conjuntos dividem 200 HP, começando como folha, escudo, ponte e laço; centenas de folhas são representadas por esses conjuntos, sem centenas de turnos. Ponte reduz custos adicionais do terreno na região preparada. Laco permite aprisionar N:ALVO por Contido, com D, nova resistência ao fim e custo de 25 HP, mantendo ao menos 1 HP na prisão.
-
-**NV90 — Mundo do Origami:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Quatro conjuntos dividem 250 HP, começando como folha, ave, escudo e laço, e podem alternar funções. erguer N:POS transforma um conjunto livre em parede de papel em ponto vazio até 4 m, preservando HP; dobrar pode desfazer a parede. Romper uma prisão remove somente sua própria contenção. Sem gerar matéria, recursos permanentes ou ataques gratuitos.
-
-**Consulta:** /magia Papel e /afinidade.
-
-### Catalisador — manifestações adicionais [AF090]
-
-**Acesso:** Sorteio sem elemento informado. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Amplificação Controlada:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Duas cargas preparam amplificação de +25 bruto para a próxima tentativa mágica própria paga que tenha rolagem de acerto. Cada amplificação consome 25 mana adicionais do autor da afinidade, mantendo 1. Erro também gasta a carga; físico, afinidade de dano direto, dano gradual e ataque gratuito não recebem bônus.
-
-**NV30 — Reação Catalítica:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Três cargas; regular potencia ou precisao escolhe +50 bruto ou +1 na precisão, respeitando o teto comum. Cada tentativa compatível consome 40 mana adicionais do catalisador. Não multiplica dano nem adianta turnos ou recargas; alterar modo não restaura cargas.
-
-**NV60 — Catalisação Compartilhada:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Quatro cargas permitem vincular até três jogadores, incluindo o autor, a até 6 m. vincular grupo conecta os aliados elegíveis em uma ação, dentro desse limite. Uma tentativa mágica paga vinculada recebe +50 bruto ou +1 de precisão, consumindo 50 mana do autor da afinidade, nunca do aliado. A mesma tentativa recebe no máximo um catalisador; ficar fora do alcance suspende o bônus.
-
-**NV90 — Grande Reator Arcano:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Reator destrutível de 150 HP, cinco cargas e até quatro vínculos na região; vincular grupo prepara os aliados elegíveis em uma ação. Cada amplificação consome 75 mana e 25 HP do reator, mantendo 1 HP e 1 mana, para +75 bruto ou +1 precisão. Autor e beneficiado precisam permanecer na região. Destruir o reator encerra os bônus; nenhum recurso, limite de cura ou ação extra é restaurado.
-
-**Consulta:** /magia Catalisador e /afinidade.
+**Ativa — Reação Catalítica:** Ataque com 105/110/115/120% do ataque comum; drena até 15/30/45/60 de mana; adianta em 1 rodada a recarga de uma técnica sua. Alcance 20 m.
 
 ## Referências de progressão
 
-### Antimagia — manifestações restritas — autorização obrigatória [AF091]
+### Antimagia
 
-**Acesso:** Referência bloqueada na criação; aquisição e autorização da campanha obrigatórias, sem desbloqueio apenas por nível. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Acesso:** Restrito: exige aquisição e autorização da campanha.
 
-**NV1 — Anulação por Contato:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Anulação:** Ignora 1 ponto de cobertura; reduz 10/12/14/16% do dano mágico.
 
-Anulação por contato a até 2 m, com resistência P, consome carga e reserva para reduzir até 50/75/100/125 de escudo mágico. Não apaga atributos, personagens ou todas as magias. Usa a reserva operacional existente; não concede armas ou criação com Antimagia. Reserva antimagia 100 e duas operações por manifestação.
+**Ativa — Lâmina Antimágica:** Ataque com 105/110/115/120% do ataque comum; se falhar na resistência de Inteligência, o alvo fica Silenciado; desfaz guarda, escudo e golpe preparado do alvo. Alcance 20 m.
 
-**NV30 — Lâmina Antimágica:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Fogo Demoníaco
 
-Anulação por contato a até 2 m, com resistência P, consome carga e reserva para reduzir até 50/75/100/125 de escudo mágico. Não apaga atributos, personagens ou todas as magias. Usa a reserva operacional existente; não concede armas ou criação com Antimagia. cortar N usa lâmina física cortante equipada de alcance até 2 m para desgastar até 100 HP de construção mágica destrutível; reserva 150.
+**Acesso:** Restrito: exige aquisição e autorização da campanha.
 
-**NV60 — Campo de Supressão:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Chama Infernal:** Acertos deixam 5/6/7/8% do dano por turno, por 2 turnos do alvo; recupera em HP 2/2,4/2,8/3,2% do dano causado.
 
-Anulação por contato a até 2 m, com resistência P, consome carga e reserva para reduzir até 50/75/100/125 de escudo mágico. Não apaga atributos, personagens ou todas as magias. Usa a reserva operacional existente; não concede armas ou criação com Antimagia. Região de contato permite desgaste de proteção de alvos selecionados próximos; não há supressão passiva de todas as técnicas. Reserva 200.
+**Ativa — Combustão Profana:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 52/57/62/67% do ataque comum, metade se resistir com Destreza; deixa 12/14,4/16,8/19,2% do dano por turno, por 2 turnos; custa 4% do seu HP máximo. Alcance 20 m.
 
-**NV90 — Domínio da Antimagia:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+### Gelo Demoníaco
 
-Anulação por contato a até 2 m, com resistência P, consome carga e reserva para reduzir até 50/75/100/125 de escudo mágico. Não apaga atributos, personagens ou todas as magias. Usa a reserva operacional existente; não concede armas ou criação com Antimagia. Até cinco operações e reserva 250; cortar ainda exige contato e lâmina compatível. Não suprime habilidades de outros canais ou cenários não registrados.
+**Acesso:** Restrito: exige aquisição e autorização da campanha.
 
-**Consulta:** /magia Antimagia e /afinidade.
+**Passiva — Geada Abissal:** Reduz 3/3,6/4,2/4,8% do dano mágico; quem você acerta perde 2 m de movimento; quem você acerta sofre -1 no próximo ataque.
 
-### Fogo Demoníaco — manifestações restritas — autorização obrigatória [AF092]
+**Ativa — Inverno do Submundo:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 35/40/45/50% do ataque comum, metade se resistir com Força; se falhar na resistência de Força, o alvo fica Congelado. Alcance 20 m.
 
-**Acesso:** Referência bloqueada na criação; aquisição e autorização da campanha obrigatórias, sem desbloqueio apenas por nível. Uma manifestação por expedição; escolha o estágio desbloqueado.
+### Luz Demoníaca
 
-**NV1 — Chama Infernal:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Restrito: exige aquisição e autorização da campanha.
 
-Chama demoníaca usa Queimando canônico: resistência V e dano gradual 30/35/40/50 por turno por até 2 turnos, sem acumular com outras fontes. /apagar e as limpezas mágicas existentes continuam válidas; nome infernal não torna o estado irremovível. Uma carga de inflamar N inicial prepara pressão incendiária, sem dano automático de área.
+**Passiva — Radiação Profana:** Acertos deixam 3/3,6/4,2/4,8% do dano por turno, por 2 turnos do alvo; quem você acerta fica marcado: +1 no acerto de você e dos aliados contra ele, até o fim da rodada seguinte.
 
-**NV30 — Combustão Profana:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Facho de Ruptura:** Atinge até 2/2/3/3 inimigos em linha com 50/55/60/65% do ataque comum, metade se resistir com Destreza; marca o alvo: +1 no acerto contra ele; desfaz guarda, escudo e golpe preparado do alvo. Alcance 20 m.
 
-Chama demoníaca usa Queimando canônico: resistência V e dano gradual 30/35/40/50 por turno por até 2 turnos, sem acumular com outras fontes. /apagar e as limpezas mágicas existentes continuam válidas; nome infernal não torna o estado irremovível. romper N combina desgaste de escudo até 50 com Queimando após resistência V, em uma única ação e carga.
+### Água Demoníaca
 
-**NV60 — Inferno Demoníaco:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Restrito: exige aquisição e autorização da campanha.
 
-Chama demoníaca usa Queimando canônico: resistência V e dano gradual 30/35/40/50 por turno por até 2 turnos, sem acumular com outras fontes. /apagar e as limpezas mágicas existentes continuam válidas; nome infernal não torna o estado irremovível. Três focos de 75 HP podem ser preparados; inflamar exige alvo junto a um foco e trajetória válida.
+**Passiva — Corrente Drenante:** Reduz 3/3,6/4,2/4,8% do dano físico; quem você acerta perde 2 m de movimento; cada acerto drena até 12/24/36/48 de mana.
 
-**NV90 — Mar das Chamas Infernais:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Ativa — Maré Abissal:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 45/50/55/60% do ataque comum, metade se resistir com Força; se falhar na resistência de Força, o alvo é puxado 4 m; drena até 15/30/45/60 de mana. Alcance 20 m.
 
-Chama demoníaca usa Queimando canônico: resistência V e dano gradual 30/35/40/50 por turno por até 2 turnos, sem acumular com outras fontes. /apagar e as limpezas mágicas existentes continuam válidas; nome infernal não torna o estado irremovível. Quatro focos e cinco cargas compartilhadas; guiar N:POS move um foco até 3 m sem renovar HP, cargas ou duração.
+### Bestas Demoníacas
 
-**Consulta:** /magia Fogo Demoníaco e /afinidade.
+**Acesso:** Restrito: exige aquisição e autorização da campanha.
 
-### Gelo Demoníaco — manifestações restritas — autorização obrigatória [AF093]
+**Passiva — Predação:** +6/7,2/8,4/9,6% de dano contra alvo com até metade do HP; recupera em HP 3/3,6/4,2/4,8% do dano causado.
 
-**Acesso:** Referência bloqueada na criação; aquisição e autorização da campanha obrigatórias, sem desbloqueio apenas por nível. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Ativa — Predador Infernal:** Avança até 8/10/12/14 m, sem gastar movimento; ataque com 95/100/105/110% do ataque comum; se falhar na resistência de Força, o alvo fica Agarrado; recupera em HP 8/9,6/11,2/12,8% do dano. Alcance 20 m.
 
-**NV1 — Geada Abissal:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Espinheiros Verdadeiros
 
-Geada interfere em orçamento e mana: lentidão de 2 por 1 turno, com resistência V. Cada interferência adicional só consome até 20 mana, mantendo 1; não desliga o grimório ou todos os movimentos. geada N aplica a lentidão após resistência V.
+**Acesso:** Restrito: exige aquisição e autorização da campanha.
 
-**NV30 — Prisão Glacial Demoníaca:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Espinhos Primordiais:** Devolve 12/14,4/16,8/19,2% do dano físico sofrido de perto, sem derrubar o atacante; quem você acerta perde 2 m de movimento.
 
-Geada interfere em orçamento e mana: lentidão de 2 por 1 turno, com resistência V. Cada interferência adicional só consome até 20 mana, mantendo 1; não desliga o grimório ou todos os movimentos. aprisionar N:ALVO usa prisão de 100 HP e permite D contra Contido por 1 turno; reserva de três operações.
+**Ativa — Cerca Primordial:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 35/40/45/50% do ataque comum, metade se resistir com Destreza; se falhar na resistência de Destreza, o alvo fica Contido; deixa 8/9,6/11,2/12,8% do dano por turno, por 2 turnos. Alcance 20 m.
 
-**NV60 — Inverno do Submundo:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+### Algodão Verdadeiros
 
-Geada interfere em orçamento e mana: lentidão de 2 por 1 turno, com resistência V. Cada interferência adicional só consome até 20 mana, mantendo 1; não desliga o grimório ou todos os movimentos. Região preparada permite interferir N contra até 20 mana de um alvo, com V, mantendo 1.
+**Acesso:** Restrito: exige aquisição e autorização da campanha.
 
-**NV90 — Sepulcro do Zero Infernal:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Passiva — Nuvem Primordial:** O primeiro golpe sofrido em cada luta ou sala perde 20/24/28/32% do dano; no começo do seu turno, o aliado mais ferido (ou você) recupera 1/1,2/1,4/1,6% do HP máximo.
 
-Geada interfere em orçamento e mana: lentidão de 2 por 1 turno, com resistência V. Cada interferência adicional só consome até 20 mana, mantendo 1; não desliga o grimório ou todos os movimentos. Quatro prisões de 100 HP e cinco operações; não remove ações ou técnicas automaticamente ao entrar na região.
+**Ativa — Fortaleza das Nuvens:** Alcança você e todos os aliados em combate; recupera 3/3,6/4,2/4,8% do HP máximo; ganha escudo de 7/8,4/9,8/11,2% do HP máximo contra o próximo golpe. Alcance 20 m.
 
-**Consulta:** /magia Gelo Demoníaco e /afinidade.
+### Terra Verdadeiros
 
-### Luz Demoníaca — manifestações restritas — autorização obrigatória [AF094]
+**Acesso:** Restrito: exige aquisição e autorização da campanha.
 
-**Acesso:** Referência bloqueada na criação; aquisição e autorização da campanha obrigatórias, sem desbloqueio apenas por nível. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Passiva — Solo Primordial:** Reduz 5/6/7/8% do dano físico; o primeiro golpe sofrido em cada luta ou sala perde 10/12/14/16% do dano; vantagem em resistências de Força e Destreza.
 
-**NV1 — Radiação Profana:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Continente Primordial:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 34/39/44/49% do ataque comum, metade se resistir com Destreza; se falhar na resistência de Destreza, o alvo principal fica Caído; você ganha escudo de 5/6/7/8% do HP máximo contra o próximo golpe. Alcance 20 m.
 
-Feixe profano permite D contra dano mágico reduzido e desgasta até 25/40/50/75 de proteção, usando carga. Não ignora barreiras, não remove todas as marcas e respeita percepção. Uma projeção usa trajetória direta e não atravessa estrutura sólida.
+### Fogo Verdadeiros
 
-**NV30 — Fachos Corruptores:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Acesso:** Restrito: exige aquisição e autorização da campanha.
 
-Feixe profano permite D contra dano mágico reduzido e desgasta até 25/40/50/75 de proteção, usando carga. Não ignora barreiras, não remove todas as marcas e respeita percepção. dissipar N remove uma única marca tática removível após resistência I; condições canônicas permanecem.
+**Passiva — Combustão Verdadeira:** Vantagem em resistências de Vigor; acertos deixam 5/6/7/8% do dano por turno, por 2 turnos do alvo.
 
-**NV60 — Céu da Luz Profana:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Ativa — Sol Primordial:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 45/50/55/60% do ataque comum, metade se resistir com Destreza; deixa 10/12/14/16% do dano por turno, por 2 turnos; remove as suas condições negativas. Alcance 20 m.
 
-Feixe profano permite D contra dano mágico reduzido e desgasta até 25/40/50/75 de proteção, usando carga. Não ignora barreiras, não remove todas as marcas e respeita percepção. Três prismas de 50 HP permitem emitir feixe de um ponto preparado, até 12 m do foco e 18 m do autor.
+### Raio Verdadeiros
 
-**NV90 — Julgamento da Luz Abissal:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+**Acesso:** Restrito: exige aquisição e autorização da campanha.
 
-Feixe profano permite D contra dano mágico reduzido e desgasta até 25/40/50/75 de proteção, usando carga. Não ignora barreiras, não remove todas as marcas e respeita percepção. Quatro prismas e cinco cargas; origem e alvo continuam respeitando paredes, alcance e energia disponível.
+**Passiva — Descarga Primordial:** +10/12/14/16% de dano no primeiro acerto de cada luta ou sala; +2/2/3/3 na iniciativa; quem você acerta sofre -1 no próximo ataque.
 
-**Consulta:** /magia Luz Demoníaca e /afinidade.
+**Ativa — Arco Primordial:** Ataque com 85/90/95/100% do ataque comum; se acertar, salta para até 1/1/2/2 inimigo(s) a 6 m com 50% dessa força, metade se resistir com Destreza; desfaz guarda, escudo e golpe preparado do alvo; drena até 15/30/45/60 de mana. Alcance 20 m.
 
-### Água Demoníaca — manifestações restritas — autorização obrigatória [AF095]
+### Plantas Verdadeiros
 
-**Acesso:** Referência bloqueada na criação; aquisição e autorização da campanha obrigatórias, sem desbloqueio apenas por nível. Uma manifestação por expedição; escolha o estágio desbloqueado.
+**Acesso:** Restrito: exige aquisição e autorização da campanha.
 
-**NV1 — Maré Abissal:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Flora Verdadeira:** Recupera 1,5/1,8/2,1/2,4% do HP máximo no começo do seu turno; quem você acerta perde 2 m de movimento.
 
-Drenagem aquática permite V para negar transferência de até 25/40/50/60 mana do alvo; alvo mantém 1, autor recebe metade e respeita sua reserva máxima. Cada operação usa carga, ação e custo normal de controle. Uma transferência usa mana real, sem criar ouro ou itens.
+**Ativa — Floresta Primordial:** Atinge até 2/2/3/3 inimigos a 3 m do alvo com 30/35/40/45% do ataque comum, metade se resistir com Destreza; se falhar na resistência de Destreza, o alvo fica Contido; recupera em HP 8/9,6/11,2/12,8% do dano. Alcance 20 m.
 
-**NV30 — Corrente Drenante:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
+### Água Verdadeiros
 
-Drenagem aquática permite V para negar transferência de até 25/40/50/60 mana do alvo; alvo mantém 1, autor recebe metade e respeita sua reserva máxima. Cada operação usa carga, ação e custo normal de controle. Cada alvo só pode ter mana drenada uma vez por turno da mesma fonte, mesmo mudando de foco.
+**Acesso:** Restrito: exige aquisição e autorização da campanha.
 
-**NV60 — Oceano Corrompido:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
+**Passiva — Oceano Interior:** Recupera 1,2/1,4/1,7/1,9% do HP máximo no começo do seu turno; recupera 0,8/1/1,1/1,3% da mana máxima no começo do seu turno.
 
-Drenagem aquática permite V para negar transferência de até 25/40/50/60 mana do alvo; alvo mantém 1, autor recebe metade e respeita sua reserva máxima. Cada operação usa carga, ação e custo normal de controle. Três canais de 75 HP delimitam pontos de drenagem; não drena todos os alvos automaticamente.
+**Ativa — Maré de Recomposição:** Alcança você ou um aliado; recupera 12/14,4/16,8/19,2% do HP máximo; recupera 5/6/7/8% da mana máxima; remove as condições negativas. Alcance 20 m.
 
-**NV90 — Abismo das Marés Demoníacas:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
+### Vento Verdadeiros
 
-Drenagem aquática permite V para negar transferência de até 25/40/50/60 mana do alvo; alvo mantém 1, autor recebe metade e respeita sua reserva máxima. Cada operação usa carga, ação e custo normal de controle. arrastar N permite D contra 3 m em direção à maré, consumindo uma das cinco cargas; drenagem e deslocamento são ações separadas.
+**Acesso:** Restrito: exige aquisição e autorização da campanha.
 
-**Consulta:** /magia Água Demoníaca e /afinidade.
+**Passiva — Céu Primordial:** Ataques contra você sofrem -1 no acerto a 8 m ou mais; +2/2/3/3 na iniciativa; +2 m de movimento.
 
-### Bestas Demoníacas — manifestações restritas — autorização obrigatória [AF096]
-
-**Acesso:** Referência bloqueada na criação; aquisição e autorização da campanha obrigatórias, sem desbloqueio apenas por nível. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Instinto Demoníaco:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Transformação temporária dá 2/3/4/5 cargas de ataque desarmado, com +25/50/75/100 bruto físico por tentativa. Arma equipada impede esse bônus. Não altera atributos permanentes nem copia a ficha de um demônio. Instinto localiza movimento recente até 6 m, sem atravessar paredes.
-
-**NV30 — Predador Infernal:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Transformação temporária dá 2/3/4/5 cargas de ataque desarmado, com +25/50/75/100 bruto físico por tentativa. Arma equipada impede esse bônus. Não altera atributos permanentes nem copia a ficha de um demônio. presa N usa uma carga para ataque físico básico com D, sem ataques adicionais automáticos.
-
-**NV60 — Transformação Bestial Demoníaca:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Transformação temporária dá 2/3/4/5 cargas de ataque desarmado, com +25/50/75/100 bruto físico por tentativa. Arma equipada impede esse bônus. Não altera atributos permanentes nem copia a ficha de um demônio. Forma monstruosa usa reserva defensiva 150 para reduzir 25% físico, máximo 50 por impacto; ofensiva continua desarmada.
-
-**NV90 — Avatar da Besta Abissal:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Transformação temporária dá 2/3/4/5 cargas de ataque desarmado, com +25/50/75/100 bruto físico por tentativa. Arma equipada impede esse bônus. Não altera atributos permanentes nem copia a ficha de um demônio. Reserva defensiva 200 e cinco cargas ofensivas; furtividade, crítico e oportunidade seguem suas próprias regras.
-
-**Consulta:** /magia Bestas Demoníacas e /afinidade.
-
-### Espinheiros Verdadeiros — manifestações restritas — autorização obrigatória [AF097]
-
-**Acesso:** Referência bloqueada na criação; aquisição e autorização da campanha obrigatórias, sem desbloqueio apenas por nível. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Espinhos Primordiais:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Espinhos verdadeiros usam 150/300/600/900 HP totais em setores destrutíveis. Captura permite D contra Contido por 1 turno e consome 25 HP do setor, mantendo 1; romper a fonte liberta apenas sua própria contenção. Dois conjuntos de espinhos preparados, sem crescimento fora do mapa.
-
-**NV30 — Jardim de Espinhos Verdadeiros:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Espinhos verdadeiros usam 150/300/600/900 HP totais em setores destrutíveis. Captura permite D contra Contido por 1 turno e consome 25 HP do setor, mantendo 1; romper a fonte liberta apenas sua própria contenção. erguer N:POS transforma setor livre em parede com HP restantes, em ponto vazio.
-
-**NV60 — Floresta Primordial:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Espinhos verdadeiros usam 150/300/600/900 HP totais em setores destrutíveis. Captura permite D contra Contido por 1 turno e consome 25 HP do setor, mantendo 1; romper a fonte liberta apenas sua própria contenção. Três setores permitem puxar N com F até 2 m em direção a setor preparado, consumindo carga.
-
-**NV90 — Catedral dos Espinhos Primordiais:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Espinhos verdadeiros usam 150/300/600/900 HP totais em setores destrutíveis. Captura permite D contra Contido por 1 turno e consome 25 HP do setor, mantendo 1; romper a fonte liberta apenas sua própria contenção. Quatro setores e cinco controles; mover N:POS reposiciona setor livre até 3 m sem renovar matéria ou aprisionar por narrativa.
-
-**Consulta:** /magia Espinheiros Verdadeiros e /afinidade.
-
-### Algodão Verdadeiros — manifestações restritas — autorização obrigatória [AF098]
-
-**Acesso:** Referência bloqueada na criação; aquisição e autorização da campanha obrigatórias, sem desbloqueio apenas por nível. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Algodão Primordial:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Algodão primordial reparte 150/300/450/600 HP entre nuvens. Cada impacto físico contra aliado próximo absorve até 50/60/75/100 dos HP reais da nuvem; nada é indestrutível e proteção não cura HP. Uma nuvem protege a região onde foi preparada.
-
-**NV30 — Nuvens Protetoras Verdadeiras:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Algodão primordial reparte 150/300/450/600 HP entre nuvens. Cada impacto físico contra aliado próximo absorve até 50/60/75/100 dos HP reais da nuvem; nada é indestrutível e proteção não cura HP. amortecer eu dá uma resposta contra Caído por consumo de 50 HP da nuvem, uma vez, após falha na resistência.
-
-**NV60 — Fortaleza das Nuvens:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Algodão primordial reparte 150/300/450/600 HP entre nuvens. Cada impacto físico contra aliado próximo absorve até 50/60/75/100 dos HP reais da nuvem; nada é indestrutível e proteção não cura HP. Três nuvens permitem acolher aN, convertendo até 75 HP de uma nuvem em escudo para aliado próximo.
-
-**NV90 — Céu Primordial:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Algodão primordial reparte 150/300/450/600 HP entre nuvens. Cada impacto físico contra aliado próximo absorve até 50/60/75/100 dos HP reais da nuvem; nada é indestrutível e proteção não cura HP. Quatro nuvens permitem flutuar POS entre regiões preparadas até 6 m, com ação e movimento normal; não cria altitude, atravessa paredes ou conclui objetivos.
-
-**Consulta:** /magia Algodão Verdadeiros e /afinidade.
-
-### Terra Verdadeiros — manifestações restritas — autorização obrigatória [AF099]
-
-**Acesso:** Referência bloqueada na criação; aquisição e autorização da campanha obrigatórias, sem desbloqueio apenas por nível. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Solo Primordial:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Terra primordial reparte 300/600/900/1200 HP entre fortificações. Muralhas ocupam pontos vazios, bloqueiam trajetórias e podem ser rompidas; reposicionar não restaura HP ou move criaturas dentro de paredes. Duas estruturas começam como cobertura de terra, sem muralha sobre personagem.
-
-**NV30 — Fortificações Verdadeiras:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Terra primordial reparte 300/600/900/1200 HP entre fortificações. Muralhas ocupam pontos vazios, bloqueiam trajetórias e podem ser rompidas; reposicionar não restaura HP ou move criaturas dentro de paredes. erguer N:POS converte setor em muralha destrutível com HP atuais, somente em ponto vazio.
-
-**NV60 — Domínio Geológico Primordial:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Terra primordial reparte 300/600/900/1200 HP entre fortificações. Muralhas ocupam pontos vazios, bloqueiam trajetórias e podem ser rompidas; reposicionar não restaura HP ou move criaturas dentro de paredes. mover N:POS desloca fortificação livre até 3 m; muralha não pode cruzar criaturas ou outra parede.
-
-**NV90 — Grande Continente Primordial:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Terra primordial reparte 300/600/900/1200 HP entre fortificações. Muralhas ocupam pontos vazios, bloqueiam trajetórias e podem ser rompidas; reposicionar não restaura HP ou move criaturas dentro de paredes. Quatro setores compartilham massa total 1200; aterrar N tenta Caído com F e uma carga, sem dano esmagador ilimitado.
-
-**Consulta:** /magia Terra Verdadeiros e /afinidade.
-
-### Fogo Verdadeiros — manifestações restritas — autorização obrigatória [AF100]
-
-**Acesso:** Referência bloqueada na criação; aquisição e autorização da campanha obrigatórias, sem desbloqueio apenas por nível. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Combustão Verdadeira:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Combustão verdadeira aplica Queimando com D, 30/35/40/50 por turno por até 2 turnos, usando o mesmo estado das técnicas. Não cria mana infinita ou torna impossível apagar fogo. Dois braseiros de 50 HP delimitam ignição: inflamar N tem resistência D.
-
-**NV30 — Chamas Primordiais:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Combustão verdadeira aplica Queimando com D, 30/35/40/50 por turno por até 2 turnos, usando o mesmo estado das técnicas. Não cria mana infinita ou torna impossível apagar fogo. concentrar N consome 25 HP de um braseiro para dano mágico reduzido com D, sem aplicar outra cópia de Queimando.
-
-**NV60 — Inferno Natural:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Combustão verdadeira aplica Queimando com D, 30/35/40/50 por turno por até 2 turnos, usando o mesmo estado das técnicas. Não cria mana infinita ou torna impossível apagar fogo. Três focos mantêm chama e emissão com recursos compartilhados; não ignoram estruturas.
-
-**NV90 — Sol Primordial:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Combustão verdadeira aplica Queimando com D, 30/35/40/50 por turno por até 2 turnos, usando o mesmo estado das técnicas. Não cria mana infinita ou torna impossível apagar fogo. Quatro focos e cinco cargas; mana natural é temática e não reabastece mana, charges ou HP automaticamente.
-
-**Consulta:** /magia Fogo Verdadeiros e /afinidade.
-
-### Raio Verdadeiros — manifestações restritas — autorização obrigatória [AF101]
-
-**Acesso:** Referência bloqueada na criação; aquisição e autorização da campanha obrigatórias, sem desbloqueio apenas por nível. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Descarga Primordial:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Descarga verdadeira exige uma rede de condutores preparados e resistência D. Cada ataque consome 25 HP de um condutor e uma carga; ramificação divide um ataque entre dois alvos, com resistência individual e energia compartilhada. Dois condutores de 50 HP, sem atravessar muralha ou atingir alvo de outro campo.
-
-**NV30 — Circuito Natural:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Descarga verdadeira exige uma rede de condutores preparados e resistência D. Cada ataque consome 25 HP de um condutor e uma carga; ramificação divide um ataque entre dois alvos, com resistência individual e energia compartilhada. conectar N:POS reposiciona condutor até 3 m, sem renovar seus HP.
-
-**NV60 — Tempestade Primordial:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Descarga verdadeira exige uma rede de condutores preparados e resistência D. Cada ataque consome 25 HP de um condutor e uma carga; ramificação divide um ataque entre dois alvos, com resistência individual e energia compartilhada. ramificar 1,2 exige alvos distintos ligados a condutores; um consumo de 25 HP e uma carga por alvo, dano reduzido por ramificação.
-
-**NV90 — Julgamento do Trovão Verdadeiro:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Descarga verdadeira exige uma rede de condutores preparados e resistência D. Cada ataque consome 25 HP de um condutor e uma carga; ramificação divide um ataque entre dois alvos, com resistência individual e energia compartilhada. Quatro condutores e cinco cargas; múltiplas direções não concedem acerto automático, rolagens extras gratuitas ou dano periódico duplicado.
-
-**Consulta:** /magia Raio Verdadeiros e /afinidade.
-
-### Plantas Verdadeiros — manifestações restritas — autorização obrigatória [AF102]
-
-**Acesso:** Referência bloqueada na criação; aquisição e autorização da campanha obrigatórias, sem desbloqueio apenas por nível. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Germinação Primordial:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Flora verdadeira reparte 200/350/550/800 HP entre plantas com função abrigo ou raiz. Escudos e capturas consomem HP reais; não ressuscita, gera comida vendável ou restaura limites de cura. Dois abrigos orgânicos: proteger aN converte até 50 HP da planta em escudo.
-
-**NV30 — Flora Verdadeira:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Flora verdadeira reparte 200/350/550/800 HP entre plantas com função abrigo ou raiz. Escudos e capturas consomem HP reais; não ressuscita, gera comida vendável ou restaura limites de cura. funcao N:raiz ou N:abrigo troca função sem reparar HP; raiz permite Contido com D e consumo de 25 HP.
-
-**NV60 — Floresta Primordial:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Flora verdadeira reparte 200/350/550/800 HP entre plantas com função abrigo ou raiz. Escudos e capturas consomem HP reais; não ressuscita, gera comida vendável ou restaura limites de cura. Três plantas permitem resgatar aN até 3 m em direção à rede, usando carga e respeitando âncoras.
-
-**NV90 — Grande Floresta da Vida:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Flora verdadeira reparte 200/350/550/800 HP entre plantas com função abrigo ou raiz. Escudos e capturas consomem HP reais; não ressuscita, gera comida vendável ou restaura limites de cura. Quatro plantas sustentam setores independentes; nenhuma regeneração infinita, atributo extra ou ecossistema com recursos vendáveis.
-
-**Consulta:** /magia Plantas Verdadeiros e /afinidade.
-
-### Água Verdadeiros — manifestações restritas — autorização obrigatória [AF103]
-
-**Acesso:** Referência bloqueada na criação; aquisição e autorização da campanha obrigatórias, sem desbloqueio apenas por nível. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Corrente Primordial:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Água verdadeira cria fluxos preparados. Corrente permite F contra reposicionamento de até 3 m; aliados podem ser resgatados em até 3 m com ação e carga, sem atravessar paredes ou âncoras. Dois pontos aquáticos, com duas cargas de controle.
-
-**NV30 — Marés Verdadeiras:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Água verdadeira cria fluxos preparados. Corrente permite F contra reposicionamento de até 3 m; aliados podem ser resgatados em até 3 m com ação e carga, sem atravessar paredes ou âncoras. resgatar aN exige origem e destino dentro da rede, com ação e carga.
-
-**NV60 — Oceano Natural:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Água verdadeira cria fluxos preparados. Corrente permite F contra reposicionamento de até 3 m; aliados podem ser resgatados em até 3 m com ação e carga, sem atravessar paredes ou âncoras. Três setores podem consumir uma carga para absorver até 50 dano mágico de aliado conectado.
-
-**NV90 — Mar Primordial:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Água verdadeira cria fluxos preparados. Corrente permite F contra reposicionamento de até 3 m; aliados podem ser resgatados em até 3 m com ação e carga, sem atravessar paredes ou âncoras. Quatro setores de 75 HP permitem moldar N:POS para reposicionar um setor até 3 m, sem inundar outros canais ou alterar inventários.
-
-**Consulta:** /magia Água Verdadeiros e /afinidade.
-
-### Vento Verdadeiros — manifestações restritas — autorização obrigatória [AF104]
-
-**Acesso:** Referência bloqueada na criação; aquisição e autorização da campanha obrigatórias, sem desbloqueio apenas por nível. Uma manifestação por expedição; escolha o estágio desbloqueado.
-
-**NV1 — Corrente Primordial:** 50 mana; ação principal; alcance 10 m; raio 1 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Vento verdadeiro sustenta correntes preparadas, com cargas finitas. Desvio reduz até 25/40/50/75 de um golpe distante, consumindo carga; impulso usa ação e movimento normal seguro, sem voo ilimitado. Duas correntes de 50 HP e duas cargas, sem proteção contra golpe corpo a corpo.
-
-**NV30 — Ventos Verdadeiros:** 100 mana; ação principal; alcance 12 m; raio 2 m; 2 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Vento verdadeiro sustenta correntes preparadas, com cargas finitas. Desvio reduz até 25/40/50/75 de um golpe distante, consumindo carga; impulso usa ação e movimento normal seguro, sem voo ilimitado. impulsionar POS permite até 6 m entre regiões preparadas, usando ação e movimento normal.
-
-**NV60 — Tempestade Natural:** 175 mana; ação principal; alcance 15 m; raio 3 m; 3 rodadas; manutenção 0 mana nos turnos seguintes.
-
-Vento verdadeiro sustenta correntes preparadas, com cargas finitas. Desvio reduz até 25/40/50/75 de um golpe distante, consumindo carga; impulso usa ação e movimento normal seguro, sem voo ilimitado. Quatro cargas compartilhadas entre desvio e impulso; sair da região encerra o benefício local.
-
-**NV90 — Soberania dos Ventos Primordiais:** 300 mana; ação principal; alcance 18 m; raio 4 m; 3 rodadas; manutenção 50 mana nos turnos seguintes.
-
-Vento verdadeiro sustenta correntes preparadas, com cargas finitas. Desvio reduz até 25/40/50/75 de um golpe distante, consumindo carga; impulso usa ação e movimento normal seguro, sem voo ilimitado. Quatro correntes de 75 HP e cinco cargas; redirecionar N permite F contra deslocamento de 3 m, sem perda automática de turno.
-
-**Consulta:** /magia Vento Verdadeiros e /afinidade.
+**Ativa — Tempestade Natural:** Avança até 8/10/12/14 m, sem gastar movimento; atinge até 2/2/3/3 inimigos em linha com 50/55/60/65% do ataque comum, metade se resistir com Destreza; se falhar na resistência de Destreza, o alvo é empurrado 4 m. Alcance 20 m.
 
 # Apêndice B — Catálogo das técnicas
 

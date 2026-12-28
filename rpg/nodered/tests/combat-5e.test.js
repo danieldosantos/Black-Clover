@@ -8,7 +8,7 @@ const desligada=aventura(undefined);
 for(const chave of ['false','','TRUE'])assert.equal(semHora(aventura(chave).s),semHora(desligada.s),'valor '+JSON.stringify(chave));
 assert(!desligada.s.encounter.combate_5e);assert(!desligada.s.encounter.enemies[0].ficha_5e);assert.equal(desligada.s.chars.u.max_hp,desligada.antes.max_hp);
 const ligada=aventura('true'),n=ligada.s.encounter.enemies[0];
-assert.equal(ligada.s.encounter.combate_5e,1);assert.equal(n.max_hp,Math.ceil(n.ficha_5e.hp*ligada.R.combat5e.SOLO.normal.hp));assert(ligada.s.chars.u.max_hp>ligada.antes.max_hp);
+assert.equal(ligada.s.encounter.combate_5e,1);assert.equal(n.max_hp,Math.ceil(n.ficha_5e.hp*ligada.R.combat5e.desafio("quest_normal",[ligada.antes])));assert(ligada.s.chars.u.max_hp>ligada.antes.max_hp);
 // A chave vale só durante o comando, mesmo quando ele é recusado ou falha.
 assert.equal(ligada.R.combat5e.on,false);assert(!ligada.R.handle(ligada.s,'x','a','/acao atacar 1',ligada.cfg).valid);assert.equal(ligada.R.combat5e.on,false);
 assert.throws(()=>ligada.R.handle(null,'u','a','/status',ligada.cfg));assert.equal(ligada.R.combat5e.on,false);

@@ -8,7 +8,11 @@ let copia=null,copiaAtual=null;const base5e=()=>copia||=process.env.COMBATE_5E_D
 const motor=v=>require(path.join(v==='5e'?base5e():v==='original'?raiz:baseAtual(),'src/rules.js')).createRules;
 const pct=x=>Math.round(x*1000)/10,media=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:0;
 function reagir(R,e,p){const h=e.pending,c=p[h.target];for(const k of ['esquiva','barreira']){const a=k==='esquiva'?'D':'I';if(R.items.stat(c,a)<Math.max(0,h.speed-(h.boosted?0:1))||k==='barreira'&&c.mana<200)continue;try{return R.react(e,p,h.target,k);}catch(x){if(!(x instanceof R.RuleError))throw x;}}return R.react(e,p,h.target,'aceitar');}
+// Outra medição pode decidir a jogada antes do robô (ver ../afinidades).
+// barreira: no duelo, o robô desconta a barreira do oponente ao comparar golpes; sem isso, insiste em golpes que ela zera.
+const politica={preparar:null,antes:null,duelo:null,barreira:false};
 function jogar(R,e,p,erros){
+ if(politica.antes?.(R,e,p))return;
  const u=R.current(e).slice(2),c=p[u],tenta=f=>{try{f();return true;}catch(x){if(!(x instanceof R.RuleError))throw x;erros[x.message.slice(0,60)]=(erros[x.message.slice(0,60)]||0)+1;return false;}};
  const tecnicas=R.specializations.known(c,e),pos=()=>e.positions['p:'+u];
  // Cura e escudo em quem está abaixo de 50%.
@@ -22,8 +26,8 @@ function jogar(R,e,p,erros){
   if(Math.abs(pos()-alvo)>o.alcance)continue;if(tenta(()=>o.tecnica?R.useTechnique(e,p,u,o.tecnica,String(o.n.id)):R.act(e,p,u,o.acao,o.n.id)))return;}
  if(!e.turn_action)tenta(()=>R.act(e,p,u,'defender',0));
 }
-function grupo(R,cenario){const p={};
- cenario.niveis.forEach((nv,i)=>{const perfil=cenario.perfis?cenario.perfis[i]:cenario.perfil==='misto'?['destruicao','fisico','recuperacao','protecao','controle','mobilidade'][i%6]:cenario.perfil,c=character(R,nv,perfil,cenario.treino||'referencia',i);for(const [a,v]of Object.entries(cenario.stats||{}))c.stats[a]=v;for(const id of cenario.itens||[]){const it=R.items.byId(id);c.inventory[id]=1;c.equipment={...c.equipment,[it.slot==='accessory'?(c.equipment?.accessory1?'accessory2':'accessory1'):it.slot]:id};}if(cenario.trajes?.[i])c.traje=cenario.trajes[i];p['p'+i]=c;});return p;}
+function grupo(R,cenario){const p={};politica.preparar?.(R,cenario);
+ cenario.niveis.forEach((nv,i)=>{const perfil=cenario.perfis?cenario.perfis[i]:cenario.perfil==='misto'?['destruicao','fisico','recuperacao','protecao','controle','mobilidade'][i%6]:cenario.perfil,c=character(R,nv,perfil,cenario.treino||'referencia',i);for(const [a,v]of Object.entries(cenario.stats||{}))c.stats[a]=v;for(const id of cenario.itens||[]){const it=R.items.byId(id);c.inventory[id]=1;c.equipment={...c.equipment,[it.slot==='accessory'?(c.equipment?.accessory1?'accessory2':'accessory1'):it.slot]:id};}if(cenario.trajes?.[i])c.traje=cenario.trajes[i];if(cenario.elementos)c.element=cenario.elementos[i%cenario.elementos.length];p['p'+i]=c;});return p;}
 const EXPEDICOES={};(function acha(x){if(Array.isArray(x))x.forEach(acha);else if(x&&typeof x==='object'){if(x.refinement_encounter)EXPEDICOES[x.id]=x;else Object.values(x).forEach(acha);}})(D.QUESTS);
 function combate(versao,cenario,semente){
  const R=motor(versao)(D,relogio,rng(semente)),p=grupo(R,cenario);
@@ -65,10 +69,11 @@ function duelo(versao,cenario,semente){
  while(!e.outcome&&e.round<=40&&passos++<1500){
   if(e.pending){const u=e.pending.target;manda(u,'/reagir esquivar')||p[u].mana>200&&manda(u,'/reagir barreira')||manda(u,'/reagir aceitar');}
   else{const u=R.current(e).slice(2),v=u==='p0'?'p1':'p0',c=p[u],a='p:'+u,b='p:'+v,d=R.defenses(c),dv=R.defenses(p[v]);
-   if(!e.turn_action){const o=[['/acao atacar 1',2,'physical',R.physical(c),0],['/acao magia 1',20,'magic',R.magic(c),100],['/acao magia-basica 1',20,'magic',R.basicMagic(c),25]];
+   if(!e.turn_action&&!politica.duelo?.(R,s,u)){const o=[['/acao atacar 1',2,'physical',R.physical(c),0],['/acao magia 1',20,'magic',R.magic(c),100],['/acao magia-basica 1',20,'magic',R.basicMagic(c),25]];
     for(const t of R.specializations.known(c,e).filter(t=>t.kind==='strike'&&t.target_mode==='enemy'&&!t.uses_movement&&(e.specialization_ready?.[u]?.[t.id]||0)<=e.round))o.push([`/usar ${t.id} 1`,t.reach,'magic',R.magic(c)*(t.program.find(x=>x.op==='attack')?.scale||0),t.mana]);
     const passo=6+2*R.items.stat(c,'D'),dist=()=>Math.abs(e.positions[a]-e.positions[b]);let feito=false;
-    for(const [cmd,reach]of o.filter(x=>c.mana>x[4]).map(x=>[...x,Math.min(p[v].hp,x[3])*R.hitChance(d[x[2]+'_attack'],dv[x[2]+'_defense'])/(1+x[4]/Math.max(200,c.mana))]).sort((x,y)=>y[5]-x[5])){
+    const barra=politica.barreira&&p[v].mana>=100&&R.reactionAvailable(e,b)?100+100*R.items.stat(p[v],'P'):0,liquido=x=>politica.barreira?Math.max(1,x[3]*R.combat5e.ARENA[x[2]==='physical'?'fisico':'magico']-(R.items.stat(p[v],'I')>=R.items.stat(c,x[2]==='physical'?'D':'I')?barra:0)):x[3];
+    for(const [cmd,reach]of o.filter(x=>c.mana>x[4]).map(x=>[...x,Math.min(p[v].hp,liquido(x))*R.hitChance(d[x[2]+'_attack'],dv[x[2]+'_defense'])/(1+x[4]/Math.max(200,c.mana))]).sort((x,y)=>y[5]-x[5])){
      if(dist()>reach&&!e.turn_moved)for(let m=Math.min(passo,dist()-reach);m>0;m-=2)if(manda(u,'/mover '+Math.round(e.positions[a]+Math.sign(e.positions[b]-e.positions[a])*m)))break;
      if(e.outcome||e.pending||R.current(e)!==a){feito=true;break;}if(dist()<=reach&&manda(u,cmd)){feito=true;break;}}
     if(!feito)manda(u,'/acao defender');}
@@ -96,7 +101,7 @@ function cenarios(){const l=[];
  return l;}
 // Encontro com criatura definida: rituais demoníacos e treino de festival.
 function ritual(R,cenario){const p=grupo(R,cenario),e=R.encounter(Object.values(p),cenario.dificuldade,null,2,'defense-d20-v1',1,{enabled:true,creature_ids:[cenario.criatura],source:cenario.fonte||'quest',training:!!cenario.treino_,critical_hits:true,grimoire_bonuses:true,devil_contracts:true});e.members=Object.keys(p);return lutar(R,e,p,cenario,()=>false);}
-module.exports={ritual,lutar,combate,masmorra,duelo,executar,medir,cenarios,motor,D,relogio,character,rng,base5e,baseAtual};
+module.exports={politica,ritual,lutar,combate,masmorra,duelo,executar,medir,cenarios,motor,D,relogio,character,rng,base5e,baseAtual};
 if(process.env.SIM_TAREFAS){for(const [i,versao,amostras,semente]of JSON.parse(process.env.SIM_TAREFAS))process.send([i,versao,medir(versao,cenarios()[i],amostras,semente)]);process.disconnect();}
 else if(require.main===module)principal().catch(x=>{console.error(x);process.exitCode=1;});
 // Divide os cenários entre processos; as sementes são por cenário, então o resultado não depende da divisão.

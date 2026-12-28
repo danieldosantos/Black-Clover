@@ -68,18 +68,18 @@ O histórico elegível e o nível da próxima etapa permitem a análise do despe
    for line in sec.splitlines():
     if line.startswith('| Mestre |'):continue
     if line.startswith('Implementação v1 local'):continue
-    if 'magic_effects_version' in line:line='Novos encontros usam as 104 propriedades individuais atuais. Encontros anteriores preservam as regras com que começaram; consultar ou reenviar uma mensagem não repete seus efeitos.'
+    if 'magic_effects_version' in line:line='Novos encontros usam a passiva e a ativa atuais de cada atributo. Encontros anteriores preservam as regras com que começaram; consultar ou reenviar uma mensagem não repete seus efeitos.'
     if line.startswith('Desistência antes de qualquer ataque é comunicada'):line='O Boletim anuncia resultados confirmados da Arena, sem inventar golpes quando houver desistência antes do combate. Avisos clínicos são publicados na Enfermaria.'
     if title=='Festivais do Reino' and line.startswith('O relógio verifica o calendário'):line='Os festivais recebem lembretes sete dias e um dia antes, avisos de abertura, encerramento de inscrições e resultados. Consulte /eventos para acompanhar as edições atuais.'
     if title=='Festivais do Reino' and 'durante uma instalação nova' in line:line='O calendário usa as edições atuais de cada festival. Não há premiação retroativa por eventos passados.'
-    if 'painel Atributos mágicos' in line:line='Consulte /magia Nome para o efeito automático e /afinidade para a ativação voluntária.'
+    if 'painel Atributos mágicos' in line:line='Consulte /afinidade para a sua passiva e a sua ativa; /magia Nome mostra as de outro atributo.'
     line=re.sub(r',? com recibo no painel de Economia','',line)
     line=line.replace('e registrada no painel econômico','e registrada no extrato do Reino')
     if re.search(ADMIN_COMMANDS,line):continue
     if re.search(r'dashboard|PostgreSQL|Node-RED|\bRedis\b|\bSQL\b|\bAPI[s]?\b|/data/|rpg/docs|\b312\b',line,re.I):
      if line.startswith('| Mestre |'):continue
      if 'custos' in line.lower() and 'PostgreSQL' in line:continue
-     if 'painel' in line.lower() and '/magia' in line:line='Consulte /magia Nome para o efeito automático e /afinidade para a ativação voluntária.'
+     if 'painel' in line.lower() and '/magia' in line:line='Consulte /afinidade para a sua passiva e a sua ativa; /magia Nome mostra as de outro atributo.'
      elif any(w in line for w in ['A cobrança acontece','A compra debita','Recompensas','recibo']):line=re.sub(r',? com recibo no painel[^.]*','',line);line=re.sub(r'O painel[^.]*\.','',line)
      else:continue
     if re.search(r'prévia privada|fontes privadas|segredos|notas privadas',line,re.I):continue
@@ -102,9 +102,9 @@ Reúna as três pistas e feche o acordo para concluir a investigação. Sucesso 
 ## Masmorra Demoníaca
 Nos Portões da Masmorra, o portal demoníaco tem 10% de chance por tentativa automática às 10h, 14h, 16h e 20h de São Paulo, quando o canal está livre. A chance do portal normal continua a mesma. A inscrição dura cinco minutos após a entrega do aviso. Para aceitar o risco, cada jogador envia /start aceitar.
 
-A dificuldade fica oculta. A expedição tem três salas, com chefe na última, e pode encontrar demônios de escalão inferior a supremo. Cair a 0 HP encaminha o personagem à Enfermaria, mesmo que o grupo vença. A ficha continua vinculada ao jogador.
+A dificuldade fica oculta e as criaturas acompanham o nível e o tamanho do grupo. Descanse entre as salas: todas desgastam. A expedição tem três salas, com chefe na última, e pode encontrar demônios de escalão inferior a supremo. Cair a 0 HP encaminha o personagem à Enfermaria, mesmo que o grupo vença. A ficha continua vinculada ao jogador.
 
-Ao cair, o personagem deixa uma cópia demoníaca como receptáculo inimigo. Em futuras masmorras demoníacas, um receptáculo pode aparecer na sala final ao lado do chefe. Ele pode usar técnicas do antigo grimório e poderes do demônio que o possuiu. Sua fala combina traços da ficha original e da entidade.
+Ao cair, o personagem deixa uma cópia demoníaca como receptáculo inimigo. Em futuras masmorras demoníacas, um receptáculo pode aparecer na sala final ao lado do chefe. Ele pode usar técnicas do antigo grimório e poderes do demônio que o possuiu. Sua fala combina traços da ficha original e da entidade. A força dele acompanha a sala, não o nível antigo da ficha.
 
 A vitória final concede 300% do XP de uma missão difícil do seu nível e 4 a 6 vezes os ouros da base, além de tesouros como equipamentos e consumíveis. Há uma rolagem de relíquia para a expedição. Quando cai, ela é vinculada a um sobrevivente elegível sorteado.
 

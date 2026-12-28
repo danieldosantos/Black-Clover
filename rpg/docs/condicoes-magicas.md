@@ -2,9 +2,9 @@
 
 > Trajes, Vigor, resistências e fichas das criaturas: [Combate no estilo D&D 5e](combate-5e.md).
 
-O catálogo dos 104 atributos mantém suas identidades e parcelas próprias de bônus, recursos, proteção e terreno. Nos novos combates com fontes de condições v2, as 19 condições e o dano gradual pertencem às técnicas que os declaram. Não são adicionados a ataques comuns ou a ativações de afinidade.
+Cada um dos 104 atributos tem uma passiva e uma ativa próprias. As 19 condições vêm das técnicas e das ativas de afinidade que as declaram. Ataques comuns não as aplicam. [Veja as afinidades](afinidades.md).
 
-Consulte /tecnica ID para gatilho, resistência, duração e encerramento. /magia Nome explica a identidade; /afinidade consulta a ativação separada. Os encontros anteriores preservam seus programas congelados.
+Consulte /tecnica ID para gatilho, resistência, duração e encerramento. /afinidade mostra a sua passiva e a sua ativa; /magia Nome mostra as de outro atributo. Os encontros anteriores preservam seus programas congelados.
 
 | Atributo | Propriedade | Regra nos novos combates | Resistência da propriedade | Acesso |
 |---|---|---|---|---|

@@ -9,7 +9,7 @@ Duas pessoas podem coordenar uma ação aprovada, sem criar efeitos por descriç
 | C02 | Condução Tempestuosa | Água + Raio, em qualquer ordem | Um ataque com 75% da soma e +1 no acerto; alcance 20 m |
 | C03 | Baluarte Vivo | Terra + Plantas, em qualquer ordem | Proteção de 250 para cada participante, sem cura nem acúmulo de wards |
 
-A contribuição de cada pessoa é seu dano mágico comum, incluindo o bônus válido de equipamento, antes de aplicar a porcentagem da receita. O resultado é arredondado para baixo. Não se somam dois ataques inteiros, não se multiplicam efeitos de entidades novamente e o equipamento do executor não é contado duas vezes. A afinidade ofensiva preparada do executor pode afetar a jogada normal; a do preparador não é copiada para o parceiro.
+A contribuição de cada pessoa é seu dano mágico comum, incluindo o bônus válido de equipamento, antes de aplicar a porcentagem da receita. O resultado é arredondado para baixo. Não se somam dois ataques inteiros, não se multiplicam efeitos de entidades novamente e o equipamento do executor não é contado duas vezes. A passiva de afinidade do executor pode afetar a jogada; a do preparador não é copiada para o parceiro.
 
 ## Passo a passo — Aventuras ou combate de Masmorras
 

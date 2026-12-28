@@ -34,8 +34,36 @@ function createCombat5e(){
   if(TRAJES[c.traje]&&a('F')>=TRAJES[c.traje].forca)return ca(c.traje);
   return Object.keys(TRAJES).filter(k=>a('F')>=TRAJES[k].forca).map(ca).reduce((m,x)=>x.fisica+x.magica>m.fisica+m.magica?x:m);
  }
- // Masmorra: três salas seguidas pedem criaturas mais leves que as de uma aventura avulsa. Valores por portal.
- const MASMORRA={portal:{1:{hp:.85,dano:.7},2:{hp:.75,dano:.56},3:{hp:.8,dano:.64}},chefe_hp:1.5,chefe_dano:1.15};
+ // Dificuldade de quests e masmorras por nível (linhas) e tamanho do grupo (colunas): multiplica HP e dano das fichas.
+ // Medido em experiments/desafio para que a chance de vitória fique na meta em qualquer nível, sozinho ou em grupo.
+ const DESAFIO={tamanhos:[1,2,4,8],niveis:[1,10,20,35,50,75,84,85,90,100],
+  quest_normal:[[0.85,1.17,1.29,1.38],[0.69,0.98,1.05,1.12],[0.57,0.78,0.86,0.99],[0.65,0.72,0.83,1.01],[0.86,0.85,0.97,1.08],[1.06,0.97,1.03,1.11],[1.04,0.92,0.94,1.01],[1.3,1.1,1.14,1.28],[1.29,1.05,1.15,1.12],[1.24,1.14,1.14,1.2]],
+  quest_dificil:[[0.93,1.0,1.1,1.18],[0.76,0.87,0.93,0.99],[0.64,0.76,0.79,0.82],[0.7,0.7,0.75,0.8],[0.84,0.81,0.84,0.93],[1.01,0.86,0.87,0.94],[0.94,0.78,0.85,0.93],[1.06,0.95,0.98,1.06],[1.18,0.95,0.95,1.04],[1.17,0.95,0.97,0.98]],
+  portal_1:[[0.57,0.56,0.87,1.07],[0.43,0.44,0.72,0.83],[0.36,0.37,0.59,0.73],[0.39,0.39,0.61,0.73],[0.56,0.49,0.68,0.79],[0.65,0.5,0.72,0.81],[0.61,0.55,0.66,0.83],[0.88,0.61,0.8,0.93],[0.83,0.63,0.82,0.9],[0.69,0.56,0.75,0.92]],
+  portal_2:[[0.49,0.47,0.67,0.79],[0.41,0.4,0.6,0.72],[0.31,0.32,0.52,0.61],[0.36,0.33,0.52,0.58],[0.52,0.39,0.56,0.62],[0.58,0.44,0.6,0.66],[0.56,0.41,0.58,0.68],[0.69,0.51,0.69,0.76],[0.69,0.53,0.65,0.78],[0.64,0.45,0.64,0.73]],
+  portal_3:[[0.58,0.47,0.62,0.71],[0.58,0.47,0.62,0.71],[0.58,0.47,0.62,0.71],[0.58,0.47,0.62,0.71],[0.58,0.47,0.62,0.71],[0.6,0.47,0.63,0.72],[0.6,0.44,0.58,0.7],[0.72,0.55,0.71,0.76],[0.72,0.56,0.67,0.77],[0.69,0.49,0.68,0.76]],
+  demoniaca_1:[[0.4,0.72,0.9,1.16],[0.34,0.64,0.75,0.94],[0.36,0.57,0.69,0.81],[0.36,0.58,0.72,0.79],[0.51,0.69,0.8,0.88],[0.6,0.72,0.87,0.91],[0.56,0.7,0.87,0.92],[0.78,0.84,0.99,1.09],[0.79,0.85,0.93,1.21],[0.69,0.84,0.99,1.04]],
+  demoniaca_4:[[0.27,0.41,0.58,0.73],[0.23,0.35,0.49,0.59],[0.21,0.31,0.43,0.52],[0.23,0.32,0.48,0.54],[0.29,0.38,0.54,0.64],[0.35,0.42,0.57,0.64],[0.34,0.41,0.55,0.66],[0.42,0.48,0.6,0.69],[0.47,0.53,0.69,0.83],[0.42,0.48,0.66,0.76]],
+  expedicao_B58:[[1.0,1.02,1.03,1.07]],
+  expedicao_B59:[[0.79,0.9,0.99,1.1]],
+  expedicao_B60:[[0.77,0.77,0.84,0.92]],
+  expedicao_B61:[[0.8,0.8,0.99,0.99]],
+  expedicao_B62:[[1.0,1.0,1.0,1.02]]
+ };
+ // Sozinho, o desafio acompanha o estilo da ficha: quem defende ou cura derruba inimigos mais devagar. Entra aos poucos do NV20 ao NV50.
+ const ESTILO={destruicao:1,controle:.93,mobilidade:.93,recuperacao:.83,protecao:.72};
+ // Quests e masmorras: a barreira segura no máximo esta parte do golpe de uma criatura. Sem o teto, qualquer golpe menor que ela sumia.
+ const BARREIRA=.6;
+ // Força de cada sala da masmorra: entrada, meio e chefe. O reforço das duas primeiras vale até dois jogadores e some a partir de seis,
+ // porque em grupo grande elas já reúnem muitos atacantes.
+ const SALAS={poucos:{hp:[1,1.2,1.19],dano:[1.3,1.5,.95]},muitos:{hp:[.75,1,1.25],dano:[.8,.9,1]}};
+ function salas(chars){const j=Math.max(0,Math.min(1,(chars.length-2)/4)),m=k=>SALAS.poucos[k].map((v,i)=>v+(SALAS.muitos[k][i]-v)*j);return {hp:m('hp'),dano:m('dano')};}
+ const entre=(xs,x)=>{if(x<=xs[0])return [0,0,0];for(let i=1;i<xs.length;i++)if(x<=xs[i])return [i-1,i,(x-xs[i-1])/(xs[i]-xs[i-1])];return [xs.length-1,xs.length-1,0];};
+ function desafio(tipo,chars){
+  if(tipo==='demoniaca_2'||tipo==='demoniaca_3'){const a=desafio('demoniaca_1',chars),b=desafio('demoniaca_4',chars),k=tipo==='demoniaca_2'?.3:.45;return a+(b-a)*k;}
+  const t=DESAFIO[tipo],ns=chars.map(c=>c.level||1).sort((a,b)=>a-b),nivel=(ns[ns.length-1>>1]+ns[ns.length>>1])/2;
+  const [a,b,k]=entre(DESAFIO.niveis,nivel),[c,d,j]=entre(DESAFIO.tamanhos,chars.length),linha=i=>{const l=t[Math.min(i,t.length-1)];return l[c]+(l[d]-l[c])*j;},estilo=chars.length===1?1+((ESTILO[chars[0].specialization]??1)-1)*Math.max(0,Math.min(1,(nivel-20)/30)):1;return estilo*(linha(a)+(linha(b)-linha(a))*k);
+ }
  // Duelo: golpes mais leves para durar mais. O físico perde menos porque enfrenta barreira e não tem técnica de dano própria.
  const ARENA={fisico:.9,magico:.7};
  // Despertar: luta individual em fases seguidas, sempre no nível da etapa (30, 60 ou 90), mesmo para quem chega depois.
@@ -45,9 +73,12 @@ function createCombat5e(){
  const EXPEDICAO={B58:{hp:1,dano:1},B59:{hp:.85,dano:.82},B60:{hp:1,dano:.95},B61:{hp:.95,dano:.92},B62:{hp:.95,dano:.87}};
  // Lutas individuais não têm aliado para dividir golpes; rituais ainda custam relíquia, por isso pesam menos nos escalões difíceis e nos estilos de apoio.
  const RITUAL={normal:{hp:.9,dano:.8},dificil:{hp:.8,dano:.85},apoio:{protecao:.65,recuperacao:.75}},SOLO={normal:{hp:.85,dano:.75},dificil:{hp:.75,dano:.7}};
- function ajuste(ctx,chars,dificuldade){
-  const x=EXPEDICAO[ctx.refinement_encounter?.leader];if(x)return x;
-  if(chars.length!==1||ctx.dungeon||ctx.source==='dungeon')return {hp:1,dano:1};
+ // ameaca: quando a missão só tem criaturas de elite ou chefes, desconta a força extra da ficha delas para manter a meta.
+ function ajuste(ctx,chars,dificuldade,ameaca='common'){
+  const x=EXPEDICAO[ctx.refinement_encounter?.leader];if(x){const k=desafio('expedicao_'+ctx.refinement_encounter.leader,chars);return {hp:x.hp*k,dano:x.dano*k};}
+  if(ctx.dungeon||ctx.source==='dungeon')return {hp:1,dano:1};
+  if(['quest','festival','adventure'].includes(ctx.source)&&!ctx.awakening&&!ctx.training&&!ctx.refinement_encounter){const a=AMEACA[ameaca],k=desafio('quest_'+dificuldade,chars)/Math.sqrt(a.hp*a.dano);return {hp:k,dano:k};}
+  if(chars.length!==1)return {hp:1,dano:1};
   if(ctx.source==='devil_ritual'){const r=RITUAL[dificuldade];return {hp:r.hp*(dificuldade==='dificil'?RITUAL.apoio[chars[0].specialization]||1:1),dano:r.dano};}
   return ctx.refinement_encounter?{hp:1,dano:1}:SOLO[dificuldade];
  }
@@ -112,7 +143,7 @@ function createCombat5e(){
   // Resistência com d20: na regra nova, 20 e 1 naturais não decidem sozinhos.
   saved:(die,bonus,dc)=>on?die+bonus>=dc:die===20||(die!==1&&die+bonus>=dc),
   trained,ficha,fichaDespertar,traje,melhoria,
-  FUNCOES,EQUIVALENTES,TABELA,RESISTENCIAS,HP_POR_VIGOR,TRAJES,MASMORRA,ARENA,PREPARADO,DESPERTAR,EXPEDICAO,RITUAL,SOLO,ajuste
+  FUNCOES,EQUIVALENTES,TABELA,RESISTENCIAS,HP_POR_VIGOR,TRAJES,DESAFIO,ESTILO,BARREIRA,SALAS,salas,desafio,ARENA,PREPARADO,DESPERTAR,EXPEDICAO,RITUAL,SOLO,ajuste
  };
 }
 if(typeof module!=='undefined')module.exports={createCombat5e};

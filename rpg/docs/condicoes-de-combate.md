@@ -2,7 +2,7 @@
 
 > Trajes, Vigor, resistências e fichas das criaturas: [Combate no estilo D&D 5e](combate-5e.md).
 
-Nos novos combates de Aventuras/Quests, Masmorras e Arena, cada condição vem de uma fonte declarada: técnica aprendida, técnica preparada de monstro, manobra ou tratamento registrado. Ataques comuns, propriedades passivas dos atributos e afinidades não aplicam automaticamente as 19 condições. As demais parcelas próprias de bônus, recursos, proteções e terreno permanecem distintas.
+Nos novos combates de Aventuras/Quests, Masmorras e Arena, cada condição vem de uma fonte declarada: técnica aprendida, ativa da afinidade, técnica preparada de monstro, manobra ou tratamento registrado. Ataques comuns e passivas de afinidade não aplicam as 19 condições. As demais parcelas próprias de bônus, recursos, proteções e terreno permanecem distintas.
 
 Combates já iniciados conservam sua versão, inclusive os da primeira implantação das condições. Nenhuma ficha recebe técnicas ou escolhas gratuitas.
 
@@ -135,7 +135,7 @@ Sono só acaba com dano quando a técnica declara essa interrupção. Encantamen
 
 Monstros usam fontes próprias de golpes preparados, registradas no catálogo congelado do combate. Exigem atributo, nível, preparação, acerto, dano, resistência e recarga de três rodadas. Um ataque comum de monstro não ganha paralisia ou queimadura só por ser de Raio ou Fogo.
 
-As dez afinidades continuam com seus papéis de reforço, escudo, ocultação, mobilidade, precisão, impacto, apoio, deslocamento, dissipação e reserva. Não aplicam nem removem as 19 condições e não adicionam uma segunda aplicação à técnica. Seus custos, limite de uma ativação e restrições de movimento permanecem.
+A ativa de uma afinidade pode causar uma condição quando o alvo falha na resistência indicada, e algumas removem as suas condições. O texto de cada atributo diz qual. Várias fontes da mesma condição não somam. [Veja as afinidades](afinidades.md).
 
 ## Consultas e tratamentos
 

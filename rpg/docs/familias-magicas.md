@@ -1,5 +1,7 @@
 # Perfis de família mágica
 
+> **Regra anterior.** Vale só para lutas iniciadas antes de 27/12/2026. As atuais estão em [Afinidades: passiva e ativa](afinidades.md).
+
 Os **perfis de família** são a camada tática comum que um personagem pode acionar gastando mana, independentemente do elemento. Eles representam gestos de controle ensinados no treinamento de Cavaleiro Mágico — não substituem a magia do elemento nem a especialização, e não são hereditários.
 
 Este documento descreve os dez perfis disponíveis no catálogo executável (`nodered/src/catalog.json → MAGIC_FAMILY_PROFILES`). As regras completas de ativação, custo e limites estão em [controle-de-mana.md](controle-de-mana.md) e no livro do jogador. Os valores abaixo são a referência rápida; em caso de divergência, vale o catálogo.

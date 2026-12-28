@@ -2,6 +2,8 @@
 
 # Propriedades individuais dos 104 atributos — versão 2
 
+> **Regra anterior.** Vale só para lutas iniciadas antes de 27/12/2026. As atuais estão em [Afinidades: passiva e ativa](afinidades.md).
+
 Catálogo gerado a partir dos programas executáveis. Cada atributo tem um programa distinto; a verificação ignora nomes e diferenças meramente numéricas. As 14 referências restritas continuam bloqueadas na criação.
 
 Gatilho comum: acerto mágico com dano efetivo e alvo ainda consciente; Antimagia também admite físico. Uma tentativa por autor a cada três rodadas; apenas o primeiro alvo elegível de área. Efeitos hostis permitem resistência com o atributo indicado. Benefícios próprios/aliados de um programa misto não são cancelados pela resistência do inimigo.
